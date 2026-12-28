@@ -467,7 +467,7 @@ Per Lane M Section 3.3, the precursor fleet carries **Hydroponics, Seed Vault, a
 
 3.1 Quarantine State Machine (Zero Runtime LLM)
 Every Earth biological sample tracks a single deterministic integer/enum state `bio_quarantine_state` per Zone (0 to 7):
-- State 0 (`SEALED`): Cryotubes intact inside Capsule 14 or TransHab positive-pressure airlock. Zero spread, zero diplomacy risk.
+- State 0 (`SEALED`): Cryotubes intact inside the Zone 0 Datacenter Pod forward 20.0 kg `STARTER_SEED_LOCKBOX` (`N-A1-01`, Act 2 Zone 6 diplomacy trigger) or the main 760.0 kg Capsule 14 Hydroponic/Seed Vault rack in Zone 7A (Act 3 edge; 20.0 + 760.0 = 780.0 kg conserved per Section 41 and LANE-M Section 26). Zero spread, zero diplomacy risk.
 - State 1 (`AIRLOCK_CULTURED`): Growing exclusively inside sealed hydroponic bay (400 to 1,200 W powered; air filtration active). Safe yield of tea, greens, yeast, and algae for personal/pod downtime.
 - State 2 (`BREACH_TRACE`): Triggered if player plants seeds outdoors, dumps unsterilized graywater/algae waste into soil/water, or suffers container puncture (>40 J impact) outside airlock. Invisible for 5 in-game days; spreads 15 m radius.
 - State 3 (`LOCALIZED_OUTBREAK`): Visible patch (50 to 300 m radius) begins measurable native displacement. Detectable by medical bay microscopy or Zone 6 farmer complaint event.
@@ -525,7 +525,7 @@ CORE (Required for v0.3 spine lock):
 - Global Act-gating & Zone 0 barrenness justification (4 physical causes) + Act 1 zero-human-contact invariant.
 - Unified Chemistry Engine equations (T_ign, MJ/kg, wind/slope Rothermel spread, smoke/soot EO/LiDAR/intake attenuation, MC wetting/drying, conductivity/capacitance, C_rr/entanglement, pH seal corrosion, and Lane B rune-ink substitutions).
 - Minimum 16 `[CORE]` species across Zones 0 to 7 covering scrub, flammable grass, resinous pine, copper hyperaccumulator moss, spore fungus, thorny bramble, bioluminescent cave fungus, piezo reed, conductive kelp, acid latex vine, fiber reed, neutral rubber vine, staple grain, fiber flax, ash grass, and resonance mycelium.
-- Earth Hydroponics Vault quarantine state machine (States 0 to 4) linking Capsule 14 to Zone 6 trade/trust flags and deterministic cleanup loops.
+- Earth Hydroponics Vault quarantine state machine (States 0 to 4) linking the Zone 0 20.0 kg `STARTER_SEED_LOCKBOX` (early Act 2 Zone 6 trigger) and Zone 7A 760.0 kg Capsule 14 rack (total 780.0 kg conserved per Section 41) to Zone 6 trade/trust flags and deterministic cleanup loops.
 
 
 OPTIONAL (Modular plug-ins behind clean property tuple interfaces):
@@ -551,7 +551,7 @@ DEFER / CUT (Excluded from Lane G):
 
 4.3 Open Blind Critic Risks (Pre-Flagged for Wave 1 Critics)
 1. Risk G-CRIT-1 (MITIGATED in v2, implemented-unverified): Reconciled to locked `g_local = 9.81 m/s^2` and `rho_0 = 1.225 kg/m^3` across all active lanes; legacy note:ne canonical gravity and air density constant so fire updraft buoyancy and UAV stall thresholds align across Lanes A, C, G, and M.
-2. Risk G-CRIT-2 (P1 - Capsule 14 Placement vs. Invasive Ecology Timing): Lane M places **Capsule 14 (Hydroponic/Seed Vault)** in Zone 7 (deep Act 3 edge), yet invasive agricultural diplomacy hits hardest in Zone 6 (Act 2 core). Critics should evaluate whether Capsule 14 moves forward to Zone 2/5/6 border (giving players real Act 2 quarantine/trade choices) or stays late-game as a post-finale/Act 3 bonus hook.
+2. Risk G-CRIT-2 (RESOLVED in Sec 41, implemented-unverified): Capsule 14 (760.0 kg bio-ISRU rack) remains in Zone 7A (Act 3 edge) per LANE-M Sec 5.1 & Sec 26; early Act 2 Zone 6 invasive-ecology diplomacy is triggered strictly by the separated 20.0 kg `STARTER_SEED_LOCKBOX` staged at Zone 0 Datacenter Pod (`N-A1-01`), conserving 20.0 + 760.0 = 780.0 kg. Superseded open wording: Lane M places Capsule 14 in Zone 7 while invasive agricultural diplomacy hits hardest in Zone 6.
 3. Risk G-CRIT-3 (P1 - Renewable Copper Economy Balance): *Copper-Vein Moss* yields ~11 g Cu-oxide equivalent per m^2 every 10 days alongside Lane C's *Copper-Mite* hives (~15 g Cu dust every 5 days). Critics must verify combined yield against wire-rewinding costs (~80 to 120 g Cu per meter) so smelting remains meaningful without drifting into tedium or trivializing Zone 3 copper salvage bottlenecks.
 4. Risk G-CRIT-4 (P2 - Fire Spread Tick Performance): Unbounded spotting ember throw in Zone 1/7 windstorms could ignite hundreds of grass tiles simultaneously. Enforce a deterministic active-burn cell cap (e.g., max 64 actively burning cells per chunk, FIFO merging oldest embers to Stage 3 smolder) to guarantee fixed 100 Hz tick budget.
 5. Risk G-CRIT-5 (P2 - Accidental Diplomacy Soft-Lock): Verify that burning a single edge patch of Zone 6 *Terrace Silver-Barley* via stray spark triggers a repairable fine/reputation drop rather than a permanent city-wide soft-lock blocking Act 2 main progression.

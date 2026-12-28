@@ -28,7 +28,7 @@
         "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger Sheet"
       }
     ],
-    "reconciliation_note": "2026-12-27 SSOT Remediation Pass: bound Act 3 endings matrix to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); declared ending_e1_eligible..ending_e4_eligible, battery_wh, hw_ready, ending_id, mana_compute_origin (F-S171-05), stalemate_plaque_visible, and unmet_gate_list_rendered; enforced battery_wh >= 120.0 on V-ENTER-S01..S04-CLIMAX; wired hw_ready (0..5, <2 ABORT_SCUTTLE, >=4 SOLO_INTACT) with dedicated terminal nodes N-END-SOLO-INTACT and N-END-ABORT-SCUTTLE; inlined EP-SLOT-01..06; fixed stale CLM-TEACHING-BOUNDARY-40 prose; added explicit canonical alias note on N-Z7B-STALEMATE-UNSPECIFIED.",
+    "reconciliation_note": "2026-12-27 SSOT Remediation Pass: bound Act 3 endings matrix to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); declared ending_e1_eligible..ending_e4_eligible, battery_wh, hw_ready, ending_id, mana_compute_origin (F-S171-05), stalemate_plaque_visible, and unmet_gate_list_rendered; enforced battery_wh >= 120.0 on V-ENTER-S01..S04-CLIMAX; wired hw_ready (0..5, <2 ABORT_SCUTTLE, >=4 SOLO_INTACT) with dedicated terminal nodes N-END-SOLO-INTACT and N-END-ABORT-SCUTTLE; inlined EP-SLOT-01..06; fixed stale CLM-TEACHING-BOUNDARY-40 prose; added explicit canonical alias note on N-Z7B-STALEMATE-UNSPECIFIED. 2026-12-28 builder_slices-20261228-1505: synced graph/storyline.json N-END-E1/E2 disjoint bands and added zone_7b_entry_floor_wh/post_ending_return_state_mode flags (INTAKE-09-4); resolved Branch S-05 Drift Archive OPT slot and ending_depth_classification under STALEMATE_FALLBACK (INTAKE-ADVSTORY-8).",
     "ssot_refs": {
       "module": "dormant_thread_ssot.py",
       "sha256": "3579db4780c9f599b993034b8a6bec4043b5be33d8bfc7b8555b83ed9facc2af",
@@ -1144,6 +1144,37 @@
       "abort_lt": 2,
       "intact_solo_gte": 4,
       "ssot_ref": "dormant_thread_ssot.py:HW_READY_GATE:170"
+    },
+    "branch_s05_drift_archive": {
+      "status": "specified",
+      "replaces_opt_placeholder": "LANE-K L204 Branch S-05 Candidate (Drift Archive)",
+      "trigger_condition": "spare_bodies_alive == 0 AND act_2_boundary_crossed == true AND all E1..E4 predicates false after entering ZONE_7B_CALDERA",
+      "target_node": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "canonical_alias": "N-Z7B-STALEMATE-FALLBACK",
+      "ending_id": "STALEMATE_FALLBACK",
+      "diegetic_ux_defined": true,
+      "archive_plaque_note": "Iron-wax Drift Archive addendum stamps FINAL RECORD on the amber unmet-gate visor plaque while keeping PRE-COMMIT ROLLBACK to N-Z7A-CONVERGENCE available.",
+      "fail_forward_guarantee": "Zero soft-lock; player may retreat (-12.0 Wh) or commit STALEMATE_FALLBACK epilogue."
+    },
+    "ending_depth_classification": {
+      "primary_endings": [
+        "E1_DAMPED",
+        "E2_CONTAINED",
+        "E3_SHUNTED",
+        "E4_HYBRID"
+      ],
+      "secret_or_intact_ending": [
+        "SOLO_INTACT"
+      ],
+      "bad_or_abort_ending": [
+        "ABORT_SCUTTLE"
+      ],
+      "fail_forward_ending": [
+        "STALEMATE_FALLBACK"
+      ],
+      "precedence_order": "E4 > E3 > E2 > E1 > STALEMATE_FALLBACK",
+      "pairwise_distinct_count": 7,
+      "all_diegetic_ux_defined": true
     }
   }
 }

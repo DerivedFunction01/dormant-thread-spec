@@ -74,7 +74,8 @@
       "era chronology expansion beyond brief coverage of the first three eras",
       "two-party interpersonal conflict, secret, and betrayal scene cards (audit state: zero authored)",
       "cross-act foreshadowing-to-payoff ledger tying clues to reveal nodes",
-      "seasonal civic and religious observances wired to the 120-day calendar (audit state: festival 1 hit, holiday 0 hits)"
+      "seasonal civic and religious observances wired to the 120-day calendar (audit state: festival 1 hit, holiday 0 hits)",
+      "PROP-CHK-02 status: RETIRED_OR_DOWNGRADED from top_level_peer_bar; retained only for multi-era ruin lore layering and 120-day festival calendar cadence; removed from top-level structural bar to prevent gacha/commission drift"
     ],
     "classes": [
       "worlds",
@@ -103,7 +104,8 @@
       "4x4 faction mutual-exclusion and escalation matrix (audit state: one sanction fork per spine)",
       "fail-forward NPC death and movement ripple spec with corpse evidence (audit state: missing)",
       "rumor-to-handcrafted-quest bridge state machine with expiry decay (audit state: thin)",
-      "unreliable-narrator book corpus with at least 3 contradictory ideological accounts (audit state: missing)"
+      "unreliable-narrator book corpus with at least 3 contradictory ideological accounts (audit state: missing)",
+      "PROP-CHK-02 status: RETIRED_OR_DOWNGRADED from top_level_peer_bar; retained only for unreliable-narrator book corpus and optional faction guild spines; removed from top-level structural bar to prevent checklist breadth inflation"
     ],
     "classes": [
       "factions",
@@ -2081,6 +2083,146 @@
     "classes": [
       "hardware_specs",
       "zones"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-OUTER-WILDS-CORE",
+    "source": {
+      "kind": "game",
+      "title": "Outer Wilds (PROP-CHK-02 7-seed orthogonal core)",
+      "locator": "docs/instances/pillar_breadth_audit.json"
+    },
+    "supplies": [
+      "knowledge-gated exploration loop: progression locked by player understanding and rumor-log synthesis rather than stat inflation; transfer limit: requires verifiable physical clues and zero hidden guide dependencies"
+    ],
+    "extracted": [
+      {
+        "what": "Registered in PROP-CHK-02 7-seed orthogonal core active_orthogonal_core list",
+        "into": "docs/instances/pillar_breadth_audit.json",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "map all active mystery-gate rumor-log edges to physical clue discovery with non-overlapping unlock predicates"
+    ],
+    "classes": [
+      "exploration",
+      "storyline_spine",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-RAIN-WORLD-CORE",
+    "source": {
+      "kind": "game",
+      "title": "Rain World (PROP-CHK-02 7-seed orthogonal core)",
+      "locator": "docs/instances/pillar_breadth_audit.json"
+    },
+    "supplies": [
+      "indifferent ecological simulation: autonomous predator-prey and weather cycles advance whether the player watches or not; transfer limit: telegraphs must remain diegetic with visible shelter/exit affordances"
+    ],
+    "extracted": [
+      {
+        "what": "Registered in PROP-CHK-02 7-seed orthogonal core active_orthogonal_core list",
+        "into": "docs/instances/pillar_breadth_audit.json",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "bind remaining autonomous wildlife migration and shelter-cycle pressure invariants across Zones 2 to 6"
+    ],
+    "classes": [
+      "exploration",
+      "zones",
+      "flora"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-FALLOUT-NEW-VEGAS-CORE",
+    "source": {
+      "kind": "game",
+      "title": "Fallout: New Vegas (PROP-CHK-02 7-seed orthogonal core)",
+      "locator": "docs/instances/pillar_breadth_audit.json"
+    },
+    "supplies": [
+      "multi-faction convergence web: competing regional polities share chokepoints and resources, forcing visible trade-offs and non-blocking fail-forward faction endings; transfer limit: requires mutual-exclusion state rules rather than parallel sandbox checklists"
+    ],
+    "extracted": [
+      {
+        "what": "Registered in PROP-CHK-02 7-seed orthogonal core active_orthogonal_core list",
+        "into": "docs/instances/pillar_breadth_audit.json",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "complete cross-faction mutual-exclusion and escalation matrix binding TOWN-01..TOWN-07"
+    ],
+    "classes": [
+      "factions",
+      "settlements",
+      "endings_matrix"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-SOMA-CORE",
+    "source": {
+      "kind": "game",
+      "title": "SOMA (PROP-CHK-02 7-seed orthogonal core)",
+      "locator": "docs/instances/pillar_breadth_audit.json"
+    },
+    "supplies": [
+      "identity, continuity, and memory-pruning stakes: irreversible log/memory tradeoffs force concrete narrative weight around what persists vs what is discarded; transfer limit: requires persisted state flags tied to ending and epilogue slots"
+    ],
+    "extracted": [
+      {
+        "what": "Registered in PROP-CHK-02 7-seed orthogonal core active_orthogonal_core list",
+        "into": "docs/instances/pillar_breadth_audit.json",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "link remaining persona memory_pruning_stake flags to EP-SLOT-04 and 64,000 MB flash budget"
+    ],
+    "classes": [
+      "storyline_spine",
+      "endings_matrix",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-FRIEREN-CORE",
+    "source": {
+      "kind": "other",
+      "title": "Frieren: Beyond Journey's End (PROP-CHK-02 7-seed orthogonal core)",
+      "locator": "docs/instances/pillar_breadth_audit.json"
+    },
+    "supplies": [
+      "long-horizon time-lagged memory and quiet aftermath: world and people change while an enduring observer returns to altered landmarks, letters, and delayed commemorations; transfer limit: requires calendar-driven off-screen evolution and physical remembrance props"
+    ],
+    "extracted": [
+      {
+        "what": "Registered in PROP-CHK-02 7-seed orthogonal core active_orthogonal_core list",
+        "into": "docs/instances/pillar_breadth_audit.json",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "connect 120-day seasonal observances and physical remembrance rites to returning-observer dialogue beats"
+    ],
+    "classes": [
+      "worlds",
+      "npc_backstory",
+      "storyline_spine"
     ],
     "draw_events": [],
     "provenance_class": "external"

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dialogue Voice, Subtext, and Motive-Gap Check",
+  "description": "Enforceable per-persona dialogue-sample check schema addressing INTAKE-12-3 (SEED-MCKEE-DIALOGUE and LANE-E Sec 36.6): speaker-tag strip differentiation, subtext beat gerund, private motive vs stated position gap, and retired-alias exclusion.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "persona_id",
+    "vocabulary_boundary",
+    "cadence_anchor",
+    "stated_position",
+    "private_motive",
+    "contradiction_gap",
+    "subtext_beat_gerund",
+    "speaker_tag_strip_pass",
+    "retired_alias_excluded",
+    "sample_exchange_lines"
+  ],
+  "properties": {
+    "persona_id": {
+      "type": "string",
+      "pattern": "^NPC_[A-Z0-9_]+$"
+    },
+    "vocabulary_boundary": {
+      "type": "string",
+      "minLength": 5
+    },
+    "cadence_anchor": {
+      "type": "string",
+      "minLength": 5
+    },
+    "stated_position": {
+      "type": "string",
+      "minLength": 5
+    },
+    "private_motive": {
+      "type": "string",
+      "minLength": 5
+    },
+    "contradiction_gap": {
+      "type": "string",
+      "minLength": 5,
+      "description": "Verifiable divergence between stated_position and private_motive; must be non-empty so no persona collapses to a flat single-trait quest kiosk."
+    },
+    "subtext_beat_gerund": {
+      "type": "string",
+      "pattern": "^[a-z][a-z_]*ing$",
+      "description": "Action/reaction subtext beat labeled by gerund (e.g., deflecting, bargaining, testing, pleading, withholding)."
+    },
+    "speaker_tag_strip_pass": {
+      "type": "boolean",
+      "const": true
+    },
+    "retired_alias_excluded": {
+      "type": "boolean",
+      "const": true
+    },
+    "sample_exchange_lines": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "x-completeness": {
+    "cadence_key": "discovery_cadence",
+    "challenge": "dialogue voice, subtext, and motive-gap sample coverage across all 15 canonical personas",
+    "status": "open_enumerable"
+  },
+  "x-extension": {
+    "policy": "closed",
+    "anticipated": [
+      "additional enforceable voice or subtext check fields"
+    ],
+    "reader_tolerance": "ignore_unknown_keys"
+  },
+  "x-owner": "builder_schemas_assets pod",
+  "x-joins": "LANE-E Sec 36.6, LANE-K Sec 37.4, and assets/coverage/npc_backstory.json",
+  "x-independent_challenge": "Independent Verifier dialogue-sample strip test and motive-gap audit"
+}

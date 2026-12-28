@@ -68,7 +68,7 @@
         "source_ref": "predecessor corpus: LANE-M v5"
       }
     ],
-    "reconciliation_note": "2026-12-27 SSOT Remediation Pass (with WLD-PARITY-P1-02 correction): bound constants to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); kept damaged_solar_peak_w at canonical 400.0 W (CANONICAL L53; LANE-A 380 W noted as outlier); guarded V-WAIT-NIGHT against negative battery_wh with day/slot rollover; fixed V-EMERGENCY-ABORT-SCUTTLE zero-energy loop to restore 120.0 Wh floor; declared all 10 missing precondition/effect variables; corrected P_avionics 22.0 W -> 12.5 W; flagged transport Wh/km recalibration (30.93 shielded / 27.95 unshielded at 12.5 W); added battery_wh guards on V-MASH-LOCKBOX and V-INSPECT-SEED-VIAL.",
+    "reconciliation_note": "2026-12-27 SSOT Remediation Pass (with WLD-PARITY-P1-02 correction): bound constants to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); kept damaged_solar_peak_w at canonical 400.0 W (CANONICAL L53; LANE-A 380 W noted as outlier); guarded V-WAIT-NIGHT against negative battery_wh with day/slot rollover; fixed V-EMERGENCY-ABORT-SCUTTLE zero-energy loop to restore 120.0 Wh floor; declared all 10 missing precondition/effect variables; corrected P_avionics 22.0 W -> 12.5 W; flagged transport Wh/km recalibration (30.93 shielded / 27.95 unshielded at 12.5 W); added battery_wh guards on V-MASH-LOCKBOX and V-INSPECT-SEED-VIAL. 2026-12-28 builder_slices-20261228-1519: wired PROP-STORY-04 5-rung Act 1 isolation-to-contact emotional pacing ladder, emotional_pacing_rung variable, and XL-PROP-STORY-04 parity check (INTAKE-09-7).",
     "ssot_refs": {
       "module": "dormant_thread_ssot.py",
       "sha256": "3579db4780c9f599b993034b8a6bec4043b5be33d8bfc7b8555b83ed9facc2af",
@@ -651,6 +651,22 @@
         "location": "dormant_thread_ssot.py:EndingId.ABORT_SCUTTLE:61",
         "note": "Tracks nominal vs Pod emergency recovery / abort scuttle state."
       }
+    },
+    "emotional_pacing_rung": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "int",
+      "domain": [
+        1,
+        5
+      ],
+      "category": "narrative_axis",
+      "initial_value": 1,
+      "status": "specified",
+      "provenance": {
+        "doc_id": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md",
+        "location": "Section: PROP-STORY-04 (L2258-L2271)",
+        "note": "5-rung deterministic Act 1 isolation-to-contact emotional pacing ladder (zero runtime LLM, strictly zero-sapient)."
+      }
     }
   },
   "scenes_and_nodes": {
@@ -1164,6 +1180,69 @@
       "status": "match",
       "linked_dt_ids": [],
       "note": "Synced across CANONICAL, LANE-A v5, LANE-C v4, LANE-J v4"
+    },
+    {
+      "check_id": "XL-PROP-STORY-04",
+      "constant_name": "act1_emotional_pacing_ladder_5_rungs",
+      "lane_values": {
+        "LANE_K_PROP_STORY_04": "5-rung deterministic isolation-to-contact ladder (CLUE-PAIR-01..04, zero runtime LLM, zero sapient Act 1)",
+        "SLICE_01_emotional_pacing_ladder": "5 rungs mirrored verbatim with emotional_pacing_rung [1..5]"
+      },
+      "status": "aligned",
+      "linked_dt_ids": [
+        "INTAKE-09-7",
+        "PROP-STORY-04"
+      ],
+      "note": "Synced slice_01_act1_opening.json to LANE-K Section PROP-STORY-04 (L2258-L2271)."
     }
-  ]
+  ],
+  "emotional_pacing_ladder": {
+    "ticket_id": "PROP-STORY-04",
+    "ledger_id": "INTAKE-09-7",
+    "source_ref": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md#PROP-STORY-04",
+    "zero_runtime_llm": true,
+    "act1_zero_sapient_locked": true,
+    "rungs": [
+      {
+        "rung": 1,
+        "label": "Disorientation and Physical Grounding",
+        "node_or_verb_anchor": "N-A1-01",
+        "clue_pair": "NONE",
+        "dominant_emotion": "fragile competence",
+        "diegetic_cue": "Damaged Pod crater wake; visor flags 8.0 kg continuous / 14.0 kg burst limits, mana-inert baseline, wind and Pod coolant ticks."
+      },
+      {
+        "rung": 2,
+        "label": "Recent Absence Forensics",
+        "node_or_verb_anchor": "N-A1-02 / V-INSPECT-SEED-VIAL",
+        "clue_pair": "CLUE-PAIR-01",
+        "dominant_emotion": "uncanny recognition",
+        "diegetic_cue": "1.4 kg starter seed vial and RUIN-01/02 oxidized gaskets date abandonment to 0.5 to 35.0 standard years ago, not millennia."
+      },
+      {
+        "rung": 3,
+        "label": "First Night Resource Tension",
+        "node_or_verb_anchor": "V-WAIT-NIGHT",
+        "clue_pair": "CLUE-PAIR-02",
+        "dominant_emotion": "disciplined vulnerability",
+        "diegetic_cue": "Net -88 W night drain (-528 Wh per 6 hr NIGHT slot) forces shelter vs exploration tradeoffs alongside broken sluice tally markers in RUIN-03..05."
+      },
+      {
+        "rung": 4,
+        "label": "Uncanny Predecessor Echo",
+        "node_or_verb_anchor": "N-A1-02 / RUIN-06..07",
+        "clue_pair": "CLUE-PAIR-03",
+        "dominant_emotion": "cautious curiosity",
+        "diegetic_cue": "Mana-silicon hybrid rune shards show physical scars of log-vs-compute pruning tradeoffs, foreshadowing Act 2/3 energy packs."
+      },
+      {
+        "rung": 5,
+        "label": "Horizon Contact Threshold",
+        "node_or_verb_anchor": "N-A1-03 / V-EXIT-CRATER-RIM",
+        "clue_pair": "CLUE-PAIR-04",
+        "dominant_emotion": "resolved momentum into Act 2",
+        "diegetic_cue": "Relay mast azimuth and Forbidden Zone 0 boundary marker confirm living polities beyond the ridge with zero sapient actors inside Act 1."
+      }
+    ]
+  }
 }

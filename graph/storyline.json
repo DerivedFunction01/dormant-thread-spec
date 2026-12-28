@@ -13,7 +13,7 @@
   },
   "counts": {
     "nodes": 62,
-    "flags": 122,
+    "flags": 124,
     "edges": 98
   },
   "d7_reconciliations": [
@@ -751,13 +751,13 @@
       "Node_Type": "FINALE",
       "Pacing_Depth": "DEEP",
       "Summary_Beat": "E1 Harmonized Accord (Gate R20): Synchronized electric relays and human acoustic metronomes gently drain the Zone 7B cascade without erasing either substrate; Zone 0 is revealed as an ancient quarantine anchor, and Pod executive override is permanently ceded to a mixed Council Charter.",
-      "Entry_Condition": "comm_stage == 3 and teaching_balance between -40 and 40 and forensic_ledger_complete >= 0.70 and zone_7b_damper_balanced == TRUE",
+      "Entry_Condition": "comm_stage == 3 and teaching_balance between -39 and 39 and forensic_ledger_complete >= 0.70 and zone_7b_damper_balanced == TRUE",
       "Reads_Flags": "act_2_boundary_crossed, comm_stage, teaching_balance, forensic_ledger_complete, zone_7b_damper_balanced, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, pragmatic_referent_class, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, stalemate_fallback_triggered, sidearc_aqueduct_charter_state, cast_conflict_triangle_state, first_contact_polity_first_seen, cross_lane_aftermath_ripple_tier, fquest_dialogue_token_count, pruned_aux_fallback_triggered, ending_stress_case_verified, sidearc_collision_state, retro_reframe_anomaly_logged, prior_run_signature_matched, archive_forgery_links_verified, town03_watermark_dispute_state, arch_fall_cause_verified, town02_pulp_ledger_verified, town05_seal_registry_verified, y26_hearing_credibility_penalty, town04_relay_carbon_verified, act3_faction_debt_tier, prev_loop_ending_variant, opposing_loop_pair_detected",
       "Writes_Flags": "pod_archive_sovereignty, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, stalemate_fallback_triggered, prev_loop_ending_variant, opposing_loop_pair_detected",
       "Outgoing_Edges": "NONE",
       "Seed_Source": "Outer Wilds + Log Horizon",
       "Unique_Asset_Kit": "Council Charter brass stamp, synchronized relay-metronome ring, dimmed low-flux anchor stone",
-      "Iteration_Note": "Irreversible cost locked: autonomous override forfeited forever.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E1_DAMPED).",
+      "Iteration_Note": "Irreversible cost locked: autonomous override forfeited forever.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E1_DAMPED).; [PROP-STORY-02] Disjoint band [-39, +39], zone_7b_entry_floor_wh=120.0, PRE_COMMIT_AUTOSAVE_ROLLBACK.",
       "id": "N-END-E1"
     },
     {
@@ -767,13 +767,13 @@
       "Node_Type": "FINALE",
       "Pacing_Depth": "DEEP",
       "Summary_Beat": "E2 Quarantine Beacon (Gate R20): Mu-metal baffles and grounding stakes replicate Zone 0's deliberate silence around Zone 7B to safeguard inhabited valleys forever; the robot collapses Zone 4 pass and severs its tether, choosing permanent isolation.",
-      "Entry_Condition": "kilopower_secured == TRUE and forensic_ledger_complete >= 0.90 and zone_7b_isolation_seals_installed == TRUE",
+      "Entry_Condition": "teaching_balance <= -40 and kilopower_secured == TRUE and forensic_ledger_complete >= 0.90 and zone_7b_isolation_seals_installed == TRUE",
       "Reads_Flags": "act_2_boundary_crossed, kilopower_secured, forensic_ledger_complete, zone_7b_isolation_seals_installed, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, stalemate_fallback_triggered, sidearc_scriptorium_schism_state, first_contact_polity_first_seen, cross_lane_aftermath_ripple_tier, fquest_sanction_fork_state, golden_path_blocked_count, retro_reframe_anomaly_logged, prior_run_signature_matched, archive_forgery_links_verified, town03_watermark_dispute_state, arch_fall_cause_verified, town02_pulp_ledger_verified, town05_seal_registry_verified, y26_hearing_credibility_penalty, town04_relay_carbon_verified, act3_faction_debt_tier, prev_loop_ending_variant, opposing_loop_pair_detected",
       "Writes_Flags": "pod_archive_sovereignty, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, stalemate_fallback_triggered, prev_loop_ending_variant, opposing_loop_pair_detected",
       "Outgoing_Edges": "NONE",
       "Seed_Source": "Outer Wilds + Rain World",
       "Unique_Asset_Kit": "Sealed pass boulders, severed copper antenna mast, solitary quarantine beacon LED",
-      "Iteration_Note": "Irreversible cost locked: lifelong isolation from human valleys.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E2_CONTAINED).",
+      "Iteration_Note": "Irreversible cost locked: lifelong isolation from human valleys.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E2_CONTAINED).; [PROP-STORY-02] Disjoint band <= -40, zone_7b_entry_floor_wh=120.0, PRE_COMMIT_AUTOSAVE_ROLLBACK.",
       "id": "N-END-E2"
     },
     {
@@ -789,7 +789,7 @@
       "Outgoing_Edges": "NONE",
       "Seed_Source": "Frostpunk + Dr. Stone",
       "Unique_Asset_Kit": "Humming valley aqueduct sluices, stripped empty Datacenter Pod rack, warm village forge lanterns",
-      "Iteration_Note": "Irreversible cost locked: spare_bodies_alive == 0 and Earth archive unrecoverable.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E3_SHUNTED).",
+      "Iteration_Note": "Irreversible cost locked: spare_bodies_alive == 0 and Earth archive unrecoverable.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E3_SHUNTED).; [PROP-STORY-02] Disjoint band >= +40, zone_7b_entry_floor_wh=120.0, PRE_COMMIT_AUTOSAVE_ROLLBACK.",
       "id": "N-END-E3"
     },
     {
@@ -805,7 +805,7 @@
       "Outgoing_Edges": "NONE",
       "Seed_Source": "NieR: Automata + Noita",
       "Unique_Asset_Kit": "Hybrid electric-mana core lattice, glowing unshielded chassis ribs, dormant humming anchor stone",
-      "Iteration_Note": "Irreversible cost locked: protected Mars firmware forfeited permanently.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E4_HYBRID / SOLO_INTACT).",
+      "Iteration_Note": "Irreversible cost locked: protected Mars firmware forfeited permanently.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E4_HYBRID / SOLO_INTACT).; [PROP-STORY-02] Highest precedence E4 > E3 > E2 > E1 > STALEMATE_FALLBACK; zone_7b_entry_floor_wh=120.0, PRE_COMMIT_AUTOSAVE_ROLLBACK.",
       "id": "N-END-E4"
     },
     {
@@ -1223,7 +1223,7 @@
       "Default_Value": "0.0",
       "Writers_Count": "8",
       "Readers_Count": "8",
-      "Notes_Or_Conflict_Risk": "Negative preserves stasis, -40..+40 balanced bridge, >+40 over-overwrite.",
+      "Notes_Or_Conflict_Risk": "PROP-STORY-02 disjoint bands: <=-40 stasis (E2), -39..+39 balanced bridge (E1), >=+40 over-overwrite (E3). Precedence E4 > E3 > E2 > E1 > STALEMATE_FALLBACK.",
       "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "INV-FLAG-03 (Lane K Sec 10, v5 implemented-unverified): clamped range; disjoint bands (<0.35 / 0.35-0.65 / >0.65 normalized)."
     },
@@ -2357,6 +2357,28 @@
       "Writers_Count": "4",
       "Readers_Count": "4",
       "Notes_Or_Conflict_Risk": "DT-END-DEPTH-01-P3 (LANE-K v31 Sec 36.2, implemented-unverified): Flags consecutive loops ending in opposing variants (E2->SOLO_INTACT, E3->E1, E4->ABORT_SCUTTLE) for EP-SLOT-03 archival mismatch note.",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict"
+    },
+    {
+      "Flag_Name": "zone_7b_entry_floor_wh",
+      "Type": "float",
+      "Domain": "0.0 to 564.0",
+      "Default_Value": "120.0",
+      "Writers_Count": "1",
+      "Readers_Count": "6",
+      "Notes_Or_Conflict_Risk": "PROP-STORY-02 / PowerThermalSpec.zone_7b_entry_floor_wh: canonical Zone 7B entry reserve floor (120.0 Wh); enforced on V-ENTER-S01..S04-CLIMAX and V-TRIGGER-SOLO-INTACT.",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict"
+    },
+    {
+      "Flag_Name": "post_ending_return_state_mode",
+      "Type": "enum",
+      "Domain": "PRE_COMMIT_AUTOSAVE_ROLLBACK / TERMINAL_CREDITS_ONLY / POST_ENDING_FREE_ROAM",
+      "Default_Value": "PRE_COMMIT_AUTOSAVE_ROLLBACK",
+      "Writers_Count": "1",
+      "Readers_Count": "7",
+      "Notes_Or_Conflict_Risk": "PROP-STORY-02: PRE_COMMIT_AUTOSAVE_ROLLBACK preserves committed FINAL RECORD epilogue while allowing reload from N-Z7A-CONVERGENCE.",
       "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "Standard; zero mutex conflict"
     }

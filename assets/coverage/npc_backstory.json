@@ -1,4 +1,230 @@
 {
   "class_id": "npc_backstory",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "origin_tier": "NATIVE_SETTLER",
+        "secret_sensitivity": "PUBLIC"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "origin_tier": "NATIVE_SETTLER",
+        "secret_sensitivity": "GUARDED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "origin_tier": "NATIVE_SETTLER",
+        "secret_sensitivity": "SENSITIVE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "origin_tier": "NATIVE_SETTLER",
+        "secret_sensitivity": "EXISTENTIAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "NATIVE_SETTLER",
+        "secret_sensitivity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "EXPEDITION_REMNANT",
+        "secret_sensitivity": "PUBLIC"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "origin_tier": "EXPEDITION_REMNANT",
+        "secret_sensitivity": "GUARDED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "origin_tier": "EXPEDITION_REMNANT",
+        "secret_sensitivity": "SENSITIVE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "origin_tier": "EXPEDITION_REMNANT",
+        "secret_sensitivity": "EXISTENTIAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "EXPEDITION_REMNANT",
+        "secret_sensitivity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "EXILE",
+        "secret_sensitivity": "PUBLIC"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "EXILE",
+        "secret_sensitivity": "GUARDED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "EXILE",
+        "secret_sensitivity": "SENSITIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "EXILE",
+        "secret_sensitivity": "EXISTENTIAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "EXILE",
+        "secret_sensitivity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OUTSIDER",
+        "secret_sensitivity": "PUBLIC"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OUTSIDER",
+        "secret_sensitivity": "GUARDED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OUTSIDER",
+        "secret_sensitivity": "SENSITIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OUTSIDER",
+        "secret_sensitivity": "EXISTENTIAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OUTSIDER",
+        "secret_sensitivity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OPEN_FORM_EXT",
+        "secret_sensitivity": "PUBLIC"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OPEN_FORM_EXT",
+        "secret_sensitivity": "GUARDED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OPEN_FORM_EXT",
+        "secret_sensitivity": "SENSITIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OPEN_FORM_EXT",
+        "secret_sensitivity": "EXISTENTIAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "origin_tier": "OPEN_FORM_EXT",
+        "secret_sensitivity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    }
+  ]
 }

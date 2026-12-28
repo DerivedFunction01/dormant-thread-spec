@@ -1,0 +1,2 @@
+name: revisit_derivation
+description: Derive the revisit queue from canonical changes: every referencing file of a changed fact, taken from the sentinel reference graph within its stated coverage classes, receives a revisit row in the ledger naming its triggering change, and staleness cadences declared in loop config add their rows for open classes.

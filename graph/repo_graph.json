@@ -1,0 +1,455 @@
+{
+  "configuration_fingerprint": "6a11999c2d44685a8b674a1ccdabec0d46f3defd941c8a0db25fd9a9ba5c616f",
+  "edges": [
+    {
+      "from": "assets/classes.json",
+      "register": null,
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "assets/classes.json",
+      "register": "Class register",
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "assets/constants.json",
+      "register": null,
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/<class_id>.json",
+      "register": "Coverage grids",
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/bestiary.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/civil_engineering.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/combat.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/crafting.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/economy.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/events.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/exploration.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/factions.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/first_contact.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/flora.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/hardware.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/interactions.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/missions.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/mobility.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/npc_backstory.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/personas.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/physics.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/rune_magic.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/settlements.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/sites.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/worlds.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/coverage/zones.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/<class_id>.json",
+      "register": "Dimension registers",
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/bestiary.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/civil_engineering.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/combat.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/crafting.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/economy.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/events.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/exploration.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/factions.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/first_contact.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/flora.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/hardware.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/interactions.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/missions.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/mobility.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/npc_backstory.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/personas.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/physics.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/rune_magic.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/settlements.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/sites.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/worlds.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/dimensions/zones.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
+      "from": "assets/protagonist.json",
+      "register": null,
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "assets/seeds.json",
+      "register": null,
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "assets/seeds.json",
+      "register": "Seed register",
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "checklists/completeness-map.md",
+      "register": "Completeness map",
+      "to": "Verifier",
+      "type": "owns"
+    },
+    {
+      "from": "data/schemas/class-register.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/schemas/constants.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/schemas/coverage-grid.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/schemas/dimension-register.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/schemas/protagonist.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/schemas/seed-register.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/schemas/spatial.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/generation-and-lint.md",
+      "register": "Generation register",
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/generation-and-lint.md",
+      "register": "Lint register",
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "enums/vocabularies.json",
+      "register": null,
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "enums/vocabularies.json",
+      "register": "Vocabularies",
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "ledger/",
+      "register": "Defect and round ledger",
+      "to": "Manager",
+      "type": "owns"
+    }
+  ],
+  "generated_by": "tools/repo_graph.py 1.0.0",
+  "inputs": [
+    "docs/organization.md",
+    "assets/classes.json",
+    "assets/constants.json",
+    "assets/coverage/bestiary.json",
+    "assets/coverage/civil_engineering.json",
+    "assets/coverage/combat.json",
+    "assets/coverage/crafting.json",
+    "assets/coverage/economy.json",
+    "assets/coverage/events.json",
+    "assets/coverage/exploration.json",
+    "assets/coverage/factions.json",
+    "assets/coverage/first_contact.json",
+    "assets/coverage/flora.json",
+    "assets/coverage/hardware.json",
+    "assets/coverage/interactions.json",
+    "assets/coverage/missions.json",
+    "assets/coverage/mobility.json",
+    "assets/coverage/npc_backstory.json",
+    "assets/coverage/personas.json",
+    "assets/coverage/physics.json",
+    "assets/coverage/rune_magic.json",
+    "assets/coverage/settlements.json",
+    "assets/coverage/sites.json",
+    "assets/coverage/worlds.json",
+    "assets/coverage/zones.json",
+    "assets/dimensions/bestiary.json",
+    "assets/dimensions/civil_engineering.json",
+    "assets/dimensions/combat.json",
+    "assets/dimensions/crafting.json",
+    "assets/dimensions/economy.json",
+    "assets/dimensions/events.json",
+    "assets/dimensions/exploration.json",
+    "assets/dimensions/factions.json",
+    "assets/dimensions/first_contact.json",
+    "assets/dimensions/flora.json",
+    "assets/dimensions/hardware.json",
+    "assets/dimensions/interactions.json",
+    "assets/dimensions/missions.json",
+    "assets/dimensions/mobility.json",
+    "assets/dimensions/npc_backstory.json",
+    "assets/dimensions/personas.json",
+    "assets/dimensions/physics.json",
+    "assets/dimensions/rune_magic.json",
+    "assets/dimensions/settlements.json",
+    "assets/dimensions/sites.json",
+    "assets/dimensions/worlds.json",
+    "assets/dimensions/zones.json",
+    "assets/protagonist.json",
+    "assets/seeds.json",
+    "enums/vocabularies.json",
+    "data/schemas/class-register.schema.json",
+    "data/schemas/constants.schema.json",
+    "data/schemas/coverage-grid.schema.json",
+    "data/schemas/dimension-register.schema.json",
+    "data/schemas/protagonist.schema.json",
+    "data/schemas/seed-register.schema.json",
+    "data/schemas/spatial.schema.json"
+  ]
+}

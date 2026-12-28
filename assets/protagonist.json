@@ -1,0 +1,19 @@
+{
+  "form_factor": "bipedal humanoid",
+  "dimensions": {
+    "height_m": 1.72,
+    "arms": 2,
+    "degrees_of_freedom_per_arm": 6
+  },
+  "starting_state": {
+    "mana_status": "mana-inert at minute zero",
+    "silhouette_progression": "armored knight silhouette reachable from Act 2"
+  },
+  "superseded_pairs": [
+    {
+      "superseded_term": "quadruped",
+      "scope": "Prime Body",
+      "canonical_term": "bipedal humanoid"
+    }
+  ]
+}

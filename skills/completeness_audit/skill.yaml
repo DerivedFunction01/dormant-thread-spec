@@ -1,0 +1,2 @@
+name: completeness_audit
+description: Verify the checklist completeness map against reality, run by a challenger who did not produce the map: every mapped detector exists, every failure class recorded in the ledger has a map row, and judgment-class rows carry a named judge and falsification quota, with one verdict per map row recorded as founding-gate checklist evidence.

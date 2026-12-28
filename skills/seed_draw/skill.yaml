@@ -1,0 +1,2 @@
+name: seed_draw
+description: Decide and record seed draws under the draw policy in docs/expansion.md: read coverage grid state, seed register remainders computed from the register, the drawn-but-unextracted count, and class state, then record a draw event with its draw reason or a refusal with its no-draw reason in the seed register.

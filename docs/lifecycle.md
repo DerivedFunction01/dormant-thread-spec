@@ -5,7 +5,7 @@
 Every content class carries two independent declarations, stated explicitly wherever either is stated, and never conflated:
 
 - Temporal mode (vocabulary: `enums/vocabularies.json`, `temporal_mode`): `once_and_done` for a class worked to a terminal state, `continuous` for a class with no terminal state.
-- Work mode (vocabulary: `enums/vocabularies.json`, `work_mode`): how items in the class are worked, one of `bounded`, `parked`, `discovery`, `augmentation`.
+- Work mode (vocabulary: `enums/vocabularies.json`, `work_mode`): how items in the class are worked; the values are the vocabulary's, pointed at here rather than restated.
 
 Both axes stand on the class's row in the class register (`assets/classes.json`).
 

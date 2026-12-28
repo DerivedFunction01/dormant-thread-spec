@@ -1,0 +1,2 @@
+name: dimension_challenge
+description: Run the dimension-challenge pass on a content class: check enumeration currency, place each added item per item on every dimension, re-enumerate existing axes from instances and seed rows, propose candidate axes from seeds and analogous classes, adopt or refuse each candidate with a recorded reason, and write the challenge stamp on the class's dimension register.

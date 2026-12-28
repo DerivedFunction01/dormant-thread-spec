@@ -1,0 +1,29 @@
+{
+  "class_id": "first_contact",
+  "class_kind": "open",
+  "axes": [
+    {
+      "axis_id": "catalyst",
+      "form": "free_reference",
+      "admission_basis": "Named as an enum of the first contact class in the specimen paragraph of docs/expansion.md. Its value list is not present in any local loose evidence source, so the axis is registered in free_reference form at founding; the founding dimension challenge must re-derive the enum values from Lane L and convert this axis to vocabulary form through the dimension admission criteria in docs/schema-evolution.md."
+    },
+    {
+      "axis_id": "return_state",
+      "form": "free_reference",
+      "admission_basis": "Named as an enum of the first contact class in the specimen paragraph of docs/expansion.md (return-state). Its value list is not present in any local loose evidence source, so the axis is registered in free_reference form at founding; the founding dimension challenge must re-derive the enum values from Lane L and convert this axis to vocabulary form through the dimension admission criteria in docs/schema-evolution.md."
+    },
+    {
+      "axis_id": "boundary_mode",
+      "form": "free_reference",
+      "admission_basis": "Named as an enum of the first contact class in the specimen paragraph of docs/expansion.md (boundary-mode). Its value list is not present in any local loose evidence source, so the axis is registered in free_reference form at founding; the founding dimension challenge must re-derive the enum values from Lane L and convert this axis to vocabulary form through the dimension admission criteria in docs/schema-evolution.md."
+    }
+  ],
+  "challenge": {
+    "last_round": 0,
+    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
+    "records": []
+  },
+  "enumeration_currency": {
+    "rederivation_trigger": "Founding dimension challenge derives the full enumeration: the 9-axis profile vector declared in Lane L and the catalyst, return-state, and boundary-mode enum values, none of whose axis names beyond the three enums or value lists stand in the local loose evidence (docs/expansion.md, specimen paragraph)."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "class_id": "settlements",
+  "class_kind": "open",
+  "axes": [
+    {
+      "axis_id": "size_tier",
+      "form": "vocabulary",
+      "values": [
+        "camp",
+        "hamlet",
+        "village",
+        "town",
+        "city"
+      ],
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+    },
+    {
+      "axis_id": "founding_reason",
+      "form": "vocabulary",
+      "values": [
+        "resource site",
+        "crossing",
+        "refuge",
+        "trade post",
+        "garrison",
+        "exile"
+      ],
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+    },
+    {
+      "axis_id": "water_source",
+      "form": "vocabulary",
+      "values": [
+        "river",
+        "well",
+        "spring",
+        "cistern",
+        "none"
+      ],
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+    },
+    {
+      "axis_id": "defense_form",
+      "form": "vocabulary",
+      "values": [
+        "none",
+        "palisade",
+        "wall",
+        "garrison detachment",
+        "terrain"
+      ],
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+    },
+    {
+      "axis_id": "economic_base",
+      "form": "multi_value_set",
+      "values": [
+        "farming",
+        "craft",
+        "trade",
+        "salvage",
+        "seed monopoly"
+      ],
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+    },
+    {
+      "axis_id": "buildings",
+      "form": "multi_value_set",
+      "values": [
+        "dwelling",
+        "hearth hall",
+        "granary",
+        "seed vault",
+        "mill",
+        "smithy",
+        "workshop",
+        "market stall row",
+        "inn",
+        "stable",
+        "watch post",
+        "wall segment",
+        "gate",
+        "cistern",
+        "shrine",
+        "guild house",
+        "warehouse",
+        "dock",
+        "bridge toll post",
+        "infirmary",
+        "school",
+        "archive",
+        "bath house",
+        "tannery",
+        "kiln",
+        "beacon"
+      ],
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+    },
+    {
+      "axis_id": "external_relation",
+      "form": "vocabulary",
+      "values": [
+        "independent",
+        "guild chartered",
+        "contested",
+        "tributary"
+      ],
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+    }
+  ],
+  "challenge": {
+    "last_round": 0,
+    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
+    "records": []
+  },
+  "enumeration_currency": {
+    "rederivation_trigger": "Re-derive when the founding dimension challenge runs on this class, and thereafter on the cadence declared for this class in loop config (dimension_challenge_cadences): axes re-enumerated from settlement instances and seed rows per docs/expansion.md."
+  }
+}

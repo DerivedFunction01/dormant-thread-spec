@@ -1,0 +1,2 @@
+name: representation_audit
+description: Find form mismatches: facts held in a representation other than the form their class register row declares, walked class by class over the corpus, with each mismatch written as a finding to the ledger naming the owning data file the fact must move to.

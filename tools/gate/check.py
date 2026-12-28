@@ -1,0 +1,421 @@
+#!/usr/bin/env python3
+"""Gate runner. Python form of the gate entry point.
+
+The starter gate catalog form is tools/gate/check.mjs (JavaScript) in
+spec-synced repos. This repo implements its gate at tools/gate/check.py in
+Python because its sim and ledger machinery is Python per the contracts.
+The form difference is recorded in the build notes for the coordinator
+delta record.
+
+Implemented mechanically: L-08, L-09, L-10, L-11, L-14, L-22, L-23, L-24,
+plus two named mechanical subsets, L-03S (superseded-term subset) and
+L-16S (unchallenged-dimension subset). Every other register row is
+reported as declared-not-implemented with its register ID, never skipped
+silently.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+from typing import Any
+
+VERSION = "1.0.0"
+
+DECLARED_NOT_IMPLEMENTED = [
+    {"lint_id": "L-01", "reason": "judgment-covered sentinel scan; a finding stands on a reader recompute, not a resolver output"},
+    {"lint_id": "L-02", "reason": "judgment-covered restated-literal scan; a finding stands on a reader recompute"},
+    {"lint_id": "L-03", "reason": "judgment-covered superseded-term scan; mechanical subset runs as L-03S only"},
+    {"lint_id": "L-04", "reason": "pending generator verdicts; owns-edge check runs with the repo graph audit, not this runner"},
+    {"lint_id": "L-05", "reason": "pending generator verdicts; value-equal copy check not yet mechanical"},
+    {"lint_id": "L-06", "reason": "pending generator verdicts; fingerprint staleness needs every generated surface present"},
+    {"lint_id": "L-07", "reason": "pending generator verdicts; regeneration diff needs every generator present"},
+    {"lint_id": "L-12", "reason": "named in register; no declared index scope is present in data form yet"},
+    {"lint_id": "L-13", "reason": "named in register; tally-in-prose comparison is judgment work over computed tallies"},
+    {"lint_id": "L-15", "reason": "named in register; form mismatch needs the class register rows as its source of truth"},
+    {"lint_id": "L-16", "reason": "named in register; full challenge-currency check needs round ledger additions; mechanical subset runs as L-16S only"},
+    {"lint_id": "L-17", "reason": "named in register; dead-branch ruling lookup runs in graph/validate_graph.py"},
+    {"lint_id": "L-18", "reason": "named in register; tried-ledger lookup is loop-operational state, not present at founding"},
+    {"lint_id": "L-19", "reason": "named in register; round telemetry is loop-operational state, not present at founding"},
+    {"lint_id": "L-20", "reason": "named in register; blocked aging is loop-operational state, not present at founding"},
+    {"lint_id": "L-21", "reason": "named in register; operating-cost computation needs the loop config measure, unset at founding"},
+]
+
+ALLOWED_URLS = [
+    "https://github.com/DerivedFunction01/dormant-thread-spec",
+]
+TEXT_SUFFIXES = {".md", ".json", ".txt", ".py"}
+FIELD_TO_VOCAB = {
+    "completeness_status": "completeness_status",
+    "class_kind": "class_kind",
+    "decision": "draw_decision",
+    "draw_reason": "draw_reason",
+    "no_draw_reason": "no_draw_reason",
+    "provenance_class": "seed_provenance_class",
+    "branch_state": "branch_state",
+    "finding_class": "finding_class",
+    "item_state": "item_state",
+    "work_mode": "work_mode",
+    "temporal_mode": "temporal_mode",
+    "axis_form": "axis_form",
+    "representation_form": "representation_form",
+    "coverage_cell_state": "coverage_cell_state",
+    "dispatch_source": "dispatch_source",
+    "propagation_disposition": "propagation_disposition",
+    "dimension_challenge_outcome": "dimension_challenge_outcome",
+}
+ASSET_SCHEMA_MAP = {
+    "constants.json": "constants.schema.json",
+    "seeds.json": "seed-register.schema.json",
+    "classes.json": "class-register.schema.json",
+    "protagonist.json": "protagonist.schema.json",
+    "zones.json": "spatial.schema.json",
+}
+
+
+def finding(lint_id: str, finding_class: str, path: Path, root: Path, message: str, blocking: bool = True) -> dict[str, Any]:
+    try:
+        shown = str(path.relative_to(root))
+    except ValueError:
+        shown = str(path)
+    return {"lint_id": lint_id, "finding_class": finding_class, "blocking": blocking, "path": shown, "message": message}
+
+
+def iter_files(root: Path, suffixes: set[str]):
+    if not root.exists():
+        return
+    for path in sorted(root.rglob("*")):
+        if not path.is_file() or path.suffix not in suffixes:
+            continue
+        parts = set(path.relative_to(root).parts)
+        if ".git" in parts:
+            continue
+        yield path
+
+
+def load_json(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def vocabularies(root: Path) -> dict[str, list[str]]:
+    data = load_json(root / "enums" / "vocabularies.json")
+    if isinstance(data, dict):
+        return data.get("vocabularies", {})
+    return {}
+
+
+def walk_values(node: Any):
+    if isinstance(node, dict):
+        for key, value in node.items():
+            yield key, value
+            yield from walk_values(value)
+    elif isinstance(node, list):
+        for item in node:
+            yield from walk_values(item)
+
+
+def check_l08(root: Path, findings: list) -> None:
+    vocabs = vocabularies(root)
+    if not vocabs:
+        return
+    schemas_dir = root / "data" / "schemas"
+    if schemas_dir.exists():
+        for schema_path in sorted(schemas_dir.glob("*.json")):
+            schema = load_json(schema_path)
+            if schema is None:
+                continue
+            for node in _walk_dicts(schema):
+                enum = node.get("enum")
+                desc = node.get("description", "")
+                if not isinstance(enum, list) or not isinstance(desc, str):
+                    continue
+                match = re.search(r"Mirrors (\w+) in enums/vocabularies\.json", desc)
+                if match and match.group(1) in vocabs:
+                    if sorted(map(str, enum)) != sorted(map(str, vocabs[match.group(1)])):
+                        findings.append(finding("L-08", "drift", schema_path, root, f"schema mirror of {match.group(1)} does not equal the owning vocabulary"))
+    assets_dir = root / "assets"
+    if assets_dir.exists():
+        for asset in sorted(assets_dir.rglob("*.json")):
+            data = load_json(asset)
+            if data is None:
+                continue
+            for key, value in walk_values(data):
+                vocab_name = FIELD_TO_VOCAB.get(key)
+                if vocab_name and vocab_name in vocabs:
+                    values = value if isinstance(value, list) else [value]
+                    for item in values:
+                        if isinstance(item, str) and item not in vocabs[vocab_name]:
+                            findings.append(finding("L-08", "drift", asset, root, f"value {item} for {key} is not in vocabulary {vocab_name}"))
+
+
+def _walk_dicts(node: Any):
+    if isinstance(node, dict):
+        yield node
+        for value in node.values():
+            yield from _walk_dicts(value)
+    elif isinstance(node, list):
+        for item in node:
+            yield from _walk_dicts(item)
+
+
+def schema_for_asset(asset: Path, root: Path) -> Path | None:
+    parent = asset.parent.name
+    if parent == "dimensions":
+        candidate = root / "data" / "schemas" / "dimension-register.schema.json"
+        return candidate if candidate.exists() else None
+    if parent == "coverage":
+        candidate = root / "data" / "schemas" / "coverage-grid.schema.json"
+        return candidate if candidate.exists() else None
+    name = ASSET_SCHEMA_MAP.get(asset.name)
+    if name:
+        candidate = root / "data" / "schemas" / name
+        return candidate if candidate.exists() else None
+    return None
+
+
+def check_l09_l10(root: Path, findings: list, unchecked: list) -> None:
+    try:
+        from jsonschema import Draft202012Validator
+    except ImportError:
+        findings.append(finding("L-09", "drift", root, root, "jsonschema library unavailable"))
+        return
+    targets: list[Path] = []
+    assets_dir = root / "assets"
+    if assets_dir.exists():
+        targets.extend(sorted(assets_dir.rglob("*.json")))
+    pin = root / "loop" / "pin-manifest.json"
+    if pin.exists():
+        targets.append(pin)
+    for asset in targets:
+        schema_path = schema_for_asset(asset, root)
+        if schema_path is None:
+            unchecked.append(str(asset.relative_to(root)) if asset.is_relative_to(root) else str(asset))
+            continue
+        schema = load_json(schema_path)
+        data = load_json(asset)
+        if schema is None or data is None:
+            findings.append(finding("L-09", "drift", asset, root, "file or schema is not valid JSON"))
+            continue
+        validator = Draft202012Validator(schema)
+        for error in sorted(validator.iter_errors(data), key=lambda e: list(e.path)):
+            findings.append(finding("L-09", "drift", asset, root, f"schema conformance: {error.message} at {list(error.path)}"))
+            if isinstance(data, dict) and isinstance(schema, dict) and schema.get("additionalProperties") is False:
+                props = set(schema.get("properties", {}))
+                extra = set(data) - props
+                if extra and "Additional properties" in error.message:
+                    findings.append(finding("L-10", "drift", asset, root, f"keys without schema: {sorted(extra)}"))
+
+
+def check_l11(root: Path, findings: list) -> None:
+    known: set[str] = set()
+    seeds = root / "assets" / "seeds.json"
+    sources = [seeds] if seeds.exists() else []
+    if not sources:
+        for candidate in iter_files(root, {".json"}) or []:
+            data = load_json(candidate)
+            if isinstance(data, list) and data and all(isinstance(r, dict) and "seed_id" in r for r in data):
+                sources.append(candidate)
+    for source in sources:
+        data = load_json(source)
+        rows = data if isinstance(data, list) else []
+        for row in rows:
+            if isinstance(row, dict) and isinstance(row.get("seed_id"), str):
+                known.add(row["seed_id"])
+    if not sources:
+        return
+    for path in iter_files(root, TEXT_SUFFIXES) or []:
+        if path in sources or "loop" in path.relative_to(root).parts and "skills" in path.relative_to(root).parts:
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        local_known = set(known)
+        own = load_json(path) if path.suffix == ".json" else None
+        if isinstance(own, list):
+            for row in own:
+                if isinstance(row, dict) and isinstance(row.get("seed_id"), str):
+                    local_known.add(row["seed_id"])
+        for ref in sorted(set(re.findall(r"SEED-[A-Z0-9][A-Z0-9-]*", text))):
+            if ref not in local_known:
+                findings.append(finding("L-11", "drift", path, root, f"seed reference {ref} is not in the seed register"))
+
+
+def check_l14(root: Path, findings: list) -> None:
+    heading_re = re.compile(r"^#{1,6}\s+(addendum|correction log|superseded copy)\b", re.IGNORECASE)
+    dated_heading_re = re.compile(r"^#{1,6}\s+.*\b\d{4}-\d{2}-\d{2}\b.*(addendum|correction log)", re.IGNORECASE)
+    for path in iter_files(root, {".md"}) or []:
+        rel = path.relative_to(root)
+        if rel.parts and rel.parts[0] in {"archive"}:
+            continue
+        if "loop" in rel.parts and "skills" in rel.parts:
+            continue
+        for line in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+            if heading_re.match(line) or dated_heading_re.match(line):
+                findings.append(finding("L-14", "governance_by_copy", path, root, f"dated addendum or correction-log heading: {line.strip()}"))
+
+
+def check_l22(root: Path, findings: list) -> None:
+    schemas_dir = root / "data" / "schemas"
+    if schemas_dir.exists():
+        for schema_path in sorted(schemas_dir.glob("*.json")):
+            schema = load_json(schema_path)
+            if not isinstance(schema, dict) or "x-completeness" not in schema:
+                findings.append(finding("L-22", "drift", schema_path, root, "schema carries no x-completeness declaration"))
+                continue
+            status = schema.get("x-completeness", {}).get("status")
+            asset_name = None
+            for key, value in ASSET_SCHEMA_MAP.items():
+                if value == schema_path.name:
+                    asset_name = key
+            if asset_name:
+                asset = root / "assets" / asset_name
+                data = load_json(asset) if asset.exists() else None
+                props = schema.get("properties", {}) if isinstance(schema, dict) else {}
+                if isinstance(data, dict) and "completeness_status" in props and data.get("completeness_status") != status:
+                    findings.append(finding("L-22", "drift", asset, root, "object-shaped canonical JSON does not carry its schema declared completeness status in file"))
+    # In-file declaration is required only where the file's schema admits a
+    # completeness_status property. A schema with additionalProperties false
+    # and no such property carries its declaration in x-completeness alone;
+    # requiring an undeclared key there would convict the schema itself.
+    assets_dir = root / "assets"
+    if assets_dir.exists():
+        for asset in sorted(assets_dir.rglob("*.json")):
+            data = load_json(asset)
+            schema_path = schema_for_asset(asset, root)
+            if not isinstance(data, dict) or schema_path is None:
+                continue
+            schema = load_json(schema_path)
+            props = schema.get("properties", {}) if isinstance(schema, dict) else {}
+            if "completeness_status" in props and "completeness_status" not in data:
+                if not any(f["path"] == str(asset.relative_to(root)) and f["lint_id"] == "L-22" for f in findings):
+                    findings.append(finding("L-22", "drift", asset, root, "object-shaped canonical JSON carries no in-file completeness status"))
+
+
+def check_l23(root: Path, findings: list) -> None:
+    vocabs = vocabularies(root)
+    if not vocabs:
+        return
+    for path in iter_files(root, {".md"}) or []:
+        rel = path.relative_to(root)
+        if rel.parts and rel.parts[0] in {"archive", "enums"}:
+            continue
+        if "loop" in rel.parts and "skills" in rel.parts:
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        for name, values in vocabs.items():
+            if len(values) < 3:
+                continue
+            forms = [", ".join(values), "`, `".join(values), "\n".join(f"- {v}" for v in values)]
+            if any(form in text for form in forms):
+                findings.append(finding("L-23", "restated_canonical_value", path, root, f"vocabulary {name} reproduced verbatim as a list in prose"))
+
+
+def check_l24(root: Path, findings: list) -> None:
+    scope_files: list[Path] = []
+    for rel in ["loop/config.example.json", "loop/pin-manifest.json"]:
+        candidate = root / rel
+        if candidate.exists():
+            scope_files.append(candidate)
+    for base in ["gemini", "docs", "checklists"]:
+        directory = root / base
+        if directory.exists():
+            scope_files.extend(p for p in iter_files(directory, TEXT_SUFFIXES) or [])
+    url_re = re.compile(r"https?://[^\s\"')\]]+")
+    abs_re = re.compile(r"(?<![\w/])/(?:home|Users|tmp)/[^\s\"')\]]+|[A-Za-z]:\\[^\s\"']+")
+    for path in sorted(set(scope_files)):
+        rel = path.relative_to(root) if path.is_relative_to(root) else path
+        in_basis = False
+        for lineno, line in enumerate(path.read_text(encoding="utf-8", errors="ignore").splitlines(), start=1):
+            if isinstance(rel, Path) and rel.parts[:2] == ("docs", "decisions"):
+                if re.match(r"^##\s+", line):
+                    in_basis = line.strip().lower().startswith("## basis")
+                if in_basis:
+                    continue
+            for url in url_re.findall(line):
+                if any(url.startswith(allowed) for allowed in ALLOWED_URLS):
+                    continue
+                if "json-schema.org" in url:
+                    continue
+                findings.append(finding("L-24", "drift", path, root, f"out-of-repo URL pointer at line {lineno}: {url}"))
+            for match in abs_re.findall(line):
+                findings.append(finding("L-24", "drift", path, root, f"absolute path outside repo at line {lineno}: {match}"))
+
+
+def check_l03s(root: Path, findings: list) -> None:
+    patterns = [re.compile(r"Prime Body is a quadruped", re.IGNORECASE), re.compile(r"quadruped Prime Body", re.IGNORECASE), re.compile(r"Prime Body[^\n]{0,30}quadruped form", re.IGNORECASE)]
+    for path in iter_files(root, {".md", ".txt", ".json"}) or []:
+        rel = path.relative_to(root)
+        if rel.parts[:2] == ("docs", "decisions") or rel == Path("assets/protagonist.json"):
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        if any(p.search(text) for p in patterns):
+            findings.append(finding("L-03S", "superseded_value_present", path, root, "superseded term quadruped applied to the Prime Body (mechanical subset of L-03)"))
+
+
+def check_l16s(root: Path, findings: list) -> None:
+    candidates: list[Path] = []
+    dims = root / "assets" / "dimensions"
+    if dims.exists():
+        candidates.extend(sorted(dims.glob("*.json")))
+    for path in iter_files(root, {".json"}) or []:
+        if "fixture" in path.name and "dimension" in path.name:
+            candidates.append(path)
+    for path in sorted(set(candidates)):
+        data = load_json(path)
+        if not isinstance(data, dict):
+            continue
+        axes = data.get("axes")
+        challenge = data.get("challenge")
+        records = challenge.get("records") if isinstance(challenge, dict) else None
+        if isinstance(axes, list) and axes and (not isinstance(challenge, dict) or not challenge or not records):
+            findings.append(finding("L-16S", "unchallenged_dimension", path, root, "class has axes or additions and its challenge block carries no records (mechanical subset of L-16)"))
+
+
+def run_gate(root: Path) -> dict[str, Any]:
+    root = root.resolve()
+    findings: list[dict[str, Any]] = []
+    unchecked: list[str] = []
+    check_l08(root, findings)
+    check_l09_l10(root, findings, unchecked)
+    check_l11(root, findings)
+    check_l14(root, findings)
+    check_l22(root, findings)
+    check_l23(root, findings)
+    check_l24(root, findings)
+    check_l03s(root, findings)
+    check_l16s(root, findings)
+    findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
+    return {
+        "gate_version": VERSION,
+        "root": str(root),
+        "findings": findings,
+        "blocking_count": sum(1 for f in findings if f["blocking"]),
+        "declared_not_implemented": DECLARED_NOT_IMPLEMENTED,
+        "declared_unchecked": sorted(set(unchecked)),
+    }
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Gate runner")
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
+    parser.add_argument("--json", action="store_true")
+    args = parser.parse_args(argv)
+    result = run_gate(args.root)
+    if args.json:
+        print(json.dumps(result, indent=2, sort_keys=True))
+    else:
+        for item in result["findings"]:
+            print(f"{item['lint_id']} {item['finding_class']} {item['path']}: {item['message']}")
+        for item in result["declared_not_implemented"]:
+            print(f"{item['lint_id']} declared-not-implemented: {item['reason']}")
+        for item in result["declared_unchecked"]:
+            print(f"declared-unchecked: {item}")
+        print(f"blocking findings: {result['blocking_count']}")
+    return 1 if result["blocking_count"] else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv[1:]))

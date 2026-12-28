@@ -1,9 +1,30 @@
 # Skills register
 
-Skills the repo's loop needs that the pinned skill set does not already carry. Each entry is a spec: purpose, inputs, outputs, owner role. Implementations are authored against this register, reviewed, and vendored at the pin under `loop/skills/`; this register is the contract they are built to. Skills already carried by the pinned starter set (the improvement loop, loop design, instance extension, the challenger, the review family) are imported at the pin and are not re-specified here. That these entries are new local skills at all is a recorded local delta: ADR-006.
+This register records the skills physically present under `skills/`, the skill root, each in `skills/<name>/` form carrying its `SKILL.md` and `skill.yaml` and any companion files its entry names.
+
+## Imported at the pin
+
+Vendored snapshots, byte-identical to the starter at the recorded pin, read-only in this repo. The pin itself is owned by the pin manifest in `loop/`; this register points at that owner and restates no pin value.
+
+- `autonomous_improvement_loop`: `skills/autonomous_improvement_loop/`
+- `loop_design`: `skills/loop_design/`
+- `adversarial_challenger`: `skills/adversarial_challenger/`
+- `meta_analysis`: `skills/meta_analysis/`
+- `instance_extension`: `skills/instance_extension/`
+- `spec_governance_and_hygiene`: `skills/spec_governance_and_hygiene/`
+- `correction_loop`: `skills/correction_loop/`
+- `component_gap_detection`: `skills/component_gap_detection/`
+- `pillar_breadth_audit`: `skills/pillar_breadth_audit/`
+
+The imported entries above are not re-specified in this register; their own `SKILL.md` files are their specs. `component_gap_detection` and `pillar_breadth_audit` are present because the imported skills route loop work to them: the improvement loop's gap specification routes uncovered classes and whole-domain pillar coverage to them, and meta-analysis invokes the gap detection pass where a standing self-claim asserts completeness.
+
+## Authored local skills
+
+Skills the repo's loop needs that the pinned skill set does not already carry. Each entry below is a spec: purpose, inputs, outputs, owner role. Each implementation is authored against this register and lives at the path its entry names. That these entries are new local skills at all is a recorded local delta: ADR-006.
 
 ## dimension-challenge
 
+- Physical location: `skills/dimension_challenge/` (`SKILL.md`, `skill.yaml`).
 - Purpose: run the dimension-challenge pass on a content class (checklist: `checklists/dimension-challenge.md`).
 - Inputs: the class's dimension register, its instances, its seed rows, sibling class registers.
 - Outputs: an updated register with per-candidate outcomes and reasons, and the challenge stamp.
@@ -11,6 +32,7 @@ Skills the repo's loop needs that the pinned skill set does not already carry. E
 
 ## seed-draw
 
+- Physical location: `skills/seed_draw/` (`SKILL.md`, `skill.yaml`).
 - Purpose: decide and record seed draws under the draw policy (`docs/expansion.md`).
 - Inputs: coverage grid state, seed register remainders, drawn-but-unextracted count, class state.
 - Outputs: a draw event with a `draw_reason`, or a refusal with a `no_draw_reason`, recorded in the seed register.
@@ -18,6 +40,7 @@ Skills the repo's loop needs that the pinned skill set does not already carry. E
 
 ## combination-pricing
 
+- Physical location: `skills/combination_pricing/` (`SKILL.md`, `skill.yaml`).
 - Purpose: price a candidate bundle against the corpus: coverage gain, whole-graph connectivity delta, bridge value, divergence differentiation.
 - Inputs: candidate bundle, graph before state, coverage grids, dimension registers.
 - Outputs: a priced bundle record, owned in the round ledger alongside the dispatch it prices, that the Manager dispatches from and the Verifier scores against. Every figure in the record is marked computed or judgment-class (bridge value judgment-class always, behind a named judge and falsification quota), no single scalar stands as the bundle's price, and the figures are ledger fields fixed at pricing time under the figure discipline in `docs/expansion.md`.
@@ -25,6 +48,7 @@ Skills the repo's loop needs that the pinned skill set does not already carry. E
 
 ## revisit-derivation
 
+- Physical location: `skills/revisit_derivation/` (`SKILL.md`, `skill.yaml`).
 - Purpose: derive the revisit queue from canonical changes: every referencing file of a changed fact receives a revisit row; staleness cadences add their rows.
 - Inputs: sentinel reference graph, canonical change set, loop config cadences.
 - Outputs: revisit rows in the ledger, each with its triggering change.
@@ -32,6 +56,7 @@ Skills the repo's loop needs that the pinned skill set does not already carry. E
 
 ## representation-audit
 
+- Physical location: `skills/representation_audit/` (`SKILL.md`, `skill.yaml`).
 - Purpose: find form mismatches: facts held in the wrong representation for their class (distance in prose is the founding specimen), per the representation forms declared in the class register.
 - Inputs: class register with declared forms, the corpus.
 - Outputs: form-mismatch findings to the ledger, each naming the owning data file the fact must move to.
@@ -39,6 +64,7 @@ Skills the repo's loop needs that the pinned skill set does not already carry. E
 
 ## completeness-audit
 
+- Physical location: `skills/completeness_audit/` (`SKILL.md`, `skill.yaml`).
 - Purpose: verify the checklist completeness map against reality: every mapped detector exists, every failure class has one, judgment-class rows carry a named judge and quota.
 - Inputs: `checklists/completeness-map.md`, the checklists and gate checks it names, and the failure and drift rows recorded in the ledger.
 - Outputs: one verdict per completeness-map row, recorded as founding-gate checklist evidence; unmapped classes recorded as blocking any completeness claim over the set, never as blocking the work itself.

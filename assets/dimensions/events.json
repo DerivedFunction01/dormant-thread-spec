@@ -1,0 +1,13 @@
+{
+  "class_id": "events",
+  "class_kind": "open",
+  "axes": [],
+  "challenge": {
+    "last_round": 0,
+    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
+    "records": []
+  },
+  "enumeration_currency": {
+    "rederivation_trigger": "Founding dimension challenge derives the enumeration for this class: existing axes re-enumerated from the class instances and seed rows, candidate axes proposed from seeds and analogous classes, each candidate adopted or refused with a reason (docs/expansion.md, dimension register and its challenge)."
+  }
+}

@@ -17,7 +17,7 @@
     }
   },
   {
-    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
     "anchor": {
       "item": "declared-absent: predecessor Drive doc, retired",
       "module": "SKILL.md"
@@ -34,7 +34,7 @@
     }
   },
   {
-    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
     "anchor": {
       "item": "scope-and-format-hygiene",
       "module": "SKILL.md"
@@ -62,7 +62,7 @@
     }
   },
   {
-    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
     "anchor": {
       "item": "declared-absent: predecessor Drive doc, retired",
       "module": "SKILL.md"
@@ -168,7 +168,7 @@
     }
   },
   {
-    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
     "anchor": {
       "item": "declared-absent: predecessor Drive doc, retired",
       "module": "SKILL.md"

@@ -7,7 +7,7 @@ The roles place: one home for the loop's roles. Each role stands as one section,
 Charge: Manage Dormant Thread dispatch board.
 
 - Skills: `skills/seed_draw/`, `skills/combination_pricing/` (pricing owner), `skills/autonomous_improvement_loop/`
-- Checklists: `checklists/round-checks.md` (round open, dispatch, round close), `checklists/founding-gate.md` (pin verification)
+- Checklists: `checklists/round-checks.md` (round open, dispatch, round close), `checklists/founding-gate.md`
 - Task: `tasks/manager/`; loop form: the task folder `tasks/manager/` is the loop form's home (loop config key `roles.manager` points at it); dispatch precedence in `docs/lifecycle.md`
 
 ## Systems

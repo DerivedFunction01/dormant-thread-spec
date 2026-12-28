@@ -2,9 +2,9 @@
 
 This register records the skills physically present under `skills/`, the skill root, each in `skills/<name>/` form carrying its `SKILL.md` and `skill.yaml` and any companion files its entry names.
 
-## Imported at the pin
+## Imported from the starter
 
-Vendored snapshots, byte-identical to the starter at the recorded pin, read-only in this repo. The pin itself is owned by the pin manifest in `loop/`; this register points at that owner and restates no pin value.
+Starter-owned skills, present as copies that arrived by the starter's sync into the homes this register records. They are read-only in this repo: their owner is the starter, a change lands there, and the changed copy arrives by sync. This register records what is present and where; it carries no version stamp for them.
 
 - `autonomous_improvement_loop`: `skills/autonomous_improvement_loop/`
 - `loop_design`: `skills/loop_design/`
@@ -20,7 +20,7 @@ The imported entries above are not re-specified in this register; their own `SKI
 
 ## Authored local skills
 
-Skills the repo's loop needs that the pinned skill set does not already carry. Each entry below is a spec: purpose, inputs, outputs, owner role. Each implementation is authored against this register and lives at the path its entry names. That these entries are new local skills at all is a recorded local delta: ADR-006.
+Skills the repo's loop needs that the starter's skill set does not already carry. Each entry below is a spec: purpose, inputs, outputs, owner role. Each implementation is authored against this register and lives at the path its entry names. That these entries are new local skills at all is a recorded local delta: ADR-006.
 
 ## dimension-challenge
 

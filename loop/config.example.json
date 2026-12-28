@@ -50,11 +50,6 @@
   "discovery_cadence": null,
   "dimension_challenge_cadences": {},
   "morphological_assessment_cadences": {},
-  "spec_pin": {
-    "pinned_at": null,
-    "starter_commit": null,
-    "tree_sha256": null
-  },
   "staleness_cadences": {},
   "falsification_quota": null,
   "kill_gate_admissible_grounds": null

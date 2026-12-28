@@ -175,13 +175,6 @@
         },
         "type": "array"
       },
-      "remainder_as_of_pin": {
-        "description": "The pin the remainder enumeration stands as of. Remainder claims carry this pin and the staleness date.",
-        "type": [
-          "string",
-          "null"
-        ]
-      },
       "remainder_staleness_date": {
         "description": "The date the remainder enumeration goes stale and is re-derived.",
         "type": [

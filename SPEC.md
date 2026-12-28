@@ -12,7 +12,7 @@ This file carries no spec content of its own.
 - Founding decisions: `docs/decisions/`
 - Checklists: `checklists/`
 - Closed vocabularies: `enums/vocabularies.json`
-- Skills, imported at the pin and authored locally, at `skills/`; the register of what is present and where: `skills/SKILLS-REGISTER.md`
+- Skills, starter-owned by sync and authored locally, at `skills/`; the register of what is present and where: `skills/SKILLS-REGISTER.md`
 - Instance extensions for the repo's skills: `docs/instances/`
 
 Tallies and status claims that would naturally live here are generated from the ledger and the graph by their owning tools; none is stated in prose.

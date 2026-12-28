@@ -31,7 +31,7 @@ No round runs until every item is checked with its evidence named. A checked ite
 - [x] Class register exists as `assets/classes.json` under its schema, every content class declared with kind, temporal mode, work modes, representation form, and owner role; every parked class names its debt figure, interest measure, and unparking rule, or declares no debt because its only interest measure is age.
 - [x] Dimension registers and coverage grids exist for every open class, at their declared locations under their schemas.
 - [x] Every canonical JSON carries its completeness declaration and extension annotation, and the founding exhaustiveness challenge (`checklists/json-exhaustiveness.md`) has run over the whole set, including `assets/classes.json` against the predecessor lane set and the seed supplies, with candidate classes recorded as admissions or refusals. Founding record: ledger/FOUNDING-EXHAUSTIVENESS-2026-12-28.md (no candidate class proposed; no refusal owed).
-- [ ] Pin manifest exists at `loop/pin-manifest.json` in the form defined in `docs/loop-definition.md`, and the schedule inventory generates from it and the loop config. Pin manifest stands in the defined form and is current; inventory generation is open under BEGIN-03.
+- [ ] Schedule inventory generates from the loop config and the schedule records. Inventory generation is open under BEGIN-03.
 
 ## Rehearsal (executed output, not narration)
 
@@ -42,9 +42,6 @@ No round runs until every item is checked with its evidence named. A checked ite
 - [ ] The dormant-shaped probes (a shallow pass with high prose and zero decisions, a repeat of a closed item under a new label, a drifted canonical value on an executing face) are run as probe rounds, each caught by its mapped detector. Open under FOUND-REHEARSAL-07.
 - [ ] Rollback rehearsal executed and recorded. Open under FOUND-REHEARSAL-07.
 
-## Pin
+## Instance discipline
 
-- [x] Pin manifest written: starter commit, per-file SHA-256 for every skill file the loop may read.
-- [x] Skill set vendored in the repo at the pin; round-open pin verification wired into the gate. Pin verification is gate check L-28, wired in this programme.
-- [x] A deliberate one-byte change to a vendored file fails the gate (negative test, run once at founding). Executed in this programme on a scratch copy: the gate exits 1 with exactly one L-28 finding; the live tree was not touched.
-- [x] Instance re-stamp procedure is defined and rehearsed: a pin bump re-runs the instance checker against the new pin's example and accounts for every new declare entry, or the bump act fails. The procedure is defined in docs/loop-definition.md; the rehearsal executed in the unblock pass against the current canonical (ledger record RE-STAMP-REHEARSAL-2026-12-28): every one of the six `spec_governance_and_hygiene` entries accounted for, four re-stamped to the current canonical block hash and two standing overridden under stated dispositions (one under the GOV-A10 ticket, one under UNBLOCK-INST-05), with the checker re-run reading the spec at 4 current, 2 overridden. The wait on the registry entry is discharged (UNBLOCK-DISCHARGE-2026-12-28).
+- [x] Instance re-stamp rehearsed: the instance checker re-run against the current canonical accounts for every declare entry, its computed states the record. The rehearsal executed in the unblock pass against the current canonical (ledger record RE-STAMP-REHEARSAL-2026-12-28): every one of the six `spec_governance_and_hygiene` entries accounted for, four re-stamped to the current canonical block hash and two standing overridden under stated dispositions (one under the GOV-A10 ticket, one under UNBLOCK-INST-05), with the checker re-run reading the spec at 4 current, 2 overridden. The wait on the registry entry is discharged (UNBLOCK-DISCHARGE-2026-12-28).

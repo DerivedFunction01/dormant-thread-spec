@@ -15,7 +15,7 @@
 |---|---|
 | work_class | the content classes of the dormant storyline corpus, as registered in assets/classes.json |
 | mode_per_class | per class, from the class register's work modes and temporal modes: finite classes are once-and-done; open classes are continuous |
-| never_amend | the single-owner rule, the ADR-002 protagonist body ruling, the canonical-form rules, and the pin discipline |
+| never_amend | the single-owner rule, the ADR-002 protagonist body ruling, and the canonical-form rules |
 | adopted_by | owner direction releasing the begin programme |
 
 **Verdict: judgment-closed.** The charter's fields rest on the class register and the repo's standing contracts, read in this act.
@@ -133,7 +133,6 @@ Stated counts, computed from the predecessor round ledger in this act (rounds be
 | dry round | not executed (FOUND-REHEARSAL-07) | open |
 | rollback | not executed (FOUND-REHEARSAL-07) | open |
 | probe round | the gate's planted fixtures convict on every gate run, including this act's: L-03S on tests/fixtures/drift_lane_fixture.md and L-16S on tests/fixtures/dimension_challenge_fixture.json | executed |
-| pin negative test | a one-byte change to a vendored skill file in a scratch copy makes the gate exit 1 with exactly one L-28 finding (executed in this act; the live tree was not touched) | executed |
 
 **Verdict: incomplete.** The dry-round and rollback legs stand charged to FOUND-REHEARSAL-07.
 
@@ -143,7 +142,7 @@ Stated counts, computed from the predecessor round ledger in this act (rounds be
 |---|---|
 | canary_slice | the founding corpus itself: the loop opens on the converted corpus with its schedules paused |
 | entry_criteria | the founding gate's closable items closed, its open items ticketed (this programme's record) |
-| exit_criteria | the first live round runs under the current pin with F11 and F12 fired and the round ledger carrying per-class additions (BEGIN-06) |
+| exit_criteria | the first live round runs under the tree as committed with F11 and F12 fired and the round ledger carrying per-class additions (BEGIN-06) |
 | criteria_ruling | recorded here by the coordinator seat; the founding gate checklist carries the item-level state |
 
 **Verdict: judgment-closed.**
@@ -152,8 +151,8 @@ Stated counts, computed from the predecessor round ledger in this act (rounds be
 
 | Field | Value |
 |---|---|
-| operating_skill | autonomous_improvement_loop, vendored under the pin |
-| rederivation_spec | spec_governance_and_hygiene, vendored under the pin |
+| operating_skill | autonomous_improvement_loop, a starter-owned skill carried by the sync |
+| rederivation_spec | spec_governance_and_hygiene, a starter-owned skill carried by the sync |
 | rebaselining_cadence | the staleness cadences declared in loop config and the completeness map's cadence column |
 | handoff_ruling | the loop hands to steady state with schedules paused; live rounds begin only on the owner's reactivation decision (FOUND-OWNER-SIGNOFF). The design record's incomplete acts (4, 6, 9, 10) stand charged to BEGIN-04, BEGIN-01, BEGIN-02, and FOUND-REHEARSAL-07 respectively |
 
@@ -176,4 +175,4 @@ Stated counts, computed from the predecessor round ledger in this act (rounds be
 
 ## Provenance carried from the founding merge
 
-The loop configuration this design governs (loop/config.json) is the predecessor harness's configuration, taken from the Drive schedule exports and re-stamped as an instance act at the founding merge, dated at the merge and not backdated; the founding merge record (ledger/FOUNDING-MERGE-2026-12-28.md) carries the act. The specification pin this design stands under is the pin manifest's: starter commit d1519b256d164a98de07662365fd0cf6decbb397, tree 860f5689720c29e0d7aaa3018067cb2ab4e9f62a.
+The loop configuration this design governs (loop/config.json) is the predecessor harness's configuration, taken from the Drive schedule exports and re-stamped as an instance act at the founding merge, dated at the merge and not backdated; the founding merge record (ledger/FOUNDING-MERGE-2026-12-28.md) carries the act. The design stands under the tree as committed; no pin stands over it (ADR-012).

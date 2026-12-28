@@ -16,7 +16,6 @@ silently.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import re
 import sys
@@ -195,9 +194,6 @@ def check_l09_l10(root: Path, findings: list, unchecked: list) -> None:
     assets_dir = root / "assets"
     if assets_dir.exists():
         targets.extend(sorted(assets_dir.rglob("*.json")))
-    pin = root / "loop" / "pin-manifest.json"
-    if pin.exists():
-        targets.append(pin)
     for asset in targets:
         schema_path = schema_for_asset(asset, root)
         if schema_path is None:
@@ -346,7 +342,6 @@ def check_l24(root: Path, findings: list) -> None:
     for rel in [
         "loop/config.example.json",
         "loop/config.json",
-        "loop/pin-manifest.json",
         "loop/schedule_inventory.md",
         "bindings/gemini/schedule-config.json",
     ]:
@@ -477,32 +472,6 @@ def check_l16s(root: Path, findings: list) -> None:
             findings.append(finding("L-16S", "unchallenged_dimension", path, root, "class has axes or additions and its challenge block carries no records (mechanical subset of L-16)"))
 
 
-def check_pin(root: Path, findings: list) -> None:
-    manifest_path = root / "loop" / "pin-manifest.json"
-    manifest = load_json(manifest_path)
-    if not isinstance(manifest, dict):
-        findings.append(finding("L-28", "drift", manifest_path, root, "pin manifest missing or invalid"))
-        return
-    files = manifest.get("files", {})
-    if manifest.get("file_count") != len(files):
-        findings.append(finding("L-28", "drift", manifest_path, root, "pin manifest file_count disagrees with its file entries"))
-    for rel, expected in sorted(files.items()):
-        target = root / rel
-        if not target.exists():
-            findings.append(finding("L-28", "drift", target, root, "vendored file in the pin manifest is absent from the tree"))
-            continue
-        actual = hashlib.sha256(target.read_bytes()).hexdigest()
-        if actual != expected:
-            findings.append(finding("L-28", "drift", target, root, "vendored file hash differs from the pin manifest"))
-    for skill in manifest.get("skills", []):
-        skill_dir = root / "skills" / skill
-        if not skill_dir.exists():
-            findings.append(finding("L-28", "drift", skill_dir, root, "vendored skill in the pin manifest is absent from the tree"))
-            continue
-        for path in sorted(skill_dir.rglob("*")):
-            if path.is_file() and str(path.relative_to(root)) not in files:
-                findings.append(finding("L-28", "drift", path, root, "file under a vendored skill directory is not in the pin manifest"))
-
 def run_gate(root: Path) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
@@ -518,7 +487,6 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l03s(root, findings)
     check_l16s(root, findings)
     check_l27(root, findings)
-    check_pin(root, findings)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,

@@ -61,7 +61,7 @@
     {
       "command": "python3 tools/schedule_inventory.py",
       "name": "schedule inventory generator",
-      "reason": "Declared not implemented. Its inputs are the loop config, schedule records, and the pin manifest; loop/pin-manifest.json and a founded loop/config.json are not present at founding, only loop/config.example.json.",
+      "reason": "Declared not implemented. Its inputs are the loop config and the schedule records; at founding only loop/config.example.json stood, no founded loop/config.json.",
       "status": "declared",
       "version": "0.0.0"
     },

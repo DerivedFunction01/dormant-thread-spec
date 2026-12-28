@@ -5,7 +5,7 @@ Items named by the completeness map that run per round, by role. Each item state
 ## Manager, round open
 
 - [ ] Tried-ledger lookup run for every dispatch candidate, keyed by trigger and target (F3). Evidence: lookup output per candidate.
-- [ ] Pin verification passed: pin manifest hashes recompute against the vendored skill set (D3).
+- [ ] Out-of-repo pointer scan clean (D3): the gate's L-24 scan over the loop config, the schedule records, and the contract surfaces reports no normative pointer outside the repo.
 - [ ] Gap-spec conversion: every adopted or routed gap-spec carries its auto-created dispatch row ID; a gap-spec without a row ID cannot close (G4). Evidence: gap-spec records with row IDs.
 
 ## Manager, at disposition

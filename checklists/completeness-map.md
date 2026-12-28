@@ -37,7 +37,7 @@ Owner: the Verifier role. Joins: the round ledger (fired and caught rounds are r
 |---|---|---|---|---|---|---|---|
 | D1 | Constants under multiple owners | Repo graph owns-edge check: exactly one owns edge per constant set | code_check | `drift` | never | never | at founding |
 | D2 | Incompatible tallies across surfaces | Tallies computed by owning tools; generated surfaces carry fingerprints | code_check | `uncomputable_tally` | never | never | at founding |
-| D3 | Unresolvable version citations | Pin manifest hash recompute at round open; out-of-repo pointer scan | code_check | `drift` | never | never | at founding |
+| D3 | Unresolvable version citations | Out-of-repo pointer scan (lint row L-24), run at round open and in the gate | code_check | `drift` | never | never | at founding |
 | D4 | Flag ledger unverifiable (prose totals) | Graph validator computes flag counts; prose count scan | code_check | `uncomputable_tally` | never | never | at founding |
 | D5 | Board in multiple formats with no owner | Board tool is sole writer; export fingerprint check | code_check | `drift` | never | never | at founding |
 | D6 | Doc-graph remedy litigated in prose only | ADR presence check for founding decisions | checklist_item | `governance_by_copy` | never | never | at founding |

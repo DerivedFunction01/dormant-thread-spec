@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "project": "Dormant Thread",
-  "updated_at": "2026-12-27T16:10:00-05:00",
+  "updated_at": "2026-12-28T08:02:00-08:00",
   "purpose": "Offline repo-relative regression fixture for sim/dt_sim_validator.py --regression-set tests/regression_cases_offline.json --fixture-root . --ssot-path sim/dormant_thread_ssot.py --strict-gates",
   "cases": [
     {
@@ -92,21 +92,6 @@
       "slice_sha256": "a448da34bfe44fc775e53f1d38eea255c9333f8b0d8a6b5297b3b2ffe55e3723"
     },
     {
-      "id": "RC-BOARD-LIVE-COUNT",
-      "case_id": "RC-BOARD-LIVE-COUNT",
-      "title": "Live board.json maintains expected schema_version and non-zero total",
-      "category": "board_integrity",
-      "owning_skill": "spec_governance_and_hygiene",
-      "rule_anchor": "Live board.json single source of truth",
-      "kind": "json_field",
-      "path": "archive/board_snapshot.json",
-      "assertion": {
-        "field": "total",
-        "exists": true,
-        "gte": 309
-      }
-    },
-    {
       "id": "RC-SCOPE-CAP-LIVE",
       "case_id": "RC-SCOPE-CAP-LIVE",
       "title": "Live autonomous_improvement_loop.json enforces max_iterative_pass_depth == 4",
@@ -114,7 +99,7 @@
       "owning_skill": "autonomous_improvement_loop",
       "rule_anchor": "Anti-no-op proof-of-work ledger and iterative pass cap",
       "kind": "json_field",
-      "path": "tests/autonomous_improvement_loop.json",
+      "path": "docs/instances/autonomous_improvement_loop.json",
       "assertion": {
         "field": "0.value.max_iterative_pass_depth",
         "exists": true,
@@ -129,7 +114,7 @@
       "owning_skill": "autonomous_improvement_loop",
       "rule_anchor": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT anti-false-convergence rule",
       "kind": "json_field",
-      "path": "tests/autonomous_improvement_loop.json",
+      "path": "docs/instances/autonomous_improvement_loop.json",
       "assertion": {
         "field": "1.value.block_converged_cap_on_non_narrative_scope_churn",
         "exists": true,
@@ -144,7 +129,7 @@
       "owning_skill": "adversarial_challenger",
       "rule_anchor": "LANE-E vs LANE-K 1-to-1 persona ID reconciliation",
       "kind": "json_field",
-      "path": "tests/autonomous_improvement_loop.json",
+      "path": "docs/instances/autonomous_improvement_loop.json",
       "assertion": {
         "field": "6.value.check_id",
         "exists": true,
@@ -159,7 +144,7 @@
       "owning_skill": "pillar_breadth_audit",
       "rule_anchor": "Four-Game Pre-Code Design Bar",
       "kind": "text_guard",
-      "path": "tests/pillar_breadth_audit.json",
+      "path": "docs/instances/pillar_breadth_audit.json",
       "assertion": {
         "must_contain": [
           "genshin_bar",

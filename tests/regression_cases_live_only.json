@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.2.0",
+  "project": "Dormant Thread",
+  "updated_at": "2026-12-28T08:02:00-08:00",
+  "purpose": "Live-only regression cases separated from tests/regression_cases_offline.json because required snapshots are not stored in the repo tree.",
+  "cases": [
+    {
+      "id": "RC-BOARD-LIVE-COUNT",
+      "case_id": "RC-BOARD-LIVE-COUNT",
+      "title": "Live board.json maintains expected schema_version and non-zero total",
+      "category": "board_integrity",
+      "owning_skill": "spec_governance_and_hygiene",
+      "rule_anchor": "Live board.json single source of truth",
+      "kind": "json_field",
+      "path": "archive/board_snapshot.json",
+      "assertion": {
+        "field": "total",
+        "exists": true,
+        "gte": 309
+      }
+    }
+  ]
+}

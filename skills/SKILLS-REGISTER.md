@@ -1,0 +1,45 @@
+# Skills register
+
+Skills the repo's loop needs that the pinned skill set does not already carry. Each entry is a spec: purpose, inputs, outputs, owner role. Implementations are authored against this register, reviewed, and vendored at the pin under `loop/skills/`; this register is the contract they are built to. Skills already carried by the pinned starter set (the improvement loop, loop design, instance extension, the challenger, the review family) are imported at the pin and are not re-specified here. That these entries are new local skills at all is a recorded local delta: ADR-006.
+
+## dimension-challenge
+
+- Purpose: run the dimension-challenge pass on a content class (checklist: `checklists/dimension-challenge.md`).
+- Inputs: the class's dimension register, its instances, its seed rows, sibling class registers.
+- Outputs: an updated register with per-candidate outcomes and reasons, and the challenge stamp.
+- Owner role: World-Merger (register), with Narrative proposing candidate axes.
+
+## seed-draw
+
+- Purpose: decide and record seed draws under the draw policy (`docs/expansion.md`).
+- Inputs: coverage grid state, seed register remainders, drawn-but-unextracted count, class state.
+- Outputs: a draw event with a `draw_reason`, or a refusal with a `no_draw_reason`, recorded in the seed register.
+- Owner role: Manager.
+
+## combination-pricing
+
+- Purpose: price a candidate bundle against the corpus: coverage gain, whole-graph connectivity delta, bridge value, divergence differentiation.
+- Inputs: candidate bundle, graph before state, coverage grids, dimension registers.
+- Outputs: a priced bundle record, owned in the round ledger alongside the dispatch it prices, that the Manager dispatches from and the Verifier scores against. Every figure in the record is marked computed or judgment-class (bridge value judgment-class always, behind a named judge and falsification quota), no single scalar stands as the bundle's price, and the figures are ledger fields fixed at pricing time under the figure discipline in `docs/expansion.md`.
+- Owner role: Manager (pricing), Verifier (scoring).
+
+## revisit-derivation
+
+- Purpose: derive the revisit queue from canonical changes: every referencing file of a changed fact receives a revisit row; staleness cadences add their rows.
+- Inputs: sentinel reference graph, canonical change set, loop config cadences.
+- Outputs: revisit rows in the ledger, each with its triggering change.
+- Owner role: Systems.
+
+## representation-audit
+
+- Purpose: find form mismatches: facts held in the wrong representation for their class (distance in prose is the founding specimen), per the representation forms declared in the class register.
+- Inputs: class register with declared forms, the corpus.
+- Outputs: form-mismatch findings to the ledger, each naming the owning data file the fact must move to.
+- Owner role: Systems.
+
+## completeness-audit
+
+- Purpose: verify the checklist completeness map against reality: every mapped detector exists, every failure class has one, judgment-class rows carry a named judge and quota.
+- Inputs: `checklists/completeness-map.md`, the checklists and gate checks it names, and the failure and drift rows recorded in the ledger.
+- Outputs: one verdict per completeness-map row, recorded as founding-gate checklist evidence; unmapped classes recorded as blocking any completeness claim over the set, never as blocking the work itself.
+- Owner role: Verifier.

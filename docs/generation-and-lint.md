@@ -1,0 +1,74 @@
+# Generation, indexes, and lint
+
+Anything that does not need to be prose is generated or checked, never maintained by hand. This document is the contract for the generators, the indexes, and the lint and drift checks. Each generated surface has a named generator, named inputs, and a stamp. Each check has a named source of truth and a finding class it raises.
+
+## Generated surfaces register
+
+One row per surface: the surface; its generator with its version and command (both declared in the generator tool's own manifest entry under `tools/`, which is the version and command of record); its inputs; the fingerprint stamp the surface carries; the drift check that guards it; and its owner.
+
+| Surface | Generator (version and command of record in `tools/`) | Inputs | Stamp | Drift check | Owner |
+|---|---|---|---|---|---|
+| `graph/repo_graph.json` | repo graph generator (`tools/`) | canonical data in `assets/`, `enums/`, the tree's imports and references | configuration fingerprint | L-07 regeneration diff | Systems |
+| `CODEOWNERS` | repo graph generator (`tools/`) | `graph/repo_graph.json` owns edges | configuration fingerprint | L-07 regeneration diff | Systems |
+| `SPEC.md` tallies and status claims | ledger and graph tools (`tools/`) | `ledger/defects.jsonl`, `graph/` validator output | configuration fingerprint | L-06 fingerprint staleness, L-13 tally in prose | Manager |
+| `ledger/STATUS.md` | ledger tool (`tools/`) | `ledger/defects.jsonl` | configuration fingerprint | L-06 fingerprint staleness | Manager |
+| Board faces (Sheet, CSV, HTML in `exports/`) | board tool (`tools/`) | board state owned by the tool | configuration fingerprint | L-06 fingerprint staleness | Manager |
+| The map (ASCII or SVG in `exports/`) | map renderer (`tools/`) | `assets/` spatial data (coordinates, distance matrix) | configuration fingerprint | L-07 regeneration diff | World-Merger |
+| Schedule inventory (`loop/schedule_inventory.md`) | index generator (`tools/`) | loop config, schedule records, the pin manifest | configuration fingerprint | L-06 fingerprint staleness | Manager |
+
+The configuration fingerprint is computed from the canonical inputs a surface was generated from. An export or index whose stamp differs from the fingerprint of the current inputs is stale by reading, before any check runs.
+
+Owner: the Systems role for the register itself. Joins: the lint register below (each row's drift check is a lint row) and the loop config (generator versions ride the pin). Independent-challenge route: a regeneration audit run by a challenger other than the register's keeper; a register whose only verifier is its producer carries its claims as unverified.
+
+Named exceptions: a generator that cannot be made deterministic stands here as a named exception with its reason, never silently absent from the register. At founding, no exception stands.
+
+## The regeneration rule
+
+A surface enters the register only after its generator passes the determinism test: run twice in a clean checkout, outputs identical. A generator that cannot be made deterministic is carried on the register's face as a named exception with its reason (above), never silently absent and never admitted as an ordinary row.
+
+Every generated surface is verified by regeneration: the gate reruns the generator into a scratch location and diffs, and the diff includes untracked outputs. A difference between the committed surface and the regenerated one, including a newly generated file that was never committed, is drift, raised as a finding against the surface's owner, never fixed by hand-editing the surface. A diff over tracked files alone does not answer for newly generated files.
+
+## Indexes
+
+An index is a generated surface whose inputs are other files. Index contracts:
+
+- An index entry is a pointer (path, and where relevant a field or section), never a copy of the indexed content. An index that restates content is a second owner in waiting and fails the owns-edge check.
+- An index is complete when every file in its declared scope has an entry and every entry resolves. Both directions are checked: unindexed file, dangling entry.
+- The index's scope is declared in the index itself as data (the directories and file patterns it covers), so a new file class enters index coverage by a scope change, not by someone remembering.
+
+## Lint and drift checks register
+
+Each check names its source of truth and the finding class it raises (vocabularies in `enums/vocabularies.json`). Checks run in the gate; a check with no register row does not run, and a register row naming a check that does not exist fails the founding gate (see `checklists/completeness-map.md`).
+
+Coverage classes for the reference checks, stated once here and binding on every row that touches references: mechanically resolved references are catalogued skill cores, through the instance extension checker, and no claim extends past them. Registers, enumerations, and data files are judgment-covered: rows L-01, L-02, and L-03 run as parity and hygiene scans over them, and a finding stands on a reader's recompute, not a resolver's output. Any reference class in neither list stands outside the claim and is named as outside wherever coverage is stated; at founding, no third class is claimed.
+
+| ID | Check | Scope | Compares | Source of truth | Finding class | Blocking |
+|---|---|---|---|---|---|---|
+| L-01 | Sentinel resolution (judgment-covered) | all referencing files | every `[[ref:path#field]]` against its target, by parity scan; a finding stands on a reader's recompute | canonical files | `unresolvable_reference` | yes |
+| L-02 | Restated literal (judgment-covered) | all files outside owners | canonical values appearing as literals outside their owner, by hygiene scan; a finding stands on a reader's recompute | `assets/`, `enums/` | `restated_canonical_value` | yes |
+| L-03 | Superseded-term pair (judgment-covered) | entity scope, outside owner | superseded terms inside their scoped entity, by hygiene scan; a finding stands on a reader's recompute | pairs declared in the entity's canonical file | `superseded_value_present` | yes |
+| L-04 | Owns-edge | repo graph | owns edges per class, constant set, schema | `graph/repo_graph.json` | `drift` | yes |
+| L-05 | Value-equal copy | whole tree | owned artefacts duplicated outside their owner | canonical files | `drift` | yes |
+| L-06 | Fingerprint staleness | generated surfaces | surface stamps against current input fingerprints | generator register above | `drift` | yes |
+| L-07 | Regeneration diff | generated surfaces | committed surfaces against regenerated output, untracked outputs included in the diff | the generators | `drift` | yes |
+| L-08 | Vocabulary closure | whole tree | closed-vocabulary values in use against the enums file, including schema mirrors | `enums/vocabularies.json` | `drift` | yes |
+| L-09 | Schema conformance | canonical data files | every canonical file against its schema | `data/schemas/` | `drift` | yes |
+| L-10 | Key without schema | canonical data files | keys in data absent from the schema | `data/schemas/` | `drift` | yes |
+| L-11 | Seed closure | whole tree | seed names in use against the register | `assets/seeds.json` | `drift` | yes |
+| L-12 | Index completeness | declared index scopes | index entries against scope, both directions | the index's scope declaration | `drift` | yes |
+| L-13 | Tally in prose | facts documents | counts stated in prose against computed counts | owning tools' computed output | `uncomputable_tally` | yes |
+| L-14 | Addendum form | whole tree | dated addenda, superseded copies, correction logs | `AGENTS.md` form rules | `governance_by_copy` | yes |
+| L-15 | Form mismatch | facts by class | facts held in a representation other than the class's declared form | class register (`assets/classes.json`) | `form_mismatch` | yes |
+| L-16 | Dimension challenge currency | round ledger additions | additions against challenge records for their class | class dimension registers | `unchallenged_dimension` | yes |
+| L-17 | Dead branch | graph branches | branches marked dead without a recorded ruling | `docs/decisions/`, ledger rulings | `dead_branch_unruled` | yes |
+| L-18 | Tried-ledger lookup | dispatch candidates, round open | candidates keyed by trigger and target against the tried ledger | round ledger | `repeat` | yes |
+| L-19 | Round substance telemetry | round close | decision delta summed across the round's items; zero is flagged | round ledger | `clean_noop` | no, raises finding |
+| L-20 | Blocked aging report | blocked items, per round | blocked items' cited basis and age against the declared bound | ledger | `frozen_blocked_slice` | no, raises finding |
+| L-21 | Operating-cost computation | per round | round cost against the measure declared in loop config | loop config | `cost_blindness` | no, raises finding |
+| L-22 | Completeness declaration | canonical JSON files | each file's declared completeness status and challenge currency against its cadence | `docs/canonical-form.md` rule (e), class and dimension registers | `drift` | yes |
+| L-23 | Restated dynamic value | prose surfaces | enum lists, dynamic numbers, and counts of register-owned things restated in prose, against their owning file | `docs/canonical-form.md` rule (h); the owning file per value | `restated_canonical_value` | yes |
+| L-24 | Out-of-repo pointer scan | loop config, pin manifest, schedule records, contract surfaces | normative pointers against the repo boundary; every pointer the loop reads resolves inside the repo | `docs/organization.md` (`loop/` row), `loop/OWNERSHIP.md` | `drift` | yes |
+
+## Lint rule form
+
+A lint rule is a register row, not a prose paragraph: rule id, scope (files or classes it applies to), the pattern or comparison it performs, its source of truth, the finding class it raises, and whether it is gate-blocking. Rules are added by adding rows under the admission discipline of `docs/schema-evolution.md` (a rule nobody can name a consumer for is refused; the register is the consumer list for checks).

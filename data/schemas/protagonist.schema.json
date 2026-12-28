@@ -1,0 +1,60 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Shape contract for assets/protagonist.json. Values are set at founding; this schema carries the shape, including the superseded-term pairs the drift scan consumes.",
+ "properties": {
+  "dimensions": {
+   "type": "object"
+  },
+  "form_factor": {
+   "type": "string"
+  },
+  "mass_class": {
+   "type": "string"
+  },
+  "starting_state": {
+   "type": "object"
+  },
+  "superseded_pairs": {
+   "description": "Declared per docs/canonical-form.md rule (b): each pair names a superseded term, the entity scope it is banned in, and its canonical replacement.",
+   "items": {
+    "additionalProperties": false,
+    "properties": {
+     "canonical_term": {
+      "type": "string"
+     },
+     "scope": {
+      "type": "string"
+     },
+     "superseded_term": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "superseded_term",
+     "scope",
+     "canonical_term"
+    ],
+    "type": "object"
+   },
+   "type": "array"
+  }
+ },
+ "required": [
+  "form_factor",
+  "superseded_pairs"
+ ],
+ "title": "Protagonist canonical data",
+ "type": "object",
+ "x-completeness": {
+  "status": "exhaustive_closed",
+  "basis": "ADR-002 ruling; additions are schema-evolution acts"
+ },
+ "x-extension": {
+  "policy": "closed",
+  "anticipated": [
+   "starting_state detail keys as lanes open"
+  ],
+  "reader_tolerance": "ignore_unknown_keys"
+ }
+}

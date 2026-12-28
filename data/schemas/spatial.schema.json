@@ -1,0 +1,76 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Shape contract for assets/zones.json: zone coordinates and the distance and travel-time matrix the generated map renders from.",
+ "properties": {
+  "distances": {
+   "items": {
+    "additionalProperties": false,
+    "properties": {
+     "distance": {
+      "type": "number"
+     },
+     "from_zone": {
+      "type": "string"
+     },
+     "to_zone": {
+      "type": "string"
+     },
+     "travel_time": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "from_zone",
+     "to_zone",
+     "distance",
+     "travel_time"
+    ],
+    "type": "object"
+   },
+   "type": "array"
+  },
+  "zones": {
+   "items": {
+    "additionalProperties": false,
+    "properties": {
+     "x": {
+      "type": "number"
+     },
+     "y": {
+      "type": "number"
+     },
+     "zone_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "zone_id",
+     "x",
+     "y"
+    ],
+    "type": "object"
+   },
+   "type": "array"
+  }
+ },
+ "required": [
+  "zones",
+  "distances"
+ ],
+ "title": "Spatial canonical data",
+ "type": "object",
+ "x-completeness": {
+  "status": "open_enumerable",
+  "challenge": "dimension challenge on the zones class",
+  "cadence_key": "dimension_challenge_cadences"
+ },
+ "x-extension": {
+  "policy": "closed",
+  "anticipated": [
+   "new zones as the map expands",
+   "elevation or terrain keys if a seed supplies them"
+  ],
+  "reader_tolerance": "ignore_unknown_keys"
+ }
+}

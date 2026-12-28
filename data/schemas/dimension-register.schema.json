@@ -1,0 +1,331 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Dimension register",
+ "description": "One register per open content class, owned as assets/dimensions/<class_id>.json, maintained by the World-Merger role.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "class_id",
+  "class_kind",
+  "axes",
+  "challenge",
+  "enumeration_currency"
+ ],
+ "properties": {
+  "class_id": {
+   "type": "string"
+  },
+  "class_kind": {
+   "enum": [
+    "finite",
+    "open"
+   ]
+  },
+  "axes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "axis_id",
+     "form",
+     "admission_basis"
+    ],
+    "properties": {
+     "axis_id": {
+      "type": "string"
+     },
+     "form": {
+      "enum": [
+       "vocabulary",
+       "multi_value_set",
+       "range",
+       "free_reference"
+      ],
+      "description": "Mirrors axis_form in enums/vocabularies.json, the owner."
+     },
+     "values": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Required for vocabulary and multi_value_set forms. Owned by this register per the enums README scoped exception."
+     },
+     "range": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "min",
+       "max",
+       "unit"
+      ],
+      "properties": {
+       "min": {
+        "type": "number"
+       },
+       "max": {
+        "type": "number"
+       },
+       "step": {
+        "type": "number"
+       },
+       "unit": {
+        "type": "string"
+       }
+      },
+      "description": "Required for the range form, in place of values."
+     },
+     "admission_basis": {
+      "type": "string",
+      "description": "The schema-evolution dimension criteria evidence cited when this axis was admitted."
+     }
+    },
+    "anyOf": [
+     {
+      "properties": {
+       "form": {
+        "enum": [
+         "vocabulary",
+         "multi_value_set"
+        ]
+       }
+      },
+      "required": [
+       "axis_id",
+       "form",
+       "admission_basis",
+       "values"
+      ]
+     },
+     {
+      "properties": {
+       "form": {
+        "const": "range"
+       }
+      },
+      "required": [
+       "axis_id",
+       "form",
+       "admission_basis",
+       "range"
+      ]
+     },
+     {
+      "properties": {
+       "form": {
+        "const": "free_reference"
+       }
+      },
+      "required": [
+       "axis_id",
+       "form",
+       "admission_basis"
+      ]
+     }
+    ]
+   }
+  },
+  "challenge": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "last_round",
+    "challenger",
+    "records"
+   ],
+   "properties": {
+    "last_round": {
+     "type": "integer"
+    },
+    "challenger": {
+     "type": "string"
+    },
+    "records": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "round",
+       "outcome"
+      ],
+      "properties": {
+       "round": {
+        "type": "integer"
+       },
+       "candidate_axis": {
+        "type": "string",
+        "description": "Required unless the outcome is axes_confirmed_unchanged."
+       },
+       "outcome": {
+        "enum": [
+         "axis_adopted",
+         "axis_refused",
+         "axes_confirmed_unchanged"
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "Required for axis_refused; for axes_confirmed_unchanged it carries the enumeration evidence."
+       }
+      },
+      "allOf": [
+       {
+        "if": {
+         "properties": {
+          "outcome": {
+           "enum": [
+            "axis_adopted",
+            "axis_refused"
+           ]
+          }
+         }
+        },
+        "then": {
+         "required": [
+          "round",
+          "outcome",
+          "candidate_axis"
+         ]
+        }
+       },
+       {
+        "if": {
+         "properties": {
+          "outcome": {
+           "const": "axis_refused"
+          }
+         }
+        },
+        "then": {
+         "required": [
+          "round",
+          "outcome",
+          "candidate_axis",
+          "reason"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    "placements": {
+     "type": "array",
+     "description": "Per-item placements recorded by the challenge that lands an addition: the item placed on every dimension of the enumeration, or recorded as having no home on a named dimension. Placement is per item, from the item itself, never narrated for a batch.",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "round",
+       "item_ref",
+       "placed_on",
+       "no_home_on"
+      ],
+      "properties": {
+       "round": {
+        "type": "integer"
+       },
+       "item_ref": {
+        "type": "string"
+       },
+       "placed_on": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "no_home_on": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    },
+    "space_assessment": {
+     "type": "object",
+     "additionalProperties": false,
+     "description": "Whole-space cross-consistency assessment for a morphological enumeration, at the cadence declared in loop config: the space size, the excluded count, and the consistent count as they stand after the assessment.",
+     "required": [
+      "round",
+      "space_size",
+      "excluded_count",
+      "consistent_count"
+     ],
+     "properties": {
+      "round": {
+       "type": "integer"
+      },
+      "space_size": {
+       "type": "integer"
+      },
+      "excluded_count": {
+       "type": "integer"
+      },
+      "consistent_count": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  "enumeration_currency": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "The enumeration staleness date or re-derivation trigger; at least one is stated. A challenge run against an enumeration past its staleness date records the enumeration as stale and re-derives it first.",
+   "properties": {
+    "staleness_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rederivation_trigger": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   },
+   "anyOf": [
+    {
+     "required": [
+      "staleness_date"
+     ],
+     "properties": {
+      "staleness_date": {
+       "type": "string"
+      }
+     }
+    },
+    {
+     "required": [
+      "rederivation_trigger"
+     ],
+     "properties": {
+      "rederivation_trigger": {
+       "type": "string"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "x-completeness": {
+  "status": "open_enumerable",
+  "challenge": "dimension challenge per class",
+  "cadence_key": "dimension_challenge_cadences"
+ },
+ "x-extension": {
+  "policy": "closed",
+  "anticipated": [
+   "new axes through dimension admission",
+   "new axis values through register admission"
+  ],
+  "reader_tolerance": "unknown enum value is a finding"
+ },
+ "x-owner": "World-Merger role",
+ "x-joins": "Class register; coverage grids computed from these registers; seed register (candidate axes from supplies)",
+ "x-independent_challenge": "Dimension challenge run by a challenger other than the register maintainer"
+}

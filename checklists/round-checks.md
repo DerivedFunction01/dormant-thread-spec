@@ -1,0 +1,25 @@
+# Round checks
+
+Items named by the completeness map that run per round, by role. Each item states its evidence; a checked item without its evidence is unchecked.
+
+## Manager, round open
+
+- [ ] Tried-ledger lookup run for every dispatch candidate, keyed by trigger and target (F3). Evidence: lookup output per candidate.
+- [ ] Pin verification passed: pin manifest hashes recompute against the vendored skill set (D3).
+- [ ] Gap-spec conversion: every adopted or routed gap-spec carries its auto-created dispatch row ID; a gap-spec without a row ID cannot close (G4). Evidence: gap-spec records with row IDs.
+
+## Manager, round close
+
+- [ ] Round substance: decision delta summed across the round's items; a zero-delta round is flagged, not closed clean (F4).
+- [ ] Blocked aging: every blocked item carries its cited basis and age; blocked items past the declared bound are escalated in the round record (F6).
+- [ ] Operating cost computed for the round against the measure declared in loop config (F9).
+
+## Verifier, per round
+
+- [ ] Verifier independence check: the verifier of each pass is not its producer, and the round's role assignments match the separation record (F5). Evidence: assignment record per pass.
+- [ ] Coverage grid audit: empty cells with no candidate and no draw event are aged; cells aging past the declared bound become findings (F8). Evidence: grid audit output.
+- [ ] Falsification quota: the declared number of previously closed items re-probed this round, with outcomes recorded (applies to every judgment-class row and to closed-item sampling generally).
+
+## Founding and per-amendment
+
+- [ ] ADR presence check: every founding decision named in the plan has an ADR in `docs/decisions/`, and every ADR's consequences cite their enforcing checks (D6). Evidence: ADR list against the decision list.

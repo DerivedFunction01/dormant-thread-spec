@@ -1,0 +1,111 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Record contract for one zone in assets/zones.jsonl, the Layout B zones table. Position is optional and carries its provenance inside the object; a zone with no evidenced position carries no position object and is never placed at a default. No distance, no travel time, and no elevation stand on a zone record: distances and travel times are route facts under routes.schema.json, and elevation is refused until a specimen states one.",
+ "properties": {
+  "label": {
+   "type": "string"
+  },
+  "parent_zone_id": {
+   "description": "Hierarchy by reference: a sublocation names its parent zone; the referenced zone must be present in the table (a gate check, named in docs/generation-and-lint.md).",
+   "type": "string"
+  },
+  "position": {
+   "additionalProperties": false,
+   "properties": {
+    "provenance": {
+     "additionalProperties": false,
+     "description": "Provenance in the register form the seed schema uses: a source kind and a reference naming the surface the value was derived from.",
+     "properties": {
+      "kind": {
+       "description": "Mirrors seed_source_kind in enums/vocabularies.json, the owner.",
+       "enum": [
+        "game",
+        "book",
+        "film",
+        "real_system",
+        "prior_corpus",
+        "other"
+       ],
+       "type": "string"
+      },
+      "reference": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "kind",
+      "reference"
+     ],
+     "type": "object"
+    },
+    "x": {
+     "type": "number"
+    },
+    "y": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "x",
+    "y",
+    "provenance"
+   ],
+   "type": "object"
+  },
+  "provenance": {
+   "additionalProperties": false,
+   "description": "Provenance in the register form the seed schema uses: a source kind and a reference naming the surface the value was derived from.",
+   "properties": {
+    "kind": {
+     "description": "Mirrors seed_source_kind in enums/vocabularies.json, the owner.",
+     "enum": [
+      "game",
+      "book",
+      "film",
+      "real_system",
+      "prior_corpus",
+      "other"
+     ],
+     "type": "string"
+    },
+    "reference": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "kind",
+    "reference"
+   ],
+   "type": "object"
+  },
+  "terrain": {
+   "type": "string"
+  },
+  "zone_id": {
+   "pattern": "^[A-Z0-9][A-Z0-9_-]*$",
+   "type": "string"
+  }
+ },
+ "required": [
+  "zone_id",
+  "provenance"
+ ],
+ "title": "Zone record (one line of assets/zones.jsonl)",
+ "type": "object",
+ "x-completeness": {
+  "cadence_key": "dimension_challenge_cadences",
+  "challenge": "dimension challenge on the zones class",
+  "status": "open_enumerable"
+ },
+ "x-extension": {
+  "anticipated": [
+   "new zones and sublocations as the map expands",
+   "terrain values as evidenced sources supply them"
+  ],
+  "policy": "closed",
+  "reader_tolerance": "ignore_unknown_keys"
+ },
+ "x-joins": "map.schema.json (declaration the table stands under); routes.schema.json (routes reference zone IDs only); assets/constants.json zone IDs (agreement checked by the gate, never copied)",
+ "x-owner": "World-Merger role"
+}

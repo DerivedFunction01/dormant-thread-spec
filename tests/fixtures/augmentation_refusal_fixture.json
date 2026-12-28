@@ -1,1 +1,11 @@
-{"fixture":"augmentation_refusal","refusing_test":"docs/expansion.md substantive test: edges plus state consequences","status":"refused_by_depth_gate","yield":{"connectivity_links":[],"new_dimensions":[],"new_properties":[],"new_relations":[]}}
+{
+  "fixture": "augmentation_refusal",
+  "refusing_test": "docs/expansion.md substantive test: edges plus state consequences",
+  "status": "refused_by_depth_gate",
+  "yield": {
+    "connectivity_links": [],
+    "new_dimensions": [],
+    "new_properties": [],
+    "new_relations": []
+  }
+}

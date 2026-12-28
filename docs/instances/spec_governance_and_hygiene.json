@@ -1,0 +1,213 @@
+[
+  {
+    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "anchor": {
+      "item": "addenda-merge-ceiling",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired and Manager schedule 58f8a922",
+    "kind": "declare",
+    "sentinel": "**Addenda stand under a merge ceiling.**",
+    "summary": "Dormant Thread zero sidecar-addenda merge ceiling and archive-only retirement rule",
+    "value": {
+      "archive_folder_id": "declared-absent: predecessor Drive doc, retired",
+      "merge_ceiling_per_base_module": 0,
+      "new_sidecar_addenda": "banned",
+      "zero_deletions": true
+    }
+  },
+  {
+    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "DORMANT-THREAD-DEADLINE and Manager schedule 58f8a922",
+    "kind": "declare",
+    "sentinel": "**Collision-free snapshot identifiers.**",
+    "summary": "Dormant Thread <N>-<MM> snapshot identifier format and single authoritative deadline doc",
+    "value": {
+      "deadline_doc_id": "declared-absent: predecessor Drive doc, retired",
+      "example": "153-00",
+      "format": "<N>-<MM>",
+      "timezone": "America/New_York"
+    }
+  },
+  {
+    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "anchor": {
+      "item": "scope-and-format-hygiene",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired and declared-absent: predecessor Drive doc, retired",
+    "kind": "augment-item",
+    "sentinel": "**Queueing stability and explicit out-of-scope pruning.**",
+    "summary": "Dormant Thread banned separators, zero runtime LLM invariant, and pre-code scope boundary",
+    "value": {
+      "banned_separators": [
+        "em-dash",
+        "en-dash",
+        "middot",
+        "Unicode bullet glyph",
+        "vertical pipe",
+        "triple-dash horizontal rule"
+      ],
+      "out_of_scope": [
+        "visual assets",
+        "audio assets",
+        "production code"
+      ],
+      "pre_code_only": true,
+      "zero_runtime_llm": true
+    }
+  },
+  {
+    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired.md and declared-absent: predecessor Drive doc, retired wiring pass 2026-12-26",
+    "kind": "declare",
+    "sentinel": "**Queueing stability and explicit out-of-scope pruning.**",
+    "summary": "Dormant Thread round_ledger.jsonl, live regression replay, cross-lane entity parity, and anti-false-convergence gate declarations",
+    "value": {
+      "narrative_contract_gates": [
+        "declared-absent: predecessor Drive doc, retired",
+        "declared-absent: predecessor Drive doc, retired",
+        "declared-absent: predecessor Drive doc, retired",
+        "declared-absent: predecessor Drive doc, retired"
+      ],
+      "regression_cases_file": "regression_cases.json",
+      "require_live_file_bindings_in_regression_cases": true,
+      "round_ledger_file": "round_ledger.jsonl"
+    }
+  },
+  {
+    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-08 and declared-absent: predecessor Drive doc, retired",
+    "kind": "declare",
+    "sentinel": "**Queueing stability and explicit out-of-scope pruning.**",
+    "summary": "Dormant Thread declared-absent: predecessor Drive doc, retired covering the three locked 2026-12-26 rulings, non-lethal bypass coverage, and SLAM/RSI/hybrid-skill loop integration",
+    "value": {
+      "asymmetric_combat_and_non_lethal_bypass": {
+        "enforced": true,
+        "forbid_mandatory_lethal_only_progression": true,
+        "require_asymmetric_combat_coverage": true,
+        "require_energy_mass_thermal_constraints": true,
+        "require_non_lethal_bypass_ratios": true
+      },
+      "canonical_constants_ref": {
+        "doc_id": "declared-absent: predecessor Drive doc, retired",
+        "doc_title": "declared-absent: predecessor Drive doc, retired"
+      },
+      "check_id": "declared-absent: predecessor Drive doc, retired",
+      "locked_rulings_2026_12_26": {
+        "humanoid_two_arm_player_body": {
+          "burst_overload_kg": 14.0,
+          "disallowed_regressions": [
+            "quadruped_player_avatar",
+            "declared-absent: predecessor Drive doc, retired"
+          ],
+          "enforced": true,
+          "player_morphology": "humanoid_two_arm",
+          "prime_body_mass_kg_shielded": 37.86,
+          "prime_body_mass_kg_unshielded": 33.8,
+          "quadrupeds_role": "declared-absent: predecessor Drive doc, retired",
+          "safe_payload_kg_continuous": 8.0
+        },
+        "mana_packs_and_hybrid_rune_compute_tradeoff": {
+          "disallowed_regressions": [
+            "declared-absent: predecessor Drive doc, retired",
+            "declared-absent: predecessor Drive doc, retired"
+          ],
+          "dock_cold_scrub_wh": 12.0,
+          "enforced": true,
+          "inert_immunity_forfeited_on_equip_or_activation": true,
+          "mmrtg_35yr_floor_w": 19.66,
+          "protected_tier_4_reserve_wh": 120.0,
+          "requires_explicit_tradeoff_accounting": true,
+          "zone_7b_geothermal_tap_w": 80.0
+        },
+        "option_3_mana_immunity_baseline": {
+          "air_density_kg_m3": 1.225,
+          "baseline_state": "mana_inert_start",
+          "converted_physical_spell_energy_obeys_physics": true,
+          "cursed_weapons_rule": "declared-absent: predecessor Drive doc, retired",
+          "disallowed_regressions": [
+            "declared-absent: predecessor Drive doc, retired",
+            "declared-absent: predecessor Drive doc, retired"
+          ],
+          "energy_unit": "1 MU = 1.0 J",
+          "enforced": true,
+          "flux_unit": "MF/m^3",
+          "gravity_local_m_s2": 9.81
+        }
+      },
+      "loop_integration": {
+        "deterministic_headless_tick_compatible": true,
+        "enforced": true,
+        "required_loops": [
+          "SLAM",
+          "RSI",
+          "hybrid_skill_loop"
+        ],
+        "zero_runtime_llm": true
+      },
+      "scope_lanes": [
+        "declared-absent: predecessor Drive doc, retired.json",
+        "LANE-A",
+        "LANE-B"
+      ],
+      "status": "implemented-unverified",
+      "ticket_id": "PROP-CHK-08"
+    }
+  },
+  {
+    "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired.md",
+    "kind": "declare",
+    "sentinel": "**Queueing stability and explicit out-of-scope pruning.**",
+    "summary": "Generalizes declared-absent: predecessor Drive doc, retired into canon_parity_checks across sites, timelines, authors, currencies, factions, quotas, and units, plus draft-residue/scratchpad and mid-file EOF sentinel hygiene checks.",
+    "value": {
+      "check_id": "declared-absent: predecessor Drive doc, retired",
+      "failure_code": "CV-REJ-04",
+      "generalized_group_id": "canon_parity_checks",
+      "hygiene_checks": {
+        "draft_residue_and_scratchpad_check": {
+          "enabled": true,
+          "failure_code": "CV-REJ-06",
+          "reject_patterns": [
+            "unmerged scratchpad blocks",
+            "stale TODO or draft placeholder markers",
+            "conflicting in-doc status headers contradicting board state"
+          ]
+        },
+        "mid_file_eof_sentinel_check": {
+          "enabled": true,
+          "failure_disposition": "declared-absent: predecessor Drive doc, retired",
+          "rule": "No premature end-of-document or EOF sentinel may appear before actual trailing section content; concatenated sections must place EOF strictly once at file termination."
+        }
+      },
+      "parity_domains": [
+        "sites",
+        "timelines",
+        "authors",
+        "currencies",
+        "factions",
+        "quotas",
+        "units"
+      ],
+      "require_single_source_of_truth_per_domain": true,
+      "source_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
+    }
+  }
+]

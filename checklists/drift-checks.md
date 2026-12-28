@@ -25,3 +25,5 @@ Run in the gate. Each item names its register row in `docs/generation-and-lint.m
 - [ ] Completeness declaration (L-22): every canonical JSON declares its status; every open_enumerable file's challenge is within cadence.
 - [ ] Restated dynamic value (L-23): no enum list, dynamic number, or register-owned count restated in prose; prose points at the owning file.
 - [ ] Out-of-repo pointer scan (L-24): zero normative pointers resolving outside the repo.
+- [ ] JSON printed form (L-25): every authored JSON file stands pretty-printed, and every scripted writer emits the printed form from its emit call; no single-line JSON beyond a bare empty container.
+- [ ] Prompt-literal scan (L-26): zero ticket IDs, slice names, freeze lists, or snapshot labels inside role trigger prompt strings, checked against the board and ledger vocabularies (map row D9).

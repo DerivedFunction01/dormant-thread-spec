@@ -1,1 +1,61 @@
-{"analysis_corpus_manifest":{"commit":null,"corpus_id":null,"enumeration_count":null,"files":[],"non_file_surfaces":[],"tree_hash":null},"comment":"Shape only. Values are set at founding in loop/config.json; cadences are declared here per role and are not hardcoded in any contract document.","dispatch":{"anti_starvation_bound":null,"governance_reserved_capacity":null,"idle_draw_weight":"rises_with_time_inactive","precedence":["bounded_ready","revisit_due","governance","discovery_cadence","idle_draw"]},"operating_cost_measure":null,"roles":{"manager":{"cadence":null},"narrative":{"cadence":null},"playthrough":{"cadence":null},"sim_harness":{"cadence":null},"systems":{"cadence":null},"verifier":{"cadence":null},"world_merger":{"cadence":null}},"seed_draw":{"unextracted_bound":null},"discovery_cadence":null,"dimension_challenge_cadences":{},"morphological_assessment_cadences":{},"spec_pin":{"pinned_at":null,"starter_commit":null,"tree_sha256":null},"staleness_cadences":{}}
+{
+  "analysis_corpus_manifest": {
+    "commit": null,
+    "corpus_id": null,
+    "enumeration_count": null,
+    "files": [],
+    "non_file_surfaces": [],
+    "tree_hash": null
+  },
+  "comment": "Shape only. Values are set at founding in loop/config.json; cadences are declared here per role and are not hardcoded in any contract document.",
+  "dispatch": {
+    "anti_starvation_bound": null,
+    "governance_reserved_capacity": null,
+    "idle_draw_weight": "rises_with_time_inactive",
+    "precedence": [
+      "bounded_ready",
+      "revisit_due",
+      "governance",
+      "discovery_cadence",
+      "idle_draw"
+    ]
+  },
+  "operating_cost_measure": null,
+  "roles": {
+    "manager": {
+      "cadence": null
+    },
+    "narrative": {
+      "cadence": null
+    },
+    "playthrough": {
+      "cadence": null
+    },
+    "sim_harness": {
+      "cadence": null
+    },
+    "systems": {
+      "cadence": null
+    },
+    "verifier": {
+      "cadence": null
+    },
+    "world_merger": {
+      "cadence": null
+    }
+  },
+  "seed_draw": {
+    "unextracted_bound": null
+  },
+  "discovery_cadence": null,
+  "dimension_challenge_cadences": {},
+  "morphological_assessment_cadences": {},
+  "spec_pin": {
+    "pinned_at": null,
+    "starter_commit": null,
+    "tree_sha256": null
+  },
+  "staleness_cadences": {},
+  "falsification_quota": null,
+  "kill_gate_admissible_grounds": null
+}

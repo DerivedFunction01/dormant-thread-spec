@@ -1,1 +1,432 @@
-{"$schema":"https://json-schema.org/draft/2020-12/schema","additionalProperties":false,"description":"Shape contract for assets/constants.json. Values transcribed from the predecessor SSOT module.","properties":{"camp_registry":{"additionalProperties":{"additionalProperties":false,"properties":{"act_window":{"type":"string"},"camp_id":{"type":"string"},"capsule_id":{"type":"string"},"phase":{"type":"string"},"tier":{"type":"string"},"year_band":{"type":"string"},"zone_label":{"type":"string"}},"required":["camp_id","zone_label","capsule_id","tier","act_window","phase","year_band"],"type":"object"},"type":"object"},"comm_stage_range":{"items":{"type":"integer"},"maxItems":2,"minItems":2,"type":"array"},"completeness_status":{"description":"Mirrors completeness_status in enums/vocabularies.json, the owner.","enum":["exhaustive_closed","open_enumerable","instance_rows","derived_exhaustive"]},"ending_ids":{"items":{"enum":["E1_DAMPED","E2_CONTAINED","E3_SHUNTED","E4_HYBRID","SOLO_INTACT","ABORT_SCUTTLE","STALEMATE_FALLBACK"]},"type":"array"},"ep_slots":{"items":{"additionalProperties":false,"properties":{"note":{"type":"string"},"required_axis":{"type":"string"},"slot_id":{"type":"string"},"title":{"type":"string"}},"required":["slot_id","title","required_axis","note"],"type":"object"},"type":"array"},"hw_ready_gate":{"additionalProperties":false,"properties":{"abort_lt":{"type":"integer"},"intact_solo_gte":{"type":"integer"},"max_value":{"type":"integer"},"min_value":{"type":"integer"}},"required":["min_value","max_value","abort_lt","intact_solo_gte"],"type":"object"},"mana_compute_origin_default":{"type":"string"},"mana_compute_origins":{"items":{"enum":["PLAYER_FULL","PLAYER_PARTIAL","PREDECESSOR_SEEDED"]},"type":"array"},"power_thermal_spec":{"additionalProperties":false,"properties":{"battery_capacity_wh":{"type":"number"},"battery_start_wh":{"type":"number"},"corridor_abort_floor_wh_historical":{"type":"number"},"damaged_solar_peak_w":{"type":"number"},"day0_throttled_compute_ceiling_w":{"type":"number"},"mmrtg_continuous_w":{"type":"number"},"p_avionics_max_w":{"type":"number"},"p_avionics_min_w":{"type":"number"},"p_avionics_nominal_w":{"type":"number"},"pod_idle_w":{"type":"number"},"pod_night_cold_net_w":{"type":"number"},"pod_night_mild_net_w":{"type":"number"},"slot_hours":{"type":"number"},"transport_wh_per_km_shielded":{"type":"number"},"transport_wh_per_km_unshielded":{"type":"number"},"zone_7b_entry_floor_wh":{"type":"number"}},"required":["battery_capacity_wh","battery_start_wh","damaged_solar_peak_w","day0_throttled_compute_ceiling_w","p_avionics_nominal_w","p_avionics_min_w","p_avionics_max_w","mmrtg_continuous_w","pod_idle_w","pod_night_mild_net_w","pod_night_cold_net_w","corridor_abort_floor_wh_historical","zone_7b_entry_floor_wh","transport_wh_per_km_shielded","transport_wh_per_km_unshielded","slot_hours"],"type":"object"},"retired_npc_names":{"additionalProperties":{"type":"string"},"type":"object"},"seed_bank_travel_bounds":{"additionalProperties":false,"properties":{"hub_faucet_budget":{"type":"integer"},"hub_hard_sink":{"type":"integer"},"hub_soft_sink":{"type":"integer"},"per_route_slot_status":{"type":"string"},"sellback_cap_mult":{"type":"number"},"starter_vial_mass_kg":{"type":"number"},"yield_initial_kg":{"type":"number"},"yield_max_kg":{"type":"number"},"yield_min_kg":{"type":"number"},"yield_table_status":{"type":"string"}},"required":["yield_min_kg","yield_max_kg","yield_initial_kg","starter_vial_mass_kg","hub_faucet_budget","hub_soft_sink","hub_hard_sink","sellback_cap_mult","per_route_slot_status","yield_table_status"],"type":"object"},"ssot_schema_version":{"type":"string"},"starter_seed_lockbox":{"additionalProperties":false,"properties":{"inner_vial_mass_kg":{"type":"number"},"location":{"type":"string"},"node_id":{"type":"string"},"outer_mass_kg":{"type":"number"}},"required":["outer_mass_kg","inner_vial_mass_kg","location","node_id"],"type":"object"},"time_slots":{"items":{"enum":["DAWN","DAY","DUSK","NIGHT"]},"type":"array"},"xl_s4_01_placeholder":{"additionalProperties":false,"properties":{"default_value":{"type":"number"},"linked_dt_id":{"type":"string"},"note":{"type":"string"},"status":{"type":"string"},"var_name":{"type":"string"}},"required":["var_name","default_value","status","linked_dt_id","note"],"type":"object"},"xl_s4_02_bounds":{"additionalProperties":false,"properties":{"burst_max_ops_per_tick":{"type":"integer"},"default_ops_per_tick":{"type":"integer"},"linked_dt_id":{"type":"string"},"min_ops_per_tick":{"type":"integer"},"shed_tier3_soc_pct":{"type":"number"},"status":{"type":"string"},"sustained_cap_ops_per_tick":{"type":"integer"},"thermal_stepdown_temp_c":{"type":"number"},"thermal_stepdown_ticks":{"type":"integer"},"var_name":{"type":"string"}},"required":["var_name","min_ops_per_tick","default_ops_per_tick","sustained_cap_ops_per_tick","burst_max_ops_per_tick","thermal_stepdown_temp_c","thermal_stepdown_ticks","shed_tier3_soc_pct","status","linked_dt_id"],"type":"object"},"zone_ids":{"items":{"enum":["ZONE_0_CRATER","ZONE_1_APPROACH","ZONE_2","ZONE_3","ZONE_4","ZONE_5","ZONE_6","ZONE_7A_APPROACH","ZONE_7B_CALDERA"]},"type":"array"}},"required":["completeness_status","ssot_schema_version","zone_ids","time_slots","ending_ids","mana_compute_origins","mana_compute_origin_default","comm_stage_range","power_thermal_spec","camp_registry","starter_seed_lockbox","seed_bank_travel_bounds","xl_s4_01_placeholder","xl_s4_02_bounds","hw_ready_gate","ep_slots","retired_npc_names"],"title":"Constants","type":"object","x-completeness":{"basis":"Transcription of the predecessor SSOT module dormant_thread_ssot.py at its recorded version 1.1.0 (SSOT_SCHEMA_VERSION read as text).","status":"exhaustive_closed"},"x-extension":{"anticipated":["new spec dataclass sections only through a schema-evolution act recording a new SSOT transcription"],"policy":"closed","reader_tolerance":"ignore_unknown_keys"},"x-independent_challenge":"Transcription recompute against the SSOT text by a challenger other than the transcriber","x-joins":"sim/constants.py accessor; enums/vocabularies.json for completeness_status only","x-owner":"Manager role"}
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Shape contract for assets/constants.json. Values transcribed from the predecessor SSOT module.",
+  "properties": {
+    "camp_registry": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "act_window": {
+            "type": "string"
+          },
+          "camp_id": {
+            "type": "string"
+          },
+          "capsule_id": {
+            "type": "string"
+          },
+          "phase": {
+            "type": "string"
+          },
+          "tier": {
+            "type": "string"
+          },
+          "year_band": {
+            "type": "string"
+          },
+          "zone_label": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "camp_id",
+          "zone_label",
+          "capsule_id",
+          "tier",
+          "act_window",
+          "phase",
+          "year_band"
+        ],
+        "type": "object"
+      },
+      "type": "object"
+    },
+    "comm_stage_range": {
+      "items": {
+        "type": "integer"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "type": "array"
+    },
+    "completeness_status": {
+      "description": "Mirrors completeness_status in enums/vocabularies.json, the owner.",
+      "enum": [
+        "exhaustive_closed",
+        "open_enumerable",
+        "instance_rows",
+        "derived_exhaustive"
+      ]
+    },
+    "ending_ids": {
+      "items": {
+        "enum": [
+          "E1_DAMPED",
+          "E2_CONTAINED",
+          "E3_SHUNTED",
+          "E4_HYBRID",
+          "SOLO_INTACT",
+          "ABORT_SCUTTLE",
+          "STALEMATE_FALLBACK"
+        ]
+      },
+      "type": "array"
+    },
+    "ep_slots": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "note": {
+            "type": "string"
+          },
+          "required_axis": {
+            "type": "string"
+          },
+          "slot_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "slot_id",
+          "title",
+          "required_axis",
+          "note"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "hw_ready_gate": {
+      "additionalProperties": false,
+      "properties": {
+        "abort_lt": {
+          "type": "integer"
+        },
+        "intact_solo_gte": {
+          "type": "integer"
+        },
+        "max_value": {
+          "type": "integer"
+        },
+        "min_value": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "min_value",
+        "max_value",
+        "abort_lt",
+        "intact_solo_gte"
+      ],
+      "type": "object"
+    },
+    "mana_compute_origin_default": {
+      "type": "string"
+    },
+    "mana_compute_origins": {
+      "items": {
+        "enum": [
+          "PLAYER_FULL",
+          "PLAYER_PARTIAL",
+          "PREDECESSOR_SEEDED"
+        ]
+      },
+      "type": "array"
+    },
+    "power_thermal_spec": {
+      "additionalProperties": false,
+      "properties": {
+        "battery_capacity_wh": {
+          "type": "number"
+        },
+        "battery_start_wh": {
+          "type": "number"
+        },
+        "corridor_abort_floor_wh_historical": {
+          "type": "number"
+        },
+        "damaged_solar_peak_w": {
+          "type": "number"
+        },
+        "day0_throttled_compute_ceiling_w": {
+          "type": "number"
+        },
+        "mmrtg_continuous_w": {
+          "type": "number"
+        },
+        "p_avionics_max_w": {
+          "type": "number"
+        },
+        "p_avionics_min_w": {
+          "type": "number"
+        },
+        "p_avionics_nominal_w": {
+          "type": "number"
+        },
+        "pod_idle_w": {
+          "type": "number"
+        },
+        "pod_night_cold_net_w": {
+          "type": "number"
+        },
+        "pod_night_mild_net_w": {
+          "type": "number"
+        },
+        "slot_hours": {
+          "type": "number"
+        },
+        "transport_wh_per_km_shielded": {
+          "type": "number"
+        },
+        "transport_wh_per_km_unshielded": {
+          "type": "number"
+        },
+        "zone_7b_entry_floor_wh": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "battery_capacity_wh",
+        "battery_start_wh",
+        "damaged_solar_peak_w",
+        "day0_throttled_compute_ceiling_w",
+        "p_avionics_nominal_w",
+        "p_avionics_min_w",
+        "p_avionics_max_w",
+        "mmrtg_continuous_w",
+        "pod_idle_w",
+        "pod_night_mild_net_w",
+        "pod_night_cold_net_w",
+        "corridor_abort_floor_wh_historical",
+        "zone_7b_entry_floor_wh",
+        "transport_wh_per_km_shielded",
+        "transport_wh_per_km_unshielded",
+        "slot_hours"
+      ],
+      "type": "object"
+    },
+    "retired_npc_names": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "seed_bank_travel_bounds": {
+      "additionalProperties": false,
+      "properties": {
+        "hub_faucet_budget": {
+          "type": "integer"
+        },
+        "hub_hard_sink": {
+          "type": "integer"
+        },
+        "hub_soft_sink": {
+          "type": "integer"
+        },
+        "per_route_slot_status": {
+          "type": "string"
+        },
+        "sellback_cap_mult": {
+          "type": "number"
+        },
+        "starter_vial_mass_kg": {
+          "type": "number"
+        },
+        "yield_initial_kg": {
+          "type": "number"
+        },
+        "yield_max_kg": {
+          "type": "number"
+        },
+        "yield_min_kg": {
+          "type": "number"
+        },
+        "yield_table_status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "yield_min_kg",
+        "yield_max_kg",
+        "yield_initial_kg",
+        "starter_vial_mass_kg",
+        "hub_faucet_budget",
+        "hub_soft_sink",
+        "hub_hard_sink",
+        "sellback_cap_mult",
+        "per_route_slot_status",
+        "yield_table_status"
+      ],
+      "type": "object"
+    },
+    "ssot_schema_version": {
+      "type": "string"
+    },
+    "starter_seed_lockbox": {
+      "additionalProperties": false,
+      "properties": {
+        "inner_vial_mass_kg": {
+          "type": "number"
+        },
+        "location": {
+          "type": "string"
+        },
+        "node_id": {
+          "type": "string"
+        },
+        "outer_mass_kg": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "outer_mass_kg",
+        "inner_vial_mass_kg",
+        "location",
+        "node_id"
+      ],
+      "type": "object"
+    },
+    "time_slots": {
+      "items": {
+        "enum": [
+          "DAWN",
+          "DAY",
+          "DUSK",
+          "NIGHT"
+        ]
+      },
+      "type": "array"
+    },
+    "xl_s4_01_placeholder": {
+      "additionalProperties": false,
+      "properties": {
+        "default_value": {
+          "type": "number"
+        },
+        "linked_dt_id": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "var_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "var_name",
+        "default_value",
+        "status",
+        "linked_dt_id",
+        "note"
+      ],
+      "type": "object"
+    },
+    "xl_s4_02_bounds": {
+      "additionalProperties": false,
+      "properties": {
+        "burst_max_ops_per_tick": {
+          "type": "integer"
+        },
+        "default_ops_per_tick": {
+          "type": "integer"
+        },
+        "linked_dt_id": {
+          "type": "string"
+        },
+        "min_ops_per_tick": {
+          "type": "integer"
+        },
+        "shed_tier3_soc_pct": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string"
+        },
+        "sustained_cap_ops_per_tick": {
+          "type": "integer"
+        },
+        "thermal_stepdown_temp_c": {
+          "type": "number"
+        },
+        "thermal_stepdown_ticks": {
+          "type": "integer"
+        },
+        "var_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "var_name",
+        "min_ops_per_tick",
+        "default_ops_per_tick",
+        "sustained_cap_ops_per_tick",
+        "burst_max_ops_per_tick",
+        "thermal_stepdown_temp_c",
+        "thermal_stepdown_ticks",
+        "shed_tier3_soc_pct",
+        "status",
+        "linked_dt_id"
+      ],
+      "type": "object"
+    },
+    "zone_ids": {
+      "items": {
+        "enum": [
+          "ZONE_0_CRATER",
+          "ZONE_1_APPROACH",
+          "ZONE_2",
+          "ZONE_3",
+          "ZONE_4",
+          "ZONE_5",
+          "ZONE_6",
+          "ZONE_7A_APPROACH",
+          "ZONE_7B_CALDERA"
+        ]
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "completeness_status",
+    "ssot_schema_version",
+    "zone_ids",
+    "time_slots",
+    "ending_ids",
+    "mana_compute_origins",
+    "mana_compute_origin_default",
+    "comm_stage_range",
+    "power_thermal_spec",
+    "camp_registry",
+    "starter_seed_lockbox",
+    "seed_bank_travel_bounds",
+    "xl_s4_01_placeholder",
+    "xl_s4_02_bounds",
+    "hw_ready_gate",
+    "ep_slots",
+    "retired_npc_names"
+  ],
+  "title": "Constants",
+  "type": "object",
+  "x-completeness": {
+    "basis": "Transcription of the predecessor SSOT module dormant_thread_ssot.py at its recorded version 1.1.0 (SSOT_SCHEMA_VERSION read as text).",
+    "status": "exhaustive_closed"
+  },
+  "x-extension": {
+    "anticipated": [
+      "new spec dataclass sections only through a schema-evolution act recording a new SSOT transcription"
+    ],
+    "policy": "closed",
+    "reader_tolerance": "ignore_unknown_keys"
+  },
+  "x-independent_challenge": "Transcription recompute against the SSOT text by a challenger other than the transcriber",
+  "x-joins": "sim/constants.py accessor; enums/vocabularies.json for completeness_status only",
+  "x-owner": "Manager role"
+}

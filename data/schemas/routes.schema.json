@@ -1,0 +1,142 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "allOf": [
+  {
+   "if": {
+    "required": [
+     "distance"
+    ]
+   },
+   "then": {
+    "required": [
+     "distance_provenance"
+    ]
+   }
+  },
+  {
+   "if": {
+    "required": [
+     "travel_time"
+    ]
+   },
+   "then": {
+    "required": [
+     "travel_time_basis"
+    ]
+   }
+  }
+ ],
+ "description": "Record contract for one route in assets/routes.jsonl, the Layout B routes table. A stated distance carries its provenance with it and outranks any position-derived distance. Travel time stands only with its basis: stated, with provenance, or derived, naming the speed or rule. Under symmetric distance semantics one record covers both directions and a second reversed record is a gate finding. Route state carries per-route facts of the seed_bank_travel_bounds kind (per-route slots and budgets), which are route facts, not zone facts.",
+ "properties": {
+  "distance": {
+   "type": "number"
+  },
+  "distance_provenance": {
+   "additionalProperties": false,
+   "description": "Provenance in the register form the seed schema uses: a source kind and a reference naming the surface the value was derived from.",
+   "properties": {
+    "kind": {
+     "description": "Mirrors seed_source_kind in enums/vocabularies.json, the owner.",
+     "enum": [
+      "game",
+      "book",
+      "film",
+      "real_system",
+      "prior_corpus",
+      "other"
+     ],
+     "type": "string"
+    },
+    "reference": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "kind",
+    "reference"
+   ],
+   "type": "object"
+  },
+  "from_zone": {
+   "type": "string"
+  },
+  "route_state": {
+   "description": "Per-route state of the seed_bank_travel_bounds kind: slots, budgets, and conditions that belong to the route rather than to either endpoint.",
+   "type": "object"
+  },
+  "to_zone": {
+   "type": "string"
+  },
+  "travel_time": {
+   "type": "number"
+  },
+  "travel_time_basis": {
+   "additionalProperties": false,
+   "properties": {
+    "kind": {
+     "enum": [
+      "stated",
+      "derived"
+     ],
+     "type": "string"
+    },
+    "provenance": {
+     "additionalProperties": false,
+     "description": "Provenance in the register form the seed schema uses: a source kind and a reference naming the surface the value was derived from.",
+     "properties": {
+      "kind": {
+       "description": "Mirrors seed_source_kind in enums/vocabularies.json, the owner.",
+       "enum": [
+        "game",
+        "book",
+        "film",
+        "real_system",
+        "prior_corpus",
+        "other"
+       ],
+       "type": "string"
+      },
+      "reference": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "kind",
+      "reference"
+     ],
+     "type": "object"
+    },
+    "rule": {
+     "description": "For a derived travel time: the speed or rule it derives from.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "kind"
+   ],
+   "type": "object"
+  }
+ },
+ "required": [
+  "from_zone",
+  "to_zone"
+ ],
+ "title": "Route record (one line of assets/routes.jsonl)",
+ "type": "object",
+ "x-completeness": {
+  "cadence_key": "dimension_challenge_cadences",
+  "challenge": "dimension challenge on the zones class",
+  "status": "open_enumerable"
+ },
+ "x-extension": {
+  "anticipated": [
+   "new routes as evidenced legs are extracted",
+   "route_state keys as the travel model names them"
+  ],
+  "policy": "closed",
+  "reader_tolerance": "ignore_unknown_keys"
+ },
+ "x-joins": "zones.schema.json (endpoints reference zone IDs); map.schema.json (distance semantics govern reading); assets/constants.json travel bounds (route_state is their home in this form)",
+ "x-owner": "World-Merger role"
+}

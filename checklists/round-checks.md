@@ -8,6 +8,11 @@ Items named by the completeness map that run per round, by role. Each item state
 - [ ] Pin verification passed: pin manifest hashes recompute against the vendored skill set (D3).
 - [ ] Gap-spec conversion: every adopted or routed gap-spec carries its auto-created dispatch row ID; a gap-spec without a row ID cannot close (G4). Evidence: gap-spec records with row IDs.
 
+## Manager, at disposition
+
+- [ ] Kill-gate proof (F14): every disposition that cuts, defers, or downgrades an item carries a proof citing only the admissible grounds declared in loop config; a rationale citing complexity, effort, volume, or balancing difficulty voids the disposition and restores the item. Evidence: the disposition record with its cited ground.
+- [ ] Owner-field scan (D10): every item on the board or register carries an owner resolving to a current role key; unassigned items and legacy owner strings are findings. Evidence: scan output over the board or register.
+
 ## Manager, round close
 
 - [ ] Round substance: decision delta summed across the round's items; a zero-delta round is flagged, not closed clean (F4).

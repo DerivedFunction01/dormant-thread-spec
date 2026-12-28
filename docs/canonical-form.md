@@ -4,7 +4,7 @@ No single file form serves every class, and a template is never a source. The fo
 
 ## (a) Machine-consumed facts: typed JSON under schema
 
-Facts that code, the sim, or a validator consumes live as typed data: one JSON file per domain under `assets/` (for example `assets/protagonist.json`, `assets/zones.json`), each validated against a JSON Schema in `data/schemas/`, each field carrying a stable path.
+Facts that code, the sim, or a validator consumes live as typed data: one JSON file per domain under `assets/` (for example `assets/protagonist.json`), each validated against a JSON Schema in `data/schemas/`, each field carrying a stable path. A domain whose records multiply as rows rather than as keys takes the dataset form instead: a small declaration file plus one JSONL table per record class, each line a record under its own schema. The spatial domain is the standing example (Layout B): `assets/map.json` carries the declarations stated once, `assets/zones.jsonl` the zone records, `assets/routes.jsonl` the route records, and derived forms (the distance matrix, the rendering, per-zone slices, the zone index) are generated surfaces, never sources.
 
 - JSON, not a Python SSOT module: the consumers are mixed (code, prose, external readers) and the data must stay readable and diffable without importing code.
 - Not YAML: implicit typing and formatting drift are the failure class this repo exists to end.
@@ -29,6 +29,8 @@ SPEC summaries, STATUS, and the HTML and Sheet exports are generated from the ca
 ## (d) Narrative prose is owned as prose
 
 Narrative lives in its lane and graph files. The facts inside it (body form, zone, counts, constants) are references under rule (b), not sentences.
+
+Narrative, worldbuilding, cast, faction, and ending work closes only on two separate verdict records, a schema verdict and a creative verdict, each a pass, with the creative verdict issued by an independent verifier distinct from the producer. The checklist definitions and required verdict axes for the creative side stand in the instance declarations the work cites, not in prose here.
 
 ## (e) Every canonical JSON declares its completeness status
 
@@ -65,3 +67,11 @@ Two change forms stand, and each surface in this repo is named to its form:
 - Amending form: a change lands as a present-state edit of the body it amends, its decision standing in the change record, never as a dated layer in the document. This form binds living documents: the contract prose in `docs/` (including `docs/schema-evolution.md` itself, whose body is living prose; the records its criteria govern are not part of its body), the checklists, the registers' governing prose, and `SPEC.md`.
 
 Applying the decision-record form to a living document freezes it into strata; applying the amending form to a decision record destroys the chain a later reader needs. A ruling lands as the data change and its decision record in one act under rule (g); either half alone is an unfinished landing.
+
+## (j) JSON stands in the printed form, and the rule binds the writers
+
+Every authored JSON file in this repo stands pretty-printed: indented, one key per line, key order stable as authored, never minified onto one line, because a one-line JSON makes every diff rewrite the whole file. The printed form is a property of whatever writes the JSON, not a hand-formatting chore: every scripted writer of JSON in this repo (a generator, the ledger tool, the repo graph generator, any tool that emits a JSON file) emits the printed form from its own emit call, an indented dump with stable key order, so a regenerated file never regresses to one line. A hand-authored JSON file is written in the same form. JSONL files keep one record per line; that is their format, not minification. Vendored skill files at the pin are untouched by this rule, whatever their form. The gate verifies the writers' output and the authored files alike (lint row L-25): a JSON file that parses but stands on a single line, where the content is more than a bare empty container, is a finding.
+
+## (k) Authored text carries no banned separators
+
+Authored text in this repo uses no em dash, en dash, middot, bullet glyph, or triple-dash rule as a separator or decoration. Separation is structural: each item stands in its own row, field, or section. Temporary files are cleaned up with a standalone script, never a shell delete command.

@@ -1,1 +1,158 @@
-{"camp_registry":{"CAMP-04":{"act_window":"Act 1 Early","camp_id":"CAMP-04","capsule_id":"Capsule 01","phase":"Phase C","tier":"CORE","year_band":"Y-14 to Y-9","zone_label":"Zone 1 Early"}},"comm_stage_range":[0,3],"completeness_status":"exhaustive_closed","ending_ids":["E1_DAMPED","E2_CONTAINED","E3_SHUNTED","E4_HYBRID","SOLO_INTACT","ABORT_SCUTTLE","STALEMATE_FALLBACK"],"ep_slots":[{"note":"Locked committed ending ledger entry across all 7 endings.","required_axis":"ending_id","slot_id":"EP-SLOT-01","title":"Primary Ending Commitment Record"},{"note":"Disjoint bands: E2 <= -40, E1 in [-39, 39], E3 >= 40.","required_axis":"teaching_balance","slot_id":"EP-SLOT-02","title":"Regional Polity & Treaty Aftermath"},{"note":"Records surviving backup chassis count and E3 sacrifice state.","required_axis":"spare_bodies_alive","slot_id":"EP-SLOT-03","title":"Chassis & Spare-Body Ledger"},{"note":"Resolved enum from ManaComputeOrigin (PLAYER_FULL, PLAYER_PARTIAL, PREDECESSOR_SEEDED).","required_axis":"mana_compute_origin","slot_id":"EP-SLOT-04","title":"Mana-Compute Provenance Seal"},{"note":"Reflects 0..5 gate (<2 ABORT_SCUTTLE, >=4 SOLO_INTACT/E4 eligibility).","required_axis":"hw_ready","slot_id":"EP-SLOT-05","title":"Hardware Readiness & Scuttle State"},{"note":"Binds Act 2 farming yield and starter 1.4 kg seed vial continuity.","required_axis":"seed_bank_lot_yield_kg","slot_id":"EP-SLOT-06","title":"Seed-Bank Yield & Long-Horizon Colony Note"}],"hw_ready_gate":{"abort_lt":2,"intact_solo_gte":4,"max_value":5,"min_value":0},"mana_compute_origin_default":"UNSET_ACT1","mana_compute_origins":["PLAYER_FULL","PLAYER_PARTIAL","PREDECESSOR_SEEDED"],"power_thermal_spec":{"battery_capacity_wh":564.0,"battery_start_wh":380.0,"corridor_abort_floor_wh_historical":74.49,"damaged_solar_peak_w":400.0,"day0_throttled_compute_ceiling_w":380.0,"mmrtg_continuous_w":110.0,"p_avionics_max_w":14.0,"p_avionics_min_w":11.0,"p_avionics_nominal_w":12.5,"pod_idle_w":180.0,"pod_night_cold_net_w":-88.0,"pod_night_mild_net_w":-70.0,"slot_hours":6.0,"transport_wh_per_km_shielded":30.93,"transport_wh_per_km_unshielded":27.95,"zone_7b_entry_floor_wh":120.0},"retired_npc_names":{"Bram":"Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.","Doren":"Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.","Harren":"Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.","Ivar":"Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.","Nera":"Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.","Tamsin":"Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table."},"seed_bank_travel_bounds":{"hub_faucet_budget":520,"hub_hard_sink":380,"hub_soft_sink":120,"per_route_slot_status":"UNSPECIFIED_PLACEHOLDER_XL_S3_02","sellback_cap_mult":0.6,"starter_vial_mass_kg":1.4,"yield_initial_kg":0.0,"yield_max_kg":50.0,"yield_min_kg":0.0,"yield_table_status":"UNSPECIFIED_PLACEHOLDER_XL_S3_02"},"ssot_schema_version":"1.1.0","starter_seed_lockbox":{"inner_vial_mass_kg":1.4,"location":"Zone 0 Datacenter Pod","node_id":"N-A1-01","outer_mass_kg":20.0},"time_slots":["DAWN","DAY","DUSK","NIGHT"],"xl_s4_01_placeholder":{"default_value":0.0,"linked_dt_id":"DT-SEAM-S4-01","note":"Qualitative branch deltas locked; numeric E4 calibration penalty pending tuning.","status":"UNSPECIFIED_PLACEHOLDER_XL_S4_01","var_name":"e4_thermal_penalty_delta"},"xl_s4_02_bounds":{"burst_max_ops_per_tick":64,"default_ops_per_tick":16,"linked_dt_id":"DT-SEAM-S4-02","min_ops_per_tick":0,"shed_tier3_soc_pct":25.0,"status":"BOUNDED_PER_LANE_A_SEC_9_2","sustained_cap_ops_per_tick":32,"thermal_stepdown_temp_c":65.0,"thermal_stepdown_ticks":3,"var_name":"sal07_t3_ops_per_tick"},"zone_ids":["ZONE_0_CRATER","ZONE_1_APPROACH","ZONE_2","ZONE_3","ZONE_4","ZONE_5","ZONE_6","ZONE_7A_APPROACH","ZONE_7B_CALDERA"]}
+{
+  "camp_registry": {
+    "CAMP-04": {
+      "act_window": "Act 1 Early",
+      "camp_id": "CAMP-04",
+      "capsule_id": "Capsule 01",
+      "phase": "Phase C",
+      "tier": "CORE",
+      "year_band": "Y-14 to Y-9",
+      "zone_label": "Zone 1 Early"
+    }
+  },
+  "comm_stage_range": [
+    0,
+    3
+  ],
+  "completeness_status": "exhaustive_closed",
+  "ending_ids": [
+    "E1_DAMPED",
+    "E2_CONTAINED",
+    "E3_SHUNTED",
+    "E4_HYBRID",
+    "SOLO_INTACT",
+    "ABORT_SCUTTLE",
+    "STALEMATE_FALLBACK"
+  ],
+  "ep_slots": [
+    {
+      "note": "Locked committed ending ledger entry across all 7 endings.",
+      "required_axis": "ending_id",
+      "slot_id": "EP-SLOT-01",
+      "title": "Primary Ending Commitment Record"
+    },
+    {
+      "note": "Disjoint bands: E2 <= -40, E1 in [-39, 39], E3 >= 40.",
+      "required_axis": "teaching_balance",
+      "slot_id": "EP-SLOT-02",
+      "title": "Regional Polity & Treaty Aftermath"
+    },
+    {
+      "note": "Records surviving backup chassis count and E3 sacrifice state.",
+      "required_axis": "spare_bodies_alive",
+      "slot_id": "EP-SLOT-03",
+      "title": "Chassis & Spare-Body Ledger"
+    },
+    {
+      "note": "Resolved enum from ManaComputeOrigin (PLAYER_FULL, PLAYER_PARTIAL, PREDECESSOR_SEEDED).",
+      "required_axis": "mana_compute_origin",
+      "slot_id": "EP-SLOT-04",
+      "title": "Mana-Compute Provenance Seal"
+    },
+    {
+      "note": "Reflects 0..5 gate (<2 ABORT_SCUTTLE, >=4 SOLO_INTACT/E4 eligibility).",
+      "required_axis": "hw_ready",
+      "slot_id": "EP-SLOT-05",
+      "title": "Hardware Readiness & Scuttle State"
+    },
+    {
+      "note": "Binds Act 2 farming yield and starter 1.4 kg seed vial continuity.",
+      "required_axis": "seed_bank_lot_yield_kg",
+      "slot_id": "EP-SLOT-06",
+      "title": "Seed-Bank Yield & Long-Horizon Colony Note"
+    }
+  ],
+  "hw_ready_gate": {
+    "abort_lt": 2,
+    "intact_solo_gte": 4,
+    "max_value": 5,
+    "min_value": 0
+  },
+  "mana_compute_origin_default": "UNSET_ACT1",
+  "mana_compute_origins": [
+    "PLAYER_FULL",
+    "PLAYER_PARTIAL",
+    "PREDECESSOR_SEEDED"
+  ],
+  "power_thermal_spec": {
+    "battery_capacity_wh": 564.0,
+    "battery_start_wh": 380.0,
+    "corridor_abort_floor_wh_historical": 74.49,
+    "damaged_solar_peak_w": 400.0,
+    "day0_throttled_compute_ceiling_w": 380.0,
+    "mmrtg_continuous_w": 110.0,
+    "p_avionics_max_w": 14.0,
+    "p_avionics_min_w": 11.0,
+    "p_avionics_nominal_w": 12.5,
+    "pod_idle_w": 180.0,
+    "pod_night_cold_net_w": -88.0,
+    "pod_night_mild_net_w": -70.0,
+    "slot_hours": 6.0,
+    "transport_wh_per_km_shielded": 30.93,
+    "transport_wh_per_km_unshielded": 27.95,
+    "zone_7b_entry_floor_wh": 120.0
+  },
+  "retired_npc_names": {
+    "Bram": "Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.",
+    "Doren": "Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.",
+    "Harren": "Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.",
+    "Ivar": "Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.",
+    "Nera": "Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table.",
+    "Tamsin": "Retired name; do not reintroduce. Use canonical role/replacement from live LANE-K cast table."
+  },
+  "seed_bank_travel_bounds": {
+    "hub_faucet_budget": 520,
+    "hub_hard_sink": 380,
+    "hub_soft_sink": 120,
+    "per_route_slot_status": "UNSPECIFIED_PLACEHOLDER_XL_S3_02",
+    "sellback_cap_mult": 0.6,
+    "starter_vial_mass_kg": 1.4,
+    "yield_initial_kg": 0.0,
+    "yield_max_kg": 50.0,
+    "yield_min_kg": 0.0,
+    "yield_table_status": "UNSPECIFIED_PLACEHOLDER_XL_S3_02"
+  },
+  "ssot_schema_version": "1.1.0",
+  "starter_seed_lockbox": {
+    "inner_vial_mass_kg": 1.4,
+    "location": "Zone 0 Datacenter Pod",
+    "node_id": "N-A1-01",
+    "outer_mass_kg": 20.0
+  },
+  "time_slots": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+  ],
+  "xl_s4_01_placeholder": {
+    "default_value": 0.0,
+    "linked_dt_id": "DT-SEAM-S4-01",
+    "note": "Qualitative branch deltas locked; numeric E4 calibration penalty pending tuning.",
+    "status": "UNSPECIFIED_PLACEHOLDER_XL_S4_01",
+    "var_name": "e4_thermal_penalty_delta"
+  },
+  "xl_s4_02_bounds": {
+    "burst_max_ops_per_tick": 64,
+    "default_ops_per_tick": 16,
+    "linked_dt_id": "DT-SEAM-S4-02",
+    "min_ops_per_tick": 0,
+    "shed_tier3_soc_pct": 25.0,
+    "status": "BOUNDED_PER_LANE_A_SEC_9_2",
+    "sustained_cap_ops_per_tick": 32,
+    "thermal_stepdown_temp_c": 65.0,
+    "thermal_stepdown_ticks": 3,
+    "var_name": "sal07_t3_ops_per_tick"
+  },
+  "zone_ids": [
+    "ZONE_0_CRATER",
+    "ZONE_1_APPROACH",
+    "ZONE_2",
+    "ZONE_3",
+    "ZONE_4",
+    "ZONE_5",
+    "ZONE_6",
+    "ZONE_7A_APPROACH",
+    "ZONE_7B_CALDERA"
+  ]
+}

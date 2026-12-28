@@ -1,1 +1,164 @@
-{"extension_rule":"A vocabulary gains a value only by editing this file in the same act as the ADR or ledger ruling that motivates it. A value used in any file but absent here fails the gate. No document declares a local vocabulary.","owner":"Manager","vocabularies":{"branch_state":["live","differentiated","dead_by_ruling"],"class_kind":["finite","open"],"detector_kind":["checklist_item","code_check","judgment"],"dimension_challenge_outcome":["axis_adopted","axis_refused","axes_confirmed_unchanged"],"dispatch_source":["bounded_ready","revisit_due","governance","discovery_cadence","idle_draw"],"disposition":["advancing","non_advancing","blocked","written_off"],"doc_type":["facts","mechanics","decisions","evidence"],"draw_reason":["empty_cell_no_remainder","remainder_exhausted","discovery_cadence"],"finding_class":["shallow_work","drift","semantic_drift","repeat","clean_noop","self_grading","frozen_blocked_slice","uncomputable_tally","creative_starvation","cost_blindness","governance_by_copy","unchallenged_dimension","superseded_value_present","unresolvable_reference","restated_canonical_value","dead_branch_unruled","form_mismatch"],"item_state":["todo","doing","parked","blocked","closed","reopened"],"maturity":["mvp","refined","deepened","polished"],"no_draw_reason":["remainder_covers_cell","unextracted_above_bound","class_closing"],"reopen_trigger":["canonical_fact_changed","dependency_wired","major_change_ruling"],"revisit_kind":["dependency","staleness"],"work_mode":["bounded","parked","discovery","augmentation"],"temporal_mode":["once_and_done","continuous"],"seed_provenance_class":["external","self_generated","adversarially_supplied"],"propagation_disposition":["re_derived","stale","retired"],"seed_source_kind":["game","book","film","real_system","prior_corpus","other"],"axis_form":["vocabulary","multi_value_set","range","free_reference"],"representation_form":["prose","typed_data","map_data","graph","generated_view"],"creative_transform":["substitute","combine","adapt_from_reference","invert_assumption","eliminate_component","rearrange_sequence","transfer_across_axis"],"completeness_status":["exhaustive_closed","open_enumerable","instance_rows","derived_exhaustive"],"coverage_cell_state":["empty","thin","covered"],"draw_decision":["drawn","refused"]}}
+{
+  "extension_rule": "A vocabulary gains a value only by editing this file in the same act as the ADR or ledger ruling that motivates it. A value used in any file but absent here fails the gate. No document declares a local vocabulary.",
+  "owner": "Manager",
+  "vocabularies": {
+    "branch_state": [
+      "live",
+      "differentiated",
+      "dead_by_ruling"
+    ],
+    "class_kind": [
+      "finite",
+      "open"
+    ],
+    "detector_kind": [
+      "checklist_item",
+      "code_check",
+      "judgment"
+    ],
+    "dimension_challenge_outcome": [
+      "axis_adopted",
+      "axis_refused",
+      "axes_confirmed_unchanged"
+    ],
+    "dispatch_source": [
+      "bounded_ready",
+      "revisit_due",
+      "governance",
+      "discovery_cadence",
+      "idle_draw"
+    ],
+    "disposition": [
+      "advancing",
+      "non_advancing",
+      "blocked",
+      "written_off"
+    ],
+    "doc_type": [
+      "facts",
+      "mechanics",
+      "decisions",
+      "evidence"
+    ],
+    "draw_reason": [
+      "empty_cell_no_remainder",
+      "remainder_exhausted",
+      "discovery_cadence"
+    ],
+    "finding_class": [
+      "shallow_work",
+      "drift",
+      "semantic_drift",
+      "repeat",
+      "clean_noop",
+      "self_grading",
+      "frozen_blocked_slice",
+      "uncomputable_tally",
+      "creative_starvation",
+      "cost_blindness",
+      "governance_by_copy",
+      "unchallenged_dimension",
+      "superseded_value_present",
+      "unresolvable_reference",
+      "restated_canonical_value",
+      "dead_branch_unruled",
+      "form_mismatch",
+      "single_path_revelation",
+      "complexity_excuse_cut",
+      "uncosted_capability"
+    ],
+    "item_state": [
+      "todo",
+      "doing",
+      "parked",
+      "blocked",
+      "closed",
+      "reopened"
+    ],
+    "maturity": [
+      "mvp",
+      "refined",
+      "deepened",
+      "polished"
+    ],
+    "no_draw_reason": [
+      "remainder_covers_cell",
+      "unextracted_above_bound",
+      "class_closing"
+    ],
+    "reopen_trigger": [
+      "canonical_fact_changed",
+      "dependency_wired",
+      "major_change_ruling"
+    ],
+    "revisit_kind": [
+      "dependency",
+      "staleness"
+    ],
+    "work_mode": [
+      "bounded",
+      "parked",
+      "discovery",
+      "augmentation"
+    ],
+    "temporal_mode": [
+      "once_and_done",
+      "continuous"
+    ],
+    "seed_provenance_class": [
+      "external",
+      "self_generated",
+      "adversarially_supplied"
+    ],
+    "propagation_disposition": [
+      "re_derived",
+      "stale",
+      "retired"
+    ],
+    "seed_source_kind": [
+      "game",
+      "book",
+      "film",
+      "real_system",
+      "prior_corpus",
+      "other"
+    ],
+    "axis_form": [
+      "vocabulary",
+      "multi_value_set",
+      "range",
+      "free_reference"
+    ],
+    "representation_form": [
+      "prose",
+      "typed_data",
+      "map_data",
+      "graph",
+      "generated_view"
+    ],
+    "creative_transform": [
+      "substitute",
+      "combine",
+      "adapt_from_reference",
+      "invert_assumption",
+      "eliminate_component",
+      "rearrange_sequence",
+      "transfer_across_axis"
+    ],
+    "completeness_status": [
+      "exhaustive_closed",
+      "open_enumerable",
+      "instance_rows",
+      "derived_exhaustive"
+    ],
+    "coverage_cell_state": [
+      "empty",
+      "thin",
+      "covered"
+    ],
+    "draw_decision": [
+      "drawn",
+      "refused"
+    ]
+  }
+}

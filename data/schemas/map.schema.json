@@ -1,0 +1,87 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Shape contract for assets/map.json, the Layout B spatial declaration file: the declarations the zones and routes tables stand under, stated once. It carries no zone data, no route data, and no counts. The spatial form is three files: this declaration, assets/zones.jsonl under zones.schema.json, and assets/routes.jsonl under routes.schema.json. Generated surfaces (distance matrix with cells marked stated, derived, or absent and never zero-filled; map rendering with unpositioned zones listed rather than placed; per-zone neighborhood slices; a zone index joining map, constants, and graph IDs) are named in docs/generation-and-lint.md and are never sources.",
+ "properties": {
+  "completeness_status": {
+   "description": "Mirrors completeness_status in enums/vocabularies.json, the owner.",
+   "enum": [
+    "exhaustive_closed",
+    "open_enumerable",
+    "instance_rows",
+    "derived_exhaustive"
+   ],
+   "type": "string"
+  },
+  "coordinate_system": {
+   "additionalProperties": false,
+   "description": "What the axes mean, the unit of position, the unit of distance, and the unit of travel time, declared before any position or distance value is admitted.",
+   "properties": {
+    "axes": {
+     "type": "string"
+    },
+    "distance_unit": {
+     "type": "string"
+    },
+    "position_unit": {
+     "type": "string"
+    },
+    "travel_time_unit": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "axes",
+    "position_unit",
+    "distance_unit",
+    "travel_time_unit"
+   ],
+   "type": "object"
+  },
+  "distance_semantics": {
+   "additionalProperties": false,
+   "properties": {
+    "absent_route_meaning": {
+     "type": "string"
+    },
+    "stated_outranks_derived": {
+     "const": true
+    },
+    "symmetry": {
+     "enum": [
+      "symmetric",
+      "asymmetric"
+     ],
+     "type": "string"
+    }
+   },
+   "required": [
+    "symmetry",
+    "absent_route_meaning",
+    "stated_outranks_derived"
+   ],
+   "type": "object"
+  }
+ },
+ "required": [
+  "coordinate_system",
+  "distance_semantics",
+  "completeness_status"
+ ],
+ "title": "Spatial declaration (map meta)",
+ "type": "object",
+ "x-completeness": {
+  "cadence_key": "dimension_challenge_cadences",
+  "challenge": "dimension challenge on the zones class",
+  "status": "open_enumerable"
+ },
+ "x-extension": {
+  "anticipated": [
+   "new declarations as the founding spatial extraction states its units and semantics"
+  ],
+  "policy": "closed",
+  "reader_tolerance": "ignore_unknown_keys"
+ },
+ "x-joins": "zones.schema.json and routes.schema.json (the tables stand under this declaration); assets/constants.json zone IDs and the storyline graph zone references (joined by the generated zone index, never copied)",
+ "x-owner": "World-Merger role"
+}

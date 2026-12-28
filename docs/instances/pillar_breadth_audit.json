@@ -1,0 +1,285 @@
+[
+  {
+    "against": "2c6221487e55155eaff4c45dfe4ad59db1e1b358f184c41a4ea60c3eea84b281",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "ACTIVE-DISPATCH-BOARD Section 8, declared-absent: predecessor Drive doc, retired.md, and Manager schedule 58f8a922",
+    "kind": "augment-item",
+    "sentinel": "**Seed expectations externally before reading module indexes.**",
+    "summary": "Four-Game Pre-Code Design Bar (Skyrim, Breath of the Wild, Subnautica, Genshin Impact) plus optional Skyrim-scale side-arcs",
+    "value": {
+      "botw_bar": "Zone traversal/verticality/hazard gates; systemic elemental/chemistry matrix; landmark/ruin/shrine/camp density and pacing; weather/seasonal mechanical shifts (DT-WLD-CYCLE-01); camp tactical loops (DT-DISC-L02); environmental storytelling",
+      "exclusions": [
+        "visual assets",
+        "audio assets",
+        "production code"
+      ],
+      "genshin_bar": "Archon-vs-World-Quest decoupling where major regional mysteries remain playable independent of the main extraction line; archaeological multi-era lore layering across ruins and readable archives; unreliable or biased regional narrators requiring cross-source corroboration; distinct regional cast voices and faction ideologies linked by a shared historical catastrophe (cross-checked via declared-absent: predecessor Drive doc, retired)",
+      "skyrim_bar": "Competing religious factions/orders/schisms and abandoned shrines (DT-WLD-RELIG-01); libraries/archives/in-world books and decayed caches (DT-WLD-KNOW-01); cultural magic schools/guilds/ritual sites (DT-WLD-MAGIC-01); regional law/crime/bounty grammar (DT-WLD-LAW-01); distinct hold/city/building typologies and 3-layer stratigraphy across TOWN-01..07, RUIN-01..09, CAMP-01..07 (DT-WLD-ARCH-01); faction questlines (DT-WLD-FQUEST-01); named cast schedules/voice (DT-WLD-CAST-01); major optional non-main-quest arcs (DT-WLD-SIDEARC-01)",
+      "subnautica_bar": "Act 1 zero-sapient escalating depth/range/power/hazard gates; outpost/FOB and tow/transport ladders; layered PDA/log/black-box abandonment trail (DT-WLD-CHRON-01, DT-NAR-LOGS-01); biome trophic signatures (DT-DISC-E04); tier-gated resource/recipe progression (DT-PROG-04); clear Act 3 closure/extraction arc"
+    }
+  },
+  {
+    "against": "a8ad9d3039aef8206df7937119bb572bcbda701c6683b2fd59f4e831e3660ce6",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "01_Spec_Checkpoints and 05_Kanban_Board/ board.json",
+    "kind": "declare",
+    "sentinel": "Where the programme declares maturity stages for its pillars",
+    "summary": "Dormant Thread immutable checkpoints, v0.3+ promotion target, and Snapshot 153-00 register pointer",
+    "value": {
+      "current_snapshot": "Overhaul-6abcc28 (board.json 2026-12-27T07:26:03-05:00; 335 live: open=22, implemented-unverified=2, closed-verified=309, closed-out-of-scope=2)",
+      "immutable_checkpoints": {
+        "v0.1": "declared-absent: predecessor Drive doc, retired",
+        "v0.2": "declared-absent: predecessor Drive doc, retired"
+      },
+      "kanban_board_json_id": "declared-absent: predecessor Drive doc, retired",
+      "kanban_zip_id": "declared-absent: predecessor Drive doc, retired",
+      "promotion_target": "v0.3+",
+      "story_gap_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
+    }
+  },
+  {
+    "against": "a8ad9d3039aef8206df7937119bb572bcbda701c6683b2fd59f4e831e3660ce6",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-02",
+    "kind": "declare",
+    "sentinel": "7-seed orthogonal core active + RETIRED_OR_DOWNGRADED ledger populated.",
+    "summary": "Enforces 7-seed orthogonal design core and explicit RETIRED_OR_DOWNGRADED ledger per PROP-CHK-02 (eliminating silent seed collapse).",
+    "value": {
+      "RETIRED_OR_DOWNGRADED": [
+        {
+          "new_status": "declared-absent: predecessor Drive doc, retired",
+          "prior_status": "top_level_peer_bar",
+          "rationale": "Retained only for multi-era ruin lore layering and 120-day festival calendar cadence; removed from top-level structural bar to prevent gacha/commission drift.",
+          "seed": "Genshin Impact"
+        },
+        {
+          "new_status": "declared-absent: predecessor Drive doc, retired",
+          "prior_status": "top_level_peer_bar",
+          "rationale": "Retained only for unreliable-narrator book corpus and optional faction guild spines; removed from top-level structural bar to prevent checklist breadth inflation.",
+          "seed": "The Elder Scrolls V: Skyrim"
+        }
+      ],
+      "active_orthogonal_core": [
+        {
+          "axis": "declared-absent: predecessor Drive doc, retired",
+          "seed": "Breath of the Wild"
+        },
+        {
+          "axis": "declared-absent: predecessor Drive doc, retired",
+          "seed": "Subnautica"
+        },
+        {
+          "axis": "declared-absent: predecessor Drive doc, retired",
+          "seed": "Outer Wilds"
+        },
+        {
+          "axis": "declared-absent: predecessor Drive doc, retired",
+          "seed": "Rain World"
+        },
+        {
+          "axis": "declared-absent: predecessor Drive doc, retired",
+          "seed": "Fallout: New Vegas"
+        },
+        {
+          "axis": "declared-absent: predecessor Drive doc, retired",
+          "seed": "SOMA"
+        },
+        {
+          "axis": "declared-absent: predecessor Drive doc, retired",
+          "seed": "Frieren"
+        }
+      ],
+      "active_orthogonal_core_count": 7,
+      "legacy_compat_note": "Existing item declared-absent: predecessor Drive doc, retired preserved verbatim for RC-GENSHIN-BAR-LIVE regression continuity.",
+      "ticket_id": "PROP-CHK-02",
+      "ticket_status": "implemented-unverified"
+    }
+  },
+  {
+    "against": "a8ad9d3039aef8206df7937119bb572bcbda701c6683b2fd59f4e831e3660ce6",
+    "anchor": {
+      "item": "creative_craft_gates",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired.md",
+    "kind": "declare",
+    "sentinel": "Dual creative craft gates NC-01..NC-09 and CV-REJ/CV-REV active.",
+    "summary": "Declares qualitative creative craft gates NC-01..NC-09 plus automatic reject rules CV-REJ-01..06 and revise triggers CV-REV-01..07 for narrative, world, cast, faction, and ending reviews.",
+    "value": {
+      "auto_reject_codes": {
+        "CV-REJ-01": "Self-closure citing only producer-edited artifact without distinct independent verification record and separate session identity",
+        "CV-REJ-02": "Rule-echo substitution repeating audit rule verbatim instead of authored per-entity data",
+        "CV-REJ-03": "Schema-for-story masking (formulas, tables, BOMs, ID renames, or checksums with zero authored prose or scene shift)",
+        "CV-REJ-04": "Cross-lane canon break (contradictory site, entity ID, author, currency, archive, or era boundary)",
+        "CV-REJ-05": "Overlapping or unspecified ending predicates, post-ending return behavior, or terminal node presentation",
+        "CV-REJ-06": "Silent unverified pass while in-doc headers still read unverified, draft, pending, or tool-blocked"
+      },
+      "craft_gates": {
+        "NC-01": "Anti-boilerplate, specificity, and rule-echo ban",
+        "NC-02": "Distinct entity identity and cross-lane canon parity",
+        "NC-03": "Character voice, subtext, and internal contradictions (speaker-tag strip test)",
+        "NC-04": "Emotional and moral stakes (irreversible cost and interpersonal tension)",
+        "NC-05": "Foreshadowing-to-payoff chains (paired setup-to-payoff ledger)",
+        "NC-06": "Environmental storytelling (routine-plus-break physical cues)",
+        "NC-07": "Unreliable records, ideological friction, and ground-truth corroboration",
+        "NC-08": "Ending distinctness, exclusivity, and epilogue weight",
+        "NC-09": "Fail-forward recovery and quiet pacing"
+      },
+      "enumerable_validator_bindings": {
+        "date": "2026-12-27",
+        "never_penalize_bible_or_sample_scene_word_count": true,
+        "penalize_prose_length": false,
+        "pre_check_obligations": {
+          "DRIFT-BARK-PREDICATE-UNRANKED": {
+            "blocks_if_missing": true,
+            "craft_gates": [
+              "NC-03",
+              "NC-09"
+            ],
+            "requirement": "Every contextual bark specifies trigger_predicate, specificity_rank, and a fallback or silence slot.",
+            "validator_check": "lint_bark_predicates"
+          },
+          "DRIFT-BOILERPLATE-ECHO": {
+            "blocks_if_missing": true,
+            "craft_gates": [
+              "NC-01"
+            ],
+            "requirement": "Zero verbatim boilerplate or rule-echo duplication across distinct sites, factions, or character sheets.",
+            "validator_check": "lint_boilerplate_echo"
+          },
+          "DRIFT-CREATIVE-HEADER-MISSING": {
+            "blocks_if_missing": true,
+            "craft_gates": [
+              "NC-01",
+              "NC-03"
+            ],
+            "requirement": "Every storylet header declares entry_state, exit_state, flag_delta, voice_owner, and prose_mode.",
+            "validator_check": "lint_storylet_headers"
+          },
+          "DRIFT-PROMISE-PAYOFF-UNLINKED": {
+            "blocks_if_missing": true,
+            "craft_gates": [
+              "NC-05"
+            ],
+            "requirement": "Every setup/promise links to a mid-arc progress beat and valid payoff ID with zero orphan payoffs.",
+            "validator_check": "declared-absent: predecessor Drive doc, retired"
+          },
+          "DRIFT-RUNTIME-CUT-INVARIANT": {
+            "blocks_if_missing": true,
+            "craft_gates": [
+              "NC-03",
+              "NC-05",
+              "NC-06",
+              "NC-08"
+            ],
+            "requirement": "Any runtime_cut trim preserves mandatory clue channels, flag setters, voice markers, and setup/payoff links.",
+            "validator_check": "declared-absent: predecessor Drive doc, retired"
+          },
+          "DRIFT-SSOT-ENTITY-DATE-COLLISION": {
+            "blocks_if_missing": true,
+            "craft_gates": [
+              "NC-02",
+              "NC-07"
+            ],
+            "requirement": "Single-source parity for canonical entity IDs, site identities, and chronology or phase dates across lanes.",
+            "validator_check": "declared-absent: predecessor Drive doc, retired"
+          },
+          "act_series_composition_sheet": {
+            "blocks_if_missing": true,
+            "craft_gates": [
+              "NC-04",
+              "NC-05",
+              "NC-08",
+              "NC-09"
+            ],
+            "requirement": "Declare act/series composition beat sheet covering inciting pressure, rising cost, midpoint reversal, quiet breathing beat, climax cost, and aftermath weight.",
+            "validator_check": "declared-absent: predecessor Drive doc, retired"
+          },
+          "branching_topology_declaration": {
+            "blocks_if_missing": true,
+            "craft_gates": [
+              "NC-08",
+              "NC-09"
+            ],
+            "requirement": "Explicitly declare topology type (branch-and-bottleneck, gauntlet, loop-and-grow, time-cave, or sorting-hat) plus merge-memory flags before ending or branch review.",
+            "validator_check": "declared-absent: predecessor Drive doc, retired"
+          }
+        },
+        "prose_mode": "bible_and_sample_scenes",
+        "source_references": [
+          "declared-absent: predecessor Drive doc, retired.zip",
+          "declared-absent: predecessor Drive doc, retired.md"
+        ],
+        "strike_escalation_threshold": 2,
+        "version": "1.0.0"
+      },
+      "gate_set_id": "creative_craft_gates",
+      "prose_mode": "bible_and_sample_scenes",
+      "prose_mode_directive": {
+        "architecture": "two_layer_split",
+        "date": "2026-12-27",
+        "mode": "bible_and_sample_scenes",
+        "narrative_bible_and_sample_scenes_layer": {
+          "enforce_runtime_ui_brevity_in_spec": false,
+          "locks": [
+            "voice",
+            "subtext",
+            "sensory routine-plus-break",
+            "atmosphere",
+            "emotional and moral weight"
+          ],
+          "penalize_prose_length": false,
+          "style": "richer, novel-like prose",
+          "targets": [
+            "character sheets",
+            "lore entries",
+            "key scenes",
+            "dialogue barks",
+            "epilogues"
+          ],
+          "trimming_phase": "game_build_extraction"
+        },
+        "spec_gdd_layer": {
+          "rationale": "Prevent bloat, contradiction, and scope drift",
+          "style": "concise, scannable, testable, and structured",
+          "targets": [
+            "rules",
+            "flags",
+            "state transitions",
+            "requirements"
+          ]
+        },
+        "still_rejected": [
+          "boilerplate",
+          "rule-echoes",
+          "vague filler",
+          "contradictory canon",
+          "draft scratchpad text"
+        ]
+      },
+      "revise_trigger_codes": {
+        "CV-REV-01": "Flat voice collapse (fails stripped-tag speaker distinguishability test)",
+        "CV-REV-02": "Hollow epilogue stub (metadata stamps or footers without dramatic aftermath)",
+        "CV-REV-03": "Orphaned foreshadowing (setups without payoff or unforeshadowed reversals)",
+        "CV-REV-04": "Note-only environment (explanatory text log with no routine-plus-break physical cues)",
+        "CV-REV-05": "Zero-stakes or golden reset (no irreversible cost or persistent consequence)",
+        "CV-REV-06": "Erased history at branch merge (identical scene ignoring prior choices/items)",
+        "CV-REV-07": "Slop tells or near-duplicate boilerplate phrasing across sibling entries"
+      },
+      "skills_required": [
+        "narrative_architecture",
+        "declared-absent: predecessor Drive doc, retired"
+      ],
+      "source_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
+    }
+  }
+]

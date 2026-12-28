@@ -16,6 +16,10 @@ A ruling or correction lands only as the canonical file change plus its ADR in `
 
 `SPEC.md` tallies, `ledger/STATUS.md`, all of `exports/` (board faces and the map included), the repo graph, CODEOWNERS, and the schedule inventory are generated. Their generators are named in `docs/generation-and-lint.md`. Generated files carry the configuration fingerprint of the state they were generated from; a fingerprint mismatch is stale by reading.
 
+## Task execution form
+
+Before running a script or invoking a shell for a task, the governing execution rules for that task are read in full. Task work runs through standalone script files, one command per invocation, never inline compound commands.
+
 ## Addenda are banned as a form
 
 A correction edits its owning file. History is git's. No file accumulates dated addenda, correction logs, or superseded copies of itself inside the tree; superseded material leaves the tree or enters `archive/` under its rule.

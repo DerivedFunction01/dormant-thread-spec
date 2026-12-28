@@ -16,6 +16,11 @@ No round runs until every item is checked with its evidence named. A checked ite
 - [ ] Sentinel coverage verified in its two classes: catalogued skill cores mechanically resolved by the instance checker; registers, enumerations, and data files judgment-covered by the parity and hygiene scans (no unresolvable reference, no restated canonical literal, no superseded-term pair outside its owning file), with findings standing on recompute. No surface claims a third coverage class.
 - [ ] CODEOWNERS is generated from the repo graph, not written by hand.
 
+## Predecessor intake
+
+- [ ] Packet intake act declared and run per predecessor evidence packet: the act maps the packet's content into its three lawful target forms only (seed rows in the seed register, lane spec or slice content in its declared home, findings as ledger rows), and no packet document enters the repo whole. Owner: Manager for seed rows and lane or slice mapping, Verifier for findings to the ledger.
+- [ ] Folder-level exhaustiveness challenge stands as part of the intake act: every item in the source folder is accounted for by name in the act's challenge record, with its disposition (mapped to a target form, dispositioned under an existing ruling, superseded and not imported, or blocked with its reason). An enumeration that omits a folder item fails the act, and the challenge is rerun over the full listing before the act closes.
+
 ## Registers
 
 - [ ] Class register complete: every content class declared finite or open, with its temporal mode and work modes both stated, and, for open classes, its coverage axes.

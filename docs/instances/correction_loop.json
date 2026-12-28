@@ -1,0 +1,66 @@
+[
+  {
+    "against": "d8195c1ca9973e6632f8aca47c08d8de420b32ef931dcaf113b5c179164580d5",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "05_Kanban_Board/ board.json and Manager schedule 58f8a922",
+    "kind": "declare",
+    "sentinel": "The register's accounting is computed from its rows, never narrated:",
+    "summary": "Dormant Thread severity weights, blocker-age bound, recurrence trigger, and v3.2 Kanban register root",
+    "value": {
+      "active_register": "05_Kanban_Board/ schema v3.2 via scripts/board.py",
+      "blocker_age_bound_hours": 6,
+      "latest_snapshot_active": {
+        "board_json_id": "declared-absent: predecessor Drive doc, retired",
+        "challenge_log_generated_id": "declared-absent: predecessor Drive doc, retired",
+        "kanban_zip_id": "declared-absent: predecessor Drive doc, retired"
+      },
+      "queueing_stability": "rho < 1 counted on bounded open+reopened tickets only",
+      "recurrence_trigger": 2,
+      "severity_weights": {
+        "P0": 8,
+        "P1": 4,
+        "P2": 2,
+        "P3": 1
+      }
+    }
+  },
+  {
+    "against": "d8195c1ca9973e6632f8aca47c08d8de420b32ef931dcaf113b5c179164580d5",
+    "anchor": {
+      "item": "blockers-gate-the-round",
+      "module": "SKILL.md"
+    },
+    "basis": "Verifier schedule ed3eeba3 and Manager schedule 58f8a922",
+    "kind": "augment-item",
+    "sentinel": "Blockers gate the round.",
+    "summary": "Dormant Thread SYNC-LAG and PRIORITY-INVERSION bounded-blocker starvation hard gates",
+    "value": {
+      "priority_inversion_gate": "HARD FAIL whenever producers spend a tick solely on iterative Pass 2/3 polish while any bounded blocker is open/reopened past 6 hours or F/E addendum debt remains unmerged",
+      "sync_lag_gate": "HARD FAIL whenever 05_Kanban_Board board.json generated_at lags behind any landed VERIFY-INDEPENDENT-* report in 03_Seed_Gap_Audits by more than 1 tick (>40 min); keep v0.3 on HOLD"
+    }
+  },
+  {
+    "against": "d8195c1ca9973e6632f8aca47c08d8de420b32ef931dcaf113b5c179164580d5",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired and ACTIVE-DISPATCH-BOARD",
+    "kind": "augment-item",
+    "sentinel": "Closures stand against contradiction, swept before they settle.",
+    "summary": "Dormant Thread contradiction-sweep anchors and read-only legacy archive boundary",
+    "value": {
+      "defect_prefixes": [
+        "DG-*",
+        "DT-SEAM-*",
+        "DRIFT-CONST-MISMATCH"
+      ],
+      "independent_verifier_schedule": "declared-absent: predecessor Drive doc, retired (isolated thread c_5680c7837f485249)",
+      "legacy_archive_read_only": "CHALLENGE-LOG",
+      "ssot_constants_doc": "declared-absent: predecessor Drive doc, retired"
+    }
+  }
+]

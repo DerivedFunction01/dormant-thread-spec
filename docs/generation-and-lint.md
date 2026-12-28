@@ -13,10 +13,18 @@ One row per surface: the surface; its generator with its version and command (bo
 | `SPEC.md` tallies and status claims | ledger and graph tools (`tools/`) | `ledger/defects.jsonl`, `graph/` validator output | configuration fingerprint | L-06 fingerprint staleness, L-13 tally in prose | Manager |
 | `ledger/STATUS.md` | ledger tool (`tools/`) | `ledger/defects.jsonl` | configuration fingerprint | L-06 fingerprint staleness | Manager |
 | Board faces (Sheet, CSV, HTML in `exports/`) | board tool (`tools/`) | board state owned by the tool | configuration fingerprint | L-06 fingerprint staleness | Manager |
-| The map (ASCII or SVG in `exports/`) | map renderer (`tools/`) | `assets/` spatial data (coordinates, distance matrix) | configuration fingerprint | L-07 regeneration diff | World-Merger |
+| The map (ASCII or SVG in `exports/`) | map renderer (`tools/`) | `assets/map.json`, `assets/zones.jsonl`, `assets/routes.jsonl` | configuration fingerprint | L-07 regeneration diff | World-Merger |
+| Distance matrix (in `exports/`) | map renderer (`tools/`) | `assets/map.json`, `assets/zones.jsonl`, `assets/routes.jsonl` | configuration fingerprint | L-07 regeneration diff | World-Merger |
+| Zone index and per-zone neighborhood slices (in `exports/`) | index generator (`tools/`) | `assets/zones.jsonl`, `assets/routes.jsonl`, `assets/constants.json` zone IDs, storyline graph zone references | configuration fingerprint | L-07 regeneration diff | World-Merger |
 | Schedule inventory (`loop/schedule_inventory.md`) | index generator (`tools/`) | loop config, schedule records, the pin manifest | configuration fingerprint | L-06 fingerprint staleness | Manager |
+| Tasks index (`exports/tasks-index.json`) | tasks index builder (`tools/tasks_index.py`) | `tasks/*/TASK.md` | per-task computed hash, carried in the index itself | L-07 regeneration diff, L-27 tasks form scan | Manager |
+| Gemini export (`bindings/gemini/export.json`) | tasks index builder (`tools/tasks_index.py`) | `tasks/*/TASK.md`, `bindings/gemini/schedule-config.json` | per-task computed hash, carried in the index itself | L-07 regeneration diff, L-27 tasks form scan | Manager |
+
+The generated tasks index replaces any hand-maintained task manifest: it stands as the recovery record for the tasks place, rebuilt from the canonical task files by its builder, and no hand-maintained task manifest stands in this repo.
 
 The configuration fingerprint is computed from the canonical inputs a surface was generated from. An export or index whose stamp differs from the fingerprint of the current inputs is stale by reading, before any check runs.
+
+Spatial checks over the Layout B tables, all decidable in that form and run by the gate as the tables populate: ID-set agreement across `assets/zones.jsonl`, `assets/routes.jsonl`, the constants zone IDs, and the storyline graph's zone references, with the predecessor ASCII map's ID set carried as a dispositioned list (member, alias, retired) so the agreement check has a canonical set to check against; stated-versus-derived distance coherence within a declared tolerance, reported as a finding and never silently overwritten; symmetry conformance under the semantics `assets/map.json` declares (a reversed duplicate route record is a finding under symmetric semantics); adjacency coherence (a route's endpoints resolve, and a sublocation's routes attach to the sublocation, not silently to its parent); and provenance presence on every record, every position, and every stated distance, which the record schemas carry as required fields. Record conformance runs in the gate now (lint row L-09 over both JSONL tables); the cross-table checks are named here and land with the founding spatial extraction that first populates the tables.
 
 Owner: the Systems role for the register itself. Joins: the lint register below (each row's drift check is a lint row) and the loop config (generator versions ride the pin). Independent-challenge route: a regeneration audit run by a challenger other than the register's keeper; a register whose only verifier is its producer carries its claims as unverified.
 
@@ -68,6 +76,9 @@ Coverage classes for the reference checks, stated once here and binding on every
 | L-22 | Completeness declaration | canonical JSON files | each file's declared completeness status and challenge currency against its cadence | `docs/canonical-form.md` rule (e), class and dimension registers | `drift` | yes |
 | L-23 | Restated dynamic value | prose surfaces | enum lists, dynamic numbers, and counts of register-owned things restated in prose, against their owning file | `docs/canonical-form.md` rule (h); the owning file per value | `restated_canonical_value` | yes |
 | L-24 | Out-of-repo pointer scan | loop config, pin manifest, schedule records, contract surfaces | normative pointers against the repo boundary; every pointer the loop reads resolves inside the repo | `docs/organization.md` (`loop/` row), `loop/OWNERSHIP.md` | `drift` | yes |
+| L-25 | JSON printed form | authored JSON files and scripted writers' output, vendored skill files excluded | a JSON file that parses but stands on a single line, beyond a bare empty container, against the printed form its writer must emit | `docs/canonical-form.md` rule (j) | `drift` | yes |
+| L-26 | Prompt-literal scan | role trigger prompt strings | ticket IDs, slice names, freeze lists, or snapshot labels inside prompt strings, against the board and ledger vocabularies | `checklists/completeness-map.md` row D9 | `restated_canonical_value` | yes |
+| L-27 | Tasks form scan | `tasks/*/TASK.md` | hash-like hex runs, schedule_id strings, harness identifiers, and minute-mark spacing patterns in canonical task files, against the rule that hashes, harness identifiers, and spacing live only in the generated index and the binding | `tasks/OWNERSHIP.md`, `bindings/gemini/OWNERSHIP.md` | `drift` | yes |
 
 ## Lint rule form
 

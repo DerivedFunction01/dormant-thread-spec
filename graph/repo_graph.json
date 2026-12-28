@@ -1,5 +1,5 @@
 {
-  "configuration_fingerprint": "77ac085beb9280760f691982054aa0dd3e4b67be4aab731b4872c854e491a461",
+  "configuration_fingerprint": "a7430ee2971dfe9037b2b47ace8f6bb0469fdfeeef0a1e133c53a83743891a67",
   "edges": [
     {
       "from": "assets/classes.json",
@@ -344,7 +344,19 @@
       "type": "owns"
     },
     {
+      "from": "data/schemas/map.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
       "from": "data/schemas/protagonist.schema.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/schemas/routes.schema.json",
       "register": null,
       "to": "Systems",
       "type": "owns"
@@ -356,7 +368,7 @@
       "type": "owns"
     },
     {
-      "from": "data/schemas/spatial.schema.json",
+      "from": "data/schemas/zones.schema.json",
       "register": null,
       "to": "Systems",
       "type": "owns"
@@ -374,6 +386,12 @@
       "type": "owns"
     },
     {
+      "from": "docs/identifiers.md",
+      "register": "Identifier register",
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
       "from": "enums/vocabularies.json",
       "register": null,
       "to": "Manager",
@@ -382,6 +400,12 @@
     {
       "from": "enums/vocabularies.json",
       "register": "Vocabularies",
+      "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "exports/tasks-index.json",
+      "register": "Tasks index",
       "to": "Manager",
       "type": "owns"
     },
@@ -448,8 +472,10 @@
     "data/schemas/constants.schema.json",
     "data/schemas/coverage-grid.schema.json",
     "data/schemas/dimension-register.schema.json",
+    "data/schemas/map.schema.json",
     "data/schemas/protagonist.schema.json",
+    "data/schemas/routes.schema.json",
     "data/schemas/seed-register.schema.json",
-    "data/schemas/spatial.schema.json"
+    "data/schemas/zones.schema.json"
   ]
 }

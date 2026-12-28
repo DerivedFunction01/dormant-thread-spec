@@ -1,0 +1,47 @@
+{
+  "generated_by": "tools/tasks_index.py",
+  "tasks": [
+    {
+      "folder": "manager",
+      "description": "Manage Dormant Thread dispatch board",
+      "status": "paused",
+      "sha256": "f415d66a9d9448e203db8010510f6f2bd86bf6087b21234feba9b1e55dd557c1"
+    },
+    {
+      "folder": "narrative",
+      "description": "Execute Dormant Thread narrative tickets",
+      "status": "paused",
+      "sha256": "e6cc25f1a561203fa6f9197a6f55fcbf1bb87d581b90df5dffb4586197a6a4dd"
+    },
+    {
+      "folder": "playthrough",
+      "description": "Run Dormant Thread simulated playthrough",
+      "status": "paused",
+      "sha256": "6fa7e34f9063b11cb43e00488a74d3562b922268ca3e0519b205c78799c93e14"
+    },
+    {
+      "folder": "sim-harness",
+      "description": "Evolve Dormant Thread sim harness",
+      "status": "paused",
+      "sha256": "ffec21ff189382f39f7e07d82b1d5f1643470c98e81cf4b4053c0f95e4553da1"
+    },
+    {
+      "folder": "systems",
+      "description": "Execute Dormant Thread systems tickets",
+      "status": "paused",
+      "sha256": "18dfbff70614c09cc4f4ee342c491adbafa3dd030c0cf285abf026e3874601d8"
+    },
+    {
+      "folder": "verifier",
+      "description": "Verify Dormant Thread tickets independently",
+      "status": "paused",
+      "sha256": "7ad2e429c2b96d4b6eae5642acc6400c4259b83c206a7a66f0d0f7082c755acd"
+    },
+    {
+      "folder": "world-merger",
+      "description": "Merge addenda and world tickets",
+      "status": "paused",
+      "sha256": "b25f5f21874462bade38043189c6dd09824128b13f1fbe4372151694c0dd2184"
+    }
+  ]
+}

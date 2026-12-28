@@ -1,1 +1,1893 @@
-[]
+[
+  {
+    "seed_id": "SEED-BOTW-CAPTURED-MEMORIES",
+    "source": {
+      "kind": "game",
+      "title": "The Legend of Zelda: Breath of the Wild (Captured Memories)",
+      "locator": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md"
+    },
+    "supplies": [
+      "environmental storytelling layering: sites carry abandonment vignettes through placed clutter and remains rather than exposition; transfer limit: requires authored per-site vignettes, a checklist restatement does not transfer it",
+      "non-linear clue graph with optional revelation order: memory sites discoverable in any order with payoff independent of sequence; transfer limit: requires a populated edge graph, a zero-edge slice cannot carry it",
+      "regional calamity ecology: phased abandonment history grounded in threat physics explains why sites emptied; transfer limit: phases must derive from the receiving world's own threat model",
+      "autonomous traveler ambience: non-quest travelers and ambient road encounters outside economic convoys; transfer limit: must not displace a zero-sapient opening act rule"
+    ],
+    "extracted": [],
+    "remainder": [
+      "environmental storytelling vignettes for sites (audit state: missing, keyword counts zero in the sites lane)",
+      "non-linear clue graph edges for the opening slice (audit state: 0 edges, 9 unspecified vars, 1 conflicting var)",
+      "ambient road encounters and non-quest travelers outside economic convoys (audit state: thin)"
+    ],
+    "classes": [
+      "exploration",
+      "sites",
+      "storyline_spine",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-SUBNAUTICA-DATABANK",
+    "source": {
+      "kind": "game",
+      "title": "Subnautica (Databank and PDA entries)",
+      "locator": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md"
+    },
+    "supplies": [
+      "diegetic log discovery pacing: databank entries found in-world with an out-of-order discovery curve; transfer limit: requires a pacing curve, a formula migration does not supply it",
+      "depth-gated mystery ladder: escalating physical gates sequence revelation; transfer limit: gates must be physical range, power, thermal, or shielding limits in the receiving world",
+      "isolation-to-contact emotional arc: beat-level cadence from solitude through anomaly suspicion to first contact; transfer limit: requires authored beats, a zero-sapient rule alone does not supply the arc",
+      "endgame unlock logic grounded in evidence: ending predicates keyed to discovered evidence with non-overlapping boundaries; transfer limit: overlapping predicate bands void the pattern"
+    ],
+    "extracted": [],
+    "remainder": [
+      "out-of-order discovery pacing curve for the 16-entry log corpus (audit state: thin, capped on formula migration)",
+      "beat-level isolation-to-contact emotional cadence (audit state: missing)",
+      "distinct survivor voices for predecessor failures in place of dry hardware fault codes (audit state: thin)",
+      "non-overlapping ending predicate boundary at the shared band edge, plus specified entry floor and post-ending return state (audit state: contradiction)"
+    ],
+    "classes": [
+      "storyline_spine",
+      "exploration",
+      "endings_matrix",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GENSHIN-ARCHON-QUEST",
+    "source": {
+      "kind": "game",
+      "title": "Genshin Impact (Archon Quest)",
+      "locator": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md"
+    },
+    "supplies": [
+      "layered regional and faction lore bible: era-layered chronology with cultural institution depth; transfer limit: brief era mentions do not transfer the layering",
+      "deep character backstories with secrets and interpersonal tension: two-party conflict scenes between named personas; transfer limit: persona schedules and censuses alone do not supply conflict",
+      "multi-act foreshadowing and payoff chains: a formal ledger tying clues to reveal nodes across acts; transfer limit: isolated hooks without a ledger do not transfer",
+      "living-world calendar: seasonal civic and religious observances wired to the world calendar; transfer limit: a single festival mention does not supply the ecology"
+    ],
+    "extracted": [],
+    "remainder": [
+      "era chronology expansion beyond brief coverage of the first three eras",
+      "two-party interpersonal conflict, secret, and betrayal scene cards (audit state: zero authored)",
+      "cross-act foreshadowing-to-payoff ledger tying clues to reveal nodes",
+      "seasonal civic and religious observances wired to the 120-day calendar (audit state: festival 1 hit, holiday 0 hits)"
+    ],
+    "classes": [
+      "worlds",
+      "npc_backstory",
+      "factions",
+      "storyline_spine"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-SKYRIM-CIVIL-WAR",
+    "source": {
+      "kind": "game",
+      "title": "The Elder Scrolls V: Skyrim (Civil War questline)",
+      "locator": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md"
+    },
+    "supplies": [
+      "faction questline arcs with real mutual exclusions: a mutual-exclusion matrix across faction spines; transfer limit: a single sanction fork per spine does not transfer the matrix",
+      "intersecting side-quest webs with fail-forward NPC death and movement ripples: corpse evidence, movement ripples, grief rumors; transfer limit: generic surrogate personas omit the ripple content",
+      "systemic rumor bridge: deterministic rumor templates feeding a state machine that surfaces handcrafted side quests with off-screen expiry decay; transfer limit: templates without the bridge state machine do not transfer",
+      "book and record lore distribution with unreliable-narrator accounts: contradictory ideological texts across distinct books; transfer limit: tribunal penalty content does not substitute for contradictory accounts"
+    ],
+    "extracted": [],
+    "remainder": [
+      "4x4 faction mutual-exclusion and escalation matrix (audit state: one sanction fork per spine)",
+      "fail-forward NPC death and movement ripple spec with corpse evidence (audit state: missing)",
+      "rumor-to-handcrafted-quest bridge state machine with expiry decay (audit state: thin)",
+      "unreliable-narrator book corpus with at least 3 contradictory ideological accounts (audit state: missing)"
+    ],
+    "classes": [
+      "factions",
+      "missions",
+      "worlds",
+      "npc_backstory"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-QUANTIC-FOUNDRY-MOTIVATION-MODEL",
+    "source": {
+      "kind": "other",
+      "title": "Quantic Foundry Gamer Motivation Model (Yee and Ducheneaut)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "motivation pair structure: 12 motivations in 6 pairs under Action-Social, Mastery-Achievement, and Immersion-Creativity clusters; transfer limit: factors are spectrums, not mutually exclusive player buckets",
+      "advertised-motivation mismatch quit mechanism: gating Strategy and Discovery play behind low-reward hauling or opaque recovery chores drives high-Mastery quits as fast as Action quits; transfer limit: derived from survey factor analysis, not observed play traces"
+    ],
+    "extracted": [],
+    "remainder": [
+      "Strategy motivation axis (planning, long-term consequences)",
+      "Challenge motivation axis (skill-graded difficulty)",
+      "Completion motivation axis",
+      "Discovery motivation axis (hidden secrets, object experimentation)",
+      "tedium tolerance as a cross-axis quit variable"
+    ],
+    "classes": [
+      "personas",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-SDT-IN-GAMES",
+    "source": {
+      "kind": "other",
+      "title": "Self-Determination Theory in Games (Ryan, Rigby, and Przybylski 2006; Przybylski, Rigby, and Ryan 2010)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "three-need engagement structure: autonomy, competence, and relatedness plus intuitive controls independently predict enjoyment and continued play; transfer limit: a zero-sapient first act cannot draw on relatedness and must substitute autonomy, competence, and curiosity hooks"
+    ],
+    "extracted": [],
+    "remainder": [
+      "autonomy support in place of one dominant move or mandatory busywork",
+      "competence feedback through optimal challenge and clear feedback",
+      "intuitive controls as an independent enjoyment predictor"
+    ],
+    "classes": [
+      "personas",
+      "interactions",
+      "storyline_spine"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-BARTLE-YEE-PLAYER-TYPES",
+    "source": {
+      "kind": "other",
+      "title": "Bartle Taxonomy and Yee Empirical Motivation Components",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "empirical components supersede polarized types: achievement and socializing correlate mildly positively and advancement and competition correlate strongly, so personas model multi-axis blends with explicit quit triggers; transfer limit: Bartle type intuition is a starting heuristic only"
+    ],
+    "extracted": [],
+    "remainder": [
+      "Achiever type intuition",
+      "Explorer type intuition (chore content and time-restricted missions as quit triggers)",
+      "advancement and competition correlation (r = 0.41) as a persona blend constraint",
+      "socializing and role-playing independence as a persona blend constraint"
+    ],
+    "classes": [
+      "personas"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-COGNITIVE-BIAS-PROGRESSION",
+    "source": {
+      "kind": "other",
+      "title": "Loss Aversion, Endowment Effect, Sunk Cost, and Analysis Paralysis syntheses (Tier 2 design literature)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "loss aversion and endowment asymmetry: losing an acquired item registers stronger than failing to acquire it, so forced deletion or jettison needs a legible, strategically recoverable payoff; transfer limit: synthesis literature, effect sizes are not game-specific",
+      "analysis paralysis from open-goal cognitive load: unfulfilled goals consume working memory and too many options without decision criteria stall players; transfer limit: breadth, depth, and flatness of an option set stall by different routes",
+      "sunk cost persistence: past investment keeps players grinding a doomed path or hoarding a damaged item; transfer limit: predicts a hoard-until-wall pattern rather than clean abandonment"
+    ],
+    "extracted": [],
+    "remainder": [
+      "progression fatigue from too-wide option sets",
+      "progression fatigue from too-deep option sets",
+      "progression fatigue from too-flat +1 percent option sets"
+    ],
+    "classes": [
+      "interactions",
+      "personas",
+      "economy"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-LLM-PLAYTEST-ANTI-BIAS",
+    "source": {
+      "kind": "other",
+      "title": "LLM-as-Player Anti-Bias Research (FairGamer, SycEval, PPol, procedural personas)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "sycophancy separation by multi-persona contrast: neutral, agree, and disagree personas plus indirect probing separate design consensus from mirrored expectations; transfer limit: governs synthetic playtest evidence only, never human feel",
+      "genre-trope telepathy guard: blind personas must not receive the intended twist or solve rates overstate first-timer performance; transfer limit: requires strict context isolation from hidden truth material",
+      "behavioral axis injection: explicit terseness, skepticism, frustration, and ambiguity axes with concrete state playbooks prevent default polite simulator collapse; transfer limit: axes must pair with objective proxy metrics, not fun ratings"
+    ],
+    "extracted": [],
+    "remainder": [
+      "disagreement rate as an objective proxy metric",
+      "zero-new-info backtrack turn count",
+      "dominant-option collapse detection",
+      "recovery turn count",
+      "scan misread count",
+      "quit-trigger hit count",
+      "human sanity-check boundary for tactile feel, writing rhythm, and emotional resonance"
+    ],
+    "classes": [
+      "personas",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-RESUMPTION-LAG-RESEARCH",
+    "source": {
+      "kind": "other",
+      "title": "Task Resumption Lag Research (Altmann and Trafton; Katidioti et al. 2016)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "resumption lag structure: lag and error rate grow with interruption length and fall with cue availability at re-entry; transfer limit: office-task evidence applied to game re-entry by analogy",
+      "open-goal tension decay: unfinished goals stay salient briefly, then degrade into intrusive confusion without written anchors; transfer limit: in-fiction log erasure collides with this need, so intentional erasure must be visibly tagged as intentional"
+    ],
+    "extracted": [],
+    "remainder": [
+      "cue-availability effect at re-entry",
+      "same-day non-resumption rate for interrupted tasks (22.7 percent in the cited office studies)",
+      "orientation cue set: last verified dock link, active fault code, intentional-erasure tag"
+    ],
+    "classes": [
+      "interactions",
+      "exploration"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-SUBNAUTICA-QUIT-TRIGGERS",
+    "source": {
+      "kind": "game",
+      "title": "Subnautica (negative review and forum postmortems)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "breadcrumb starvation quit mechanism: when story breadcrumbs stop, players feel stranded with no clear next objective; transfer limit: forum postmortem pattern, not telemetry",
+      "hauling loop quit mechanism: cramped inventory paired with expensive crafting forces exhausting back-and-forth hauling trips; transfer limit: loadout guessing penalties compound the same loop"
+    ],
+    "extracted": [],
+    "remainder": [
+      "tools or upgrades that feel useless or strictly worse than core staples",
+      "separate situational suits and gear eating scarce bag space",
+      "objective clue tab too easy to skim over or bury on re-entry"
+    ],
+    "classes": [
+      "exploration",
+      "missions",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-OUTER-WILDS-QUIT-TRIGGERS",
+    "source": {
+      "kind": "game",
+      "title": "Outer Wilds (negative review and forum postmortems)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "correct-model abandonment mechanism: finicky timing or positioning failure makes players discard a correct mental model and chase wrong theories; transfer limit: single-thread postmortem pattern",
+      "nested time limit runback mechanism: a time limit inside a time limit plus more than 3 repeated runbacks converts wonder into rage-quit; transfer limit: applies where repetition carries zero new information",
+      "rumor log re-entry compression: question-mark nodes and more-to-explore markers compress a sprawling mystery for returning players without spoiling solutions; transfer limit: requires a maintained log graph"
+    ],
+    "extracted": [],
+    "remainder": [
+      "refusal to consult external guides turning one ambiguous gate into a game-ending wall"
+    ],
+    "classes": [
+      "exploration",
+      "storyline_spine",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-RAIN-WORLD-QUIT-TRIGGERS",
+    "source": {
+      "kind": "game",
+      "title": "Rain World (negative review and forum postmortems)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "un-telegraphed gotcha death quit mechanism: instant deaths with zero counterplay in open areas; transfer limit: telegraphing must be diegetic, not tutorial text",
+      "cryptic guidance dead-end mechanism: unexplained UI elements and steep initial friction bounce players expecting conventional progression; transfer limit: friction is survivable only while exits stay visible"
+    ],
+    "extracted": [],
+    "remainder": [
+      "wandering in circles at a dead end for an hour with no visible exit"
+    ],
+    "classes": [
+      "exploration",
+      "interactions",
+      "combat"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-THE-LONG-DARK-QUIT-TRIGGERS",
+    "source": {
+      "kind": "game",
+      "title": "The Long Dark (negative review and forum postmortems)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "post-stability chore collapse: once basic survival stabilizes, the loop degrades into repetitive upkeep with no external goals, and players invent self-imposed challenges to stay engaged; transfer limit: self-imposed challenges are the failure symptom, not the cure",
+      "manual journal re-entry tradeoff: player-written notes give strong role-play flavor but weak recovery when a run stops mid-way unwritten; transfer limit: contrasted against marker-based re-entry in the same doc"
+    ],
+    "extracted": [],
+    "remainder": [
+      "clunky UI and slow traversal magnifying repetition"
+    ],
+    "classes": [
+      "exploration",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-OUTWARD-QUIT-TRIGGERS",
+    "source": {
+      "kind": "game",
+      "title": "Outward (negative review and forum postmortems)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "forced empty backtracking quit mechanism: returning across empty terrain after death or a dropped backpack reads as disrespect for player time; transfer limit: shortcut unlocks or new discoveries on the return leg neutralize it"
+    ],
+    "extracted": [],
+    "remainder": [
+      "un-signposted preparation rules punishing first-timers without clear learning feedback",
+      "heavy survival management stacked on slow movement in the post-tutorial hour"
+    ],
+    "classes": [
+      "exploration",
+      "interactions",
+      "mobility"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-CITIZEN-SLEEPER-QUIT-TRIGGERS",
+    "source": {
+      "kind": "game",
+      "title": "Citizen Sleeper (critique and forum postmortems)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "inverted difficulty curve mechanism: urgent early pressure evaporates once stats and perks snowball, making later turns feel flat; transfer limit: applies to dice and stat economy designs by analogy",
+      "low-consequence choice mechanism: failure that only hides prose instead of changing world state turns long text blocks into log fatigue; transfer limit: choice frequency matters alongside choice weight"
+    ],
+    "extracted": [],
+    "remainder": [
+      "infrequent or fake-feeling choices"
+    ],
+    "classes": [
+      "storyline_spine",
+      "interactions",
+      "economy"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-BOTW-TOTK-DURABILITY-QUIT-TRIGGERS",
+    "source": {
+      "kind": "game",
+      "title": "Breath of the Wild and Tears of the Kingdom (durability critique threads)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "unmetered breakage hoarding mechanism: consumable breakage with no clear wear meter or repair path destroys attachment and makes players hoard best gear instead of using it; transfer limit: applies to any degradable signature mechanic",
+      "resource grind interruption mechanism: farming a resource to use signature mechanics forces players to stop exploring; transfer limit: menu switching and device-timeout chores compound the same interruption"
+    ],
+    "extracted": [],
+    "remainder": [
+      "frequent menu switching interrupting exploration flow",
+      "device-timeout chores interrupting exploration flow"
+    ],
+    "classes": [
+      "interactions",
+      "crafting",
+      "exploration"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-SOULS-CORPSE-RUN-QUIT-TRIGGERS",
+    "source": {
+      "kind": "game",
+      "title": "Dark Souls and Elden Ring (corpse run discussion threads)",
+      "locator": "06-PLAYER-PSYCHOLOGY-AND-REVIEW-RESEARCH.md"
+    },
+    "supplies": [
+      "zero-decision runback mechanism: long runbacks punish the players struggling most and add time padding instead of fair challenge; transfer limit: fairness returns when players can unlock shortcuts or choose a partial-recovery escape hatch"
+    ],
+    "extracted": [],
+    "remainder": [
+      "dropped un-synced progress discouraging experimentation with alternate routes",
+      "beeline-to-corpse behavior replacing exploration after death"
+    ],
+    "classes": [
+      "exploration",
+      "combat",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-MCKEE-DIALOGUE",
+    "source": {
+      "kind": "book",
+      "title": "Robert McKee, Dialogue",
+      "locator": "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+    },
+    "supplies": [
+      "voice differentiation axes: vocabulary boundary, syntax, cadence, and worldview distinguish speakers; transfer limit: verified by the speaker-tag strip test on a three-line exchange, not by phonetic quirks",
+      "subtext beat unit: an action and reaction beat labeled by gerund (deflecting, bargaining, testing, pleading) carries tension below declaration; transfer limit: in games subtext also extends to silence, delayed acknowledgment, and deliberate omission"
+    ],
+    "extracted": [],
+    "remainder": [
+      "vocabulary boundary per character voice profile",
+      "cadence anchors per character voice profile",
+      "private contradictions per character voice profile"
+    ],
+    "classes": [
+      "npc_backstory",
+      "interactions",
+      "storyline_spine"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-SANDERSON-PROMISE-PROGRESS-PAYOFF",
+    "source": {
+      "kind": "other",
+      "title": "Brandon Sanderson Plot Framework, 2025 Lecture 2 (Promise, Progress, Payoff)",
+      "locator": "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+    },
+    "supplies": [
+      "promise progress payoff triad: early promise sets tone, genre, character, and plot expectations, visible mid-arc progress moves toward or against them, payoff lands surprising and inevitable; transfer limit: major arcs need at least one visible mid-arc progress beat, setup and payoff alone do not satisfy the pattern",
+      "bidirectional setup discipline: zero orphaned foreshadowing clues and zero unanchored twists; transfer limit: binds mystery-heavy and long-form structures most strongly"
+    ],
+    "extracted": [],
+    "remainder": [
+      "mid-arc progress beat requirement per major arc",
+      "orphaned clue audit",
+      "unanchored twist audit"
+    ],
+    "classes": [
+      "storyline_spine",
+      "endings_matrix"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-PRACTICAL-GUIDE-TO-EVIL",
+    "source": {
+      "kind": "book",
+      "title": "A Practical Guide to Evil by ErraticErrata (serialized web fiction)",
+      "locator": "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+    },
+    "supplies": [
+      "reverberating compromise structure: an early pragmatic compromise by the protagonist keeps generating consequences across subsequent arcs instead of resetting after one chapter; transfer limit: the receiving design must carry persistent state, a summary label does not transfer the cost"
+    ],
+    "extracted": [],
+    "remainder": [
+      "persistent state consequence forms named in the doc: losing a witness, burning a relationship axis, deleting an irreplaceable log"
+    ],
+    "classes": [
+      "storyline_spine",
+      "npc_backstory",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-ASHWELL-CHOICE-PATTERNS",
+    "source": {
+      "kind": "other",
+      "title": "Sam Kabo Ashwell, Standard Patterns in Choice-Based Games (2015)",
+      "locator": "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+    },
+    "supplies": [
+      "branching topology declaration: every interactive arc declares one structural pattern so merge-history retention and content volume stay explicit; transfer limit: the declaration governs structure only, it does not supply scene content"
+    ],
+    "extracted": [],
+    "remainder": [
+      "Time Cave pattern (exponential unmerged branches)",
+      "Gauntlet pattern (linear spine with short side dead-ends)",
+      "Branch and Bottleneck pattern (diverging paths rejoining while tracking state)",
+      "Quest pattern (modular clusters)",
+      "Sorting Hat pattern (early sort into linear routes)",
+      "Floating Modules pattern (state-gated modular encounters)",
+      "Loop and Grow / Spoke and Hub pattern (repeated central hub unlocking new state)"
+    ],
+    "classes": [
+      "storyline_spine",
+      "missions",
+      "endings_matrix"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-SHORT-QBN-STORYLETS",
+    "source": {
+      "kind": "other",
+      "title": "Emily Short, Quality-Based Narrative and Storylets (Failbetter pattern)",
+      "locator": "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+    },
+    "supplies": [
+      "storylet unit structure: an atomic content unit paired with prerequisite conditions and world-state effects, carried in a compact machine-checkable header (entry_state, exit_state, flag_delta, voice_owner, prose_mode) kept separate from the prose body; transfer limit: headers must stay visually and structurally separate from the prose they govern",
+      "reactive specificity risk: an overly specific reactive line that contradicts what the player actually did exposes the procedural system; transfer limit: drawn from Tanya X. Short and Tarn Adams, Procedural Storytelling in Game Design"
+    ],
+    "extracted": [],
+    "remainder": [
+      "salience-based narrative structure variant",
+      "waypoint narrative structure variant"
+    ],
+    "classes": [
+      "storyline_spine",
+      "interactions",
+      "missions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-RUSKIN-BARK-RULE-DATABASE",
+    "source": {
+      "kind": "other",
+      "title": "Elan Ruskin, Rule Databases for Contextual Dialog (Valve, GDC 2012)",
+      "locator": "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+    },
+    "supplies": [
+      "contextual bark rule database: high-specificity rules match exact recent state and preempt generic fallback lines, with trigger predicates declared per bark; transfer limit: overly specific lines risk contradicting unmodeled player actions, and deliberate silence or omission is a valid beat rather than a missing fallback"
+    ],
+    "extracted": [],
+    "remainder": [
+      "specificity ranking across bark triggers",
+      "silence and omission tracked as deliberate beats"
+    ],
+    "classes": [
+      "interactions",
+      "npc_backstory"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-ANIME-SERIES-COMPOSITION",
+    "source": {
+      "kind": "other",
+      "title": "Anime Series Composition (shirizu kosei) and Episode Script (kyakuhon) Practice",
+      "locator": "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+    },
+    "supplies": [
+      "act-level series composition sheet: one concise act-level flow and constraint sheet locks episode flow, keywords, and constraints before individual scripts are drafted, separating arc governance from unit scripts; transfer limit: the sheet is governance, it does not replace sample scenes",
+      "storyboard cut discipline (e-conte): lines are cut to fit fixed runtime slots at the storyboard stage; transfer limit: in games the equivalent cut must preserve clue channels and flag setters"
+    ],
+    "extracted": [],
+    "remainder": [
+      "series composition process notes (Junichi Fujisaku, via NamuWiki)",
+      "pitch bible versus production bible distinction"
+    ],
+    "classes": [
+      "storyline_spine",
+      "lane_specs"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-TV-SERIES-BIBLES",
+    "source": {
+      "kind": "other",
+      "title": "Published TV Series Bibles Corpus (Scriptfella and Shore Scripts registers)",
+      "locator": "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+    },
+    "supplies": [
+      "pre-production bible density principle: bible length tracks world complexity, not quality, so structural specs stay terse while rich prose lives in a separate narrative bible layer; transfer limit: page counts are evidence for the split, not targets to hit"
+    ],
+    "extracted": [],
+    "remainder": [
+      "True Detective bible (10 pages)",
+      "Breaking Bad bible (short parody bible)",
+      "New Girl bible (stripped-down conversational pitch)",
+      "Grey's Anatomy bible (22 pages)",
+      "Stranger Things / Montauk bible (23 pages)",
+      "Lost bible (27 pages)",
+      "Battlestar Galactica series bible",
+      "Carnivale bible (61 pages)",
+      "The Wire bible (79 pages, near beat-by-beat season outlines and dialogue)"
+    ],
+    "classes": [
+      "lane_specs",
+      "storyline_spine",
+      "worlds"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-DORDRECHT-STAPELRECHT-WATERSCHAP",
+    "source": {
+      "kind": "real_system",
+      "title": "Dordrecht Staple Right (1299) and Low Countries Waterschap Schouw",
+      "locator": "17-HISTORICAL-FANTASY-TOWN-BLUEPRINTS-2026-12-27.md"
+    },
+    "supplies": [
+      "compulsory staple market: passing cargo must stop for a fixed window, be offered at the local market, and collect an exchange token for downstream toll posts; transfer limit: requires river-barge staple traffic, does not transfer to inland settlements",
+      "dike inspection board (schouw): households owe measured maintenance corvee, and a missed inspection converts directly into repair debt; transfer limit: requires a shared flood-defense asset the whole settlement depends on",
+      "spoilage pressure coupling: perishable stock decays during the compulsory hold, so traders gamble on holding past the pause; transfer limit: decay rates belong to the receiving world's storage physics"
+    ],
+    "extracted": [],
+    "remainder": [
+      "rigged lock gate pintle sabotage hook (TOWN-01)",
+      "copper wire smuggled in salt-brine barrels accelerating galvanic rot on a precursor bearing (TOWN-01)",
+      "twice-patched silt bund burn-in layer from a spring breach (TOWN-01)",
+      "floating pitch-lantern remembrance rite for drowned bargemen (TOWN-01)"
+    ],
+    "classes": [
+      "settlements",
+      "economy",
+      "factions",
+      "sites",
+      "civil_engineering"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-FLORENTINE-GUILD-REPUBLIC",
+    "source": {
+      "kind": "real_system",
+      "title": "Florentine Arti Maggiori Guild Republic and Roman Spolia Civic Masonry",
+      "locator": "17-HISTORICAL-FANTASY-TOWN-BLUEPRINTS-2026-12-27.md"
+    },
+    "supplies": [
+      "guild republic structure: chartered major guilds monopolize rotating civic office over excluded wage labor, breeding a standing masters versus laborers tension; transfer limit: requires a bonded-master franchise with a verifiable purity or quality seal",
+      "assay monopoly: one authority fixes the metal purity standard and can seize suspect stock, so salvaged metal inflow can crash the street rate; transfer limit: requires a single mint or assay seat",
+      "civic spolia masonry: salvaged precursor material is displayed in civic structures as pedigree; transfer limit: the display must be structural, not decorative reskinning"
+    ],
+    "extracted": [],
+    "remainder": [
+      "lead-shaved assay weights swapped into the main weighbridge (TOWN-02)",
+      "excluded slag-terrace haulers organizing a dusk slowdown over water ration order (TOWN-02)",
+      "bowed middle terrace retaining wall burn-in layer from a dry-lightning surge (TOWN-02)",
+      "ossuary niche chime rite struck once per debt-cleared lineage (TOWN-02)"
+    ],
+    "classes": [
+      "settlements",
+      "economy",
+      "factions",
+      "sites",
+      "civil_engineering"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-BYZANTINE-CISTERN-WAQF-IJAZA",
+    "source": {
+      "kind": "real_system",
+      "title": "Byzantine Karst Cistern-Monastery, Islamic Waqf Endowment, and Ijaza Copying Chain",
+      "locator": "17-HISTORICAL-FANTASY-TOWN-BLUEPRINTS-2026-12-27.md"
+    },
+    "supplies": [
+      "perpetual endowment governance (waqf): an endowed institution funds copying and storage independent of annual politics; transfer limit: requires a charter that survives office holders",
+      "copying-chain verification (ijaza): every copied folio names its chain of verifying scholars, so a copy that contradicts its original forces a collation trial; transfer limit: requires named verifiers, anonymous copies carry a discount",
+      "lay keeper veto: the tenders of a shared survival reserve (water) hold silent veto when haulage stalls, regardless of seniority; transfer limit: requires a reserve the whole settlement draws on"
+    ],
+    "extracted": [],
+    "remainder": [
+      "copied charter contradicting the original measurement, forcing a collation trial (TOWN-03)",
+      "medicine courier trapped by lightning-hold lockout near the reserve alarm notch (TOWN-03)",
+      "scorched ceiling plaster burn-in layer left unpainted as a warning (TOWN-03)",
+      "ink-ash scattering remembrance rite for deceased scribes (TOWN-03)"
+    ],
+    "classes": [
+      "settlements",
+      "economy",
+      "factions",
+      "sites",
+      "civil_engineering"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-EDO-SHUKUBA-POST-TOWN",
+    "source": {
+      "kind": "real_system",
+      "title": "Edo-Period Shukuba Post-Town (Ton'yaba Relay Office) and Alpine Saumer Pass Councils",
+      "locator": "17-HISTORICAL-FANTASY-TOWN-BLUEPRINTS-2026-12-27.md"
+    },
+    "supplies": [
+      "relay office dispatch: a central yard manages mandatory porter and animal swapping with posted decree boards enforcing official tariffs; transfer limit: requires a through-route with staged relay legs",
+      "tiered lodging structure: official, general with meals, and bare eaves tiers price rest by status; transfer limit: tiers must map to the receiving world's tariff bands",
+      "household relief rotation (sukego): every household owes spare equipment, fuel, or haulage during peak convoys, breeding resentment when official convoys take priority; transfer limit: requires a seasonal peak that strains the whole settlement"
+    ],
+    "extracted": [],
+    "remainder": [
+      "tariff seal wedge split by a quarry axe, igniting an audit standoff (TOWN-04)",
+      "storm-stranded courier string refusing the pass without an official escort token (TOWN-04)",
+      "frost-heaved slate wedges pinning a collapsed saw lean-to as burn-in layer (TOWN-04)",
+      "brand-notch cairn remembrance rite on the wind slope (TOWN-04)"
+    ],
+    "classes": [
+      "settlements",
+      "economy",
+      "factions",
+      "sites",
+      "civil_engineering"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-MEDIEVAL-TOLL-BRIDGE-PONTAGE",
+    "source": {
+      "kind": "real_system",
+      "title": "Medieval Inhabited Toll-Bridge and Pontage Law (Pont Saint-Benezet, Old London Bridge)",
+      "locator": "17-HISTORICAL-FANTASY-TOWN-BLUEPRINTS-2026-12-27.md"
+    },
+    "supplies": [
+      "dual-jurisdiction span condominium: two polities split authority at the center keystone, each stamping its own tokens, with emergency passage toll-free by joint oath and audited after the fact; transfer limit: requires a chokepoint both polities need",
+      "ring-fenced repair toll (pontage): flat per-axle tolls feed a dedicated structure repair fund, and overload thresholds force load splitting; transfer limit: toll evasion routes and insider scale tampering are the standing failure modes"
+    ],
+    "extracted": [],
+    "remainder": [
+      "leather shim under the scale pivot under-weighing favored freight (TOWN-05)",
+      "ice overload decision forcing a fever-cart load split (TOWN-05)",
+      "scoured waterline notches and basalt cobble repair burn-in layer (TOWN-05)",
+      "black ribbon and rivet remembrance rite for drowned toll crew (TOWN-05)"
+    ],
+    "classes": [
+      "settlements",
+      "economy",
+      "factions",
+      "sites",
+      "civil_engineering"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-VENETIAN-LAZZARETTO-QUARANTINE",
+    "source": {
+      "kind": "real_system",
+      "title": "Venetian Lazzaretto Quarantine Enclave (Lazzaretto Vecchio 1423, Lazzaretto Nuovo 1468)",
+      "locator": "17-HISTORICAL-FANTASY-TOWN-BLUEPRINTS-2026-12-27.md"
+    },
+    "supplies": [
+      "quarantine firewall neutrality: a fixed isolation period plus cargo airing by porter crews makes the site neutral ground both rival polities need, enforced by a disarmament boundary with fines and weapon impound; transfer limit: neutrality holds only while both sides depend on the site's service",
+      "wall-graffiti arrival ledger: porters record arrivals, dates, and names in chalk across drying halls, forming a physical audit trail; transfer limit: the record is physical and local, not a database",
+      "single-supplier glass bottleneck: a critical consumable imported from one other settlement makes neutrality fragile; transfer limit: requires a named supply route"
+    ],
+    "extracted": [],
+    "remainder": [
+      "cracked condenser crate raising suspicion of deliberate leverage before fever season (TOWN-06)",
+      "wounded contraband runner asylum dispute across the disarmament line (TOWN-06)",
+      "faded red-ochre quarantine dates bleeding through whitewash as burn-in layer (TOWN-06)",
+      "ash-mulch orchard remembrance rite with no headstones (TOWN-06)"
+    ],
+    "classes": [
+      "settlements",
+      "economy",
+      "factions",
+      "sites",
+      "civil_engineering"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-CARAVANSERAI-QANAT-MIRAB",
+    "source": {
+      "kind": "real_system",
+      "title": "Silk Road Caravanserai and Ribat, Persian Qanat and Ab-Anbar with Mirab Water Court",
+      "locator": "17-HISTORICAL-FANTASY-TOWN-BLUEPRINTS-2026-12-27.md"
+    },
+    "supplies": [
+      "one-day-stage fortified depot: a courtyard depot spaced a day's journey apart opens for a short peak season and is sealed and mothballed the rest of the year under a lone caretaker; transfer limit: requires a seasonal route window",
+      "water-master turn allocation (mirab): an elected water-master allocates exact drinking turns by measured vessels and sun-shadow intervals, recorded on a cashless ledger redeemed at season opening; transfer limit: requires a subterranean or stored reserve with measurable draw"
+    ],
+    "extracted": [],
+    "remainder": [
+      "knife-gouge beneath outer plaster revealing off-season cistern tapping (TOWN-07)",
+      "diseased caravan string forcing a transit fee versus infection choice (TOWN-07)",
+      "double mud-plaster horizon burn-in layer on the cistern collar (TOWN-07)",
+      "unsealed-door prayer remembrance rite at the cistern lip (TOWN-07)"
+    ],
+    "classes": [
+      "settlements",
+      "economy",
+      "factions",
+      "sites",
+      "civil_engineering"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-5-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Ernest Shackleton Endurance Expedition (1914-1916), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-5-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Sunk-cost pruning versus staged caching: abandon a failing position early and cache supplies along the retreat line rather than defending sunk investment",
+      "Adaptive drift fallback and one-way risk transit: a route whose return leg is not guaranteed is priced as one-way, with drift used as transport rather than fought",
+      "Non-teleological incidental artifact economy: artifacts enter circulation as byproducts of other activity, not as goal-directed production",
+      "Delayed uninstrumented externalities: actions carry costs that surface later and are not metered at the point of action",
+      "Pre-seeded deterministic outcome ledger: outcomes are fixed in a ledger seeded in advance, so later events read as revelation rather than rolls",
+      "Nonlinear disrepair debt: deferred maintenance compounds faster than linear wear",
+      "District state turnover: control of a district changes hands as a state machine, Act 2 and later",
+      "Non-currency barter: exchange without a currency medium, Act 2 and later only",
+      "Dual-quota mass budgeting: two independent quota ledgers bound what an expedition or outpost may carry"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-E05 district state turnover and non-currency barter state machine, round-trip arbitrage capped at 0.60x, Act 1 sapient lock honored",
+        "into": "Lane B v8.3 addendum, Section 14.10",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-E01: sunk-cost pruning versus staged caching, open at log end",
+      "DT-DISC-E02: adaptive drift fallback and one-way risk transit, open at log end",
+      "DT-DISC-E03: non-teleological incidental artifact economy and delayed uninstrumented externalities, open at log end",
+      "DT-DISC-E04: pre-seeded deterministic outcome ledger and nonlinear disrepair debt, open at log end",
+      "DT-DISC-E06: dual-quota mass budgeting, open at log end",
+      "DT-VER-A5-01: Claim C1, Hurley plate date given as November 8 versus November 9, 1915, unresolved",
+      "DT-VER-A5-02: Claim C6, Roadside Picnic Empties spacing, unresolved",
+      "DT-VER-A5-03: Claims C10 to C13 rest on a single Reddit post; cards E7, E9, E10 usable but citations need primary-source tracing"
+    ],
+    "classes": [
+      "economy",
+      "mobility",
+      "zones",
+      "settlements",
+      "hardware"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-6-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Apollo 13 mission (1970), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-6-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "False-redundancy spares and adapters: carried spares that appear redundant fail as a class when the adapter or interface does not match, so compatibility is part of the spare",
+      "Lifeboat watchdog budgeting: a survival mode held at 20 to 25 percent of normal power, with cold-boot inrush priced separately from steady draw",
+      "Provisional glyph tags versus batch-validated confirmation: a translation or label stays provisional until a batch of uses confirms it",
+      "Non-verbal first contact posture enums: first contact stance expressed as a posture enumeration rather than dialogue",
+      "Register and order restructuring for cross-faction mediation: changing the register and speaking order of a proceeding changes its outcome space",
+      "Non-intersecting strata: social layers that never meet, so no single actor sees the whole system"
+    ],
+    "extracted": [],
+    "remainder": [
+      "DT-DISC-F01: false-redundancy spares and adapters, open at log end",
+      "DT-DISC-F02: lifeboat watchdog budget and cold-boot inrush, open at log end",
+      "DT-DISC-F03: provisional glyph tags versus batch-validated confirmation, open at log end",
+      "DT-DISC-F04: non-verbal first contact posture enums, open at log end",
+      "DT-DISC-F05: register and order restructuring for cross-faction mediation across non-intersecting strata, open at log end",
+      "DT-VER-A6-01: Claim C4, lithium hydroxide canister count as primary versus secondary, unresolved",
+      "DT-VER-A6-02: Claim C7, conflicting accounts of the length of the WALL-E silent opening, unresolved",
+      "DT-VER-A6-03: Claim C9, Steam community grammar for Chants of Sennaar, inspiration tier only"
+    ],
+    "classes": [
+      "hardware",
+      "first_contact",
+      "factions",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-7-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Great Stink and Bazalgette intercepting sewers (1858-1875), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-7-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Pre-sized trunk conduits: trunk lines built at 2.00x baseline capacity with blind-flange branch tees, so later expansion connects without re-laying the trunk",
+      "Retrofit bypass cost curves: pre-flanged, hot-tap, and full re-lay retrofits priced as an escalating cost curve per span",
+      "Low-cost manual point-source isolation kit: a carried manual valve kit isolates a hazard source at a fraction of powered-system cost, with containment decaying over time",
+      "Peripheral anomaly basin echo props: distorted echo states at basin edges signal an anomaly without resolving it",
+      "Unconcluded epistemic taxonomy: phenomena filed under an explicitly unconcluded category rather than forced into a known class",
+      "Tilt-and-retract mechanism: a structure that tilts and retracts rather than holding a fixed posture",
+      "Material-rule boundary: a stated boundary on which material rules apply, audited as its own item",
+      "Cascade damping: failures damped between linked subsystems instead of propagating at full amplitude"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-G01 pre-sized trunk conduits, blind-flange tees, and bypass cost curves",
+        "into": "Lane M v13, Section 13.1",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-G02 manual point-source isolation kit ISO-VALVE-MAN-01 with quarantine sequencing",
+        "into": "Lane A v12, Lane M v13, and Lane L v8.1 addendum",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-G04 peripheral basin echo prop states and unconcluded echo taxonomy coupling",
+        "into": "Lane I v8.1 addendum and Lane L v8.1 addendum",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-G03: tilt-and-retract mechanism, unconcluded taxonomy, and first contact application, open at log end",
+      "DT-DISC-G05: material-rule boundary audit and cascade damping, open at log end",
+      "DT-VER-A7-01: Claim C1, the 18-day bill claim for the sewer legislation, unresolved",
+      "DT-VER-A7-02: Claim C8, Tarn Adams attribution for the tantrum spiral account, unresolved",
+      "DT-VER-A7-03: Claims C9 and C10, stun and trap immunity and wealth-triggered sieges in Dwarf Fortress, unresolved"
+    ],
+    "classes": [
+      "civil_engineering",
+      "zones",
+      "exploration",
+      "first_contact"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-8-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Berlin Airlift (1948-1949), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-8-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Fixed-slot corridor with abort floor: a supply corridor run on fixed time slots, with a defined abort threshold below which the run is abandoned",
+      "Tiered maintenance buckets: maintenance deferred into explicit tiers rather than a single backlog",
+      "Removal-harm ecological coupling: removing a species or feature harms the coupled system, so removal is priced as damage",
+      "Managed equilibrium: a population or ecology held at a managed set point rather than left to drift",
+      "Observer-presence attraction: the act of observing draws the observed phenomenon closer or makes it more active",
+      "Subject-verb-object tuple indexing: events indexed as SVO tuples for retrieval",
+      "Dual-axis indexing: records indexed on two independent axes so a fact missed on one axis is caught on the other",
+      "Brute-force edge case: exhaustive trial as an explicit fallback, with attribution corrected to a commenter rather than the game author"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-H02 tiered maintenance buckets, partial slice",
+        "into": "Lane K and the Storyline Node Graph",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-H01: fixed-slot corridor abort and tiered maintenance buckets, systems slices open at log end",
+      "DT-DISC-H02: systems slices beyond the Lane K and Node Graph slice, open at log end",
+      "DT-DISC-H03: removal-harm ecological coupling and managed equilibrium, open at log end",
+      "DT-DISC-H04: observer-presence attraction, open at log end",
+      "DT-DISC-H05: SVO tuple indexing, dual-axis indexing, and the brute-force edge, open at log end",
+      "DT-VER-A8-01: Claims C7, H7, H8 attribution: the brute-force analysis was raised by a commenter, not by Lucas Pope; attribution must be corrected wherever the cards are cited",
+      "DT-VER-A8-02: Claim C3 and card H2 maintenance citation, tier upgrade still owed"
+    ],
+    "classes": [
+      "mobility",
+      "flora",
+      "interactions",
+      "zones"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-9-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Eyam plague quarantine (1665-1666), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-9-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Contactless boundary-drop exchange: goods exchanged at a boundary stone or drop point with no contact between the parties",
+      "Compliance split: a quarantined population splits into compliant and non-compliant factions with different mechanics for each",
+      "Public legend versus archival ledger: the story a settlement tells about an event diverges from its own records, and both are kept",
+      "Indifferent debris construct: a vast construct that does not react to the intruder; indifference itself is the hazard model",
+      "Hazard-ordered disassembly DAG: salvage teardown ordered as a directed acyclic graph sorted by hazard, so dangerous components are isolated before valuable ones are cut",
+      "Autonomous integrity lockout: a vessel or system locks its own compromised sections without crew instruction"
+    ],
+    "extracted": [],
+    "remainder": [
+      "DT-DISC-I01: contactless boundary-drop exchange and compliance split, open at log end",
+      "DT-DISC-I02: public legend versus archival ledger, open at log end",
+      "DT-DISC-I03: indifferent debris construct, open at log end",
+      "DT-DISC-I04: hazard-ordered disassembly DAG, open at log end",
+      "DT-DISC-I05: autonomous integrity lockout, open at log end",
+      "DT-VER-A9-01: Claim C9 and card I9, Shipbreaker AI Nodes attribution must be corrected; the card stands as an owner determination",
+      "DT-VER-A9-02: Claim C2, Eyam boundary stone citation, tier upgrade still owed"
+    ],
+    "classes": [
+      "settlements",
+      "interactions",
+      "crafting",
+      "hardware"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-10-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "1925 Serum Run to Nome, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-10-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Cold-chain relay handoffs: a perishable cargo moved by chained short relays, each leg priced against a thaw or spoilage clock",
+      "Warning ladder: hazard warnings escalate in fixed steps rather than a single alarm",
+      "Cycle tolls: passage charged per cycle, so waiting and moving carry different prices",
+      "NPC temperament model: non-player characters carry temperament parameters that shift under cold, fatigue, and cargo risk",
+      "Siphon cargo charge: a cargo that drains or charges the carrier while carried"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-J02 cold-chain relay section",
+        "into": "Lane F v3",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-J05 warning ladder, cycle tolls, and NPC temperament",
+        "into": "Lane I v2",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-J01 and DT-DISC-J03 Cluster D slice, implemented-unverified at landing",
+        "into": "Cluster D narrative slice",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-J04: siphon cargo charge, open at log end",
+      "DT-DISC-J01 and DT-DISC-J03: systems slices beyond the Cluster D slice, open at log end",
+      "DT-VER-A10-01: Claim C2, Seppala mileage versus the Balto leg attribution, unresolved",
+      "DT-VER-A10-02: Claim C3, serum thaw time, unresolved",
+      "DT-VER-A10-03: Claim C4, the no-relatives clause is unsupported and stands as owner determination only"
+    ],
+    "classes": [
+      "mobility",
+      "economy",
+      "personas"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-11-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Panama Canal locks and Gatun Lake (1904-1914), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-11-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Lock transit budgets: each lock transit spends water, time, and scheduling slots from a stated budget",
+      "Draft shedding: a vessel sheds draft or cargo to fit a lock or channel constraint",
+      "Tandem lock sharing: two vessels share one lock cycle, splitting its cost",
+      "Side basins: side basins recycle lock water, cutting the per-transit water budget",
+      "Social grammars: interaction rules that vary by counterpart, learned as grammar rather than script",
+      "Shared hardship trust: trust accrued from endured shared hardship, distinct from transactional reputation",
+      "Theft stigma and lagged warrants: theft carries a stigma state, and warrants for it arrive after a lag",
+      "Three-band environmental damage: environmental harm tracked in three bands rather than a binary state",
+      "Parasitic drain: a persistent small drain attached to a host system",
+      "Multi-site wreck-fragment scanning, k-of-N: a wreck identified only when k of N scattered fragments have been scanned",
+      "Beacon props: placed beacons as persistent navigation and claim props"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-K01 lock transit budgets, draft shedding, tandem lock sharing, and side basins",
+        "into": "Lane D v3",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-K02 social grammars",
+        "into": "Lane L v5",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-K03 shared hardship trust, theft stigma, and lagged warrants",
+        "into": "Lane L v5",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-K04: three-band environmental damage and parasitic drain, open at log end",
+      "DT-DISC-K05: multi-site wreck-fragment scanning (k-of-N) and beacon props, open at log end",
+      "DT-VER-A11-01: Claim C6, the Estraven citation is contradicted and must not be cited as support",
+      "DT-VER-A11-02: Claim C10, Subnautica crush damage figures untraceable"
+    ],
+    "classes": [
+      "civil_engineering",
+      "mobility",
+      "factions",
+      "interactions",
+      "physics",
+      "exploration"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-12-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Rebuilding of London Act 1666 and the Great Fire, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-12-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Firebreak zoning: construction zones separated by mandated firebreaks, with the break width part of the zoning rule",
+      "Material-risk rates: insurance or tax rates priced by building material risk class",
+      "Responder badges: responders carry visible credential badges that gate access to a disaster zone",
+      "Reconstruction levy with dispute court: rebuilding funded by a levy whose disputes go to a dedicated court queue",
+      "Interface-form compatibility tokens: a deterministic token check decides whether two components may connect, with factory adapters and improvised patches priced differently; false redundancy is the failure this prevents",
+      "Lifeboat Mode with dual-threshold overrides: a survival mode entered and exited on two different thresholds, so it does not flap",
+      "Pressurized chamber flags: rooms carry explicit pressurized state flags that other systems must read before acting",
+      "Live-fuse lamps: a lamp state that signals a live fuse rather than a safe circuit",
+      "Three-bin salvage taxonomy: salvage sorted as MELT, REFINE, or INTACT",
+      "Crew debt badge: accumulated crew debt carried as a visible badge state"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-L02 reconstruction levy and dispute court queue",
+        "into": "Lane D v10, Section 12.2, and Lane F v9.3 addendum, Sections 18.1 to 18.3",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-L03 interface-form compatibility tokens and false-redundancy prevention",
+        "into": "Lane C v3, with slices in Lane A, Lane B, and Lane M",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-L04 Lifeboat Mode and dual-threshold overrides",
+        "into": "Lane B v3",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-L01: firebreak zoning, material-risk rates, and responder badges, open at log end",
+      "DT-DISC-L05: pressurized chamber flags, live-fuse lamps, three-bin salvage taxonomy, and crew debt badge, open at log end",
+      "DT-VER-A12-01: Claim C7, the lunar module amperage figure rests on a Quora answer and is contradicted; excluded from the landed slice",
+      "DT-VER-A12-02: Claim C10, the three-bin salvage taxonomy does not appear in the cited Shipbreaker changelog and is untraceable to it"
+    ],
+    "classes": [
+      "civil_engineering",
+      "settlements",
+      "economy",
+      "crafting",
+      "hardware",
+      "zones"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-13-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "South Pole Overland Traverse, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-13-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Asymmetric route duration and fuel: the same route costs different time and fuel in each direction, priced per direction",
+      "Passive trail flagging: a route marked by passive flags that cost nothing to maintain and are read at traversal speed",
+      "Courier exposure budgeting: a courier accumulates exposure as a spendable budget across a route",
+      "Vertical mobility as route cost: climbing and descent priced as first-class route segments",
+      "Relay sector budget caps: exterior relay budgets capped per sector and non-transferable between sectors",
+      "Ambient decay: unattended structures and stores decay on an ambient clock",
+      "Waypoint stash lockers: sealed stashes left at waypoints for later legs or later travelers"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-M01 asymmetric route duration and fuel accounting",
+        "into": "Lane D v4",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-M02 passive trail flagging, closed with an owner-determination tag for the untraceable stake colors",
+        "into": "Lane D and Lane E slices",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-M03 courier exposure and vertical mobility",
+        "into": "Lane E v3",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-M04 relay sector budget caps, non-transferable per sector",
+        "into": "Lane C v10, Section 11.3, with Lane A and Lane G slices",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-M05: ambient decay and waypoint stash lockers, only the C2 slice landed, remainder open at log end",
+      "DT-VER-A13-01: SPoT fuel and route figures, verification still owed",
+      "DT-VER-A13-02: Death Stranding postbox bandwidth figures unverified, and SPoT stake colors untraceable; the stake-color mechanism stands as owner determination only"
+    ],
+    "classes": [
+      "mobility",
+      "exploration",
+      "zones"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-14-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Longitude Act 1714 and the Harrison chronometers, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-14-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Guild certification in staged tranches: a prize or certification paid out in staged tranches as evidence accumulates, not as a single award",
+      "Prototype versus field-copy recipe split: the prototype recipe and the field-copy recipe are separate artifacts with separate fidelity",
+      "Literacy-gated valuation inversion: an item's value inverts depending on whether the valuer can read it",
+      "Critical-entry journal sentinel: a journal or ledger entry flagged as critical and watched by a sentinel rule",
+      "Two-step core interlock: a core action gated as ARMED_REVERSIBLE, ABORTED_SAFE, or COMMITTED_IRREVERSIBLE",
+      "Inspectable hazard attribution: a hazard verdict recorded as UNINSPECTED, NATURAL_SYSTEMIC, PREDECESSOR_FAULT, or SABOTAGE_CONFIRMED"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-N01 guild certification in staged tranches",
+        "into": "Lane L v6",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-N02 prototype versus field-copy recipe split",
+        "into": "Lane H v4",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-N03 literacy-gated valuation inversion",
+        "into": "Lane E v4",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-N04 critical-entry journal sentinel",
+        "into": "Lane K v4",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-N05 two-step core interlock and hazard attribution verdicts, implemented-unverified at landing",
+        "into": "Lane K v11, Section 16.2, and the Storyline Node Graph Flag Ledger",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-N05: independent verification of the landed slice still pending at log end",
+      "DT-VER-A14-01: Claim C6, Canticle for Leibowitz ransom provenance is misstated in the audit; the Pope gave gold, it was not a robber demand"
+    ],
+    "classes": [
+      "crafting",
+      "economy",
+      "hardware",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-15",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "SEED-GAP-AUDIT-15, predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md"
+    },
+    "supplies": [
+      "Bare-mention verification record: the bare Audit 15 references in the log are its source-verification tick and its closure tallies, which test the audit's nine claims and record seven supported and two unsupported",
+      "Unsupported-claim handling rule: an unsupported claim is not dropped; it is merged into the discovery row it feeds and carried there as an owner determination (sankin-kotai relaxation versus abolition and procession count into DT-DISC-O01; the Nausicaa purifier citation into DT-DISC-O02)"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-O01 obligatory-rotation upkeep, verified at rotation_period_days 120, duty_stay_days 30, commuted 15, with corvee_strain_index bands and max_suspension_cycles 1",
+        "into": "Lane E v8, Section 14, and Lane I v8, Section 10, closed-verified",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-O02 three-state biome remediation and envoy capacity slots clock, closed with the unsupported-citation caveat honored as owner determination",
+        "into": "Lane E v8, Section 15, and Lane I v8, Section 11, closed-verified",
+        "round": 0
+      }
+    ],
+    "remainder": [],
+    "classes": [
+      "settlements",
+      "economy",
+      "flora",
+      "zones"
+    ],
+    "draw_events": [],
+    "provenance_class": "self_generated"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-15-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Tokugawa sankin-kotai alternate attendance (1635-1862), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-15-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Obligatory-rotation upkeep sinks: a mandated rotation between hubs imposes scheduled upkeep and travel costs that scale with retinue size",
+      "Corvee strain index: strain on small relay towns from oversized passing convoys tracked as an index that shifts local barter prices, draft availability, and hospitality thresholds",
+      "Commutation fee valve: attendance time can be bought down at a stated commutation ratio, a valve between time and money obligations",
+      "Crisis suspension bounds: the rotation obligation can be suspended in crisis, bounded to a maximum number of cycles",
+      "Dual-horizon ecological remediation: a biome moves through a three-state cycle (active_toxic_canopy, cleared_scar, remediated_substrate_age) with different mechanics on the clearing and regrowth horizons",
+      "Self-capacity degradation clock: the actor's own maximum action slots shrink on a degradation clock unless scarce stabilizer consumables are spent"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-O01 obligatory-rotation upkeep sinks, corvee strain index, commutation valve, and crisis suspension",
+        "into": "Lane I slice, closed-verified in Lane E v8 and Lane I v8",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-O02 dual-horizon ecological remediation and self-capacity degradation clock, max_action_slots degradation 6 to 5 to 4 to 3 floor",
+        "into": "Lane B v8.3 addendum, Section 14.12, with Lane G and Lane E slices, closed-verified",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "Audit 15 Claim C3: sankin-kotai ended by relaxation in 1862, not full abolition, and roughly 150 annual processions omitted; the correction rides with DT-DISC-O01 as a caveat, not a landed fact",
+      "Audit 15 Claim C6: the Nausicaa purifier citation is missing; the three-state remediation cycle stands as owner determination and design inspiration, not manga canon"
+    ],
+    "classes": [
+      "settlements",
+      "economy",
+      "flora",
+      "zones",
+      "factions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-16",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "SEED-GAP-AUDIT-16, predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md"
+    },
+    "supplies": [
+      "Bare-mention verification record: the bare Audit 16 references in the log are its source-verification tick and the closure batches for its two discovery rows; the verification tested twelve claims and found eleven supported and one unsupported",
+      "Unsupported-phrasing handling: the single unsupported claim (C10, an objective correlative phrasing) is flagged on the audit rather than silently carried into design text"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-P01 unmetered trunk leakage and aperture-gauge discrepancy, Cluster A slice, closed-verified in the :45 batch",
+        "into": "Lane M v6",
+        "round": 0
+      },
+      {
+        "what": "DT-DISC-P02 non-latching signal ambiguity and false-alarm sanction cost, Cluster B slice, closed-verified in the :45 batch",
+        "into": "Lane B v6",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "Audit 16 Claim C10: the objective correlative phrasing is unsupported and remains flagged on the audit"
+    ],
+    "classes": [
+      "civil_engineering",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "self_generated"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-17",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "SEED-GAP-AUDIT-17, predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md"
+    },
+    "supplies": [
+      "Bare-mention verification record: the bare Audit 17 references in the log are its source-verification tick and closure tallies; the verification tested twelve claims and found all twelve supported, with precision nuances recorded rather than rows opened",
+      "Precision-nuance handling: supported claims still carry recorded nuances (standardized versus interchangeable parts at the Arsenal; premiere dates for the film; upkeep cost figures for the game) that bind later citation"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-Q01 standardized sub-assemblies and upstream lead-time buffers, closed-verified",
+        "into": "Lane A, Lane H, and Lane M slices",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-Q02: unanimous-lock council counter-tests, secret-ballot flip, and rule-drift checkpoint; no closure is recorded in the bare Audit 17 mentions"
+    ],
+    "classes": [
+      "crafting",
+      "factions",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "self_generated"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-17-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Venetian Arsenal (14th to 16th century), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-17-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Standardized versus interchangeable sub-assemblies: parts standardized to a pattern are not thereby interchangeable; the audit keeps the two claims separate",
+      "Upstream lead-time buffers: production scheduled against upstream lead times with explicit buffer stock, so a late upstream stage does not starve assembly",
+      "Unanimous-lock council: a decision body locked until unanimous, tested by counter-tests against premature release",
+      "Secret-ballot flip: a member's position can flip under secret ballot without a public defection cost",
+      "Rule-drift checkpoint: a scheduled checkpoint that tests whether the body's own rules have drifted from their written form"
+    ],
+    "extracted": [
+      {
+        "what": "DT-DISC-Q01 standardized sub-assemblies and upstream lead-time buffers, closed-verified",
+        "into": "Lane A, Lane H, and Lane M slices",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-DISC-Q02: unanimous-lock council counter-tests, secret-ballot flip, and rule-drift checkpoint, open at log end"
+    ],
+    "classes": [
+      "crafting",
+      "hardware",
+      "factions",
+      "interactions",
+      "economy"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-18",
+    "source": {
+      "kind": "real_system",
+      "title": "Voyager Interstellar Mission, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-18-STRUCTURAL-EXTRACTION, predecessor seed-gap audit (the log's Audit 18 tick names this deliverable; no separate bare-form document exists)"
+    },
+    "supplies": [
+      "Three-state subsystem shutdown lifecycle: a subsystem is ACTIVE, OFF_KEEPALIVE_LOW_W, or OFF_COLD_DEAD, and the three states have different reactivation costs",
+      "Undervoltage latch: below a voltage floor the subsystem latches off and cannot brown-out cycle",
+      "Reactivation cost curve: waking a cold-dead subsystem costs far more than waking a keepalive one, so shutdown depth is a budget decision",
+      "Cooldown-gated emergency-edict ratchet: emergency powers ratchet up under crisis and release only on a cooldown gate",
+      "Overdrive stress meter: pushing a system past rating accrues a stress meter with persistent consequences",
+      "No-shared-lexicon misinterpretation escalation: with no shared lexicon, a signal is misread and each side's response escalates the misreading (NO_SHARED_LEXICON)"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX18-01 three-state shutdown lifecycle, undervoltage latch, and reactivation cost, C1 slice closed",
+        "into": "Lane C and Lane J v7",
+        "round": 0
+      },
+      {
+        "what": "DT-SRX18-02 emergency-edict ratchet, overdrive stress meter, and misinterpretation escalation, Cluster D slice closed",
+        "into": "Lane K v6",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "Audit 18 untraceable claim: the Children of Time chapter 3.9 citation could not be traced; it stands as non-blocking inspiration tier only"
+    ],
+    "classes": [
+      "hardware",
+      "physics",
+      "first_contact"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-19",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "SEED-GAP-AUDIT-19, predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md"
+    },
+    "supplies": [
+      "Bare-mention verification record: the bare Audit 19 references in the log are its source-verification tick and progress tallies; the verification tested eight claims and found six supported and two unsupported",
+      "Unsupported-claim handling rule: unsupported gameplay figures (storm resolve penalties; hostility per impatience) are demoted to inspiration tier and merged into the discovery row they fed, DT-SRX19-02, rather than cited as source facts",
+      "Precision handling: the count of Dutch water boards (21 since 2018) is recorded as a precision note merged into DT-SRX19-01"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX19-01 functional commons governance, Cluster E slice implemented",
+        "into": "Lane E and Lane I v7",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-SRX19-02: counter-coupled pressure meters and variational performative sequencing; open in the bare Audit 19 mentions",
+      "Audit 19 Claims C6 and C7: storm resolve penalties and hostility per impatience are unsupported and stand at inspiration tier only"
+    ],
+    "classes": [
+      "civil_engineering",
+      "economy",
+      "interactions"
+    ],
+    "draw_events": [],
+    "provenance_class": "self_generated"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-19-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Dutch water boards (waterschappen, keur, and schouw), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-19-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Functional commons governance: a commons governed by the body that maintains it, with membership following the function rather than territory",
+      "Pay-say-interest unity: those who pay for the works have a say in them, weighted by their interest in the outcome",
+      "Inspection rituals: scheduled public inspections (schouw) under written ordinances (keur) make maintenance state legible and enforceable",
+      "Counter-coupled pressure meters: two pressure meters coupled so that relieving one raises the other, forcing a trade rather than a solution",
+      "Variational performative sequencing: an action's effect depends on the order and manner of its performance, sequenced as a variational chain"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX19-01 functional commons governance, pay-say-interest unity, and inspection rituals, Cluster E slice",
+        "into": "Lane E and Lane I v7",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "DT-SRX19-02: counter-coupled pressure meters and variational performative sequencing, open at log end",
+      "Audit 19 Claim C2 precision: the count of 21 Dutch water boards holds since 2018; the audit's framing is corrected on this point where cited",
+      "Audit 19 Claims C6 and C7: Against the Storm resolve penalties and hostility per impatience are unsupported and stand at inspiration tier only"
+    ],
+    "classes": [
+      "civil_engineering",
+      "settlements",
+      "economy",
+      "interactions",
+      "physics"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-20-STRUCTURAL-EXTRACTION",
+    "source": {
+      "kind": "real_system",
+      "title": "Incan qullqa storehouses and quipu records, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-20-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Passive-ventilation preservation envelopes: stored goods held inside a preservation envelope maintained by passive ventilation alone, with the envelope stated as temperature and humidity bounds",
+      "Non-alphabetic handling-decay records: a knotted-cord record system whose information decays with handling, so the record medium itself has a wear model",
+      "Conduit phase isolation: phases inside a shared conduit isolated so one phase's failure does not propagate through the shared run",
+      "Cascading debris-externality thresholds: debris shed by one actor becomes a hazard externality for others, with corridor tiers (CLEAR, ELEVATED, CRITICAL_LOCK at 75 percent) that block transit at the top tier",
+      "Under-funded maintenance-unit viability clocks: a maintenance unit runs on a funding clock through FUNDED, AUDIT_PROBATION, and DEFUNDED_SHUTDOWN states"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX20-01 passive-ventilation preservation envelopes, non-alphabetic handling-decay records, and conduit phase isolation, closed in the :45 batch after one reopening",
+        "into": "Lane M and Lane A slices",
+        "round": 0
+      },
+      {
+        "what": "DT-SRX20-02 corridor debris tiers and maintenance-unit viability clock, closed-verified",
+        "into": "Lane C v9, Section 10.1, Lane D v9, Section 11.1, and the Snapshot 42 Lane E and Lane I v8 closure",
+        "round": 0
+      }
+    ],
+    "remainder": [],
+    "classes": [
+      "civil_engineering",
+      "economy",
+      "physics",
+      "zones"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-21",
+    "source": {
+      "kind": "real_system",
+      "title": "Nansen Fram expedition (1893-1896), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-21-STRUCTURAL-EXTRACTION, predecessor seed-gap audit (named in the log's restoration and verification records)"
+    },
+    "supplies": [
+      "Passive pressure-adaptive shelter geometry: a rounded or sloped hull form rated at 1.85x the pressure resistance of a flat wall (22.2 kPa against 12.0 kPa), surviving by yielding to pressure rather than resisting it",
+      "Cold-sill condensation lock: condensation at a cold sill degrades shelter performance at a stated 0.65x factor; the 0.6 m sill reading was ruled non-blocking on verification",
+      "Retractable actuators: masts and actuators retract into the shelter before the pressure or storm peak, at a stated stow cost",
+      "Scout-versus-hub return risk and gross-versus-net drift accounting: a return budget computed on gross drift with a safety factor, not on net displacement, so opposing drift cannot strand the scout",
+      "Non-conscious fluent-signal mismatch: a signal can be fluent and well-formed while its sender has no conscious intent, and the receiver's fluency reading is the failure point",
+      "Communication-as-compute-cost: producing and parsing signals spends compute as a priced resource",
+      "Sensory blind-spot glitches: perception fails in structured blind spots rather than uniformly",
+      "Density-stratified waste routing: waste routed by density strata, held at untraceable status for cards U7 to U9 pending verification"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX21-01 passive pressure-adaptive shelter geometry, cold-sill condensation lock, retractable mast stow, and opposing-drift return budget",
+        "into": "Lane C v9, Section 10.2, and Lane D v9, Section 11.2, closed-verified in the :45 batch",
+        "round": 0
+      },
+      {
+        "what": "DT-SRX21-02 non-conscious fluent-signal mismatch, communication-as-compute-cost, and sensory blind-spot glitches, closed-verified",
+        "into": "Lane C and Lane D slices",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "Cards U7 to U9 (Oxygen Not Included density-stratified waste routing): the underlying claims are untraceable and the mechanism stands tagged untraceable",
+      "Document integrity item: the audit file was found truncated to 1,024 bytes and was restored in Snapshot 134 (Sections 2 to 6, the Fram 0.30 m sill counter-reading, the Blindsight Tier 3 paywall caveat, and the U7 to U9 untraceable tag)"
+    ],
+    "classes": [
+      "mobility",
+      "hardware",
+      "physics",
+      "first_contact",
+      "exploration"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-23",
+    "source": {
+      "kind": "real_system",
+      "title": "Bell Rock Lighthouse (1807-1811), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-23-STRUCTURAL-EXTRACTION, predecessor seed-gap audit (the audit file itself was truncated at 2,830 bytes and restored under DT-SV40-01)"
+    },
+    "supplies": [
+      "Encapsulated rune logic module: rune logic sealed in a module with a bounded execution contract, so field wiring cannot rewrite the logic core",
+      "Permission tiers for module access: INSPECT, REPAIR, REWIRE, and EDIT as separate gated permissions over the same module",
+      "Ghost-diff rollback: a blueprint change can be rolled back against a ghost copy of the prior state",
+      "Cyclic access-window staging loop: work on an intermittently reachable site staged around cyclic access windows, with each window's load planned in advance",
+      "Multi-observer archive discrepancy tagging: where observers' archives disagree, the discrepancy itself is tagged and carried rather than resolved silently"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX23-01 encapsulated rune logic module, permission tiers, and ghost-diff rollback, closed-verified with all four Section 7 acceptance gates passed",
+        "into": "Lane B, including Lane B v8.11, Section 14.15",
+        "round": 0
+      },
+      {
+        "what": "DT-SRX23-02 cyclic access-window staging loop and multi-observer archive discrepancy tagging, closed-verified",
+        "into": "Snapshot 147 to 150 verification batch",
+        "round": 0
+      }
+    ],
+    "remainder": [],
+    "classes": [
+      "rune_magic",
+      "civil_engineering",
+      "sites",
+      "hardware"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-24",
+    "source": {
+      "kind": "real_system",
+      "title": "Chappe Optical Semaphore Telegraph (1794-1852), as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-24-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Out-of-band relay control plane: a ten-code control vocabulary (relay_ctrl_code) carried separately from message traffic, covering error and cancel, fault, fog or weather outage, opposing-direction conflict, priority override, sync, and dynamic rate backoff",
+      "Hop-by-hop echo verification: each relay echoes the signal back for confirmation before the next hop proceeds",
+      "Blind intermediate relay permissions: intermediate relays forward signals they cannot read, with permissions scoped to forwarding only",
+      "Storm rate-stepping: relay rate steps down in stated increments as weather degrades",
+      "Priority arbitration: conflicting signals on one line resolved by a stated priority order",
+      "Non-sentient electromagnetic swarm defense zone: a dead zone (DEAD_ZONE_SWARM_FIELD, INERT_SPOOF_ACTIVE) that rewards low-signature foot scouting and inert-spoof stealth, with zero sapient actors",
+      "Provisional translation ledger: translations carried as UNKNOWN, PROVISIONAL, or CONFIRMED and confirmed only by repeated cross-site context, failing forward rather than blocking",
+      "Signal intent mismatch: a received signal's intent can mismatch its form, and the mismatch is a tracked state rather than an error"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX24-01 out-of-band relay control-plane enum, hop-by-hop echo verification, and blind intermediate relay permissions, Cluster C1 slice",
+        "into": "Lane C v11, Section 12, and Lane J v10, Section 12.1",
+        "round": 0
+      },
+      {
+        "what": "DT-SRX24-02 provisional translation ledger and non-escalation quarantine disengagement path, Cluster D slice, with a Cluster C1 secondary slice",
+        "into": "Lane K v13, Sections 18.1 to 18.2, and Lane D v11, Section 13, with Lane J v10, Section 12.2",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "The Invincible seed claims (cards in the X4 to X8 range): tertiary citations stand at inspiration tier pending primary verification; source verification left Claims C5, C7, and C8 untraceable",
+      "Audit 24 Claim C3 precision: the 1791 line was experimental and the 1794 line operational; the audit's dating is corrected on this point where cited",
+      "DT-SRX24-02 row-level closure is ambiguous in the log: its Cluster D, C1, and E slices pass verifier batches, while the Snapshot 121 tally still carries the row as implemented-unverified, untouched for the :50 narrative verifier"
+    ],
+    "classes": [
+      "hardware",
+      "interactions",
+      "first_contact",
+      "zones"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-25",
+    "source": {
+      "kind": "real_system",
+      "title": "Soviet Venera Venus landers, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-25-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Deployed-artifact self-interference: an artifact deployed into the world interferes with its own later operations or readings",
+      "World-stash persistence: items stashed in the world persist as world state, readable by later actors",
+      "Debris field containers: debris from a deployed artifact forms containers that hold recoverable contents (card Y2)",
+      "Raid-immune field containers: a field container class that raids cannot open (card Y9)"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX25-01 deployed-artifact self-interference and world-stash persistence, from cards Y2 and Y9, closed-verified",
+        "into": "Snapshot 101 verification",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "Cards Y1 and Y3 to Y8: the log's Audit 25 sections name no discovery row and no subjects for these cards, so their mechanisms are not stated here",
+      "Audit 25 Claim C4: the lithium nitrate melting point figure is unsupported at the primary tier"
+    ],
+    "classes": [
+      "hardware",
+      "physics",
+      "exploration"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-27",
+    "source": {
+      "kind": "real_system",
+      "title": "Bletchley Park Bombe and Banburismus, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-27-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "False-stop contradiction gate: a candidate solution that produces a false stop is rejected by a contradiction check rather than accepted",
+      "Parser overflow code: input that overflows the parser raises a stated code path instead of silent truncation",
+      "Counter-productive failsafe polarity: a failsafe wired with reversed polarity makes the failure it guards against more likely, and the polarity is itself an auditable state",
+      "Slot-ordered brownout shedding: under power shortage, loads shed in a fixed slot order rather than by negotiation"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX27-01 false-stop contradiction gate and parser overflow code, from cards AA1, AA2, and AA6, closed-verified after the Snapshot 104 backfill",
+        "into": "Snapshot 107 verification",
+        "round": 0
+      },
+      {
+        "what": "DT-SRX27-02 counter-productive failsafe polarity and slot-ordered brownout shedding, from cards AA5 and AA7, closed-verified after the Snapshot 104 backfill",
+        "into": "Snapshot 107 verification",
+        "round": 0
+      }
+    ],
+    "remainder": [],
+    "classes": [
+      "hardware",
+      "physics"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-30",
+    "source": {
+      "kind": "real_system",
+      "title": "Svalbard Global Seed Vault, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-30-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Black-box custody: deposited material held under black-box terms; the custodian stores without access or inspection rights",
+      "Disturbed-ground thermal creep: ground disturbed by construction creeps thermally over years, moving the thermal envelope the design assumed",
+      "Heat-isolated service outbuilding: heat-generating services placed in a separate outbuilding so their waste heat cannot reach the cold store",
+      "Economic commons-debris cutoff: a shared orbital or spatial commons is priced with a debris cutoff, beyond which further use is barred on economic grounds",
+      "Hazard-ordered salvage teardown: salvage teardown sequenced by hazard order, dangerous systems neutralized before valuable ones are recovered"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX30-01 black-box custody, disturbed-ground thermal creep, and heat-isolated service outbuilding, from cards AD1 to AD3; reopened once for a watchdog and heater relabel under the DG-8 fix and then closed",
+        "into": "Lane slices verified in the Snapshot 133 batch",
+        "round": 0
+      },
+      {
+        "what": "DT-SRX30-02 economic commons-debris cutoff and hazard-ordered salvage teardown, from cards AD4, AD5, and AD7 to AD9, closed-verified",
+        "into": "Snapshot 133 verification",
+        "round": 0
+      }
+    ],
+    "remainder": [],
+    "classes": [
+      "civil_engineering",
+      "flora",
+      "economy",
+      "crafting",
+      "physics"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-31",
+    "source": {
+      "kind": "real_system",
+      "title": "Transatlantic Telegraph Cable (1858-1866) and the SS Great Eastern, as extracted by the predecessor seed-gap audit",
+      "locator": "predecessor folder 03_Seed_Gap_Audits, named in archive/CHALLENGE-LOG.md; audit document: SEED-GAP-AUDIT-31-STRUCTURAL-EXTRACTION, predecessor seed-gap audit"
+    },
+    "supplies": [
+      "Conduit overdrive insulation burnout: driving a conduit past rating burns its insulation progressively, so overdrive spends the conduit itself (card AE1)",
+      "Self-releasing payout tension brake: a cable payout brake that releases itself at a tension limit rather than parting the cable (card AE2)",
+      "Buoyed grappling and splice dual-trunk recovery: a broken trunk recovered by buoyed grappling and spliced into a dual-trunk run (card AE3)",
+      "Split-turn intent telegraphing: in a split-turn engagement, each side's intent is telegraphed one turn ahead (card AE7)",
+      "Displacement and hazard-chain leverage: displacing a unit can chain it into hazards, and the chain is the leverage (card AE8)",
+      "Shared-infrastructure triage with AI fallback: contested shared infrastructure triaged by rule, with an AI fallback order when no rule decides (card AE9)"
+    ],
+    "extracted": [
+      {
+        "what": "DT-SRX31-01 conduit overdrive insulation burnout, self-releasing payout tension brake, and dual-trunk recovery, from cards AE1 to AE3, closed-verified",
+        "into": "Snapshot 142 verification",
+        "round": 0
+      },
+      {
+        "what": "DT-SRX31-02 split-turn intent telegraphing, displacement and hazard-chain leverage, and shared-infrastructure triage, from cards AE7 to AE9, closed-verified",
+        "into": "Snapshot 147 to 150 verification batch",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "Audit 31 Claim C6: the exact 49 percent Grid Defense RNG cap is untraceable and was explicitly excluded from the landed DT-SRX31-02 slice"
+    ],
+    "classes": [
+      "civil_engineering",
+      "hardware",
+      "combat"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  }
+]

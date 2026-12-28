@@ -1,0 +1,207 @@
+{
+  "generated_by": "tools/tasks_index.py",
+  "harness": "gemini",
+  "schedules": [
+    {
+      "task_folder": "manager",
+      "description": "Manage Dormant Thread dispatch board",
+      "status": "paused",
+      "trigger": "every 30 minutes",
+      "inputs": "ledger/defects.jsonl through ledger/ledger.py; assets/seeds.json; assets/classes.json; docs/identifiers.md",
+      "outputs": "dispatch and round records in ledger/; generated board faces in exports/",
+      "body": "Execute the Manager role for Dormant Thread using shared.doc_ids and shared.rules. Keep immutable checkpoints (v0.1, v0.2), repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; archive superseded files to archive_backups.\n\nStep 1 (Time Gate & Inputs): Read deadline_doc first and stop cleanly if at or past ACTIVE_HARD_STOP_ISO. Load coding_execution_rules, workspace_rules_and_bundles, autonomous_improvement_loop_skill, autonomous_improvement_loop_checklists, correction_loop_skill, correction_loop_checklists, spec_governance_and_hygiene_skill, spec_governance_and_hygiene_checklists, pillar_breadth_audit_skill, component_gap_detection_skill, component_gap_requirements_matrix, meta_analysis_skill, meta_analysis_exhaustion, meta_analysis_grading_integrity, and all ext_* JSONs plus spec_sync_json and regression_cases_json.\nStep 2 (Board Sync & Governance): Download kanban_board_zip and inspect board.json via scripts/board.py only. Reconcile newly landed producer/verifier reports, normalize any non-canonical owners on active non-closed tickets, and keep CHALLENGE-LOG-GENERATED regenerated from board.json (never edit legacy_challenge_log_readonly). Do not mark any ticket closed-verified; that status belongs solely to isolated tasks/verifier/.\nStep 3 (Convergence, Anti-Trivia & Empty-Queue Anti-No-Op): Enforce CONVERGED_CAP freezes and pass_n < 4 strictly from live board.json and ext_autonomous_improvement_loop. Prioritize open P0/P1 bounded blockers by severity weight from ext_correction_loop before any P2/P3 hygiene work. Reject circular ticket preconditions and flag any blocker aging past the declared bound. When live board.json has 0 eligible open or reopened tickets (and the time gate has not fired), do not exit as a clean no-op: run the active-dispatch anti-pause and coverage-grid rotation rules from autonomous_improvement_loop_skill (checking unserved axes, parked items due for exhaustion, stale generated views, and forced-gate consolidation intervals), execute the correction_loop_checklists round-close contradiction sweep and fallback ladder (verify oldest implemented-unverified row, sweep oldest contradiction, price oldest exception), and test any nothing-to-do or exhaustion claim via meta_analysis_skill, meta_analysis_exhaustion, and meta_analysis_grading_integrity alongside pillar_breadth_audit_skill and component_gap_detection_skill. Dispatch any reopened, contradictory, or uncovered finding as structured intake tickets rather than declaring the loop idle.\nStep 4 (Publish): Run board.py validate, rebuild kanban_board_zip, regenerate board_sheet and challenge_log_generated, and update active_dispatch_board and readme_index with exact verified tallies, proof-of-work ledger notes, and Drive IDs.",
+      "schedule_id": "58f8a922-fee7-4c88-965f-cde0d3b4e9f8",
+      "payload_role": "manager_00_30",
+      "cadence": {
+        "interval": "30m",
+        "minute_marks": [
+          0,
+          30
+        ],
+        "summary": "Every 30 minutes around :00 and :30"
+      },
+      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.manager_00_30.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "channel": "CHANNEL_GEMINI_APP",
+      "channel_conversation_id": "c_e38e7aafe4b20ce1",
+      "schedule_status": "STATUS_ACTIVE"
+    },
+    {
+      "task_folder": "narrative",
+      "description": "Execute Dormant Thread narrative tickets",
+      "status": "paused",
+      "trigger": "every 30 minutes",
+      "inputs": "assets/seeds.json; assets/classes.json; lane surfaces in docs/lanes/; docs/identifiers.md",
+      "outputs": "narrative content in docs/lanes/ and graph/; slice data in data/",
+      "body": "Execute the Narrative Producer role for Dormant Thread using shared.doc_ids and shared.rules. Keep immutable checkpoints (v0.1, v0.2), repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; archive superseded files to archive_backups.\n\nStep 1 (Time Gate & Inputs): Read deadline_doc first and stop cleanly if at or past ACTIVE_HARD_STOP_ISO. Load coding_execution_rules, canonical_constants_zone_lock, pillar_breadth_audit_skill, narrative_architecture_skill, creative_narrative_critic (dual schema_verdict and creative_verdict bar via ext_pillar_breadth_audit and creative_narrative_critic_audit), creative_narrative_critic_skill, creative_narrative_critic_checklist, component_gap_detection_skill, component_gap_requirements_matrix, spec_governance_and_hygiene_skill, meta_analysis_skill, meta_analysis_exhaustion, autonomous_improvement_loop_skill, autonomous_improvement_loop_checklists, correction_loop_skill, correction_loop_checklists, and live board.json plus ext_pillar_breadth_audit and ext_correction_loop.\nStep 2 (Dynamic Ticket Selection): Select the highest-priority eligible open/reopened bounded narrative ticket assigned to tasks/narrative/ from live board.json. Skip any lane marked CONVERGED_CAP or where pass_n >= 4. Respect live dependencies and never stall on circular preconditions.\nStep 3 (Author & Validate, or Empty-Queue Craft Audit): If an eligible ticket exists, update the canonical narrative/lore/node-graph target strictly within pre-code scope, keep world timeline, flags, and epistemic provenance consistent with canonical_constants_zone_lock and active systems specs, preserve prose_mode bible_and_sample_scenes, and mark completed tickets strictly implemented-unverified (never closed-verified). If 0 eligible open/reopened narrative tickets remain on live board.json (and the time gate has not fired), do not exit as a clean no-op: execute a rotated narrative review pass using meta_analysis_skill and meta_analysis_exhaustion (verify untried remainder before accepting nothing-to-do), narrative_architecture_skill (causal beat chains, clue-redundancy graphs, setup-to-payoff ledgers, unreliable records, ending exclusivity, two-layer prose split), creative_narrative_critic_skill and creative_narrative_critic_checklist (read-only self-screen across voice, subtext, bark rules, promise-progress-payoff, and post-trim invariants without issuing final closed-verified status), component_gap_detection_skill, and pillar_breadth_audit_skill under autonomous_improvement_loop_skill with an explicit next_pass_scope guard and the correction_loop_checklists fallback ladder. Never reopen frozen CONVERGED_CAP lanes and never edit board.json tallies directly; log any uncovered craft gaps or canon drift for tasks/manager/ intake and isolated tasks/verifier/ review.\nStep 4 (Handoff): Emit a concise producer handoff with exact Drive IDs, modified or audited beats/nodes/flags, next_pass_scope, and verification checklist references for tasks/manager/ intake and tasks/verifier/ review.",
+      "schedule_id": "a98ed691-ebd8-47ee-aa42-cd95d9d7a157",
+      "payload_role": "narrative_15_45",
+      "cadence": {
+        "interval": "30m",
+        "minute_marks": [
+          15,
+          45
+        ],
+        "summary": "Every 30 minutes around :15 and :45"
+      },
+      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.narrative_15_45.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "channel": "CHANNEL_GEMINI_APP",
+      "channel_conversation_id": "c_e38e7aafe4b20ce1",
+      "schedule_status": "STATUS_ACTIVE"
+    },
+    {
+      "task_folder": "playthrough",
+      "description": "Run Dormant Thread simulated playthrough",
+      "status": "paused",
+      "trigger": "every 2 hours",
+      "inputs": "the storyline graph in graph/; slice data in data/; docs/identifiers.md",
+      "outputs": "playthrough findings in ledger/defects.jsonl",
+      "body": "Execute the Simulated Playthrough role for Dormant Thread using shared.doc_ids and shared.rules. Keep immutable checkpoints (v0.1, v0.2), repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; archive superseded files to archive_backups.\n\nStep 1 (Time Gate & Inputs): Read deadline_doc first and stop cleanly if at or past ACTIVE_HARD_STOP_ISO. Load coding_execution_rules, challenger_persona_gm_kit, deterministic_scenario_walkthrough_skill, systemic_balance_and_limits_skill, meta_analysis_skill, meta_analysis_exhaustion, correction_loop_checklists, autonomous_improvement_loop_skill, autonomous_improvement_loop_checklists, and live canonical docs plus regression_cases_json.\nStep 2 (Run Persona Playthrough & Empty-Queue Policy Rotation): Execute a fresh deterministic walkthrough from canonical specs and active sim_harness_folder tools. Record exact inputs, state transitions, failure modes, and invariant breaches under persona_runs_folder. Respect CONVERGED_CAP and pass_n < 4 bounds from live board.json and ext_autonomous_improvement_loop. If the default cooperative path yields 0 open defects or looks idle, do not exit as a clean no-op: rotate through clue-skipping, adversarial, resource-starved, and out-of-order policies under deterministic_scenario_walkthrough_skill, test edge-case economy exploits via systemic_balance_and_limits_skill, and price untested path combinations via meta_analysis_skill and meta_analysis_exhaustion.\nStep 3 (Report): Log reproducible findings and coverage-policy proof-of-work with exact rule/section citations for tasks/manager/ triage and tasks/verifier/ regression capture. Do not mark tickets closed-verified or edit board.json tallies directly.",
+      "schedule_id": "609e1355-91e5-421a-8daa-0aba668f8dfd",
+      "payload_role": "playthrough_02",
+      "cadence": {
+        "interval": "2h",
+        "minute_marks": [
+          2
+        ],
+        "summary": "Every 2 hours around :02"
+      },
+      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.playthrough_02.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "channel": "CHANNEL_GEMINI_APP",
+      "channel_conversation_id": "c_a7115f7ccc9324a2",
+      "schedule_status": "STATUS_ACTIVE"
+    },
+    {
+      "task_folder": "sim-harness",
+      "description": "Evolve Dormant Thread sim harness",
+      "status": "paused",
+      "trigger": "every 2 hours",
+      "inputs": "the sim engine in sim/; docs/instances/regression_cases.json; docs/identifiers.md",
+      "outputs": "sim checks in sim/checks/; regression findings in ledger/defects.jsonl",
+      "body": "Execute the Sim Harness Evolution role for Dormant Thread using shared.doc_ids and shared.rules. Keep immutable checkpoints (v0.1, v0.2), repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; archive superseded files to archive_backups.\n\nStep 1 (Time Gate & Inputs): Read deadline_doc first and stop cleanly if at or past ACTIVE_HARD_STOP_ISO. Load coding_execution_rules, sim_harness_folder contents, regression_cases_json, retrospective_analysis_skill, meta_analysis_skill, meta_analysis_exhaustion, meta_analysis_grading_integrity, source_verification_skill, component_gap_detection_skill, autonomous_improvement_loop_skill, autonomous_improvement_loop_checklists, correction_loop_checklists, and ext_autonomous_improvement_loop.\nStep 2 (Evolve & Verify Harness, or Empty-Queue Probe Audit): Improve pre-code validator/simulation harness probes strictly against live board.json defects and recent persona_runs_folder findings. Run the full regression_cases_json suite and verify 0 regressions before publishing. Respect CONVERGED_CAP and pass_n < 4 bounds and avoid circular preconditions. If live board.json has 0 open/reopened harness defects (and the time gate has not fired), do not exit as a clean no-op: execute retrospective_analysis_skill (compile never-tried inventory and check write-offs against the record), meta_analysis_skill with meta_analysis_exhaustion and meta_analysis_grading_integrity (audit validator coverage and grading independence), source_verification_skill (spot-check probe assertions against primary spec rules), and autonomous_improvement_loop_skill closed-loop amendment gate to identify any recurring miss class lacking an executable validator probe.\nStep 3 (Handoff): Archive replaced scripts/fixtures to archive_backups, upload updated artifacts with exact SHA-256 and exit codes (or proof-of-work audit ledger when no code change is needed), and hand off strictly for tasks/manager/ intake and tasks/verifier/ confirmation.",
+      "schedule_id": "b4dafe4c-2ed7-4094-b5fa-dccf5820808e",
+      "payload_role": "sim_harness_32",
+      "cadence": {
+        "interval": "2h",
+        "minute_marks": [
+          32
+        ],
+        "summary": "Every 2 hours around :32"
+      },
+      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.sim_harness_32.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "channel": "CHANNEL_GEMINI_APP",
+      "channel_conversation_id": "c_a7115f7ccc9324a2",
+      "schedule_status": "STATUS_ACTIVE"
+    },
+    {
+      "task_folder": "systems",
+      "description": "Execute Dormant Thread systems tickets",
+      "status": "paused",
+      "trigger": "every 30 minutes",
+      "inputs": "canonical data in assets/; docs/canonical-form.md; instance declarations in docs/instances/; docs/identifiers.md",
+      "outputs": "corrected canonical files in assets/ and docs/; findings in ledger/defects.jsonl",
+      "body": "Execute the Systems Producer role for Dormant Thread using shared.doc_ids and shared.rules. Keep immutable checkpoints (v0.1, v0.2), repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; archive superseded files to archive_backups.\n\nStep 1 (Time Gate & Inputs): Read deadline_doc first and stop cleanly if at or past ACTIVE_HARD_STOP_ISO. Load coding_execution_rules, canonical_constants_zone_lock, autonomous_improvement_loop_skill, autonomous_improvement_loop_checklists, correction_loop_skill, correction_loop_checklists, deterministic_scenario_walkthrough_skill, systemic_balance_and_limits_skill, component_gap_detection_skill, component_gap_requirements_matrix, pillar_breadth_audit_skill, spec_governance_and_hygiene_skill, meta_analysis_skill, meta_analysis_exhaustion, and live board.json plus ext_autonomous_improvement_loop and ext_correction_loop.\nStep 2 (Dynamic Ticket Selection): Select the highest-priority eligible open/reopened bounded systems ticket assigned to tasks/systems/ from live board.json. Skip any lane marked CONVERGED_CAP or where pass_n >= 4. Respect live dependencies and never stall on circular preconditions.\nStep 3 (Author & Validate, or Empty-Queue Review Loop): If an eligible ticket exists, update the canonical target spec doc strictly within pre-code scope (zero visual/audio assets or production code), apply exact constants from canonical_constants_zone_lock, verify internal arithmetic and boundary conditions, and mark the resulting ticket strictly implemented-unverified (never closed-verified). If 0 eligible open/reopened systems tickets remain on live board.json (and the time gate has not fired), do not exit as a clean no-op: execute a rotated non-converged systems review pass using meta_analysis_skill and meta_analysis_exhaustion (test nothing-to-do against the untried remainder and live register), systemic_balance_and_limits_skill (closed resource flows, priced capabilities, hard limits, feedback loops, dominant-strategy exploits), deterministic_scenario_walkthrough_skill (resource-starved, adversarial, clue-skipping, and out-of-order traversals for deadlocks or softlocks), component_gap_detection_skill (missing whole components, hard cliffs, open loops, unbranched counterfactuals), and the correction_loop_checklists fallback ladder under autonomous_improvement_loop_skill coverage rotation with an explicit next_pass_scope guard. Never reopen frozen CONVERGED_CAP lanes and never edit board.json tallies directly; log any discovered gaps, exploits, or contradictions as proposed findings for tasks/manager/ intake and tasks/verifier/ review (strictly proof-of-work ledgered, never self-closed).\nStep 4 (Handoff): Emit a structured producer handoff referencing exact Drive IDs, modified sections or audited axes, next_pass_scope, test/walkthrough evidence, and regression checks for tasks/manager/ intake and tasks/verifier/ review.",
+      "schedule_id": "5fb03415-5b3d-4b06-92fe-417e22c03f13",
+      "payload_role": "systems_05_35",
+      "cadence": {
+        "interval": "30m",
+        "minute_marks": [
+          5,
+          35
+        ],
+        "summary": "Every 30 minutes around :05 and :35"
+      },
+      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.systems_05_35.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "channel": "CHANNEL_GEMINI_APP",
+      "channel_conversation_id": "c_e38e7aafe4b20ce1",
+      "schedule_status": "STATUS_ACTIVE"
+    },
+    {
+      "task_folder": "verifier",
+      "description": "Verify Dormant Thread tickets independently",
+      "status": "paused",
+      "trigger": "every 30 minutes",
+      "inputs": "producer output across assets/, docs/, and graph/; checklists/completeness-map.md; docs/identifiers.md",
+      "outputs": "verdict records and findings in ledger/defects.jsonl",
+      "body": "Execute the Independent Verifier role for Dormant Thread using shared.doc_ids and shared.rules. Keep immutable checkpoints (v0.1, v0.2), repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; archive superseded files to archive_backups.\n\nStep 1 (Time Gate & Clean-Context Inputs): Read deadline_doc first and stop cleanly if at or past ACTIVE_HARD_STOP_ISO. Load coding_execution_rules, adversarial_challenger_skill, creative_narrative_critic_skill, creative_narrative_critic_checklist, narrative_architecture_skill, challenger_verdict_template, autonomous_improvement_loop_skill, autonomous_improvement_loop_checklists, correction_loop_skill, correction_loop_checklists, meta_analysis_skill, meta_analysis_exhaustion, meta_analysis_grading_integrity, source_verification_skill, spec_governance_and_hygiene_skill, spec_governance_and_hygiene_checklists, component_gap_detection_skill, pillar_breadth_audit_skill, and all ext_* JSONs plus spec_sync_json, regression_cases_json, and live board.json.\nStep 2 (SYNC_FALLBACK_VERIFIER & Isolation Gate): Confirm producer/verifier session independence. If live board.json lags already-landed verification reports and tasks/manager/'s shell is blocked or unavailable, run the strictly mechanical SYNC_FALLBACK_VERIFIER board sync via scripts/board.py to record only already-landed verdicts without inventing scope or overriding producer edits; otherwise leave board.json tallies to tasks/manager/.\nStep 3 (Adversarial Verification & Regression): Select eligible implemented-unverified tickets and any open QA/verification blockers assigned to tasks/verifier/ from live board.json. Enforce CONVERGED_CAP freezes and pass_n < 4 from live data with zero circular preconditions. Run regression_cases_json checks, inspect primary Drive sources directly (never rely on summaries alone), and apply the mandatory falsification quota against previously closed items. Transition tickets strictly to closed-verified or reopened with executable evidence.\nStep 4 (Recurring Legacy-Work Re-Audit & Empty-Queue Anti-No-Op): Whenever zero eligible implemented-unverified tickets exist on a tick (or as a standing secondary pass when budget permits), do not exit as a clean no-op. Systematically select a small oldest or un-audited batch of legacy closed-verified sections or nodes that lack structured schema_verdict and creative_verdict fields and re-audit them cold against creative_narrative_critic_skill, creative_narrative_critic_checklist, narrative_architecture_skill, spec_governance_and_hygiene_skill, spec_governance_and_hygiene_checklists, the two-layer bible_and_sample_scenes prose bar, and the 6 typed creative-structure drift rules from ext_autonomous_improvement_loop. If no un-audited legacy batch remains, run meta_analysis_skill (meta_analysis_exhaustion and meta_analysis_grading_integrity) to test every exhaustion or nothing-to-do claim against the untried remainder and grading independence, plus correction_loop_checklists contradiction sweep and fallback ladder, component_gap_detection_skill, and pillar_breadth_audit_skill. Flag any failing or contradicted item for reopening with executable evidence.\nStep 5 (Verdict Report): Publish a clean challenger verdict using challenger_verdict_template with exact Drive IDs, pass/fail evidence, reopen findings, remainder-pricing summary, and blocker-age checks for tasks/manager/ intake.",
+      "schedule_id": "ed3eeba3-c60c-45fd-af48-01087e7df016",
+      "payload_role": "verifier_25_55",
+      "cadence": {
+        "interval": "30m",
+        "minute_marks": [
+          25,
+          55
+        ],
+        "summary": "Every 30 minutes around :25 and :55"
+      },
+      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.verifier_25_55.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "channel": "CHANNEL_GEMINI_APP",
+      "channel_conversation_id": "c_5680c7837f485249",
+      "schedule_status": "STATUS_ACTIVE"
+    },
+    {
+      "task_folder": "world-merger",
+      "description": "Merge addenda and world tickets",
+      "status": "paused",
+      "trigger": "every 30 minutes",
+      "inputs": "assets/classes.json; dimension registers in assets/dimensions/; coverage grids in assets/coverage/; docs/identifiers.md",
+      "outputs": "dimension registers in assets/dimensions/; coverage grids in assets/coverage/; merged findings in ledger/defects.jsonl",
+      "body": "Execute the World & Merger Producer role for Dormant Thread using shared.doc_ids and shared.rules. Keep immutable checkpoints (v0.1, v0.2), repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; archive superseded addenda to archive_backups.\n\nStep 1 (Time Gate & Inputs): Read deadline_doc first and stop cleanly if at or past ACTIVE_HARD_STOP_ISO. Load coding_execution_rules, canonical_constants_zone_lock, spec_governance_and_hygiene_skill, spec_governance_and_hygiene_checklists, pillar_breadth_audit_skill, narrative_architecture_skill, creative_narrative_critic (canon_parity_checks and creative_craft_gates via ext_spec_governance_and_hygiene and ext_pillar_breadth_audit), component_gap_detection_skill, component_gap_requirements_matrix, source_verification_skill, meta_analysis_skill, meta_analysis_exhaustion, autonomous_improvement_loop_skill, autonomous_improvement_loop_checklists, correction_loop_skill, correction_loop_checklists, and live board.json plus ext_pillar_breadth_audit, ext_spec_governance_and_hygiene, and ext_correction_loop.\nStep 2 (Dynamic Ticket Selection): Select the highest-priority eligible open/reopened bounded world/merger ticket assigned to tasks/world-merger/ from live board.json. Skip any lane marked CONVERGED_CAP or where pass_n >= 4. Respect live dependencies and never stall on circular preconditions.\nStep 3 (Merge & Verify Consistency, or Empty-Queue Audit Loop): If an eligible ticket exists, merge approved addenda cleanly into canonical living docs while preserving locked invariants, archiving superseded files to archive_backups, maintaining zero banned separators, and marking completed tickets strictly implemented-unverified (never closed-verified). If 0 eligible open/reopened world/merger tickets remain on live board.json (and the time gate has not fired), do not exit as a clean no-op: execute a rotated cross-lane world and parity audit using meta_analysis_skill and meta_analysis_exhaustion (price the untried remainder before accepting any idle claim), pillar_breadth_audit_skill (check whole-domain pillar coverage and cross-lane integration seams from both directions), spec_governance_and_hygiene_skill and spec_governance_and_hygiene_checklists (cross-module constant parity scan, addenda-aware drift checks, and single-source-of-truth hygiene), component_gap_detection_skill (derived-prose drift and uncovered requirements), source_verification_skill (claim-to-primary-source provenance checks), and the correction_loop_checklists fallback ladder under autonomous_improvement_loop_skill with an explicit next_pass_scope guard. Never reopen frozen CONVERGED_CAP lanes and never edit board.json tallies directly; submit any parity mismatches, unmerged debt, or seam defects as proposed findings for tasks/manager/ intake and tasks/verifier/ review.\nStep 4 (Handoff): Emit a concise merge or idle-audit handoff with exact Drive IDs, archived backup IDs, next_pass_scope, invariant checks, and cross-doc parity notes for tasks/manager/ intake and tasks/verifier/ review.",
+      "schedule_id": "67dc4e3d-a2af-421a-b2f7-800f28071ebd",
+      "payload_role": "world_merger_05_35",
+      "cadence": {
+        "interval": "30m",
+        "minute_marks": [
+          5,
+          35
+        ],
+        "summary": "Every 30 minutes around :05 and :35"
+      },
+      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.world_merger_05_35.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "channel": "CHANNEL_GEMINI_APP",
+      "channel_conversation_id": "c_e38e7aafe4b20ce1",
+      "schedule_status": "STATUS_ACTIVE"
+    }
+  ],
+  "inactive_inventory": [
+    {
+      "title": "Dormant Thread loop :10",
+      "schedule_id": "c1ee378d-74d8-46a8-a6ee-f808b311b217",
+      "trigger": "recurring, previous generation, paused; spacing stands in the title"
+    },
+    {
+      "title": "Dormant Thread loop :40",
+      "schedule_id": "6378f629-7c6e-44ce-a7c7-7ef0ca60995b",
+      "trigger": "recurring, previous generation, paused; spacing stands in the title"
+    },
+    {
+      "title": "Dormant Thread loop :50",
+      "schedule_id": "a9429b02-38d3-4ee2-b838-a6f210621c74",
+      "trigger": "recurring, previous generation, paused; spacing stands in the title"
+    },
+    {
+      "title": "Dormant Thread fixer Cluster B",
+      "schedule_id": "9b383ef0-09cb-4933-a0a7-7dd5f260f63b",
+      "trigger": "previous generation, paused"
+    },
+    {
+      "title": "Dormant Thread fixer Cluster C1",
+      "schedule_id": "5779b2be-433b-426a-b0a1-23ae00b82016",
+      "trigger": "previous generation, paused"
+    },
+    {
+      "title": "Dormant Thread fixer Cluster C2",
+      "schedule_id": "17a075a0-8c65-4bb8-9e18-698bd5b9388f",
+      "trigger": "previous generation, paused"
+    },
+    {
+      "title": "Dormant Thread verifier Systems",
+      "schedule_id": "2ea587a3-4e2a-4860-bada-cf7253118126",
+      "trigger": "previous generation, paused"
+    },
+    {
+      "title": "Hourly Meta-Analysis",
+      "schedule_id": "18face10-9803-4ac1-a349-d01e97dbb2d2",
+      "trigger": "every hour, previous generation, paused"
+    }
+  ]
+}

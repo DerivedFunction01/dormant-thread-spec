@@ -1,0 +1,15 @@
+Manage Dormant Thread dispatch board
+
+Status: paused
+Trigger: every 30 minutes
+Inputs: ledger/defects.jsonl through ledger/ledger.py; assets/seeds.json; assets/classes.json; docs/identifiers.md
+Outputs: dispatch and round records in ledger/; generated board faces in exports/
+
+## On-trigger body
+
+Execute the Manager role for Dormant Thread using shared.doc_ids and shared.rules. Keep immutable checkpoints (v0.1, v0.2), repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; archive superseded files to archive_backups.
+
+Step 1 (Time Gate & Inputs): Read deadline_doc first and stop cleanly if at or past ACTIVE_HARD_STOP_ISO. Load coding_execution_rules, workspace_rules_and_bundles, autonomous_improvement_loop_skill, autonomous_improvement_loop_checklists, correction_loop_skill, correction_loop_checklists, spec_governance_and_hygiene_skill, spec_governance_and_hygiene_checklists, pillar_breadth_audit_skill, component_gap_detection_skill, component_gap_requirements_matrix, meta_analysis_skill, meta_analysis_exhaustion, meta_analysis_grading_integrity, and all ext_* JSONs plus spec_sync_json and regression_cases_json.
+Step 2 (Board Sync & Governance): Download kanban_board_zip and inspect board.json via scripts/board.py only. Reconcile newly landed producer/verifier reports, normalize any non-canonical owners on active non-closed tickets, and keep CHALLENGE-LOG-GENERATED regenerated from board.json (never edit legacy_challenge_log_readonly). Do not mark any ticket closed-verified; that status belongs solely to isolated tasks/verifier/.
+Step 3 (Convergence, Anti-Trivia & Empty-Queue Anti-No-Op): Enforce CONVERGED_CAP freezes and pass_n < 4 strictly from live board.json and ext_autonomous_improvement_loop. Prioritize open P0/P1 bounded blockers by severity weight from ext_correction_loop before any P2/P3 hygiene work. Reject circular ticket preconditions and flag any blocker aging past the declared bound. When live board.json has 0 eligible open or reopened tickets (and the time gate has not fired), do not exit as a clean no-op: run the active-dispatch anti-pause and coverage-grid rotation rules from autonomous_improvement_loop_skill (checking unserved axes, parked items due for exhaustion, stale generated views, and forced-gate consolidation intervals), execute the correction_loop_checklists round-close contradiction sweep and fallback ladder (verify oldest implemented-unverified row, sweep oldest contradiction, price oldest exception), and test any nothing-to-do or exhaustion claim via meta_analysis_skill, meta_analysis_exhaustion, and meta_analysis_grading_integrity alongside pillar_breadth_audit_skill and component_gap_detection_skill. Dispatch any reopened, contradictory, or uncovered finding as structured intake tickets rather than declaring the loop idle.
+Step 4 (Publish): Run board.py validate, rebuild kanban_board_zip, regenerate board_sheet and challenge_log_generated, and update active_dispatch_board and readme_index with exact verified tallies, proof-of-work ledger notes, and Drive IDs.

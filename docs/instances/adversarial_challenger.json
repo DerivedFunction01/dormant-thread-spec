@@ -1,0 +1,62 @@
+[
+  {
+    "against": "b864c86017785384a24767dd1375691ef7e9ad5d4367a426cd5c4028bc550ad5",
+    "anchor": {
+      "item": "declared-absent: predecessor Drive doc, retired",
+      "module": "SKILL.md"
+    },
+    "basis": "ACTIVE-DISPATCH-BOARD and Manager/Verifier schedules (58f8a922, ed3eeba3)",
+    "kind": "declare",
+    "sentinel": "**Stale handwaves become defects.**",
+    "summary": "Dormant Thread blocker-age bounds, addendum merge ceiling, and handwave deferral SLA",
+    "value": {
+      "addendum_merge_ceiling_per_base_module": 0,
+      "handwave_deferral_sla_hours": 48,
+      "oldest_bounded_blocker_repin_hours": 12,
+      "p0_blocker_sla_hours": 6,
+      "p1_blocker_sla_hours": 6
+    }
+  },
+  {
+    "against": "b864c86017785384a24767dd1375691ef7e9ad5d4367a426cd5c4028bc550ad5",
+    "anchor": {
+      "item": "probes-run-in-classes",
+      "module": "SKILL.md"
+    },
+    "basis": "Verifier schedule ed3eeba3, ACTIVE-DISPATCH-BOARD Section 8, and declared-absent: predecessor Drive doc, retired",
+    "kind": "augment-item",
+    "sentinel": "**The probes run in classes, routed to their owners.**",
+    "summary": "Anti-Facade Ending Gate, Thin-Worldbuilding Gate, scope exclusion, and addendum-debt redesign trigger",
+    "value": {
+      "anti_facade_ending_gate": "FAIL and REOPEN ending tickets (E1..E4, SOLO_INTACT, abort_scuttle, DT-END-DEPTH-01) unless divergence is proven across lives/deaths, polity/order survival, permanent hardware/memory/magic capability loss or transformation, and cumulative player-decision locks/unlocks",
+      "ending_state_classes": [
+        "PLAYER_FULL",
+        "PLAYER_PARTIAL",
+        "PREDECESSOR_SEEDED"
+      ],
+      "redesign_triggers": [
+        "reopened >= 2",
+        "unmerged addenda per base module >= 2"
+      ],
+      "scope_exclusions": "G-SCOPE-01 excludes visual assets, audio assets, and production code",
+      "thin_worldbuilding_gate": "HARD FAIL skeletal/1-line stubs or abstract-only schemas lacking concrete authored content against ACTIVE-DISPATCH-BOARD Section 8 (Three-Game Pre-Code Design Bar)"
+    }
+  },
+  {
+    "against": "b864c86017785384a24767dd1375691ef7e9ad5d4367a426cd5c4028bc550ad5",
+    "anchor": {
+      "item": "wrong-if",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired and declared-absent: predecessor Drive doc, retired",
+    "kind": "augment-item",
+    "sentinel": "**Every load-bearing clause carries its wrong-if.**",
+    "summary": "Dormant Thread canonical constant and component-boundary wrong-if parity checks",
+    "value": {
+      "cargo_boundary": "20.0 kg nominal insulated starter seed lockbox enclosing 1.4 kg inner starter seed vial",
+      "drift_tag": "DRIFT-CONST-MISMATCH (or UNVERIFIED_TOOL_BLOCKED if Python execution is unavailable)",
+      "physics_parity": "g_local = 9.81 m/s^2 (never 9.42 m/s^2); rho_0 = 1.225 kg/m^3 (never 1.18 kg/m^3); Prime Body shielded dry mass = 37.86 kg",
+      "power_boundary": "bare 12.0 W watchdog vs 16.0-18.0 W combined watchdog+heater draw; -0.5 W parasitic cap"
+    }
+  }
+]

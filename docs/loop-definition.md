@@ -26,6 +26,8 @@ Dispatch precedence, tick cadences per role, and the anti-starvation bound, all 
 
 The recurring governance acts these contracts create (dimension challenges, completeness-map upkeep, re-pins and their propagation acts, regeneration checks) are dispatched work in the governance dispatch class (`governance` in `enums/vocabularies.json`, `dispatch_source`), with capacity reserved for that class in the loop config's dispatch declaration. An obligation with no dispatch class and no reserved capacity is recorded as an unstaffed intention, not landed as an obligation.
 
+The active dispatch register is the board surface owned by the board tool (see `tools/manifest.json`); the predecessor challenge log stands read-only in `archive/` and is never a working register. Convergence bounds bind dispatch: a lane under a declared freeze stays frozen and is never reopened or iterated until the active promotion gate clears, pass caps and freeze states are read from the board and the instance declarations at dispatch time and restated nowhere, and a dispatch candidate with a circular precondition is refused.
+
 ## The pin manifest and the schedule inventory
 
 The pin manifest lives at `loop/pin-manifest.json` and carries, as fields a checker reads: the starter commit, the tree hash, the pinned-at stamp, and a per-file SHA-256 entry for every skill file the loop may read (core, checklists, gap-spec, memory, telemetry, templates, examples). The schedule inventory is generated from the manifest and the loop config (register: `docs/generation-and-lint.md`): every recurring task, the pin it runs under, and its ledger mapping; a task whose pin differs from the repo's current pin lists as stale in the inventory.

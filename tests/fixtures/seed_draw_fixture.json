@@ -1,1 +1,61 @@
-[{"classes":["fixture_class"],"draw_events":[{"decision":"drawn","draw_reason":"empty_cell_no_remainder","no_draw_reason":null,"provenance_class":"external","round":1}],"extracted":[],"provenance_class":"external","remainder":["fixture remainder item"],"remainder_as_of_pin":null,"remainder_staleness_date":null,"seed_id":"SEED-FIXTURE-ALPHA","source":{"kind":"game","locator":"fixture","title":"Fictional fixture game"},"supplies":["fixture_axis"]},{"classes":["fixture_class"],"draw_events":[{"decision":"refused","draw_reason":null,"no_draw_reason":"remainder_covers_cell","round":1}],"extracted":[],"provenance_class":"external","remainder":["fixture remainder item"],"remainder_as_of_pin":null,"remainder_staleness_date":null,"seed_id":"SEED-FIXTURE-BETA","source":{"kind":"book","locator":"fixture","title":"Fictional fixture book"},"supplies":["fixture_axis"]}]
+[
+  {
+    "classes": [
+      "fixture_class"
+    ],
+    "draw_events": [
+      {
+        "decision": "drawn",
+        "draw_reason": "empty_cell_no_remainder",
+        "no_draw_reason": null,
+        "provenance_class": "external",
+        "round": 1
+      }
+    ],
+    "extracted": [],
+    "provenance_class": "external",
+    "remainder": [
+      "fixture remainder item"
+    ],
+    "remainder_as_of_pin": null,
+    "remainder_staleness_date": null,
+    "seed_id": "SEED-FIXTURE-ALPHA",
+    "source": {
+      "kind": "game",
+      "locator": "fixture",
+      "title": "Fictional fixture game"
+    },
+    "supplies": [
+      "fixture_axis"
+    ]
+  },
+  {
+    "classes": [
+      "fixture_class"
+    ],
+    "draw_events": [
+      {
+        "decision": "refused",
+        "draw_reason": null,
+        "no_draw_reason": "remainder_covers_cell",
+        "round": 1
+      }
+    ],
+    "extracted": [],
+    "provenance_class": "external",
+    "remainder": [
+      "fixture remainder item"
+    ],
+    "remainder_as_of_pin": null,
+    "remainder_staleness_date": null,
+    "seed_id": "SEED-FIXTURE-BETA",
+    "source": {
+      "kind": "book",
+      "locator": "fixture",
+      "title": "Fictional fixture book"
+    },
+    "supplies": [
+      "fixture_axis"
+    ]
+  }
+]

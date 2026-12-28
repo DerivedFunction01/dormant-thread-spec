@@ -8,7 +8,7 @@ The form difference is recorded in the build notes for the coordinator
 delta record.
 
 Implemented mechanically: L-08, L-09, L-10, L-11, L-14, L-22, L-23, L-24,
-plus two named mechanical subsets, L-03S (superseded-term subset) and
+L-25, L-27, plus two named mechanical subsets, L-03S (superseded-term subset) and
 L-16S (unchallenged-dimension subset). Every other register row is
 reported as declared-not-implemented with its register ID, never skipped
 silently.
@@ -41,6 +41,7 @@ DECLARED_NOT_IMPLEMENTED = [
     {"lint_id": "L-19", "reason": "named in register; round telemetry is loop-operational state, not present at founding"},
     {"lint_id": "L-20", "reason": "named in register; blocked aging is loop-operational state, not present at founding"},
     {"lint_id": "L-21", "reason": "named in register; operating-cost computation needs the loop config measure, unset at founding"},
+    {"lint_id": "L-26", "reason": "named in register; prompt strings stand in tasks/ since the tasks migration, and the mechanical subset (hashes, harness identifiers, spacing marks) runs as L-27; the judgment remainder is snapshot labels and frozen lists inside body prose"},
 ]
 
 ALLOWED_URLS = [
@@ -71,7 +72,12 @@ ASSET_SCHEMA_MAP = {
     "seeds.json": "seed-register.schema.json",
     "classes.json": "class-register.schema.json",
     "protagonist.json": "protagonist.schema.json",
-    "zones.json": "spatial.schema.json",
+    "map.json": "map.schema.json",
+}
+
+JSONL_SCHEMA_MAP = {
+    "zones.jsonl": "zones.schema.json",
+    "routes.jsonl": "routes.schema.json",
 }
 
 
@@ -209,6 +215,27 @@ def check_l09_l10(root: Path, findings: list, unchecked: list) -> None:
                 extra = set(data) - props
                 if extra and "Additional properties" in error.message:
                     findings.append(finding("L-10", "drift", asset, root, f"keys without schema: {sorted(extra)}"))
+    if assets_dir.exists():
+        for table in sorted(assets_dir.rglob("*.jsonl")):
+            schema_name = JSONL_SCHEMA_MAP.get(table.name)
+            if not schema_name:
+                continue
+            schema_path = root / "data" / "schemas" / schema_name
+            schema = load_json(schema_path)
+            if schema is None:
+                findings.append(finding("L-09", "drift", table, root, "record schema is not valid JSON"))
+                continue
+            validator = Draft202012Validator(schema)
+            for lineno, line in enumerate(table.read_text(encoding="utf-8").splitlines(), start=1):
+                if not line.strip():
+                    continue
+                try:
+                    record = json.loads(line)
+                except Exception:
+                    findings.append(finding("L-09", "drift", table, root, f"record on line {lineno} is not valid JSON"))
+                    continue
+                for error in sorted(validator.iter_errors(record), key=lambda e: list(e.path)):
+                    findings.append(finding("L-09", "drift", table, root, f"schema conformance line {lineno}: {error.message} at {list(error.path)}"))
 
 
 def check_l11(root: Path, findings: list) -> None:
@@ -238,7 +265,7 @@ def check_l11(root: Path, findings: list) -> None:
             for row in own:
                 if isinstance(row, dict) and isinstance(row.get("seed_id"), str):
                     local_known.add(row["seed_id"])
-        for ref in sorted(set(re.findall(r"SEED-[A-Z0-9][A-Z0-9-]*", text))):
+        for ref in sorted(set(re.findall(r"(?<![A-Za-z0-9-])SEED-[A-Z0-9][A-Z0-9-]*(?![A-Za-z0-9-]|\.md)", text))):
             if ref not in local_known:
                 findings.append(finding("L-11", "drift", path, root, f"seed reference {ref} is not in the seed register"))
 
@@ -344,6 +371,40 @@ def check_l24(root: Path, findings: list) -> None:
                 findings.append(finding("L-24", "drift", path, root, f"absolute path outside repo at line {lineno}: {match}"))
 
 
+def check_l25(root: Path, findings: list) -> None:
+    for path in iter_files(root, {".json"}) or []:
+        rel = path.relative_to(root)
+        if rel.parts and rel.parts[0] == "skills":
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        stripped = text.strip()
+        if not stripped or stripped in ("[]", "{}"):
+            continue
+        if len(stripped.splitlines()) != 1:
+            continue
+        if load_json(path) is None:
+            continue
+        findings.append(finding("L-25", "drift", path, root, "JSON file parses but stands on a single line; the printed form is required (canonical-form rule (j))"))
+
+
+def check_l27(root: Path, findings: list) -> None:
+    tasks_dir = root / "tasks"
+    if not tasks_dir.exists():
+        return
+    patterns = [
+        (re.compile(r"\b[0-9a-f]{64}\b"), "hash in a canonical task file"),
+        (re.compile(r"schedule_id"), "schedule_id string in a canonical task file"),
+        (re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b"), "harness identifier in a canonical task file"),
+        (re.compile(r":\d{2}\b"), "minute-mark spacing in a canonical task file"),
+        (re.compile(r"minute_marks"), "spacing marks in a canonical task file"),
+    ]
+    for path in sorted(tasks_dir.rglob("TASK.md")):
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        for pattern, message in patterns:
+            if pattern.search(text):
+                findings.append(finding("L-27", "drift", path, root, message))
+
+
 def check_l03s(root: Path, findings: list) -> None:
     patterns = [re.compile(r"Prime Body is a quadruped", re.IGNORECASE), re.compile(r"quadruped Prime Body", re.IGNORECASE), re.compile(r"Prime Body[^\n]{0,30}quadruped form", re.IGNORECASE)]
     for path in iter_files(root, {".md", ".txt", ".json"}) or []:
@@ -385,8 +446,10 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l22(root, findings)
     check_l23(root, findings)
     check_l24(root, findings)
+    check_l25(root, findings)
     check_l03s(root, findings)
     check_l16s(root, findings)
+    check_l27(root, findings)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,

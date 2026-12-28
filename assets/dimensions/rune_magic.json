@@ -1,13 +1,55 @@
 {
   "class_id": "rune_magic",
   "class_kind": "open",
-  "axes": [],
+  "axes": [
+    {
+      "axis_id": "casting_mode",
+      "form": "vocabulary",
+      "values": [
+        "INSCRIBED",
+        "CHANNELED",
+        "AMBIENT_RESONANCE",
+        "STORED_GLYPH",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived from LANE-B rune casting modes; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "cost_channel",
+      "form": "vocabulary",
+      "values": [
+        "MANA_POOL",
+        "COMPUTE_BUDGET",
+        "MATERIAL_REAGENT",
+        "FATIGUE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived from LANE-B rune cost channels; pending independent challenger and owner sign-off."
+    }
+  ],
   "challenge": {
     "last_round": 0,
-    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
-    "records": []
+    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "records": [
+      {
+        "round": 0,
+        "candidate_axis": "casting_mode",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "cost_channel",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "battery_zero_recovery",
+        "outcome": "axis_refused",
+        "reason": "Owned by data/slices/slice_05_zero_battery_failure_recovery.json."
+      }
+    ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Founding dimension challenge derives the enumeration for this class: existing axes re-enumerated from the class instances and seed rows, candidate axes proposed from seeds and analogous classes, each candidate adopted or refused with a reason (docs/expansion.md, dimension register and its challenge)."
+    "rederivation_trigger": "Grounded in docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
   }
 }

@@ -1917,5 +1917,172 @@
     ],
     "draw_events": [],
     "provenance_class": "self_generated"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-1",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Open-world sandbox traversal gaps (road grading, watercraft, winches/ziplines, cargo sleds, pack animals, Valheim thread transfer)",
+      "locator": "docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md"
+    },
+    "supplies": [
+      "historical audit cross-reference: Open-world sandbox traversal gaps (road grading, watercraft, winches/ziplines, cargo sleds, pack animals, Valheim thread transfer)"
+    ],
+    "extracted": [],
+    "remainder": [
+      "full original audit prose retired to archive; re-extract only if a new design decision requires it"
+    ],
+    "classes": [
+      "mobility",
+      "vehicles"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-5",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Adaptive drift fallback (E3), dual-quota mass budgeting (E2), and one-way risk-commitment transit (E8)",
+      "locator": "docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md"
+    },
+    "supplies": [
+      "historical audit cross-reference: Adaptive drift fallback (E3), dual-quota mass budgeting (E2), and one-way risk-commitment transit (E8)"
+    ],
+    "extracted": [],
+    "remainder": [
+      "full original audit prose retired to archive; re-extract only if a new design decision requires it"
+    ],
+    "classes": [
+      "rune_magic_vm",
+      "factions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-7",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Faction institutional trust and verification delta rules (Cards G4 and G5)",
+      "locator": "docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md"
+    },
+    "supplies": [
+      "historical audit cross-reference: Faction institutional trust and verification delta rules (Cards G4 and G5)"
+    ],
+    "extracted": [],
+    "remainder": [
+      "full original audit prose retired to archive; re-extract only if a new design decision requires it"
+    ],
+    "classes": [
+      "factions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-9",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Quarantine boundary and discrepancy accounting precedents (Cards I1, I2, I3)",
+      "locator": "docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md"
+    },
+    "supplies": [
+      "historical audit cross-reference: Quarantine boundary and discrepancy accounting precedents (Cards I1, I2, I3)"
+    ],
+    "extracted": [],
+    "remainder": [
+      "full original audit prose retired to archive; re-extract only if a new design decision requires it"
+    ],
+    "classes": [
+      "factions",
+      "settlements"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-10",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Civic faction reputation weights and thresholds (Cards J7, J8, J9)",
+      "locator": "docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md"
+    },
+    "supplies": [
+      "historical audit cross-reference: Civic faction reputation weights and thresholds (Cards J7, J8, J9)"
+    ],
+    "extracted": [],
+    "remainder": [
+      "full original audit prose retired to archive; re-extract only if a new design decision requires it"
+    ],
+    "classes": [
+      "factions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-14",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Prototype-to-commodity manufacturing lag, mispricing motif, and Outer Wilds N-series discovery rules",
+      "locator": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md"
+    },
+    "supplies": [
+      "historical audit cross-reference: Prototype-to-commodity manufacturing lag, mispricing motif, and Outer Wilds N-series discovery rules"
+    ],
+    "extracted": [],
+    "remainder": [
+      "full original audit prose retired to archive; re-extract only if a new design decision requires it"
+    ],
+    "classes": [
+      "storyline_spine",
+      "crafting",
+      "factions"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-29",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Act 1 passive hardware, power, locker separation, and spare hardware accounting (Cards AC2 to AC5)",
+      "locator": "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md"
+    },
+    "supplies": [
+      "historical audit cross-reference: Act 1 passive hardware, power, locker separation, and spare hardware accounting (Cards AC2 to AC5)"
+    ],
+    "extracted": [],
+    "remainder": [
+      "full original audit prose retired to archive; re-extract only if a new design decision requires it"
+    ],
+    "classes": [
+      "hardware_specs",
+      "mission_manifest_isru"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-GAP-AUDIT-32",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Erie Canal bank-maintenance regimes and pound-reach drawdown precedents (Cards AF1 to AF3)",
+      "locator": "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md"
+    },
+    "supplies": [
+      "historical audit cross-reference: Erie Canal bank-maintenance regimes and pound-reach drawdown precedents (Cards AF1 to AF3)"
+    ],
+    "extracted": [],
+    "remainder": [
+      "full original audit prose retired to archive; re-extract only if a new design decision requires it"
+    ],
+    "classes": [
+      "hardware_specs",
+      "zones"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
   }
 ]

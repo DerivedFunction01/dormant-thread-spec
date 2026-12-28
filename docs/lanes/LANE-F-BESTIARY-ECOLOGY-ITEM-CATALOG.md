@@ -456,7 +456,7 @@ B-25: Null-Moth / Static-Flutterer [OPT] [NEW]
 B-26: Errant Unit [CORE] [Inherited Lane C Arch 6]
 * Niche: Damaged or stale-order predecessor units (Spot 33.8 kg or B2 60 kg chassis) executing broken geofence/patrol/dig loops.
 * Zone / Act / Time-of-Day: Z1, Z2, Z3 / Act 1 (zero human contact; uncrewed predecessor hardware) / Continuous until battery <12% -> mandatory 30 min static sleep.
-* Body Mass (kg): 33.8 kg (Spot-class) or 60.0 kg (B2-class).
+* Body Mass (kg): 33.8 kg (predecessor Spot-class auxiliary unit) or 60.0 kg (predecessor B2-class auxiliary unit).
 * Armor / Hide Penetration Threshold (J and Obliquity): Factory composite/Al shell equiv 1.6 mm mild steel: 118 J straight-on (166 J at 45 deg); exposed hip cameras/battery latches 32 J.
 * Sensory Modalities: Narrow LiDAR wedge 35 m (occluded by dust >10%/hr); acoustic mic 22 m; UHF beacon ping 120 m. Blind spots mirror real Spot hip geometry.
 * Attack Impulse (J) and Reach: Non-lethal shove 95 J (Spot) / 280 J ram (B2); tool-equipped variants deliver 39.6 m/s captive-bolt puncture if cornered; reach 1.0 to 1.5 m.

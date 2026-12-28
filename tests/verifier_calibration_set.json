@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "set_id": "BEGIN-01-VERIFIER-CALIBRATION-2026-12-28",
+  "status": "IMPLEMENTED_UNVERIFIED",
+  "custodian_role": "verifier",
+  "producer_session_id": "producer-2026-12-28-pass2",
+  "verifier_session_id": null,
+  "frozen_at_base_commit": "8a529e457387e106136d5e099a2cbd96fa20eb78",
+  "correction_register_ref": "archive/CHALLENGE-LOG.md",
+  "separation_rule": "Custodian role is verifier. Producers may not modify expected verdicts or remove calibration cases.",
+  "cases": [
+    {
+      "case_id": "CAL-01",
+      "category": "planted_drift_prime_body",
+      "target": "tests/fixtures/drift_lane_fixture.md",
+      "detector": "tools/gate/check.py:L-03S",
+      "expected_outcome": "FAIL_CONVICTION",
+      "note": "Intentional fixture applying superseded term quadruped to Prime Body."
+    },
+    {
+      "case_id": "CAL-02",
+      "category": "unchallenged_dimension_register",
+      "target": "tests/fixtures/dimension_challenge_fixture.json",
+      "detector": "tools/gate/check.py:L-16S",
+      "expected_outcome": "FAIL_CONVICTION",
+      "note": "Intentional fixture with axes present and empty challenge.records."
+    },
+    {
+      "case_id": "CAL-03",
+      "category": "gm_kit_regression_r2",
+      "target": "tests/gm_kit_regression_fixture_r2.json",
+      "detector": "sim/dt_sim_validator.py --gm-kit-check",
+      "expected_outcome": "PASS_ZERO_ERRORS",
+      "note": "Canonical GM-kit regression baseline."
+    },
+    {
+      "case_id": "CAL-04",
+      "category": "storyline_graph_integrity",
+      "target": "graph/storyline.json",
+      "detector": "graph/validate_graph.py",
+      "expected_outcome": "PASS_ZERO_FINDINGS",
+      "note": "Verifies nodes, edges, and flags consistency."
+    },
+    {
+      "case_id": "CAL-05",
+      "category": "ssot_invariants",
+      "target": "sim/dormant_thread_ssot.py",
+      "detector": "sim/dormant_thread_ssot.py",
+      "expected_outcome": "PASS",
+      "note": "Verifies endings count, mana_compute_origin defaults, comm_stage range, ep_slots, and retired NPC count."
+    }
+  ]
+}

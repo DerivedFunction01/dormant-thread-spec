@@ -24,23 +24,23 @@ No round runs until every item is checked with its evidence named. A checked ite
 ## Registers
 
 - [x] Class register complete: every content class declared finite or open, with its temporal mode and work modes both stated, and, for open classes, its coverage axes.
-- [ ] Dimension registers exist for every open class, each with a founding challenge record. Open under BEGIN-05: first_contact and settlements carry founding challenge records from this programme; the remaining open classes' challenges are charged there.
+- [ ] Dimension registers exist for every open class, each with a founding challenge record. `IMPLEMENTED_UNVERIFIED` under BEGIN-05: all 20 remaining open-class registers populated in `assets/dimensions/*.json` grounded in repo lanes (zero L-16S convictions on canonical registers); independent verifier challenge and owner sign-off remain pending (`producer_session_id: producer-2026-12-28-pass2`).
 - [ ] Seed register enumerated: every seed reference a row with extracted and remainder stated. Open under MERGE-05: the bare seed-audit references in the lane specifications await the founding seed extraction act charged there.
-- [ ] Regression set holds the owner correction register whole, under a named custodian the proposer cannot act as. Open under BEGIN-01: the set as constituted holds replay cases, not the correction register whole (which stands in archive/CHALLENGE-LOG.md), and no custodian is named.
-- [ ] Verifier calibration set exists and is frozen in the same act as the regression set, under the same custodian. Open under BEGIN-01: no calibration set stands in the tree.
+- [ ] Regression set holds the owner correction register whole, under a named custodian the proposer cannot act as. `IMPLEMENTED_UNVERIFIED` under BEGIN-01: `tests/regression_constitution.md` links `archive/CHALLENGE-LOG.md` under custodian role `verifier`; awaiting independent verifier session (`verifier_session_id != producer_session_id`).
+- [ ] Verifier calibration set exists and is frozen in the same act as the regression set, under the same custodian. `IMPLEMENTED_UNVERIFIED` under BEGIN-01: `tests/verifier_calibration_set.json` frozen under custodian role `verifier`; awaiting independent verifier sign-off.
 - [x] Class register exists as `assets/classes.json` under its schema, every content class declared with kind, temporal mode, work modes, representation form, and owner role; every parked class names its debt figure, interest measure, and unparking rule, or declares no debt because its only interest measure is age.
 - [x] Dimension registers and coverage grids exist for every open class, at their declared locations under their schemas.
 - [x] Every canonical JSON carries its completeness declaration and extension annotation, and the founding exhaustiveness challenge (`checklists/json-exhaustiveness.md`) has run over the whole set, including `assets/classes.json` against the predecessor lane set and the seed supplies, with candidate classes recorded as admissions or refusals. Founding record: ledger/FOUNDING-EXHAUSTIVENESS-2026-12-28.md (no candidate class proposed; no refusal owed).
-- [ ] Schedule inventory generates from the loop config and the schedule records. Inventory generation is open under BEGIN-03.
+- [ ] Schedule inventory generates from the loop config and the schedule records. `IMPLEMENTED_UNVERIFIED` under BEGIN-03: `loop/schedule_inventory.md` generated from `loop/config.json` with grouped ADR-012 skill paths (zero L-23 restatement findings); producer_session_id `producer-2026-12-28-pass3`, awaiting independent verifier sign-off.
 
 ## Rehearsal (executed output, not narration)
 
 - [x] Planted drift fixture of the protagonist-body class caught by its mapped detector. Gate run of this act: L-03S convicts tests/fixtures/drift_lane_fixture.md.
-- [ ] Fixture round draws a seed under the policy and refuses a seed under the policy; both draw events recorded. Open under FOUND-REHEARSAL-07.
-- [ ] Fixture augmentation pass refused by the depth gate: the fixture's yield is recorded as none on every figure (new properties, new dimensions, new relations, connectivity links) and it fails the substantive test in `docs/expansion.md` (no new edge to existing content, no state consequence); the refusal names both the yield figures and the refusing test. Open under FOUND-REHEARSAL-07.
-- [ ] Fixture addition refused for an unchallenged dimension register. Open under FOUND-REHEARSAL-07.
-- [ ] The dormant-shaped probes (a shallow pass with high prose and zero decisions, a repeat of a closed item under a new label, a drifted canonical value on an executing face) are run as probe rounds, each caught by its mapped detector. Open under FOUND-REHEARSAL-07.
-- [ ] Rollback rehearsal executed and recorded. Open under FOUND-REHEARSAL-07.
+- [ ] Fixture round draws a seed under the policy and refuses a seed under the policy; both draw events recorded. `IMPLEMENTED_UNVERIFIED` under FOUND-REHEARSAL-07: executed and recorded in `ledger/FOUNDING-REHEARSAL-2026-12-28.md`; awaiting independent verifier sign-off.
+- [ ] Fixture augmentation pass refused by the depth gate: the fixture's yield is recorded as none on every figure (new properties, new dimensions, new relations, connectivity links) and it fails the substantive test in `docs/expansion.md` (no new edge to existing content, no state consequence); the refusal names both the yield figures and the refusing test. `IMPLEMENTED_UNVERIFIED` under FOUND-REHEARSAL-07: executed and recorded in `ledger/FOUNDING-REHEARSAL-2026-12-28.md`; awaiting independent verifier sign-off.
+- [ ] Fixture addition refused for an unchallenged dimension register. `IMPLEMENTED_UNVERIFIED` under FOUND-REHEARSAL-07: `L-16S` conviction of `tests/fixtures/dimension_challenge_fixture.json` recorded in `ledger/FOUNDING-REHEARSAL-2026-12-28.md`; awaiting independent verifier sign-off.
+- [ ] The dormant-shaped probes (a shallow pass with high prose and zero decisions, a repeat of a closed item under a new label, a drifted canonical value on an executing face) are run as probe rounds, each caught by its mapped detector. `IMPLEMENTED_UNVERIFIED` under FOUND-REHEARSAL-07: all three probes recorded in `ledger/FOUNDING-REHEARSAL-2026-12-28.md`; awaiting independent verifier sign-off.
+- [ ] Rollback rehearsal executed and recorded. `IMPLEMENTED_UNVERIFIED` under FOUND-REHEARSAL-07: `git revert` rehearsal recorded in `ledger/FOUNDING-REHEARSAL-2026-12-28.md`; awaiting independent verifier sign-off.
 
 ## Instance discipline
 

@@ -1,13 +1,56 @@
 {
   "class_id": "bestiary",
   "class_kind": "open",
-  "axes": [],
+  "axes": [
+    {
+      "axis_id": "threat_tier",
+      "form": "vocabulary",
+      "values": [
+        "AMBIENT",
+        "OPPORTUNISTIC",
+        "TERRITORIAL",
+        "APEX",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived from LANE-F fauna ecology tiers; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "biome_affinity",
+      "form": "vocabulary",
+      "values": [
+        "TEMPERATE",
+        "ALPINE",
+        "ARID",
+        "SUBTERRANEAN",
+        "WETLAND",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived from LANE-F habitat bindings; pending independent challenger and owner sign-off."
+    }
+  ],
   "challenge": {
     "last_round": 0,
-    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
-    "records": []
+    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "records": [
+      {
+        "round": 0,
+        "candidate_axis": "threat_tier",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "biome_affinity",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "prime_body_form",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/protagonist.json (single-owner rule); not a bestiary axis."
+      }
+    ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Founding dimension challenge derives the enumeration for this class: existing axes re-enumerated from the class instances and seed rows, candidate axes proposed from seeds and analogous classes, each candidate adopted or refused with a reason (docs/expansion.md, dimension register and its challenge)."
+    "rederivation_trigger": "Grounded in docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
   }
 }

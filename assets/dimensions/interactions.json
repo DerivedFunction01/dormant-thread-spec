@@ -1,13 +1,57 @@
 {
   "class_id": "interactions",
   "class_kind": "open",
-  "axes": [],
+  "axes": [
+    {
+      "axis_id": "interaction_channel",
+      "form": "vocabulary",
+      "values": [
+        "VERBAL",
+        "GESTURAL",
+        "SIGNAL_DEVICE",
+        "TRANSACTION",
+        "ENVIRONMENTAL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived from LANE-K interaction channels; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "trust_delta_band",
+      "form": "vocabulary",
+      "values": [
+        "SEVERE_LOSS",
+        "MINOR_LOSS",
+        "NEUTRAL",
+        "MINOR_GAIN",
+        "MAJOR_GAIN",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived from LANE-K relational delta bands; pending independent challenger and owner sign-off."
+    }
+  ],
   "challenge": {
     "last_round": 0,
-    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
-    "records": []
+    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "records": [
+      {
+        "round": 0,
+        "candidate_axis": "interaction_channel",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "trust_delta_band",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_catalyst_type",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/first_contact.json (single-owner rule)."
+      }
+    ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Founding dimension challenge derives the enumeration for this class: existing axes re-enumerated from the class instances and seed rows, candidate axes proposed from seeds and analogous classes, each candidate adopted or refused with a reason (docs/expansion.md, dimension register and its challenge)."
+    "rederivation_trigger": "Grounded in docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
   }
 }

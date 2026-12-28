@@ -5,7 +5,7 @@
       "task_folder": "manager",
       "title": "Manage Dormant Thread dispatch board",
       "schedule_id": "58f8a922-fee7-4c88-965f-cde0d3b4e9f8",
-      "payload_role": "manager_00_30",
+      "payload_role": "manager",
       "cadence": {
         "interval": "30m",
         "minute_marks": [
@@ -14,16 +14,16 @@
         ],
         "summary": "Every 30 minutes around :00 and :30"
       },
-      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.manager_00_30.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/manager/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.manager.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
       "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "status": "STATUS_ACTIVE"
+      "status": "STATUS_PAUSED"
     },
     {
       "task_folder": "narrative",
       "title": "Execute Dormant Thread narrative tickets",
       "schedule_id": "a98ed691-ebd8-47ee-aa42-cd95d9d7a157",
-      "payload_role": "narrative_15_45",
+      "payload_role": "narrative",
       "cadence": {
         "interval": "30m",
         "minute_marks": [
@@ -32,16 +32,16 @@
         ],
         "summary": "Every 30 minutes around :15 and :45"
       },
-      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.narrative_15_45.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/narrative/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.narrative.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
       "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "status": "STATUS_ACTIVE"
+      "status": "STATUS_PAUSED"
     },
     {
       "task_folder": "playthrough",
       "title": "Run Dormant Thread simulated playthrough",
       "schedule_id": "609e1355-91e5-421a-8daa-0aba668f8dfd",
-      "payload_role": "playthrough_02",
+      "payload_role": "playthrough",
       "cadence": {
         "interval": "2h",
         "minute_marks": [
@@ -49,16 +49,16 @@
         ],
         "summary": "Every 2 hours around :02"
       },
-      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.playthrough_02.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/playthrough/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.playthrough.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
       "channel_conversation_id": "c_a7115f7ccc9324a2",
-      "status": "STATUS_ACTIVE"
+      "status": "STATUS_PAUSED"
     },
     {
       "task_folder": "sim-harness",
       "title": "Evolve Dormant Thread sim harness",
       "schedule_id": "b4dafe4c-2ed7-4094-b5fa-dccf5820808e",
-      "payload_role": "sim_harness_32",
+      "payload_role": "sim_harness",
       "cadence": {
         "interval": "2h",
         "minute_marks": [
@@ -66,16 +66,16 @@
         ],
         "summary": "Every 2 hours around :32"
       },
-      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.sim_harness_32.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/sim-harness/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.sim_harness.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
       "channel_conversation_id": "c_a7115f7ccc9324a2",
-      "status": "STATUS_ACTIVE"
+      "status": "STATUS_PAUSED"
     },
     {
       "task_folder": "systems",
       "title": "Execute Dormant Thread systems tickets",
       "schedule_id": "5fb03415-5b3d-4b06-92fe-417e22c03f13",
-      "payload_role": "systems_05_35",
+      "payload_role": "systems",
       "cadence": {
         "interval": "30m",
         "minute_marks": [
@@ -84,16 +84,16 @@
         ],
         "summary": "Every 30 minutes around :05 and :35"
       },
-      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.systems_05_35.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/systems/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.systems.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
       "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "status": "STATUS_ACTIVE"
+      "status": "STATUS_PAUSED"
     },
     {
       "task_folder": "verifier",
       "title": "Verify Dormant Thread tickets independently",
       "schedule_id": "ed3eeba3-c60c-45fd-af48-01087e7df016",
-      "payload_role": "verifier_25_55",
+      "payload_role": "verifier",
       "cadence": {
         "interval": "30m",
         "minute_marks": [
@@ -102,16 +102,16 @@
         ],
         "summary": "Every 30 minutes around :25 and :55"
       },
-      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.verifier_25_55.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/verifier/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.verifier.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
       "channel_conversation_id": "c_5680c7837f485249",
-      "status": "STATUS_ACTIVE"
+      "status": "STATUS_PAUSED"
     },
     {
       "task_folder": "world-merger",
       "title": "Merge addenda and world tickets",
       "schedule_id": "67dc4e3d-a2af-421a-b2f7-800f28071ebd",
-      "payload_role": "world_merger_05_35",
+      "payload_role": "world_merger",
       "cadence": {
         "interval": "30m",
         "minute_marks": [
@@ -120,10 +120,10 @@
         ],
         "summary": "Every 30 minutes around :05 and :35"
       },
-      "bootstrap_prompt": "Read dormant-thread-core-payload.json inside Google Drive folder 1nSPA0wjqw7lfcIfef3I_aTlUFP2Hq9c0 (.gemini/Dormant Thread/tasks/payloads/), verify the JSON parses cleanly, apply its `shared` (`doc_ids`, `rules`, `latest_checkpoint`), and execute `roles.world_merger_05_35.on_trigger_prompt` verbatim as your complete instruction set. Fail closed if Google Drive is unreachable or the payload file is missing, unreadable, or invalid JSON: do not run stale or partial logic, and report the read error.",
+      "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/world-merger/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.world_merger.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
       "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "status": "STATUS_ACTIVE"
+      "status": "STATUS_PAUSED"
     }
   ],
   "inactive_inventory": [
@@ -167,5 +167,57 @@
       "schedule_id": "18face10-9803-4ac1-a349-d01e97dbb2d2",
       "trigger": "every hour, previous generation, paused"
     }
-  ]
+  ],
+  "intake_contract": {
+    "layout": "flat_four_folder_transport",
+    "area_subfolders_allowed": false,
+    "folders": [
+      "inbox/unread/",
+      "inbox/claimed/",
+      "inbox/processed/",
+      "inbox/rejected/"
+    ],
+    "claim_lease_ttl_sec": 900,
+    "claim_max_attempts": 3,
+    "reject_reason_codes": [
+      "SHA_MISMATCH",
+      "MISSING_SIDECAR",
+      "DOC_CONVERSION",
+      "STALE_BASE",
+      "METADATA_MISMATCH",
+      "GATE_FAIL",
+      "CONFLICT",
+      "CLAIM_TIMEOUT"
+    ],
+    "stem_format": "<YYYYMMDDTHHMMSSZ>-<short_sha>-<producer_id>",
+    "atomic_upload_order": [
+      "<stem>.bundle (application/octet-stream, verify read-back size + SHA-256)",
+      "<stem>.sha256 (application/octet-stream, never text/plain, verify read-back bytes)",
+      "<stem>.meta.json (uploaded last as sole commit marker)"
+    ],
+    "meta_json_fields": [
+      "schema_version",
+      "bundle_name",
+      "bundle_sha256",
+      "base_commit",
+      "head_commit",
+      "producer_session_id",
+      "created_at_utc",
+      "declared_priority",
+      "declared_areas"
+    ],
+    "untrusted_metadata_rule": "declared_areas and declared_priority are hints only; integrator computes canonical touched paths via git diff --name-only <base_commit>..<head_commit> and records METADATA_MISMATCH if tools/gate/, ledger/, sim/, or graph/ is omitted.",
+    "priority_sort": [
+      "verified_blocker_tier (L-03S, founding gates, tools/gate/, sim/, graph/)",
+      "freshness (base_commit == origin/master first)",
+      "oldest created_at_utc first (FIFO anti-starvation)"
+    ],
+    "staleness_ttl": {
+      "soft_warn_age_hours": 48,
+      "soft_warn_commits_behind": 20,
+      "hard_reject_age_days": 7,
+      "hard_reject_commits_behind": 50,
+      "hard_reject_reason_code": "STALE_BASE"
+    }
+  }
 }

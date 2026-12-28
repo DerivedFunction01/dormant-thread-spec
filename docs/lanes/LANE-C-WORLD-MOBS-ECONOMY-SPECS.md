@@ -252,7 +252,7 @@ Archetype 5: Bog Leech / Spore-Shroud Crawler (Wet-Zone Ambusher)
 * Deterministic Counter-Adaptation Rule (No LLM): Tracks causeway_crossings (int). After 3 crossings through the same shallow channel within 5 days, colony migrates densely into that specific 10 m span (density_mult x2.0), rewarding players who alternate wet vs. high-root routes.
 Archetype 6: Errant Unit (Drifting Predecessor Automaton)
 * Ecological Niche: Wrecked, damaged, or stale-order predecessor units (Spot or B2-class chassis) executing broken autonomous loop orders (perimeter sweep, trench dig, beacon guard) across Zones 1, 2, 3.
-* Body Mass (kg): 33.8 kg (Spot-class variant) or 60 kg (B2-class variant).
+* Body Mass (kg): 33.8 kg (predecessor Spot-class auxiliary variant) or 60 kg (predecessor B2-class auxiliary variant).
 * Penetration Threshold (J and Obliquity): Factory composite/aluminum shell equiv to 1.6 mm mild steel (118 J straight-on, 166 J at 45 deg); exposed hip cameras/battery latches 32 J.
 * Locomotion Speed / Climb: Degraded 1.1 m/s (Spot) or 2.2 m/s (B2) due to joint wear; climbs 28 deg to 38 deg.
 * Sensory Modalities: Narrow working LiDAR wedge (35 m, occluded by dust squalls >10%/hr), acoustic mic (22 m), local UHF beacon ping (120 m). Blind spots mirror real Spot hip-camera geometry.

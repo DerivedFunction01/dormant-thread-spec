@@ -109,6 +109,42 @@ def render_status(rows: list[dict[str, Any]], fp: str) -> str:
     return "\n".join(lines)
 
 
+
+
+def propose_row(path: Path, row: dict[str, Any]) -> dict[str, Any]:
+    """Append a worker-branch defect ticket with a content-addressed ID and no seq."""
+    if not row.get("id"):
+        seed = json.dumps(row, sort_keys=True).encode("utf-8")
+        row["id"] = f"WT-{hashlib.sha256(seed).hexdigest()[:12]}"
+    row.pop("seq", None)
+    row["integration_state"] = "pending_integration"
+    return append_row(path, row)
+
+
+def integrate_rows(master_path: Path, worker_rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Single-integrator merge: deduplicate by ticket id and assign monotonic integer seq."""
+    existing = read_rows(master_path)
+    seen_ids = {r.get("id") for r in existing if r.get("id")}
+    max_seq = max((int(r["seq"]) for r in existing if isinstance(r.get("seq"), int)), default=0)
+    added = 0
+    skipped = 0
+    for wr in worker_rows:
+        tid = wr.get("id")
+        if tid and tid in seen_ids:
+            skipped += 1
+            continue
+        row = dict(wr)
+        if not row.get("id"):
+            seed = json.dumps(row, sort_keys=True).encode("utf-8")
+            row["id"] = f"WT-{hashlib.sha256(seed).hexdigest()[:12]}"
+        max_seq += 1
+        row["seq"] = max_seq
+        row["integration_state"] = "integrated"
+        append_row(master_path, row)
+        seen_ids.add(row["id"])
+        added += 1
+    return {"added": added, "skipped_duplicates": skipped, "new_max_seq": max_seq}
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Ledger tool")
     parser.add_argument("--ledger", type=Path, default=DEFAULT_LEDGER)
@@ -125,6 +161,12 @@ def main(argv: list[str] | None = None) -> int:
     transition_parser.add_argument("--title")
     sub.add_parser("list")
     sub.add_parser("tally")
+    propose_parser = sub.add_parser("propose", help="Append worker-branch ticket with content-addressed ID and no seq")
+    propose_parser.add_argument("json_row", help="JSON object string representing the defect ticket")
+
+    integrate_parser = sub.add_parser("integrate", help="Single-integrator merge allocating monotonic seq")
+    integrate_parser.add_argument("worker_jsonl", type=Path, help="Path to worker-branch JSONL file")
+
     status_parser = sub.add_parser("status")
     status_parser.add_argument("--output", type=Path, default=DEFAULT_STATUS)
     args = parser.parse_args(argv)
@@ -155,6 +197,14 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "tally":
         print(json.dumps(tally_rows(rows), indent=2, sort_keys=True))
+        return 0
+    if args.command == "propose":
+        row = propose_row(args.ledger, json.loads(args.json_row))
+        print(json.dumps(row, sort_keys=True))
+        return 0
+    if args.command == "integrate":
+        res = integrate_rows(args.ledger, read_rows(args.worker_jsonl))
+        print(json.dumps(res, sort_keys=True))
         return 0
     if args.command == "status":
         fp = fingerprint(args.ledger)

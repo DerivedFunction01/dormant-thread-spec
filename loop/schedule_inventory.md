@@ -1,24 +1,40 @@
 # Schedule Inventory
 
-Status: All 7 active-roster Dormant Thread schedules are **PAUSED** as of 2026-12-27. Zero schedules are running. Reactivation requires an explicit owner decision after the founding gate closes.
+Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Pause state is authoritative in this inventory: all 7 Dormant Thread schedules remain **PAUSED** awaiting owner sign-off.
 
-## Current 7-Role Roster (PAUSED)
+## Role Cadences and Status
 
-1. `manager` (legacy alias `manager_00_30`): "Manage Dormant Thread dispatch board", status `STATUS_PAUSED`, cadence `every_30m_at_00_30` (configured in `loop/config.json`).
-2. `narrative` (legacy alias `narrative_15_45`): "Execute Dormant Thread narrative tickets", status `STATUS_PAUSED`, cadence `every_30m_at_15_45`.
-3. `systems` (legacy alias `systems_05_35`): "Execute Dormant Thread systems tickets", status `STATUS_PAUSED`, cadence `every_30m_at_05_35`.
-4. `world_merger` (legacy alias `world_merger_05_35`): "Merge addenda and world tickets", status `STATUS_PAUSED`, cadence `every_30m_at_05_35`.
-5. `verifier` (legacy alias `verifier_25_55`): "Verify Dormant Thread tickets independently", status `STATUS_PAUSED`, cadence `every_30m_at_25_55`.
-6. `playthrough`: "Run Dormant Thread simulated playthrough", status `STATUS_PAUSED`, cadence `every_2h_at_02`.
-7. `sim_harness`: "Evolve Dormant Thread sim harness", status `STATUS_PAUSED`, cadence `every_2h_at_32`.
+- `manager`: cadence `every_30m_at_00_30`, status `STATUS_PAUSED`, task file `tasks/manager/TASK.md`
+- `narrative`: cadence `every_30m_at_15_45`, status `STATUS_PAUSED`, task file `tasks/narrative/TASK.md`
+- `systems`: cadence `every_30m_at_05_35`, status `STATUS_PAUSED`, task file `tasks/systems/TASK.md`
+- `world_merger`: cadence `every_30m_at_05_35`, status `STATUS_PAUSED`, task file `tasks/world-merger/TASK.md`
+- `verifier`: cadence `every_30m_at_25_55`, status `STATUS_PAUSED`, task file `tasks/verifier/TASK.md`
+- `playthrough`: cadence `every_2h_at_02`, status `STATUS_PAUSED`, task file `tasks/playthrough/TASK.md`
+- `sim_harness`: cadence `every_2h_at_32`, status `STATUS_PAUSED`, task file `tasks/sim-harness/TASK.md`
 
-## Retired Predecessor Schedules (8, PAUSED / RETIRED)
+## Dispatch Precedence and Bounds
 
-1. ("Dormant Thread fixer Cluster C2"): `STATUS_PAUSED` (retired; superseded by `systems`).
-2. ("Dormant Thread loop :10"): `STATUS_PAUSED` (retired; superseded by `verifier` and `systems`).
-3. ("Dormant Thread fixer Cluster B"): `STATUS_PAUSED` (retired; superseded by `systems`).
-4. ("Dormant Thread fixer Cluster C1"): `STATUS_PAUSED` (retired; superseded by `systems`).
-5. ("Dormant Thread loop :40"): `STATUS_PAUSED` (retired; superseded by `verifier`).
-6. ("Dormant Thread verifier Systems"): `STATUS_PAUSED` (retired; superseded by `verifier`).
-7. ("Dormant Thread Hourly Meta-Analysis"): `STATUS_PAUSED` (retired; superseded by `manager`).
-8. ("Dormant Thread loop :50"): `STATUS_PAUSED` (retired; superseded by `verifier`).
+- Precedence order: governed by `loop/config.json` (`dispatch.precedence`; not restated here per L-23)
+
+- Anti-starvation bound: 4
+- Governance reserved capacity: 1
+- Operating cost measure: `wakes_per_hour_and_tokens_per_round`
+- Analysis corpus count: 19 files
+
+## Active Grouped Skill Paths (ADR-012)
+
+- `skills/combination_pricing`
+- `skills/completeness_audit`
+- `skills/dimension_challenge`
+- `skills/representation_audit`
+- `skills/research/meta_analysis`
+- `skills/review/adversarial_challenger`
+- `skills/review/autonomous_improvement_loop`
+- `skills/review/component_gap_detection`
+- `skills/review/correction_loop`
+- `skills/review/instance_extension`
+- `skills/review/loop_design`
+- `skills/review/pillar_breadth_audit`
+- `skills/review/spec_governance_and_hygiene`
+- `skills/revisit_derivation`
+- `skills/seed_draw`

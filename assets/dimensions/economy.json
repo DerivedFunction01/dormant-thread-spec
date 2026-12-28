@@ -1,13 +1,55 @@
 {
   "class_id": "economy",
   "class_kind": "open",
-  "axes": [],
+  "axes": [
+    {
+      "axis_id": "exchange_mode",
+      "form": "vocabulary",
+      "values": [
+        "BARTER",
+        "SCRIP",
+        "CREDIT_LEDGER",
+        "FAVOR_DEBT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived from LANE-C exchange modes; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "scarcity_band",
+      "form": "vocabulary",
+      "values": [
+        "ABUNDANT",
+        "BALANCED",
+        "TIGHT",
+        "CRITICAL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived from LANE-C resource scarcity bands; pending independent challenger and owner sign-off."
+    }
+  ],
   "challenge": {
     "last_round": 0,
-    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
-    "records": []
+    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "records": [
+      {
+        "round": 0,
+        "candidate_axis": "exchange_mode",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "scarcity_band",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "ep_slot_count",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/constants.json (single-owner rule)."
+      }
+    ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Founding dimension challenge derives the enumeration for this class: existing axes re-enumerated from the class instances and seed rows, candidate axes proposed from seeds and analogous classes, each candidate adopted or refused with a reason (docs/expansion.md, dimension register and its challenge)."
+    "rederivation_trigger": "Grounded in docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
   }
 }

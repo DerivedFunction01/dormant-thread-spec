@@ -1189,7 +1189,7 @@ End of Section 17.
 18. Locked Owner Rulings Parity Patch: Humanoid Player Body, Option 3 Mana-Inert Start, and Mana-Pack Tradeoff (v22, Snapshot 156-05, 2026-12-26)
 Status: implemented-unverified (producer=:05/:35 Systems and Constants Specialist; dod_checked=true; awaiting :25/:55 Independent Verifier ed3eeba3).
 Authority: 2026-12-26 Locked Owner Rulings (06_Core_Playability_Packet, Drive folder retired-drive-doc). Pre-code deterministic specification only; zero runtime LLM; visuals/audio out of scope (G-SCOPE-01); Act 1 strictly zero-sapient.
-18.1 Player Body Morphology Override (Supersedes Legacy Quadruped Player-Body Wording)
+18.1 Player Body Morphology Override (ADR-002 Bipedal Humanoid; Quadruped Platforms Are Auxiliary Only)
 * Authoritative Ruling: The player's Prime Body is HUMANOID with two articulated arms (transitioning to an armored knight silhouette in Act 2+).
 * Scope of Supersession: All earlier references in Section 1.3 (Prime Body: Light Inspection Quadruped, Spot-class derated) and Section 22.2 (TIER_0_SPOT_PRIME baseline quadruped) are hereby superseded strictly regarding player-body morphology. Quadruped platforms (Spot-class, ANYmal X-class, Unitree B2-class) exist exclusively as separate auxiliary bots, drones, or recovered precursor haulers.
 * Unchanged Constants Flag: Locked baseline mass/payload/transport figures (33.8 kg unshielded / 37.86 kg shielded dry mass, 8.0 kg continuous safe / 14.0 kg burst payload, 33.33 Wh/km flat basalt, 74.49 Wh corridor abort floor, 267.4 N dry basalt traction limit) remain active as numerical placeholders until an independent verifier recalibration pass approves humanoid-specific inertia updates.

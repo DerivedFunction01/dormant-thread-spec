@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sole reader and writer for ledger/defects.jsonl.
 
-Subcommands: append, list, tally, status.
+Subcommands: append, transition, list, tally, status.
 STATUS.md generation stamps the configuration fingerprint, computed as the
 SHA-256 of the input defects.jsonl bytes.
 """
@@ -41,6 +41,26 @@ def append_row(path: Path, row: dict[str, Any]) -> dict[str, Any]:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a", encoding="utf-8") as handle:
         handle.write(json.dumps(row, sort_keys=True) + "\n")
+    return row
+
+
+def transition_row(
+    path: Path, row_id: str, state: str | None, title: str | None
+) -> dict[str, Any]:
+    rows = read_rows(path)
+    matches = [row for row in rows if row.get("id") == row_id]
+    if len(matches) != 1:
+        raise SystemExit(
+            f"transition: expected exactly one row with id {row_id}, found {len(matches)}"
+        )
+    row = matches[0]
+    if state is not None:
+        row["state"] = state
+    if title is not None:
+        row["title"] = title
+    with path.open("w", encoding="utf-8") as handle:
+        for item in rows:
+            handle.write(json.dumps(item, sort_keys=True) + "\n")
     return row
 
 
@@ -97,6 +117,10 @@ def main(argv: list[str] | None = None) -> int:
     append_parser.add_argument("--title")
     append_parser.add_argument("--state")
     append_parser.add_argument("--finding-class", dest="finding_class")
+    transition_parser = sub.add_parser("transition")
+    transition_parser.add_argument("--id", dest="row_id", required=True)
+    transition_parser.add_argument("--state")
+    transition_parser.add_argument("--title")
     sub.add_parser("list")
     sub.add_parser("tally")
     status_parser = sub.add_parser("status")
@@ -114,6 +138,12 @@ def main(argv: list[str] | None = None) -> int:
             if value is not None:
                 row[key] = value
         append_row(args.ledger, row)
+        print(json.dumps(row, sort_keys=True))
+        return 0
+    if args.command == "transition":
+        if args.state is None and args.title is None:
+            raise SystemExit("transition: pass at least one of --state or --title")
+        row = transition_row(args.ledger, args.row_id, args.state, args.title)
         print(json.dumps(row, sort_keys=True))
         return 0
     rows = read_rows(args.ledger)

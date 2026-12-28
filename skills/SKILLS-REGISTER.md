@@ -6,15 +6,15 @@ This register records the skills physically present under `skills/`, the skill r
 
 Starter-owned skills, present as copies that arrived by the starter's sync into the homes this register records. They are read-only in this repo: their owner is the starter, a change lands there, and the changed copy arrives by sync. This register records what is present and where; it carries no version stamp for them.
 
-- `autonomous_improvement_loop`: `skills/autonomous_improvement_loop/`
-- `loop_design`: `skills/loop_design/`
-- `adversarial_challenger`: `skills/adversarial_challenger/`
-- `meta_analysis`: `skills/meta_analysis/`
-- `instance_extension`: `skills/instance_extension/`
-- `spec_governance_and_hygiene`: `skills/spec_governance_and_hygiene/`
-- `correction_loop`: `skills/correction_loop/`
-- `component_gap_detection`: `skills/component_gap_detection/`
-- `pillar_breadth_audit`: `skills/pillar_breadth_audit/`
+- `autonomous_improvement_loop`: `skills/review/autonomous_improvement_loop/`
+- `loop_design`: `skills/review/loop_design/`
+- `adversarial_challenger`: `skills/review/adversarial_challenger/`
+- `meta_analysis`: `skills/research/meta_analysis/`
+- `instance_extension`: `skills/review/instance_extension/`
+- `spec_governance_and_hygiene`: `skills/review/spec_governance_and_hygiene/`
+- `correction_loop`: `skills/review/correction_loop/`
+- `component_gap_detection`: `skills/review/component_gap_detection/`
+- `pillar_breadth_audit`: `skills/review/pillar_breadth_audit/`
 
 The imported entries above are not re-specified in this register; their own `SKILL.md` files are their specs. `component_gap_detection` and `pillar_breadth_audit` are present because the imported skills route loop work to them: the improvement loop's gap specification routes uncovered classes and whole-domain pillar coverage to them, and meta-analysis invokes the gap detection pass where a standing self-claim asserts completeness.
 

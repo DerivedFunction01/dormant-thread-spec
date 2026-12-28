@@ -5,23 +5,23 @@ Shared identifiers dereferenced by name stand here, one row per name. The regist
 | Name | Home surface |
 |---|---|
 | `active_dispatch_board` | declared-absent: no home surface in this repo |
-| `adversarial_challenger_skill` | `skills/adversarial_challenger/SKILL.md` |
+| `adversarial_challenger_skill` | `skills/review/adversarial_challenger/SKILL.md` |
 | `archive_backups` | `archive/` |
-| `autonomous_improvement_loop_checklists` | `skills/autonomous_improvement_loop/checklists.md` |
-| `autonomous_improvement_loop_skill` | `skills/autonomous_improvement_loop/SKILL.md` |
+| `autonomous_improvement_loop_checklists` | `skills/review/autonomous_improvement_loop/checklists.md` |
+| `autonomous_improvement_loop_skill` | `skills/review/autonomous_improvement_loop/SKILL.md` |
 | `board_json` | declared-absent: no home surface in this repo |
 | `board_sheet` | declared-absent: no home surface in this repo |
 | `canonical_constants_zone_lock` | `assets/constants.json` |
 | `challenge_log_generated` | declared-absent: no home surface in this repo |
 | `challenger_persona_gm_kit` | declared-absent: no home surface in this repo |
-| `challenger_verdict_template` | `skills/adversarial_challenger/templates/challenger_verdict_template.md` |
+| `challenger_verdict_template` | `skills/review/adversarial_challenger/templates/challenger_verdict_template.md` |
 | `coding_execution_rules` | declared-absent: no home surface in this repo |
 | `coding_implementation_skill` | declared-absent: no home surface in this repo |
-| `component_gap_detection_skill` | `skills/component_gap_detection/SKILL.md` |
-| `component_gap_requirements_matrix` | `skills/component_gap_detection/references/requirements-matrix-template.md` |
+| `component_gap_detection_skill` | `skills/review/component_gap_detection/SKILL.md` |
+| `component_gap_requirements_matrix` | `skills/review/component_gap_detection/references/requirements-matrix-template.md` |
 | `consumer_state_json` | declared-absent: no home surface in this repo |
-| `correction_loop_checklists` | `skills/correction_loop/checklists.md` |
-| `correction_loop_skill` | `skills/correction_loop/SKILL.md` |
+| `correction_loop_checklists` | `skills/review/correction_loop/checklists.md` |
+| `correction_loop_skill` | `skills/review/correction_loop/SKILL.md` |
 | `creative_narrative_critic_audit` | declared-absent: no home surface in this repo |
 | `creative_narrative_critic_checklist` | declared-absent: no home surface in this repo |
 | `creative_narrative_critic_skill` | declared-absent: no home surface in this repo |
@@ -41,13 +41,13 @@ Shared identifiers dereferenced by name stand here, one row per name. The regist
 | `kanban_board_zip` | declared-absent: no home surface in this repo |
 | `legacy_challenge_log_readonly` | `archive/CHALLENGE-LOG.md` |
 | `live_lanes_manifest_r24` | declared-absent: no home surface in this repo |
-| `meta_analysis_exhaustion` | `skills/meta_analysis/exhaustion.md` |
-| `meta_analysis_grading_integrity` | `skills/meta_analysis/grading-integrity.md` |
-| `meta_analysis_ruleset` | `skills/meta_analysis/SKILL.md` |
-| `meta_analysis_skill` | `skills/meta_analysis/SKILL.md` |
+| `meta_analysis_exhaustion` | `skills/research/meta_analysis/exhaustion.md` |
+| `meta_analysis_grading_integrity` | `skills/research/meta_analysis/grading-integrity.md` |
+| `meta_analysis_ruleset` | `skills/research/meta_analysis/SKILL.md` |
+| `meta_analysis_skill` | `skills/research/meta_analysis/SKILL.md` |
 | `narrative_architecture_skill` | declared-absent: no home surface in this repo |
 | `persona_runs_folder` | declared-absent: no home surface in this repo |
-| `pillar_breadth_audit_skill` | `skills/pillar_breadth_audit/SKILL.md` |
+| `pillar_breadth_audit_skill` | `skills/review/pillar_breadth_audit/SKILL.md` |
 | `readme_index` | `README.md` |
 | `regression_cases_json` | `docs/instances/regression_cases.json` |
 | `retrospective_analysis_skill` | declared-absent: no home surface in this repo |
@@ -61,8 +61,8 @@ Shared identifiers dereferenced by name stand here, one row per name. The regist
 | `slice_05_zero_battery_failure_recovery_json` | declared-absent: no home surface in this repo |
 | `slice_06_act3_endings_matrix_r20_json` | declared-absent: no home surface in this repo |
 | `source_verification_skill` | declared-absent: no home surface in this repo |
-| `spec_governance_and_hygiene_checklists` | `skills/spec_governance_and_hygiene/checklists.md` |
-| `spec_governance_and_hygiene_skill` | `skills/spec_governance_and_hygiene/SKILL.md` |
+| `spec_governance_and_hygiene_checklists` | `skills/review/spec_governance_and_hygiene/checklists.md` |
+| `spec_governance_and_hygiene_skill` | `skills/review/spec_governance_and_hygiene/SKILL.md` |
 | `spec_sync_json` | declared-absent: no home surface in this repo |
 | `supervision_rules_md` | declared-absent: no home surface in this repo |
 | `sync_manifest_md` | declared-absent: no home surface in this repo |

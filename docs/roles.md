@@ -6,7 +6,7 @@ The roles place: one home for the loop's roles. Each role stands as one section,
 
 Charge: Manage Dormant Thread dispatch board.
 
-- Skills: `skills/seed_draw/`, `skills/combination_pricing/` (pricing owner), `skills/autonomous_improvement_loop/`
+- Skills: `skills/seed_draw/`, `skills/combination_pricing/` (pricing owner), `skills/review/autonomous_improvement_loop/`
 - Checklists: `checklists/round-checks.md` (round open, dispatch, round close), `checklists/founding-gate.md`
 - Task: `tasks/manager/`; loop form: the task folder `tasks/manager/` is the loop form's home (loop config key `roles.manager` points at it); dispatch precedence in `docs/lifecycle.md`
 
@@ -14,7 +14,7 @@ Charge: Manage Dormant Thread dispatch board.
 
 Charge: Execute Dormant Thread systems tickets.
 
-- Skills: `skills/revisit_derivation/`, `skills/representation_audit/`, `skills/spec_governance_and_hygiene/`
+- Skills: `skills/revisit_derivation/`, `skills/representation_audit/`, `skills/review/spec_governance_and_hygiene/`
 - Checklists: `checklists/drift-checks.md`, `checklists/json-exhaustiveness.md`
 - Task: `tasks/systems/`; loop form: the task folder `tasks/systems/` is the loop form's home (loop config key `roles.systems` points at it); canonical-form rules in `docs/canonical-form.md`
 
@@ -38,7 +38,7 @@ Charge: Execute Dormant Thread narrative tickets.
 
 Charge: Verify Dormant Thread tickets independently.
 
-- Skills: `skills/completeness_audit/`, `skills/adversarial_challenger/`, `skills/meta_analysis/`
+- Skills: `skills/completeness_audit/`, `skills/review/adversarial_challenger/`, `skills/research/meta_analysis/`
 - Checklists: `checklists/completeness-map.md`, `checklists/round-checks.md` (verification items)
 - Task: `tasks/verifier/`; loop form: the task folder `tasks/verifier/` is the loop form's home (loop config key `roles.verifier` points at it); evidence bounded by the corpus pin block in `docs/loop-definition.md`
 
@@ -54,6 +54,6 @@ Charge: Run Dormant Thread simulated playthrough.
 
 Charge: Evolve Dormant Thread sim harness.
 
-- Skills: `skills/correction_loop/` (regression discipline)
+- Skills: `skills/review/correction_loop/` (regression discipline)
 - Checklists: `checklists/founding-gate.md` (rehearsal items), `checklists/round-checks.md` (harness items)
 - Task: `tasks/sim-harness/`; loop form: the task folder `tasks/sim-harness/` is the loop form's home (loop config key `roles.sim_harness` points at it); regression set at `docs/instances/regression_cases.json`

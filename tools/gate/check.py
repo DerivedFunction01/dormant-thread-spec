@@ -424,8 +424,8 @@ def check_l03s(root: Path, findings: list) -> None:
         Path("checklists/drift-checks.md"),
         Path("checklists/founding-gate.md"),
         Path("docs/canonical-form.md"),
-        Path("ledger/FOUNDING-BASELINE-2026-12-27.md"),
-        Path("RECONCILIATION-SUMMARY-2026-12-28.md"),
+        Path("ledger/founding/FOUNDING-BASELINE-2026-12-27.md"),
+        Path("ledger/founding/RECONCILIATION-SUMMARY-2026-12-28.md"),
     }
     for path in iter_files(root, {".md", ".txt", ".json"}) or []:
         rel = path.relative_to(root)

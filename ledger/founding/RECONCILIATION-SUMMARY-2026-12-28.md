@@ -24,7 +24,7 @@
 * All 6 vertical slices: `data/slices/slice_01` through `slice_06` (remote's stale misplaced `data/slice_01_act1_opening.json` was removed)
 * `graph/storyline_graph.json` and `assets/zones.json`
 * `sim/dormant_thread_ssot.py` and `sim/dt_sim_validator.py`
-* `ledger/defects.jsonl` (14 live, cleanly attributed open items, seq 1 to 14, zero `legacy_unattributed`) and `ledger/FOUNDING-BASELINE-2026-12-27.md`
+* `ledger/defects.jsonl` (14 live, cleanly attributed open items, seq 1 to 14, zero `legacy_unattributed`) and `ledger/founding/FOUNDING-BASELINE-2026-12-27.md`
 * `loop/config.json`, `loop/design_record.md`, `loop/schedule_inventory.md`
 * `tests/gm_kit_regression_fixture_r2.json`, `tests/regression_cases_offline.json`, `tests/live_lanes_manifest_2026-12-27_r24.json`
 

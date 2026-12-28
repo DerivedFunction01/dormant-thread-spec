@@ -175,4 +175,4 @@ Stated counts, computed from the predecessor round ledger in this act (rounds be
 
 ## Provenance carried from the founding merge
 
-The loop configuration this design governs (loop/config.json) is the predecessor harness's configuration, taken from the Drive schedule exports and re-stamped as an instance act at the founding merge, dated at the merge and not backdated; the founding merge record (ledger/FOUNDING-MERGE-2026-12-28.md) carries the act. The design stands under the tree as committed; no pin stands over it (ADR-012).
+The loop configuration this design governs (loop/config.json) is the predecessor harness's configuration, taken from the Drive schedule exports and re-stamped as an instance act at the founding merge, dated at the merge and not backdated; the founding merge record (ledger/founding/FOUNDING-MERGE-2026-12-28.md) carries the act. The design stands under the tree as committed; no pin stands over it (ADR-012).

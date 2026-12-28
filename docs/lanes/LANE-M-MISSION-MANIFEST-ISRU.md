@@ -66,7 +66,7 @@ Every vehicle class below is grounded in real-world aerospace design and mapped 
 * Wreck State and Zone Placement: Tilted intact hull in Zone 4 (Tilted Tower Meadow). High-value salvage for pressure vessels (COPV titanium tanks for pneumatic tools), turbopump bearings, cryo-valves, and insulated avionics bays. Cannot ever fly again on this 1.0 g world without 10x Earth-class staging mass, cleanly killing any false "just fly home" shortcut.
 2.3 Mid-Size Skycrane and Aeroshell Dropships (Perseverance/Curiosity-Class Scaled) [CORE]
 * Real-World Anchor: NASA MSL/Mars 2020 EDL heritage (1 to 10 t payload class, PICA heat shield, bridle-lowered descent stage with hypergolic throttling engines).
-* Intended Mars Role: Precision drop of sensitive, shock-intolerant assets: Datacenter Pod (850 kg landed shell per Lane A; Snapshot 62/64 cross-reference: See Section 14.3. The 850.0 kg Datacenter Pod (180 W idle / 650 W peak) is classified as cargo-lander payload class, not Skycrane-class (~1 t total)), Prime Body quadruped crates, Kilopower 10 kWe core, and mobile surface rovers.
+* Intended Mars Role: Precision drop of sensitive, shock-intolerant assets: Datacenter Pod (850 kg landed shell per Lane A; Snapshot 62/64 cross-reference: See Section 14.3. The 850.0 kg Datacenter Pod (180 W idle / 650 W peak) is classified as cargo-lander payload class, not Skycrane-class (~1 t total)), Prime Body bipedal humanoid crate (ADR-002; auxiliary quadruped bots/drones crated separately), Kilopower 10 kWe core, and mobile surface rovers.
 * Unknown-World EDL Outcome: Best survival rate in the fleet. Denser air slowed the aeroshell dramatically before retro-braking fired; one skycrane succeeded in a rough soft-touchdown for the Datacenter Pod (Zone 0), while two sister skycranes suffered wind drift during parachute descent, snapping bridles over forest canopy or cliff shelves.
 * Wreck State and Zone Placement:
    * Skycrane Alpha (Datacenter Pod drop): Successful hard-settle in Zone 0 (Landing Hub). Bridle stage flew off safely and crashed 400 m away in Zone 1 (Starting Scrub), giving the player an early reachable hydrazine-residue hazard and intact propellant tank salvage lesson.
@@ -517,7 +517,7 @@ Precursor mission manifest accounts for t = 35.0 years of surface dormancy betwe
 * NASA MMRTG combined (4.8%/yr, conservative baseline): 19.66 W continuous (17.9%, -90.34 W vs BOL, 472.0 Wh/day)
 
 
-Anti-Softlock Manifest Rule: All landed outpost watchdog, thermal keep-alive, and beacon hardware assigned to Act 1 Zone 0 draws <= 18.0 W continuous (432.0 Wh/day), maintaining a +1.66 W (+40.0 Wh/day) positive floor even under conservative 35-year MMRTG degradation.
+Anti-Softlock Manifest Rule: The landed Zone 0 outpost bare-sleep watchdog rail (thermal keep-alive, beacon, and supervisor hardware, distinct from the <= 1.5 W Prime Body rad-hard MCU watchdog) draws <= 18.0 W continuous (432.0 Wh/day), maintaining a +1.66 W (+40.0 Wh/day) positive floor even under conservative 35-year MMRTG degradation.
 10.2 Five-Tier ISRU Power Bridge & 120-Day Solar Derate (DT-RIP-PWR-02, P0) [CORE]
 Closes the manifest jump between decayed MMRTG and 10.0 to 40.0 kW Kilopower/FSP anchors:
 
@@ -548,7 +548,7 @@ Unpowered cold-soak exposure over a 24-hour cycle applies deterministic viabilit
 * Uninsulated frost band (mild sub-zero): -15.0% viability loss per 24 hr.
 * Uninsulated deep-freeze band: -45.0% viability loss per 24 hr.
 * Uninsulated extreme -40 C cold soak: -85.0% viability loss per 24 hr.
-* SAL-10 MLI-insulated seed chest (passive barrier plus 18.0 W cold-night heater = 432.0 Wh/day when ambient < 0 C): <= 5.0% viability loss per 24 hr. (Snapshot 62/64 cross-reference: See Section 14.2. Updated from legacy 18.0 W (432.0 Wh/day) to duty-cycled 4.0 to 6.0 W average heater (96.0 to 144.0 Wh/day); combined 12.0 W watchdog + 4.0 to 6.0 W heater = 16.0 to 18.0 W total inside the 19.66 W 35-year NASA MMRTG floor.)
+* SAL-10 MLI-insulated seed chest (passive barrier plus 18.0 W cold-night heater = 432.0 Wh/day when ambient < 0 C): <= 5.0% viability loss per 24 hr. (Snapshot 62/64 cross-reference: See Section 14.2. Updated from legacy 18.0 W (432.0 Wh/day) to duty-cycled 4.0 to 6.0 W average heater (96.0 to 144.0 Wh/day); combined 12.0 W Zone 0 outpost watchdog rail + 4.0 to 6.0 W heater = 16.0 to 18.0 W total inside the 19.66 W 35-year NASA MMRTG floor; distinct from the <= 1.5 W Prime Body rad-hard MCU watchdog.)
 Anti-Softlock Fallback: Complete loss of non-hardy Earth crop vials never locks Act 2+ agricultural diplomacy or ration crafting; Zone 2+ hardy native cultivar fallback remains available at zero import dependency.
 Typed-Schema SSOT Anchor (G-SCHEMA-SSOT-01): Numeric literals in Section 11 are designated for extraction into schemas/thermal_derate.schema.json upon repo implementation. Formatting note: do not use em-dashes, en-dashes, middots, Unicode bullet glyphs, vertical pipes, or triple-dash horizontal rules.
 12. v11 Cluster A Patch (DT-SRX20-01, DT-SRX21-01, D6 Power Guardrail)
@@ -573,7 +573,7 @@ Typed-Schema SSOT Anchor (G-SCHEMA-SSOT-01): Numeric literals in Section 11 are 
 * Drift-Adjusted Depot/Hub Logistics Reserve:
    * When operating out of a non-stationary/drifting hub (ice-raft, dust-dune, or storm-relocated mobile camp), manifest reserve planning must budget return energy on gross opposing-drift distance (d_gross_return_km) with a 15% navigation margin, floored at the canonical 74.49 Wh fixed-slot corridor abort threshold (synced to LANE-A v10 Sec 10.2).
 12.3 D6 Power Guardrail Cross-Reference (Per :10 Residual Census)
-* Synced to LANE-A v10 Sec 10.3: Concurrent operation of the 18.0 W SAL-10 seed-chest heater and <= 18.0 W bare-sleep watchdog totals 36.0 W (exceeding the 19.66 W 35-year NASA MMRTG floor by 16.34 W). Off-grid MMRTG-only staging must duty-cycle the heater or connect Mode-B external solar/geothermal power.
+* Synced to LANE-A v10 Sec 10.3: Concurrent operation of the legacy 18.0 W SAL-10 seed-chest heater and <= 18.0 W Zone 0 outpost bare-sleep watchdog rail (distinct from the <= 1.5 W Prime Body rad-hard MCU watchdog) totals 36.0 W (exceeding the 19.66 W 35-year NASA MMRTG floor by 16.34 W). Off-grid MMRTG-only staging must duty-cycle the heater or connect Mode-B external solar/geothermal power.
 Status of v11/v12 additions: implemented-unverified (queued for independent :45 Systems Verifier audit; zero self-closure).
 13. Snapshot 60 Patch Addendum (Cluster A: DT-DISC-G01, DT-DISC-G02)
 13.1 DT-DISC-G01 (P2, Lane M Trunk-Conduit Blind Flanges and Retrofit Bypass Slice: implemented-unverified)
@@ -604,7 +604,7 @@ Authority: Explicit owner directive (2026-12-25). Pre-code deterministic specifi
 Because the precursor mission is unmanned (zero crew food, zero human ECLSS/life support systems), all freed mass and volume are explicitly reallocated to robotics, power, compute redundancy, spares, radiation shielding, and ISRU/hardware payloads. Biological seed and bioreactor hardware remain explicitly scoped to long-term colony seeding and bio-ISRU rather than crew food or human life support.
 14.2 Split Starter Seed Lockbox from Hydroponics/Bioreactor Rack (780.0 kg Conserved)
 The prior combined 780.0 kg manifest item is split cleanly with zero mass drift (20.0 + 760.0 = 780.0 kg):
-* (a) Insulated Starter Seed Lockbox: 20.0 kg nominal (15 to 25 kg class), MLI + phase-change wax thermal buffer, duty-cycled 4.0 to 6.0 W average freeze-protection heater. Combined bare-sleep power budget: 12.0 W watchdog + 4.0 to 6.0 W heater = 16.0 to 18.0 W total, fitting inside the 19.66 W 35-yr NASA MMRTG floor (+1.66 W to +3.66 W margin) and resolving the prior 36.0 W SAL-10 collision (18.0 W heater + 18.0 W bare sleep).
+* (a) Insulated Starter Seed Lockbox: 20.0 kg nominal (15 to 25 kg class), MLI + phase-change wax thermal buffer, duty-cycled 4.0 to 6.0 W average freeze-protection heater. Combined Zone 0 outpost bare-sleep rail power budget: 12.0 W outpost watchdog + 4.0 to 6.0 W heater = 16.0 to 18.0 W total (distinct from the <= 1.5 W Prime Body rad-hard MCU watchdog), fitting inside the 19.66 W 35-yr NASA MMRTG floor (+1.66 W to +3.66 W margin) and resolving the prior 36.0 W SAL-10 collision (18.0 W heater + 18.0 W bare sleep).
 * (b) Bio-ISRU / Seeding Rack: Separate 760.0 kg staged / cargo-lander hardware payload, explicitly scoped to long-term colony seeding and bio-ISRU (NOT crew food or human life support).
 14.3 Datacenter Pod Lander Classification
 The 850.0 kg Datacenter Pod (180 W idle / 650 W peak) is explicitly classified as cargo-lander payload class rather than Skycrane-class (~1 t total).
@@ -813,10 +813,10 @@ All distillation runs operate strictly inside the Tier 0 Pod 180 W idle / 650 W 
 * Day 0 Damaged ROSA (400 W, 2.5 m^2) + MMRTG conservative floor (19.66 W, vs. 45.35 W optimistic eMMRTG) = 419.66 W total daylight supply. Throttled distillation mode caps Pod DC at 380 W (200 W marginal compute) to avoid the -230.34 W peak deficit. Nighttime/eclipse (19.66 W, -160.34 W vs. idle) hard-gates distillation OFF.
 * Intact ROSA (1,600 W nominal, 1,200 to 1,800 W band, 10 m^2) + MMRTG floor (19.66 W) = 1,219.66 W low-band supply, sustaining full 650 W peak DC distillation with 569.66 W surplus.
 Two-Tier Compilation and Distillation Table (mirrored from LANE-A Sec 21.3 and LANE-B Sec 24.3; macro_world_tick = 2,160,000 ticks = 6.0 hr):
-* Tier A: Fast LoRA-Only Consolidation Passes (Unthrottled 650 W Peak DC):
-   * Rank-2 Quick Patch: 30 s wall time, 5.42 Wh wall energy.
-   * Rank-8 Standard Consolidation: 120 s wall time, 21.67 Wh wall energy.
-   * Rank-16 Deep Merge: 240 s wall time, 43.33 Wh wall energy.
+* Tier A: Fast LoRA-Only Consolidation Passes (650 W Peak DC vs Day 0 380 W Throttled; distinct from Tier B full distillation by 12.00x to 15.00x):
+   * Rank-2 Quick Patch (MobileFaceNet ArcFace): 30 s (5.42 Wh wall / 3.92 Wh marginal) at 650 W; 70.5 s (7.44 Wh wall) at 380 W throttled.
+   * Rank-8 Standard Consolidation (BirdNET+ V3.0 pruned): 120 s (21.67 Wh wall / 15.67 Wh marginal) at 650 W; 282.0 s (29.77 Wh wall) at 380 W throttled.
+   * Rank-16 Deep Merge (BioCLIP ViT-B/16): 240 s (43.33 Wh wall / 31.33 Wh marginal) at 650 W; 564.0 s (59.53 Wh wall) at 380 W throttled.
 * Tier B: Full Distillation and Cross-Modal Calibration Passes (650 W Unthrottled vs 380 W Throttled):
    * CLASS_S (<= 4 MB LoRA adapter, 47.0 Wh marginal compute): 6.0 min (65.0 Wh wall) at 650 W; 14.1 min (89.3 Wh wall) at 380 W throttled ceiling.
    * CLASS_M (<= 72 MB pruned INT8 student, 188.0 Wh marginal compute): 24.0 min (260.0 Wh wall) at 650 W; 56.4 min (357.2 Wh wall) at 380 W throttled ceiling.

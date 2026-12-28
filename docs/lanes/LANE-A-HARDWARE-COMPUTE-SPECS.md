@@ -450,7 +450,7 @@ All facilities follow Ascendance of a Bookworm and Dr. Stone supply-chain realis
 4. Seed Provenance and Open Risks
 4.1 Seed-Provenance Matrix (Lane A)
 * 0.38 g Mars vs. 1.00 g gravity, CO2 vs. air density, solar TOA ratio: NASA Mars Fact Sheet, NASA ASU Mars Atmosphere [CORE]
-* Prime Body, Heavy Quadruped, Rover, Stationary Arm, Micro-UAV, Snake, Ex-Proof specs: Boston Dynamics Spot, Unitree B2, Clearpath Husky/Warthog, UR10e, NASA Ingenuity, FLIR Black Hornet 4, CMU SubT Snake, ANYbotics ANYmal X [CORE/OPT]
+* Prime Body, Heavy Quadruped, Rover, Stationary Arm, Micro-UAV, Snake, Ex-Proof specs: Boston Dynamics Spot (auxiliary/legacy quadruped reference, distinct from ADR-002 humanoid Prime Body), Unitree B2, Clearpath Husky/Warthog, UR10e, NASA Ingenuity, FLIR Black Hornet 4, CMU SubT Snake, ANYbotics ANYmal X [CORE/OPT]
 * Human-muscle melee (60 to 130 J) vs. steel/plate & joint gap weakness: Alan Williams / ACoup metallurgical tests [CORE]
 * RAD750 & PIC64-HPSC1000 rad-hard compute specs: BAE Systems RAD750 datasheet; Microchip PIC64-HPSC1000 brief [CORE]
 * Multi-tier deterministic AI stack (PID/MPC, SLAM, encoder, BT/MCTS, no live LLM): Game Spec v0.1/v0.2 + Russell & Norvig 4e (retired-drive-doc) [CORE]
@@ -459,7 +459,7 @@ All facilities follow Ascendance of a Bookworm and Dr. Stone supply-chain realis
 4.2 Closed and Open Risks for Wave 2 Blind Critic Re-Audit
 1. RISK-A1 (Closed by Canonical Lock): Guaranteed spare bearing/bushing cache added to Zone 1 Capsule 01, plus baseline block-and-tackle winch kit in Zone 0.
 2. RISK-A2 (Closed by Canonical Lock): MLI thermal blankets decoupled from Faraday mesh (stripping MLI yields zero EMI penalty).
-3. RISK-A3 (Watch, P2): 110 W BOL (t = 0.0 yr) MMRTG decays to a 19.66 W conservative 35-year NASA MMRTG floor (45.35 W eMMRTG optimistic salvage; Sec 8.1), which still covers the <= 18.0 W Zone 0 bare-sleep watchdog floor; solar expansion to a 1,600 W intact nominal wing (1,200 W conservative degraded/aged baseline per Sec 8.2) accelerates Tier 4 batch jobs.
+3. RISK-A3 (Watch, P2): 110 W BOL (t = 0.0 yr) MMRTG decays to a 19.66 W conservative 35-year NASA MMRTG floor (45.35 W eMMRTG optimistic salvage; Sec 8.1), which still covers the <= 18.0 W Zone 0 outpost bare-sleep watchdog rail (distinct from the <= 1.5 W Prime Body rad-hard MCU watchdog); solar expansion to a 1,600 W intact nominal wing (1,200 W conservative degraded/aged baseline per Sec 8.2) accelerates Tier 4 batch jobs.
 4. RISK-A4 (Closed by Canonical Lock): Rotor failure corrected to torque overload / control-loop instability at 0.186x Mars RPM; wind shear (12 m/s), IP53, and 5 J blade fragility remain enforced.
 5. RISK-A5 (Closed by Canonical Lock): Tier 2 and Tier 4 output schema restricted strictly to fixed enum IDs, integer tags, float cosine-similarity scores, and pre-authored archival fragments.
 6. RISK-A6 (Closed by Canonical Lock): Material Recycler throughput split (Al ~2.5 kg/hr vs. Fe/Steel ~0.9 kg/hr) with explicit prohibition on copper windings, SiC optics, and rare-earth magnets.
@@ -686,7 +686,7 @@ Status of v10/v11 additions: implemented-unverified (queued for independent :45 
    4. Anti-teleport fallback: if SOC_rem < E_return_required, scout enters STRANDED_LOW_SOC (2.0 W distress beacon until hub drift reversal or cached depot recovery).
    5. Snapshot 62/64 cross-reference: See Sections 12.2 and 12.3 (P_avionics updated to 11.0 to 14.0 W, 12.5 W nominal; 20.0 kg starter seed lockbox duty-cycled heater 4.0 to 6.0 W avg, 16.0 to 18.0 W combined with 12.0 W watchdog inside 19.66 W MMRTG floor). Locked 33.33 Wh/km and 74.49 Wh transport baselines remain flagged for independent verifier recalibration.
 10.3 D6 Watchdog + SAL-10 Seed-Chest Heater Reconciliation (Per :10 Residual Census)
-* Running the 18.0 W SAL-10 seed-chest heater concurrently with the <= 18.0 W Zone 0 bare-sleep watchdog draws 36.0 W total, exceeding the 19.66 W 35-year NASA MMRTG floor by 16.34 W.
+* Running the legacy 18.0 W SAL-10 seed-chest heater concurrently with the <= 18.0 W Zone 0 outpost bare-sleep watchdog rail (distinct from the <= 1.5 W Prime Body rad-hard MCU watchdog) draws 36.0 W total, exceeding the 19.66 W 35-year NASA MMRTG floor by 16.34 W.
 * Guardrail: Concurrent SAL-10 heater + watchdog operation is restricted strictly to Mode-B (external solar/geothermal/kilopower feed per Sec 5.1) or non-overlapping duty-cycling when operating on off-grid MMRTG power alone.
 * Snapshot 62/64 cross-reference: See Sections 12.2 and 12.3 (P_avionics updated to 11.0 to 14.0 W, 12.5 W nominal; 20.0 kg starter seed lockbox duty-cycled heater 4.0 to 6.0 W avg, 16.0 to 18.0 W combined with 12.0 W watchdog inside 19.66 W MMRTG floor). Locked 33.33 Wh/km and 74.49 Wh transport baselines remain flagged for independent verifier recalibration.
 11. Snapshot 60 Patch Addendum (Cluster A: DT-DISC-M04, DT-DISC-G02)
@@ -709,9 +709,9 @@ Totals Verification:
 * Snapshot 62/64 cross-reference: See Section 12.5 for unified installed mass reconciliation (8.0 kg electronics + 4.0 kg mast/guy-wire = 12.0 kg/relay installed; 40 relays = 320.0 kg elec + 160.0 kg mast = 480.0 kg total installed; teardown 0.60x = 7.2 kg [4.8 elec + 2.4 mast], 0.40x = 4.8 kg [3.2 elec + 1.6 mast]).
 * Standby power max total: 40 * 3.0 W = 120.0 W.
 * Footprint per relay: 2.0 m^2 pad + 1.0 m^2 halo = 3.0 m^2/relay; 40 * 3.0 = 120.0 m^2 total.
-Power Guardrail Sync (NASA 35-yr MMRTG floor 19.66 W; bare-sleep watchdog cap 18.0 W):
+Power Guardrail Sync (NASA 35-yr MMRTG floor 19.66 W; Zone 0 outpost bare-sleep watchdog rail cap <= 18.0 W, distinct from the <= 1.5 W Prime Body rad-hard MCU watchdog):
 * Zone 0 full standby (2 * 3.0 W = 6.0 W) leaves +13.66 W margin on the 19.66 W MMRTG floor.
-* Concurrent bare-sleep watchdog (15.0 W base) supports at most 1 active Zone 0 relay (15.0 + 3.0 = 18.0 W). Operating 6 or more relays concurrently requires external solar or geothermal Mode-B power.
+* Concurrent Zone 0 outpost bare-sleep watchdog rail (15.0 W pre-Snapshot-62 relay-budget base; under Snapshot 62/64 seed lockbox allocation, 12.0 W outpost watchdog + 4.0 to 6.0 W duty-cycled starter seed lockbox heater = 16.0 to 18.0 W total) supports at most 1 active Zone 0 relay (15.0 + 3.0 = 18.0 W) on the legacy base or requires solar/geothermal Mode-B power when operating 6 or more relays concurrently.
 Closed Teardown Recovery and Non-Transferable Error Codes:
 * Standard teardown recovery: 0.60x = 4.8 kg/relay (192.0 kg max recovered across 40 relays; 128.0 kg irreducible slag/wear sink).
 * Emergency teardown recovery: 0.40x = 3.2 kg/relay (128.0 kg max recovered across 40 relays; 192.0 kg irreducible sink).
@@ -1381,7 +1381,8 @@ Tier 0 Pod DC envelope: 180 W idle, 650 W peak DC (470 W marginal peak compute h
 Power-regime gating:
 * Day 0 Damaged ROSA (400 W solar, 2.5 m^2) + MMRTG Unit 1 (19.66 W conservative 35-yr electric floor; 45.35 W optimistic eMMRTG): Total daylight supply (conservative) = 419.66 W. Headroom above 180 W idle = 239.66 W. Attempting full 650 W peak DC creates a -230.34 W deficit, so distillation throttles to 380 W total (200 W marginal compute) (Day 0 damaged solar peak remains 400.0 W per CANONICAL-CONSTANTS-AND-ZONE-LOCK L53 and dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:88; 380 W is the throttled compute load ceiling defined by PowerThermalSpec.day0_throttled_compute_ceiling_w:89, not the solar peak). During the 120 s Dock Cold Scrub (360 W peak pod scrub load, 12 Wh), remaining surplus is 59.66 W, so the distillation queue pauses cleanly until scrub completion. During nighttime/eclipse (19.66 W MMRTG floor, -160.34 W below idle), offline distillation is HARD-GATED OFF.
 * Intact ROSA (1,600 W nominal, 1,200 to 1,800 W band, 10 m^2) + MMRTG (19.66 W floor / 110 W BOL reference): Low-band daylight supply = 1,219.66 W, sustaining full 650 W peak DC distillation continuously with 569.66 W surplus (969.66 W surplus at nominal 1,600 W).
-Deterministic Job Classes (wall energy = total DC draw times duration; marginal compute energy = marginal headroom times duration):
+Deterministic Job Classes (wall energy = total DC draw times duration; marginal compute energy = marginal headroom times duration). Note on 11.99x to 15.00x ratio: Tier A fast LoRA-only consolidation passes (30 s / 120 s / 240 s) are distinct from Tier B full distillation/calibration passes (6.0 / 24.0 / 60.0 min), not competing estimates for the same job:
+* Tier A Fast LoRA-Only Consolidation (mirrored to LANE-B Sec 24.3 and LANE-M Sec 25.2): MobileFaceNet / Rank-2 Quick Patch 30 s (5.42 Wh wall / 3.92 Wh marginal at 650 W; 70.5 s / 7.44 Wh wall at Day 0 380 W throttled); BirdNET+ / Rank-8 Standard 120 s (21.67 Wh wall / 15.67 Wh marginal at 650 W; 282.0 s / 29.77 Wh wall at Day 0 380 W throttled); BioCLIP / Rank-16 Deep Merge 240 s (43.33 Wh wall / 31.33 Wh marginal at 650 W; 564.0 s / 59.53 Wh wall at Day 0 380 W throttled).
 * Job Class S (INT8/W8A16 LoRA Adapter Fine-Tune, <= 4 MB delta, 47.0 Wh marginal): Intact 650 W peak (470 W marginal) completes in 6.0 min (36,000 base ticks, 65.0 Wh wall). Throttled Day 0 380 W (200 W marginal) completes in 14.1 min (84,600 base ticks, 89.3 Wh wall).
 * Job Class M (Fusion Head / Pruned INT8 Student Distillation, <= 72 MB BirdNET+ scale, 188.0 Wh marginal): Intact 650 W peak completes in 24.0 min (144,000 base ticks, 260.0 Wh wall). Throttled Day 0 380 W completes in 56.4 min (338,400 base ticks, 357.2 Wh wall).
 * Job Class L (Cross-Modal Backbone Calibration / INT4_DISTILLED Build, <= 172 MB BioCLIP image scale, 470.0 Wh marginal): Intact 650 W peak completes in 60.0 min (360,000 base ticks, 650.0 Wh wall). Throttled Day 0 380 W completes in 141.0 min (846,000 base ticks, 893.0 Wh wall).
@@ -1443,7 +1444,7 @@ Anchored to the Doc 08 MobileFaceNet ~18 ms mobile COTS ARM inference benchmark.
 * N = 5,000: linear 6.05 ms, IVF-flat 0.80 ms
 * N = 10,000: linear 12.05 ms, IVF-flat 1.50 ms
 Operational Crossover Rule:
-* To keep lookup overhead <= 10% of the 18 ms base inference budget (<= 1.8 ms), linear scan is permitted for N <= 1,400 entries (0.05 + 0.0012 * 1,400 = 1.73 ms <= 1.80 ms hard cap).
+* To keep lookup overhead <= 10% of the 18 ms base inference budget (<= 1.80 ms hard cap), exact formula crossover occurs at N = 1,458 entries (0.05 + 0.0012 * 1,458 = 1.7996 ms <= 1.80 ms; N = 1,459 hits 1.8008 ms; former N = 1,500 / 1.85 ms example superseded). Operational ceiling is conservatively locked at N <= 1,400 entries (0.05 + 0.0012 * 1,400 = 1.73 ms, leaving 58 entries / 0.07 ms safety margin).
 * Starting at N >= 1,401 entries, IVF-flat bucketed indexing is mandatory to keep lookup latency <= 1.50 ms at N = 10,000.
 * By contrast, compiled_skill_pack inference adds constant O(1) adapter overhead (~0.35 to 1.10 ms, independent of N), trading offline Pod Tier 0 compile time and fixed RAM/flash slot occupancy for zero scaling with memory size.
 22.3 Working-Set Slot Caps Inside the 64.0 MB Sortie Ring Buffer

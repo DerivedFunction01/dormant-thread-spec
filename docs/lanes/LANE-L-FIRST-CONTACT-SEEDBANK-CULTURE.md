@@ -744,7 +744,7 @@ All eight corpus items promote, distort, or weaponize one of four mutually incom
   - Reliability and Falsification Anchor: Physically corroborated by the +8 cm counterfeit uphill notch on TOWN-05 LM-Z5-TOLL_GATE and FP-C3 (MS-RES-03 wage-tally discrepancies). Unreliable on exact timber volumes (exaggerates corvee losses by counting storm-felled cedar twice).
   - Cross-Reference: Directly contradicts BOOK-01 and BOOK-02; echoed in sharper tone by BOOK-06.
 - BOOK-06: Lament of the Salt-Saddled Mothers (Oral Ballad Transcribed)
-  - Author and Faction: Hearth-Singer Nera Veld (anonymous transcriber), OUTER_FREEHOLDS (TOWN-06 Apothecary and Healer Grove Village drying sheds).
+  - Author and Faction: Hearth-Singer Nera Veld (anonymous transcriber; distinct TOWN-06 contributor, not retired Conflict Triangle "Nera" -> NPC_MAREN_TALLOW), OUTER_FREEHOLDS (TOWN-06 Apothecary and Healer Grove Village drying sheds).
   - Era and Date: Era 2 Phase E (Y-3), circulating Equinox Day 75.
   - Physical Locations: Act 1 torn charcoal-pencil broadsheet nailed inside collapsed charcoal kiln (T2, integrity_fp 250-549); Act 2+ sung and copied privately in TOWN-06 apothecary drying sheds (WM_HEARTH_ASH, T1, integrity_fp 550-849).
   - Ideological Bias Tag: Account C (Stewardship and Kin-Debt, folk-grievance variant).

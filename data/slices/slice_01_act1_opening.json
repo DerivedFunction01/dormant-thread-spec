@@ -1055,7 +1055,7 @@
     ],
     "slot_hours": 6.0,
     "sources_w": {
-      "mmrtg_continuous_w": 110.0,
+      "mmrtg_continuous_w": 19.66,
       "damaged_solar_peak_w": 400.0,
       "slot_solar_factor": {
         "DAWN": 0.25,
@@ -1063,7 +1063,10 @@
         "DUSK": 0.25,
         "NIGHT": 0.0
       },
-      "damaged_solar_peak_w_note": "WLD-PARITY-P1-02: CANONICAL-CONSTANTS-AND-ZONE-LOCK L53 locks 400.0 W peak (partial 2.5 m^2 wing, repairs up to 1,600 W). LANE-A (380.0 W) is the outlier flagged for reconciliation."
+      "damaged_solar_peak_w_note": "WLD-PARITY-P1-02: CANONICAL-CONSTANTS-AND-ZONE-LOCK L53 locks 400.0 W peak (partial 2.5 m^2 wing, repairs up to 1,600 W). LANE-A (380.0 W) is the outlier flagged for reconciliation.",
+      "mmrtg_bol_historical_w": 110.0,
+      "mmrtg_35yr_emmrtg_w": 45.35,
+      "mmrtg_note": "35-yr decayed NASA MMRTG conservative floor (19.66 W / 472.0 Wh/day); eMMRTG optimistic salvage 45.35 W; 110.0 W was t = 0.0 yr BOL only (LANE-A Sec 8.1 / LANE-C Sec 4.6)."
     },
     "sinks_w": {
       "pod_idle_w": 180.0,
@@ -1072,7 +1075,16 @@
       "robot_avionics_range_w": [
         11.0,
         14.0
-      ]
+      ],
+      "mode_a_bare_sleep_watchdog_w": 18.0,
+      "night_auto_shed_mode": "MODE_A_BARE_SLEEP_WATCHDOG",
+      "night_auto_shed_note": "LANE-A L480 / LANE-C L366, L574, L795: NIGHT slot auto-sheds from 180.0 W active Pod draw into Mode A bare-sleep watchdog (<= 18.0 W, heater OFF), preserving +1.66 W margin on 19.66 W floor. Mode B (36.00 to 49.25 W with 18.0 W cold heater) requires Zone 7B 80.0 W geothermal tap.",
+      "auto_shed_slots": [
+        "DAWN",
+        "DUSK",
+        "NIGHT"
+      ],
+      "auto_shed_slots_note": "Explicit Mode A bare-sleep auto-shed slots under 35-yr decayed 19.66 W NASA MMRTG floor (DAWN/DUSK solar 100.0 W + 19.66 W = 119.66 W < 180.0 W active idle; NIGHT 19.66 W < 180.0 W)."
     },
     "claims_to_verify": [
       {
@@ -1113,29 +1125,33 @@
       "check_id": "XL-02",
       "constant_name": "pod_night_power_balance_w",
       "lane_values": {
-        "LANE_C_v4_L399_mmrtg_w": 110.0,
+        "LANE_A_mmrtg_35yr_nasa_floor_w": 19.66,
+        "LANE_A_mmrtg_35yr_emmrtg_w": 45.35,
+        "LANE_A_mode_a_bare_sleep_watchdog_max_w": 18.0,
+        "LANE_A_mode_b_hpsc_plus_heater_w": "36.00 to 49.25",
         "LANE_A_v5_L260_pod_idle_w": 180.0,
         "LANE_C_v4_L416_cold_heater_w": 18.0
       },
-      "status": "conflicting",
+      "status": "aligned",
       "linked_dt_ids": [
         "DT-SIM-02"
       ],
-      "note": "Night net power = -70 W (mild) or -88 W (below 0 C), contradicting zero-Wh Pod recharge proof"
+      "note": "RECONCILED (implemented_unverified pending independent verifier closure): Scrubbed 11 stale 110 W BOL lines in LANE-C to the locked 35-year decayed floor (19.66 W NASA MMRTG / 45.35 W eMMRTG) and Mode A/B separation matching LANE-A (Mode A bare-sleep watchdog <= 18.0 W heater OFF sustains +1.66 W margin on 19.66 W; Mode B HPSC1000 + 18.0 W cold heater at 36.00 to 49.25 W requires Zone 7B 80.0 W geothermal tap)."
     },
     {
       "check_id": "XL-03",
       "constant_name": "pod_storage_capacity",
       "lane_values": {
-        "CANONICAL_L55_physical": "8 TB NVMe RAID",
-        "CANONICAL_L55_quota": "10 GB active working-set quota",
-        "LANE_C_v4_L372": "10 GB pod archive"
+        "LANE_A_L1146_physical": "8 TB NVMe RAID",
+        "LANE_A_L1146_working_set": "10,240 MB (10 GB active working set)",
+        "LANE_C_L378_L601_active": "10 GB active Zone 0 Pod working archive (Day-0 boot)",
+        "LANE_C_L378_L601_vault": "8 TB deep cold-storage mission vault (Act 2+ read-only)"
       },
-      "status": "conflicting",
+      "status": "aligned",
       "linked_dt_ids": [
         "DT-REQ-01"
       ],
-      "note": "Already tracked under DT-REQ-01 (Lane C summarizes 10 GB without noting 8 TB physical)"
+      "note": "RECONCILED (implemented_unverified pending independent verifier closure): LANE-A L1146 and LANE-C L378/L601 align on 10 GB active Zone 0 Pod working archive and 8 TB deep cold-storage NVMe RAID vault."
     },
     {
       "check_id": "XL-04",

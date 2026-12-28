@@ -53,7 +53,7 @@ Every subsystem in Lane C shares deterministic SI and engineering units so Lanes
 1. Terrain and Biome Spec Matrix (8 Zones: Landing Boundary to Civilized Fringe)
 Each zone defines hard physical parameters plus its deterministic weather phase, hazard, and resource loop. Tags indicate renewable vs. finite resources to prevent soft-locks.
 Zone 0: Landing Basin and Pod Perimeter (Act 1 Safe Anchor)
-* Act / Gate Requirement: Act 1 Start; IP54 minimum. Safe anchor hosting the separate landed Data-Center Pod (110 W continuous MMRTG baseline).
+* Act / Gate Requirement: Act 1 Start; IP54 minimum. Safe anchor hosting the separate landed Data-Center Pod (35-yr decayed MMRTG floor: 19.66 W NASA conservative / 45.35 W eMMRTG optimistic; 110 W was t = 0.0 yr BOL only; Mode A Zone 0 outpost bare-sleep watchdog rail <= 18.0 W, distinct from <= 1.5 W Prime Body MCU watchdog).
 * Gravity and Slope Grades: 9.81 m/s^2; mean 4 deg, max 14 deg (crater rim access ramps 22 deg).
 * Surface Traction (mu) and Sinkage Penalty:
    * Compacted regolith and scorched basalt apron; mu = 0.72.
@@ -68,7 +68,7 @@ Zone 0: Landing Basin and Pod Perimeter (Act 1 Safe Anchor)
 * Acoustic Reflection: RT60 = 0.6 s; open basin absorbs sound quickly (1.0x free-field decay).
 * Daylight / Weather Shift: 24 hr cycle (12 hr day, 12 hr night). Deterministic 7-day cycle: Days 1 to 5 clear, Day 6 gusty dust haze (irradiance -35%), Day 7 calm overcast.
 * Dominant Hazard: Overnight battery thermal soak if parked off the pod umbilical; minor stray scavengers testing loose cable jackets.
-* Resource Loop: Renewable (MMRTG trickle 110 W continuous = 2,640 Wh/day; solar array 400 W peak; rainwater condensation 0.4 L/day). Finite (pod landing fairing scrap: 120 kg aluminum/Ti-6Al-4V, 6 spare ceramic tiles, 18 m copper harness).
+* Resource Loop: Renewable (MMRTG 35-yr decayed floor 19.66 W NASA (472.0 Wh/day) / 45.35 W eMMRTG (1,088.3 Wh/day) [110 W / 2,640 Wh/day was t = 0.0 yr BOL only]; Mode A Zone 0 outpost bare-sleep watchdog rail <= 18.0 W, distinct from <= 1.5 W Prime Body MCU watchdog; solar array 400 W peak; rainwater condensation 0.4 L/day). Finite (pod landing fairing scrap: 120 kg aluminum/Ti-6Al-4V, 6 spare ceramic tiles, 18 m copper harness).
 Zone 1: Cracked Basalt Flats and Regolith Wash (Act 1 Early / Patrol Corridor)
 * Act / Gate Requirement: Act 1 Early; IP54 minimum. Visible immediately from Zone 0 ridge sightlines.
 * Gravity and Slope Grades: 9.81 m/s^2; mean 7 deg, max 26 deg (talus shelves).
@@ -363,7 +363,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 
 
    * Duration: 60 to 120 min wall-game clock (unpaused ambient weather continues; cozy downtime option triggers bond/thermal cycle).
-   * Energy (Wh): Recharged by MMRTG (110 W continuous) + solar array (400 W peak daytime). See Section 4.6 (DT-SIM-02 v5): POD_FULL_ACTIVE (180 W) yields +330 W net peak daytime (1.71 hr full 564 Wh), or auto-sheds at night from -70 W (-88 W < 0 C) into POD_SLEEP_TRICKLE (32 W warm / 50 W cold) yielding +78 W warm (7.23 hr full 564 Wh) / +60 W cold (9.40 hr full 564 Wh).
+   * Energy (Wh): Recharged by 35-yr decayed MMRTG (19.66 W NASA floor / 45.35 W eMMRTG; 110 W was t = 0.0 yr BOL only) + solar array (400 W peak daytime). See Section 4.6 (DT-SIM-02 v5): POD_FULL_ACTIVE (180 W) yields +239.66 W net peak daytime on the conservative floor (+265.35 W eMMRTG), or auto-sheds at night from -160.34 W (-178.34 W < 0 C) into Mode A Zone 0 outpost bare-sleep watchdog rail (<= 18.0 W continuous, heater OFF, +1.66 W net margin on 19.66 W floor; distinct from <= 1.5 W Prime Body MCU watchdog). Mode B (Zone 7B HPSC1000 + 18.0 W cold heater, 36.00 to 49.25 W) requires the 80.0 W geothermal tap.
    * Thermal Delta (C / W): Core returns to +18 C ambient; cooling fins wiped; optical lenses cleaned (0% fouling).
    * Mass / Payload (kg): 9.5 kg salvage banked into pod inventory; chassis reset to 33.8 kg dry.
    * Data / Log Storage (MB): Full 46 MB flushed over dock cable (0 bit loss), compacted to 11 MB indexed map/rune graph; local disk reset to 4 MB.
@@ -372,7 +372,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 * Early Act 1 (Prime Body 33.8 kg, Electric-Only Baseline, Zones 0 to 1)
 
 
-   * Energy Pool (Wh): 564 Wh pack (usable 496 Wh at 0 C); MMRTG base trickle 110 W (2,640 Wh/day) + 1x deployable solar mat (120 W peak). Sortie cap ~2.6 km round-trip safe radius.
+   * Energy Pool (Wh): 564 Wh pack (usable 496 Wh at 0 C); MMRTG 35-yr decayed floor 19.66 W NASA (472.0 Wh/day) / 45.35 W eMMRTG (1,088.3 Wh/day) [110 W was t = 0.0 yr BOL only] + 1x deployable solar mat (120 W peak). Sortie cap ~2.6 km round-trip safe radius.
    * Thermal Headroom (C / W): Ambient -4 C to +31 C; safe chassis limit 65 C throttle / 85 C halt; passive radiator max rejection 55 W. Compute slots (Citizen Sleeper bandwidth): 4 healthy slots/cycle (-1 slot per 8 C above 65 C or per damaged core chip).
    * Spare Actuators / Mass (kg): 8.0 kg continuous safe payload at 9.81 m/s^2 (14.0 kg short-burst overload cap; 33.8 kg unshielded / 37.86 kg shielded dry mass); starting pod bank: 1 spare hip actuator (2.8 kg), 2 spare IP54 seal kits (0.4 kg), 6 m copper wire (0.5 kg), 1x spare_bodies_alive (if standard mode; 0 in Hardcore).
    * Data / Log Storage (MB): 64 MB local disk; pod archive 10 GB (10 GB active Zone 0 Pod working archive (Day-0 boot); 8 TB deep cold-storage mission vault mounts read-only after Act 2+ power-bus restoration; see Sec 4.6); electric radio 4 kbps text-only telemetry (no imagery).
@@ -382,7 +382,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 * Late Act 1 (Upgraded Prime Body or Restored ANYmal X-class 60.1 kg, IP67, Zones 2 to 4)
 
 
-   * Energy Pool (Wh): 932.4 Wh pack (ANYmal X class) or dual-packed Spot (1,128 Wh); pod recharge upgrades to 110 W MMRTG + 400 W solar array (+65 W geothermal tap while anchored in Zone 4). Safe radius ~4.8 km round-trip.
+   * Energy Pool (Wh): 932.4 Wh pack (ANYmal X class) or dual-packed Spot (1,128 Wh); pod recharge upgrades to 19.66 W NASA (45.35 W eMMRTG) 35-yr decayed MMRTG + 400 W solar array (+65 W geothermal tap while anchored in Zone 4). Safe radius ~4.8 km round-trip.
    * Thermal Headroom (C / W): Zone 3 cool stability (+10 C) vs. Zone 4 vent spikes (+75 C to +135 C); upgraded liquid-assisted cold plate rejects 110 W; throttle threshold 68 C. Compute slots: 5 slots/cycle (drops to 3 during vent overheat or corrupted bank).
    * Spare Actuators / Mass (kg): 15 to 20 kg payload (ANYmal) or 40 kg walking payload (if B2 restored); bank must track finite copper wire, lubricants, optical glass, and cell separators.
    * Data / Log Storage (MB): 256 MB local disk; electric relay hops extend text vitals to 3.5 km (3 hops max before noise floor). First optional mana relay unlocks deep telemetry at 0.005 bit-flip/s corruption risk.
@@ -411,9 +411,9 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 1. Zero-Wh Energy Soft-Lock Proof (Addresses ECON-1):
 
 
-   * Pod MMRTG emits 110 W continuous independent of weather, daylight, or ash storms = 2,640 Wh/day guaranteed baseline floor.
-   * Minimum viable Zone 0 to Zone 1 return sortie (Prime Body flat basalt, 1.0 km round-trip, C_rr = 0.14, eta = 0.52, P_av = 22 W, v = 1.1 m/s) costs 30.4 Wh unshielded (33.8 kg) / 33.3 Wh shielded (37.86 kg) (<1.3% of daily MMRTG output; exact Python check supersedes prior ~62 Wh hand estimate).
-   * Therefore, even if solar panels break and the player returns on 1% charge with zero spare cells, resting 16.6 minutes (unshielded) or 18.2 minutes (shielded) at the pod guarantees full energy for a minimal salvage sortie. Inescapable 0 Wh soft-lock is mathematically impossible at the pod. [SUPERSEDED by Sec 4.6 / L563 (SYS-LC-P1-01, XL-02): The 16.6/18.2-minute recovery proof assumed an obsolete 0 W Pod idle draw (and historical P_av = 22 W). Reconciled Zone 0 overnight deficit uses 110 W MMRTG vs 180 W Pod full-active draw, with recalibrated avionics P_av = 12.5 W (27.95 Wh/km unshielded / 30.93 Wh/km shielded); see PowerThermalSpec in dormant_thread_ssot.py.]
+   * Pod MMRTG 35-yr decayed floor emits 19.66 W continuous NASA conservative (472.0 Wh/day) or 45.35 W eMMRTG optimistic (1,088.3 Wh/day) independent of weather, daylight, or ash storms [110 W / 2,640 Wh/day was t = 0.0 yr BOL only]. Mode A Zone 0 outpost bare-sleep watchdog rail (<= 18.0 W, heater OFF; distinct from <= 1.5 W Prime Body MCU watchdog) preserves +1.66 W margin; Mode B (36.00 to 49.25 W with 18.0 W heater) requires Zone 7B geothermal.
+   * Minimum viable Zone 0 to Zone 1 return sortie (Prime Body flat basalt, 1.0 km round-trip, C_rr = 0.14, eta = 0.52, P_av = 22 W, v = 1.1 m/s) costs 30.4 Wh unshielded (33.8 kg) / 33.3 Wh shielded (37.86 kg) (6.4% unshielded / 7.1% shielded of the 472.0 Wh/day 35-yr decayed NASA MMRTG floor; <1.3% was against obsolete 2,640 Wh/day BOL output; exact Python check supersedes prior ~62 Wh hand estimate).
+   * Therefore, even if solar panels break and the player returns on 1% charge with zero spare cells, resting 16.6 minutes (unshielded) or 18.2 minutes (shielded) at the pod guarantees full energy for a minimal salvage sortie. Inescapable 0 Wh soft-lock is mathematically impossible at the pod. [SUPERSEDED by Sec 4.6 / L563 (SYS-LC-P1-01, XL-02): The 16.6/18.2-minute recovery proof assumed an obsolete 0 W Pod idle draw (and historical P_av = 22 W). Reconciled Zone 0 overnight deficit uses the 35-year decayed MMRTG floor (19.66 W NASA conservative / 45.35 W eMMRTG optimistic; 110 W was t = 0.0 yr BOL only) vs 180 W Pod full-active draw, with Mode A Zone 0 outpost bare-sleep watchdog rail <= 18.0 W (+1.66 W margin on 19.66 W; distinct from <= 1.5 W Prime Body MCU watchdog) and recalibrated avionics P_av = 12.5 W (27.95 Wh/km unshielded / 30.93 Wh/km shielded); see PowerThermalSpec in dormant_thread_ssot.py.]
 
 
 2. Finite vs. Renewable Supply-Chain Lock Proof (Addresses ECON-2):
@@ -457,7 +457,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 4.2 Core vs. Optional Feature Tags
 * CORE (Must lock for v0.3 spine):
    * Zones 0, 1, 2, 3, 4 (complete Act 1 loop including boundary guardian shift) + Zone 6 civilized fringe anchor. Coupling risk: High.
-   * Closed Energy/Thermal/Mass/Data/EMI sortie economy with 110 W MMRTG soft-lock floor. Coupling risk: High.
+   * Closed Energy/Thermal/Mass/Data/EMI sortie economy with 19.66 W NASA / 45.35 W eMMRTG 35-yr decayed MMRTG soft-lock floor (<= 18.0 W Mode A Zone 0 outpost bare-sleep watchdog rail, distinct from <= 1.5 W Prime Body MCU watchdog). Coupling risk: High.
    * Archetypes 1 (Copper-Mite), 2 (Silt-Back), 3 (Vent-Stalker), 6 (Errant Unit), 7 (Ruin Sentinel), and 8 (Boundary Apex Guardian). Coupling risk: High.
    * Deterministic towing/winch physics preventing effortless carry of heavier wrecked subagents. Coupling risk: Medium.
    * Electric vs. mana Faraday isolation coupling and deterministic bit-flip rates. Coupling risk: High.
@@ -571,25 +571,25 @@ Pod Power Mode
 	Deterministic Auto-Shed Rule
 	POD_SLEEP_TRICKLE (Warm >= 0 C)
 	32 W (22 W av + 10 W keepalive)
-	110 W MMRTG
+	19.66 W NASA (45.35 W eMMRTG) decayed MMRTG [Mode A bare-sleep <= 18.0 W]
 	+78 W
 	7.23 hr
 	Default overnight dock mode (zero deficit)
 	POD_SLEEP_TRICKLE (Cold < 0 C)
 	50 W (32 W + 18 W heater)
-	110 W MMRTG
+	19.66 W NASA (45.35 W eMMRTG) decayed MMRTG [Mode B 36.00 to 49.25 W needs Zone 7B geo]
 	+60 W
 	9.40 hr
 	Default cold overnight dock mode
 	POD_FULL_ACTIVE (Day Peak Solar)
 	180 W
-	110 W MMRTG + 400 W solar
+	19.66 W NASA (45.35 W eMMRTG) decayed MMRTG + 400 W solar
 	+330 W
 	1.71 hr (1.11 hr gross 510 W)
 	Available while solar >= 70 W
 	POD_FULL_ACTIVE (Night, No Solar)
 	180 W (198 W cold)
-	110 W MMRTG
+	19.66 W NASA (45.35 W eMMRTG) decayed MMRTG
 	-70 W (-88 W cold)
 	Deficit (drains pack)
 	Auto-sheds to POD_SLEEP_TRICKLE at SOC < 20%

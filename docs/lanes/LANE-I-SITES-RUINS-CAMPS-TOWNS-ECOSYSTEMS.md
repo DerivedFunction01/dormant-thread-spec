@@ -1297,7 +1297,7 @@ Status: implemented-unverified (companion synthesis to 17-HISTORICAL-FANTASY-TOW
 * TOWN-07 (Seasonal Eastern Margin Caravan Depot, Z5/6, 92 m):
    * historical_dna: Silk Road caravanserai/ribat (one-day-stage fortified courtyard) + Persian/Central Asian ab-anbar cistern and mirab water-master turn court.
    * spolia_mana_rule: Arid adobe vaults (RH <= 40%, 0.25x decay) lime-plastered shut 90 days/yr create the driest mana-quiet cache east of the plateau; foil-lined cistern lids hold evaporation <0.8%/mo while SITE_Z45_ACID_FORD eats copper flashing west of the gate.
-   * charter_labor_court: Factor's Ring (Charter CD-Y26-11; Doran Kest peak Days 61 to 90; Bram Kest lone rawhide-token caretaker Days 91 to 120 and 1 to 60); 3 senior drovers arbitrate corral and water-turn claims.
+   * charter_labor_court: Factor's Ring (Charter CD-Y26-11; Doran Kest peak Days 61 to 90; Bram Kest [distinct TOWN-07 adjunct, not retired Conflict Triangle bare "Bram" -> NPC_BRAMWELL_HOLT] lone rawhide-token caretaker Days 91 to 120 and 1 to 60); 3 senior drovers arbitrate corral and water-turn claims.
    * currency_tribute_mech: 10.0% seasonal vault/corral storage commission + 4.0% Route R6 transit commission; off-season water sold strictly by the cup, never credit.
    * festival_mourning_custom: OBS-04 unsealed-door prayer offered toward stone-ringed dune markers west of the track.
    * civic_friction: Camelid mange quarantines across rented corral strings; double-layered knife-gouged cistern plaster betraying off-season theft.

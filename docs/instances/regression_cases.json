@@ -103,7 +103,7 @@
       "id": "RC-BOARD-LIVE-COUNT",
       "kind": "json_field",
       "owning_skill": "spec_governance_and_hygiene",
-      "path": "../downloads/board.json",
+      "path": "board.json (live-only; see tests/regression_cases_live_only.json)",
       "rule_anchor": "Live board.json single source of truth",
       "title": "Live board.json maintains expected schema_version and non-zero total"
     },
@@ -118,7 +118,7 @@
       "id": "RC-SCOPE-CAP-LIVE",
       "kind": "json_field",
       "owning_skill": "autonomous_improvement_loop",
-      "path": "autonomous_improvement_loop.json",
+      "path": "docs/instances/autonomous_improvement_loop.json",
       "rule_anchor": "Anti-no-op proof-of-work ledger and iterative pass cap",
       "title": "Live autonomous_improvement_loop.json enforces max_iterative_pass_depth == 4"
     },
@@ -133,7 +133,7 @@
       "id": "RC-CONVERGED-CAP-GUARD-LIVE",
       "kind": "json_field",
       "owning_skill": "autonomous_improvement_loop",
-      "path": "autonomous_improvement_loop.json",
+      "path": "docs/instances/autonomous_improvement_loop.json",
       "rule_anchor": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT anti-false-convergence rule",
       "title": "Live autonomous_improvement_loop.json blocks CONVERGED_CAP on non-narrative scope churn"
     },
@@ -148,7 +148,7 @@
       "id": "RC-ENTITY-PARITY-LIVE",
       "kind": "json_field",
       "owning_skill": "adversarial_challenger",
-      "path": "autonomous_improvement_loop.json",
+      "path": "docs/instances/autonomous_improvement_loop.json",
       "rule_anchor": "LANE-E vs LANE-K 1-to-1 persona ID reconciliation",
       "title": "Live autonomous_improvement_loop.json declares cross_lane_entity_parity_check"
     },
@@ -166,7 +166,7 @@
       "id": "RC-GENSHIN-BAR-LIVE",
       "kind": "text_guard",
       "owning_skill": "pillar_breadth_audit",
-      "path": "pillar_breadth_audit.json",
+      "path": "docs/instances/pillar_breadth_audit.json",
       "rule_anchor": "Four-Game Pre-Code Design Bar",
       "title": "Live pillar_breadth_audit.json includes genshin_bar alongside Skyrim/BotW/Subnautica"
     },

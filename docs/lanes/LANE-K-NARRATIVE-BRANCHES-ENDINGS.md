@@ -85,9 +85,9 @@ How a silent humanoid Mars robot (two articulated arms, armored knight silhouett
   - Unlocks simple action verbs (`repair`, `follow`, `trade`, `avoid`, `cold`, `poison`) and basic directional maps.
 - **Stage 3: Co-Authored Pidgin & Technical Translation (`trust 65 to 100`)**
   - Unlocked via the **First Contact Translator** NPC (Act 2+ young survivor/apprentice or curious scholar). Introduces `teaching_balance` (-100 to +100):
-    - `teaching_balance < -40`: Slow translation, local superstition dominates, Academy blocks archive access.
+    - `teaching_balance <= -40`: Slow translation, local superstition dominates, Academy blocks archive access.
     - `-39 <= teaching_balance <= +39` (**Balanced Bridge**): Hybrid terminology preserves local rune craft while clarifying underlying physics/math.
-    - `teaching_balance > +40` (**Over-Overwrite**): Rapid Earth-science adoption erases unique local ecological/folk knowledge (`local_lore_preserved == false`), creating friction with Elders and cutting off folk crafting recipes.
+    - `teaching_balance >= +40` (**Over-Overwrite**): Rapid Earth-science adoption erases unique local ecological/folk knowledge (`local_lore_preserved == false`), creating friction with Elders and cutting off folk crafting recipes.
 
 
 ## 3. Multi-Region Settlement Contrast & Per-Location Unique Asset Contract [CORE]
@@ -139,7 +139,7 @@ All 4 branches share Act 1 (`Zones 0 to 4`, zero sapients, "not-that-ancient" my
 - **Act 2 Beats:**
   1. Divert scarce copper wire, Sabatier water, and repaired Li-ion packs from Zone 3 Split-Hull Field directly to `REGION_AFTERMATH_CAMP` and `REGION_CONTESTED_MARCH` (lowers `grief_debt`, drains Pod reserves).
   2. Build physical logistics links (winch lines, sleds, graded timber roads) connecting Zone 5 timberland to winter-starved villages.
-  3. Confront the backlash: rapid `teaching_balance > +40` empowers local warlords/guilds to militarize silver-ink `150 J+` fork bombs, escalating regional war risk.
+  3. Confront the backlash: rapid `teaching_balance >= +40` empowers local warlords/guilds to militarize silver-ink `150 J+` fork bombs, escalating regional war risk.
 - **Act 3 Climax Setup:** Massive multi-point logistical push stabilizing power/water relays across Zone 7A and 7B while holding contested supply routes open without killing civilian conscripts.
 - **Irreversible Cost:** Permanently strips the Zone 0 Datacenter Pod's `8 TB` archival core and remaining Mars mission spare chassis for civilian steel, copper, and clean power (`spare_bodies_alive = 0`, Earth mission memory unrecoverable).
 
@@ -464,7 +464,7 @@ Invariant ID
 	Monotonic upgrade only: `PREDECESSOR_SEEDED` < `PLAYER_PARTIAL` < `PLAYER_FULL` unless explicitly reset on a new campaign.
 	`INV-FLAG-03`
 	`teaching_balance`
-	Canonical stored domain: integer clamped to `[-100, +100]`. Disjoint bands: `< -40` (hoarding/stasis), `-39 to +39` (balanced bridge), `>= +40` (rapid Earth diffusion). Optional readout normalization note: `norm = (teaching_balance + 100) / 200` if a `[0.0, 1.0]` display readout is ever required; never store the normalized float as canonical state.
+	Canonical stored domain: integer clamped to `[-100, +100]`. Disjoint bands: `<= -40` (hoarding/stasis), `-39 to +39` (balanced bridge), `>= +40` (rapid Earth diffusion). Optional readout normalization note: `norm = (teaching_balance + 100) / 200` if a `[0.0, 1.0]` display readout is ever required; never store the normalized float as canonical state.
 	Evaluated once per act boundary and finale check; never permits dual-band branching.
 	`INV-FLAG-04`
 	`spare_bodies_alive`
@@ -1491,6 +1491,7 @@ Flag Bindings (Flag_Ledger A79:I80):
 
 
 Six Ordered Modular Slots (every slot has an explicit fallback string; zero dead combinations):
+[SUPERSEDED by Sec 38.1 unified canonical EP-SLOT-01..06 schema; retained for historical trace]
 1. EP-SLOT-01 (Core Ending & Zone 7B Outcome): Reads epilogue_ending_variant, z7b_survival_matrix_tier, z7b_rear_guard_role_lock. Fallback: SOLO_INTACT with automated Pod beacon shutdown.
 2. EP-SLOT-02 (Pod Archive & Mana Compute Origin): Reads pod_archive_sovereignty, mana_compute_origin. Fallback: PREDECESSOR_SEEDED read-only archival summary.
 3. EP-SLOT-03 (Predecessor Threads & Memory Prune Cost): Reads predecessor_threads_resolved, memory_prune_callback_state, grief_debt. Fallback: unrecovered predecessor loop (0 threads resolved).
@@ -2185,7 +2186,7 @@ End of Section 36.
 - Ticket ID: PROP-FACTION-01 (P0, narrative, bounded, cluster D and E, owner narrative_15_45, status implemented-unverified)
 - Primary Sources: LANE-E-HUMAN-PERSONAS-FACTIONS Section 10, 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md
 - Canonical Locks: Act 1 strictly zero-sapient (act_2_boundary_crossed == false), zero runtime LLM, pre-code spec only (G-SCOPE-01).
-- Non-Canonical Alias Retirement: Earlier Conflict Triangle prose references to "Harren" and "Tamsin" are formally deprecated in favor of the 15 canonical LANE-E symbolic IDs below. No abstract ANCHOR-* or LEAD-* token may be used without resolving to this table.
+- Non-Canonical Alias Retirement: Earlier Conflict Triangle prose references to all 6 RETIRED_NPC_NAMES ("Harren", "Tamsin", "Ivar", "Doren", "Nera", and bare "Bram") are formally deprecated and mapped in Sec 38.2 in favor of the 15 canonical LANE-E symbolic IDs below. No abstract ANCHOR-* or LEAD-* token may be used without resolving to this table.
 
 
 Canonical 15-Persona 1-to-1 Binding List (Tier 1 Anchors ANCHOR-00..05 + Tier 2 Leads + Surrogate LEAD-02..05):
@@ -2204,7 +2205,7 @@ Canonical 15-Persona 1-to-1 Binding List (Tier 1 Anchors ANCHOR-00..05 + Tier 2 
 - T2-13 (Tier 2 Lead, REGION_GUILD_CITY, KIT-02/KIT-03, S-01): NPC_ILYA_PRENT (Scribe-Factor Ilya Prent, Tariff Enforcer; governs LEAD-SUB-02).
 - T2-14 (Tier 2 Lead, REGION_GUILD_CITY, KIT-02/KIT-04, S-03/S-04): NPC_NADIA_FERNS (Nadia Ferns, Reformist Tinker; governs LEAD-SUB-00 apprentice proxy).
 - T2-15 (Tier 2 Lead, TOWN-04 Bridge Town, KIT-04/KIT-01, S-03/S-01): NPC_HESTER_GABLE (Hester Gable, Innkeeper and Steward; promotes to ANCHOR-05 fallback).
-- Parity Check: 15/15 LANE-E NPC_* IDs bound 1-to-1 with 0 unmapped ANCHOR-00..05 or LEAD-02..05 references.
+- Parity Check: 15/15 core LANE-E NPC_* IDs bound 1-to-1 with 0 unmapped ANCHOR-00..05 or LEAD-02..05 references (extended witness NPC_VERENA_COIL in Sec 38.2 is an intentional non-Anchor/non-Lead tribunal witness outside the 15-persona core set; mirrors LANE-E Sec PROP-FACTION-01).
 
 
 ## Section: PROP-STORY-01 (BotW Non-Linear Clue Graph Across N-A1-01..08, CLUE-PAIR-01..04, RUIN-01..09, and slice_01 Edge Resolution)
@@ -2249,7 +2250,7 @@ Canonical 15-Persona 1-to-1 Binding List (Tier 1 Anchors ANCHOR-00..05 + Tier 2 
 
 
 2. Locked Entry & Post-Ending State Flags (queued for manager_00_30 JSON patch into slice_06_act3_endings_matrix_r20.json):
-- zone_7b_entry_floor_wh: 120.0 (locked to canonical Tier-4 protected reserve floor).
+- zone_7b_entry_floor_wh: 120.0 (locked to canonical Tier-4 protected reserve floor; supersedes both the historical 74.49 Wh corridor abort floor and the unreferenced 92.49 Wh damped draft estimate).
 - post_ending_return_state_mode: "PRE_COMMIT_AUTOSAVE_ROLLBACK" (player may resume exploration from the pre-ZONE_7B_CALDERA snapshot; terminal choice irreversibility remains intact in the committed ending epilogue save).
 - Status: PROP-FACTION-01, PROP-STORY-01, and PROP-STORY-02 are strictly implemented-unverified pending manager_00_30 JSON patch sync and verifier_25_55 independent audit.
 
@@ -2354,6 +2355,7 @@ P2-S155-55-02 legacy Flag_Ledger COUNTIF note: Local syntax check verified zero 
 ## 37.3 PROP-CHK-04 (P1, open to implemented-unverified in LANE-K; JSON sync pending)
 Canonical validator contract for pairwise ending-axis independence and EP-SLOT-01..06 coverage:
 - Axis partition invariant (non-masking): E2 <= -40, E1 in [-39, +39], E3 >= +40. No two axes may share overlapping thresholds or mask a secondary axis via priority short-circuiting.
+[SUPERSEDED by Sec 38.1 unified canonical EP-SLOT-01..06 schema; retained for historical trace]
 - EP-SLOT coverage matrix (all 6 slots mandatory, zero empty slots):
 - EP-SLOT-01: Primary E-axis resolution (E1, E2, or E3) with mutually exclusive predicate.
 - EP-SLOT-02: Seed lockbox physical disposition (20.0 kg nominal lockbox, 1.4 kg inner vial integrity).
@@ -2587,7 +2589,7 @@ Each log preserves Act 1 strict zero-sapient framing (historical abandoned artif
 ## 37.4 PROP-CHK-05 (P1, open to implemented-unverified in LANE-K; JSON sync pending)
 Canonical T1-ENTITY-01 extension contract (cast density and non-privileged actor parity):
 - All 15 canonical LANE-E personas (NPC_TOMA_REED, NPC_CORIN_HALE, NPC_DARIK_VANCE, NPC_PELL_ASHBROOK, NPC_JAREK_THORNE, NPC_OREN_KELP, NPC_BRAMWELL_HOLT, NPC_SERA_VENN, NPC_LYREN_ORLOV, NPC_MAREN_TALLOW, NPC_VESNA_MARIS, NPC_KAELEN_DROSS, NPC_ILYA_PRENT, NPC_NADIA_FERNS, NPC_HESTER_GABLE) must declare: home_town (mapped across TOWN-01 to TOWN-07), autonomous_offscreen_goal, core_contradiction, memory_pruning_stake, and surrogate_id.
-- Deprecated aliases ("Harren", "Tamsin") are strictly forbidden across all prose, headers, and tables.
+- All 6 RETIRED_NPC_NAMES ("Harren", "Tamsin", "Ivar", "Doren", "Nera", bare "Bram") are retired per Sec 38.2 and strictly forbidden as Conflict Triangle aliases across all prose, headers, and tables.
 - Non-privileged actor rule: No NPC exists purely as a passive quest kiosk; each persona advances at least one off-screen state counter when unvisited for 3+ in-game cycles.
 - Remaining blocker: Automated T1-ENTITY-01 validator script sync requires manager_00_30 / verifier_25_55.
 

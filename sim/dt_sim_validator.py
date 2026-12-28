@@ -552,14 +552,27 @@ def check_machinations_generalized(data: Dict[str, Any]) -> Tuple[List[Finding],
         idle_w = 0.0
         heater_w = 0.0
 
+    night_mode_a_w = sinks.get("mode_a_bare_sleep_watchdog_w")
+    declared_auto_shed_slots = sinks.get("auto_shed_slots")
+    auto_shed_slot_set = set(declared_auto_shed_slots) if isinstance(declared_auto_shed_slots, list) else {"NIGHT"}
+    has_explicit_mode_a = night_mode_a_w is not None and sinks.get("night_auto_shed_mode") == "MODE_A_BARE_SLEEP_WATCHDOG"
     slots = []
     deficit_slots = []
     for sl in slot_order:
         supply_w = base_w + solar_peak_w * float(factors.get(sl, 0.0))
-        net_mild_w = supply_w - idle_w
-        net_cold_w = supply_w - (idle_w + heater_w)
+        if has_explicit_mode_a and sl in auto_shed_slot_set:
+            slot_idle_w = float(night_mode_a_w)
+            slot_heater_w = 0.0  # Mode A bare-sleep watchdog keeps heater OFF
+            slot_mode = "MODE_A_BARE_SLEEP_WATCHDOG"
+        else:
+            slot_idle_w = idle_w
+            slot_heater_w = heater_w
+            slot_mode = "ACTIVE"
+        net_mild_w = supply_w - slot_idle_w
+        net_cold_w = supply_w - (slot_idle_w + slot_heater_w)
         slots.append({
             "slot": sl,
+            "mode": slot_mode,
             "supply_w": round(supply_w, 2),
             "net_mild_w": round(net_mild_w, 2),
             "net_mild_wh": round(net_mild_w * slot_hours, 2),

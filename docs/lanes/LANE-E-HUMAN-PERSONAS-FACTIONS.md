@@ -1372,7 +1372,7 @@ Section: PROP-FACTION-01 (Cross-Lane Cast Binding Mirror: LANE-E 15 Personas to 
 * Mirror Reference: LANE-K-NARRATIVE-BRANCHES-ENDINGS.md Section: PROP-FACTION-01
 * Primary Source: 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md
 * Canonical Locks: Act 1 strictly zero-sapient (act_2_boundary_crossed == false), zero runtime LLM, pre-code spec only (G-SCOPE-01).
-* Non-Canonical Alias Retirement: Conflict Triangle references to "Harren" and "Tamsin" are formally deprecated. Every ANCHOR-* and LEAD-* reference resolves 1-to-1 to the 15 canonical LANE-E NPC_* IDs below.
+* Non-Canonical Alias Retirement: Conflict Triangle references to all 6 RETIRED_NPC_NAMES ("Harren", "Tamsin", "Ivar", "Doren", "Nera", and bare "Bram") are formally deprecated and mapped per LANE-K Sec 38.2. Every ANCHOR-* and LEAD-* reference resolves 1-to-1 to the 15 canonical LANE-E NPC_* IDs below.
 15-Persona Mirror List:
 * ANCHOR-00 (Tier 1 Lead): NPC_TOMA_REED (KIT-01/KIT-04); surrogate LEAD-SUB-00 -> NPC_NADIA_FERNS.
 * ANCHOR-01 (Tier 1 Support): NPC_CORIN_HALE (KIT-01/KIT-05); surrogate alias LEAD-02 -> NPC_SERA_VENN.
@@ -1389,9 +1389,9 @@ Section: PROP-FACTION-01 (Cross-Lane Cast Binding Mirror: LANE-E 15 Personas to 
 * T2-13 (Tier 2 Lead): NPC_ILYA_PRENT (KIT-02/KIT-03; LEAD-SUB-02 custodian).
 * T2-14 (Tier 2 Lead): NPC_NADIA_FERNS (KIT-02/KIT-04; LEAD-SUB-00 custodian).
 * T2-15 (Tier 2 Lead): NPC_HESTER_GABLE (KIT-04/KIT-01; ANCHOR-05 fallback).
-* Parity Check: 15/15 LANE-E personas reconciled 1-to-1 with LANE-K ANCHOR-00..05 and LEAD-02..05. Status: implemented-unverified pending verifier_25_55 audit.
+* Parity Check: 15/15 core LANE-E personas reconciled 1-to-1 with LANE-K ANCHOR-00..05, T2-07..15, and surrogate aliases LEAD-02..05 / LEAD-SUB-00,02,04 (extended witness NPC_VERENA_COIL in LANE-K Sec 38.2 is an intentional non-Anchor/non-Lead tribunal witness outside the 15-persona core set). Status: implemented-unverified pending verifier review.
 narrative_15_45 Pass Batch (2026-12-27, status: implemented-unverified)
-All entries below use canonical 15 LANE-E NPC_* IDs (zero deprecated aliases such as Harren or Tamsin), follow the two-layer bible_and_sample_scenes standard, include machine-checkable storylet headers, and remain implemented-unverified pending verifier_25_55 dual-verdict review.
+All entries below use canonical 15 LANE-E NPC_* IDs (zero deprecated Conflict Triangle aliases: Harren, Tamsin, Ivar, Doren, Nera, or bare Bram; see LANE-K Sec 38.2), follow the two-layer bible_and_sample_scenes standard, include machine-checkable storylet headers, and remain implemented-unverified pending verifier_25_55 dual-verdict review.
 PROP-FACTION-02: Six Two-Party Conflict, Secret, and Betrayal Scene Cards (P1, implemented-unverified)
 1. CARD-TENSION-01: NPC_BRAMWELL_HOLT vs. NPC_MAREN_TALLOW (Missing Brass Lock Weight)
 * storylet_id: STL-TENSION-01
@@ -1456,7 +1456,7 @@ Spec rules (zero soft-locks, cross-ref LANE-K PROP-CHK-07):
    * Tier 2 (Adjacent town clerk): If Tier 1 is also unavailable, migrate ledger authority to nearest surviving town steward.
    * Tier 3 (Silent physical ledger): If both Tiers 1 and 2 are lost, mount a readable lockbox/desk plaque holding the exact mandatory flag transitions so completion remains mathematically guaranteed.
 Cross-Reference Notes
-* PROP-CHK-05 (implemented-unverified in LANE-K Sec 37.4): Canonical 15-persona parity rules bind directly to this document; deprecated names ("Harren", "Tamsin") remain banned.
+* PROP-CHK-05 (implemented-unverified in LANE-K Sec 37.4): Canonical 15-persona parity rules bind directly to this document; all 6 RETIRED_NPC_NAMES ("Harren", "Tamsin", "Ivar", "Doren", "Nera", bare "Bram") remain retired per LANE-K Sec 38.2.
 * PROP-SKILL-03 (implemented-unverified in LANE-K Sec 37.11): Human scholar targets (NPC_LYREN_ORLOV, NPC_VESNA_MARIS) accept human-readable margin folio digests only; binary shard execution is restricted to hash-verified aux units.
 Section 36: Canonical Coinage, Town Populations, Ghost-Shell Governance & Conflict-Card Anchor Reconciliation (RECON-2026-12-27, Additive Supersession; disambiguated from earlier Sec 19 DT-FC-POSTURE-01)
 Status: implemented-unverified (queued for verifier_25_55; board.json not edited during active sync). Zero deletions; supersedes legacy "coin" strings in Sec 2.6, [UNRESOLVED-GAP] population placeholders in Sec 1.1, missing governance for TOWN-01/06/07, and mismatched visiting-site annotations in PROP-FACTION-02.
@@ -1485,7 +1485,7 @@ Zero deletions from the original 15 CORE/OPT named personas; explicitly register
 * NPC_DOCK_CLERK_TOWN01 (Tessa Reed, Lock-Clerk & Weigh-Tally, TOWN-01, ARCH_DOCK_CLERK, role_tier: REGIONAL_RESIDENT_ADJUNCT; distant cousin of Toma Reed's river line, age 34): Manages canal lock queue, brine-keg inspections, and morning barge departures. Court/Arbiter: Lock-Master's Bench (Charter RW-Y26-03). Baseline Tax/Tithe: 12.0% river-catch & cooperage levy (drought floor 8.0%). Fines: gate-tampering 2 BM (24 CT) + 3 days dredging corvee; untaxed brine smuggling 1 BM 6 CT + keg seizure; lock-line cutting 6 BM or 15 days corvee.
 * NPC_HEALER_STEWARD_TOWN06 (Oda Fenn, Neutral Basin Steward & Apothecary Keeper, TOWN-06, GUILD_APOTHECARY, role_tier: REGIONAL_RESIDENT_ADJUNCT, age 52): Co-stewards the Neutral Healing House alongside visiting Maren Tallow and Hester Gable (frost-wall orchard annex). Court/Arbiter: Steam-Line Neutrality Circle (Charter TB-Y26-07; zero armed arrests inside the basin bowl). Baseline Tax/Tithe: 8.0% distillate market fee (0% on patient medicines). Fines: drawing steel inside steam line 3 BM + weapon impound until departure; hoarding fever-willow bark during outbreak 4 BM + charter suspension; glass-waste dumping in spring 1 BM 4 CT.
 * NPC_CARAVAN_FACTOR_TOWN07 (Doran Kest, Elected Seasonal Caravan Factor, TOWN-07, GUILD_CARAVAN, role_tier: REGIONAL_RESIDENT_ADJUNCT, age 46): Chairs the Days 61 to 90 open-depot season, keys the lime-plastered cistern vaults, and maintains the 2-caretaker off-season watch rotation. Court/Arbiter: Factor's Ring (Charter CD-Y26-11; 3 senior drovers mediate corral/water claims). Baseline Tax/Tithe: 10.0% seasonal vault & corral storage commission (4% transit commission on Route R6). Fines: unsealing off-season cistern without token 8 BM + 1-season ban; sick-camelid quarantine breach 2 BM 6 CT + sulfur-wash restitution; watering out of turn 1 BM.
-* NPC_CARETAKER_OFFSEASON_TOWN07 (Bram Kest, Off-Season Cistern Caretaker, TOWN-07, role_tier: REGIONAL_RESIDENT_ADJUNCT, age 28, nephew of Doran Kest): Holds the spare rawhide-lashed vault token during the 90 mothballed days; rotates dust-storm shutters and logs western approach acid-ford runoff (SITE_Z45_ACID_FORD).
+* NPC_CARETAKER_OFFSEASON_TOWN07 (Bram Kest, Off-Season Cistern Caretaker, TOWN-07, role_tier: REGIONAL_RESIDENT_ADJUNCT, age 28, nephew of Doran Kest; distinct adjunct character, not retired Conflict Triangle bare "Bram" -> NPC_BRAMWELL_HOLT): Holds the spare rawhide-lashed vault token during the 90 mothballed days; rotates dust-storm shutters and logs western approach acid-ford runoff (SITE_Z45_ACID_FORD).
 * Roster Count Note: 15 canonical CORE/OPT primary personas + 4 registered Regional Resident Adjuncts (town civic anchors) = 19 named entries; zero conflict with Sec 10 KIT-01..05 15-persona primary count.
 Baseline Municipal Tax/Tithe Rates (Full 7-Town Parity):
 * TOWN-01: 12.0% catch/cooperage levy (drought floor 8.0%)

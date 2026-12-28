@@ -1,0 +1,407 @@
+{
+  "manifest_version": "r24",
+  "captured_at_iso": "2026-12-27T14:39:00-05:00",
+  "folder_id": "retired-drive-doc",
+  "changes_since_r4": [
+    "LANE-A: updated in-place v8 -> v11 (retired-drive-doc, 2026-12-26T00:23:19.928Z)",
+    "LANE-C: updated in-place v7 -> v8 (retired-drive-doc, 2026-12-25T22:36:11.911Z)",
+    "LANE-J: updated in-place v7 -> v8 (retired-drive-doc, 2026-12-25T22:35:48.718Z)",
+    "LANE-K: updated in-place v7 -> v10 (retired-drive-doc, 2026-12-25T23:47:55.761Z)",
+    "LANE-M: updated in-place v9 -> v12 (retired-drive-doc, 2026-12-26T00:23:13.154Z)",
+    "ADDENDA: 8 new patch addenda added since r4 (total 12 addenda alongside 13 intact base lanes)"
+  ],
+  "lanes": {
+    "LANE-A": {
+      "drive_id": "retired-drive-doc",
+      "version": "v22",
+      "bytes": 92505,
+      "modifiedTime": "2026-12-27T15:19:27.580Z",
+      "note": "Synced live timestamp post-r22 in SIM-HARNESS-V28."
+    },
+    "LANE-B": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-B-RUNE-MAGIC-SPEC",
+      "version": "merged_v8.19",
+      "bytes": 97070,
+      "modifiedTime": "2026-12-27T14:26:06.700Z",
+      "note": "Synced live timestamp post-r22 in SIM-HARNESS-V28."
+    },
+    "LANE-C": {
+      "drive_id": "retired-drive-doc",
+      "version": "v23",
+      "bytes": 83032,
+      "modifiedTime": "2026-12-27T04:38:40.673Z",
+      "note": "Synced live timestamp/bytes post-r19 in SIM-RUN-18 follow-up."
+    },
+    "LANE-D": {
+      "drive_id": "retired-drive-doc",
+      "version": "v8",
+      "bytes": 45804,
+      "modifiedTime": "2026-12-26T10:26:40.281Z"
+    },
+    "LANE-E": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-E-HUMAN-PERSONAS-FACTIONS",
+      "version": "merged_v8.12",
+      "bytes": 107053,
+      "modifiedTime": "2026-12-27T17:36:10.344Z",
+      "note": "Synced live timestamp post-r22 in SIM-HARNESS-V28.",
+      "size_bytes": 107053
+    },
+    "LANE-F": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG",
+      "version": "merged_v9.7",
+      "bytes": 93525,
+      "modifiedTime": "2026-12-27T04:16:38.416Z",
+      "note": "Synced live timestamp/bytes post-r19 in SIM-RUN-18 follow-up."
+    },
+    "LANE-G": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-G-SYSTEMIC-FLORA-ECOLOGY",
+      "version": "merged_v9.16+",
+      "bytes": 73546,
+      "modifiedTime": "2026-12-27T17:36:17.192Z",
+      "note": "Synced live timestamp/bytes post-r19 in SIM-RUN-18 follow-up.",
+      "size_bytes": 73546
+    },
+    "LANE-H": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-H-CRAFTING-EXPERIMENTATION-RECIPES",
+      "version": "merged_v8",
+      "bytes": 57551,
+      "modifiedTime": "2026-12-27T14:26:37.622Z",
+      "note": "Synced live timestamp post-r22 in SIM-HARNESS-V28."
+    },
+    "LANE-I": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS",
+      "version": "merged_v8_s12",
+      "bytes": 79863,
+      "modifiedTime": "2026-12-27T17:35:55.324Z",
+      "note": "Synced live timestamp post-r22 in SIM-HARNESS-V28.",
+      "size_bytes": 79863
+    },
+    "LANE-J": {
+      "drive_id": "retired-drive-doc",
+      "version": "v8",
+      "bytes": 31526,
+      "modifiedTime": "2026-12-26T20:46:41.725Z"
+    },
+    "LANE-K": {
+      "drive_id": "retired-drive-doc",
+      "version": "v31",
+      "bytes": 133123,
+      "modifiedTime": "2026-12-27T17:36:28.036Z",
+      "note": "Synced live timestamp/bytes post-r22 (+26044 B) in SIM-HARNESS-V28.",
+      "size_bytes": 133123
+    },
+    "LANE-L": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE",
+      "version": "merged_v8_p5",
+      "bytes": 65986,
+      "modifiedTime": "2026-12-27T17:05:25.350Z",
+      "note": "Synced live timestamp post-r22 in SIM-HARNESS-V28.",
+      "size_bytes": 65986
+    },
+    "LANE-M": {
+      "drive_id": "retired-drive-doc",
+      "version": "v12",
+      "bytes": 55740,
+      "modifiedTime": "2026-12-27T17:06:08.030Z",
+      "note": "Synced live timestamp post-r22 in SIM-HARNESS-V28.",
+      "size_bytes": 55740
+    }
+  },
+  "addenda": {},
+  "changes_since_r5": [
+    "LANE-C: updated in-place (2026-12-25T22:36:11.911Z -> 2026-12-26T00:58:47.284Z)",
+    "LANE-D: updated in-place (2026-12-25T20:54:43.993Z -> 2026-12-26T00:59:04.539Z)",
+    "LANE-K: updated in-place (2026-12-25T23:47:55.761Z -> 2026-12-26T01:28:04.748Z)",
+    "LANE-B-V8-ADDENDUM: updated in-place 16,398 -> 20,286 bytes (2026-12-26T01:22:43.463Z)",
+    "LANE-F-V9-ADDENDUM: updated in-place 7,369 -> 9,162 bytes (2026-12-26T00:34:58.923Z)",
+    "LANE-G-V9-ADDENDUM: updated in-place (2026-12-26T00:34:43.356Z)"
+  ],
+  "changes_since_r6": [
+    "LANE-A: updated in-place 32,574 -> 44,640 bytes (2026-12-26T02:47:13.618Z)",
+    "LANE-B-V8-ADDENDUM: updated in-place 20,286 -> 35,586 bytes (2026-12-26T03:23:19.965Z)",
+    "LANE-C: updated in-place 47,801 -> 61,476 bytes (2026-12-26T03:13:34.367Z)",
+    "LANE-D: updated in-place (2026-12-26T03:14:04.775Z)",
+    "LANE-E-V8-ADDENDUM: updated in-place (2026-12-26T02:26:56.105Z)",
+    "LANE-F-V9-ADDENDUM: updated in-place 9,162 -> 10,614 bytes (2026-12-26T02:05:07.866Z)",
+    "LANE-G-V9-ADDENDUM: updated in-place 6,716 -> 9,140 bytes (2026-12-26T02:05:21.876Z)",
+    "LANE-I-V8-ADDENDUM: updated in-place 9,852 -> 11,615 bytes (2026-12-26T02:27:23.213Z)",
+    "LANE-J: updated in-place (2026-12-26T03:14:24.084Z)",
+    "LANE-K: updated in-place 28,194 -> 39,364 bytes (2026-12-26T03:02:50.751Z)",
+    "LANE-L-V8-ADDENDUM: updated in-place 7,693 -> 8,808 bytes (2026-12-26T02:27:06.613Z)",
+    "LANE-M: updated in-place (2026-12-26T02:47:29.142Z)"
+  ],
+  "changes_since_r7": [
+    "LANE-A: bytes 44640->44640, modifiedTime 2026-12-26T02:47:13.618Z->2026-12-26T04:32:43.661Z",
+    "LANE-C: bytes 61476->61476, modifiedTime 2026-12-26T03:13:34.367Z->2026-12-26T05:09:11.709Z",
+    "LANE-D: bytes 32894->32894, modifiedTime 2026-12-26T03:14:04.775Z->2026-12-26T05:09:29.980Z",
+    "LANE-J: bytes 20384->31526, modifiedTime 2026-12-26T03:14:24.084Z->2026-12-26T05:10:02.306Z",
+    "LANE-K: bytes 39364->39364, modifiedTime 2026-12-26T03:02:50.751Z->2026-12-26T04:43:48.474Z",
+    "LANE-M: bytes 31917->44880, modifiedTime 2026-12-26T02:47:29.142Z->2026-12-26T04:33:02.007Z",
+    "LANE-B-V8-ADDENDUM: bytes 35586->35586, modifiedTime 2026-12-26T03:23:19.965Z->2026-12-26T05:20:02.287Z",
+    "LANE-E-V8-ADDENDUM: bytes 15169->19126, modifiedTime 2026-12-26T02:26:56.105Z->2026-12-26T04:36:29.641Z",
+    "LANE-I-V8-ADDENDUM: bytes 11615->19636, modifiedTime 2026-12-26T02:27:23.213Z->2026-12-26T04:36:48.643Z",
+    "LANE-L-V8-ADDENDUM: bytes 8808->13807, modifiedTime 2026-12-26T02:27:06.613Z->2026-12-26T04:36:58.327Z"
+  ],
+  "changes_since_r8": [
+    "LANE-A: 44640->57156 B (2026-12-26T07:36:42.344Z)",
+    "LANE-C: 61476->61476 B (2026-12-26T06:00:43.153Z)",
+    "LANE-D: 32894->45804 B (2026-12-26T07:23:46.026Z)",
+    "LANE-J: 31526->31526 B (2026-12-26T07:23:23.411Z)",
+    "LANE-K: 39364->50261 B (2026-12-26T07:55:03.038Z)",
+    "LANE-M: 44880->44880 B (2026-12-26T07:37:00.252Z)",
+    "LANE-B-V8-ADDENDUM: 35586->46024 B (2026-12-26T06:49:00.281Z)",
+    "LANE-E-V8-ADDENDUM: 19126->31500 B (2026-12-26T08:00:34.922Z)",
+    "LANE-F-V9-ADDENDUM: 10614->17766 B (2026-12-26T08:04:39.255Z)",
+    "LANE-G-V9-ADDENDUM: 9140->13525 B (2026-12-26T08:04:53.896Z)",
+    "LANE-I-V8-ADDENDUM: 19636->29889 B (2026-12-26T08:00:56.099Z)",
+    "LANE-L-V8-ADDENDUM: 13807->16555 B (2026-12-26T08:00:14.455Z)",
+    "NEW LANE-H-V8-ADDENDUM: 6323 B (2026-12-26T07:17:35.729Z)"
+  ],
+  "changes_since_r9": [
+    "LANE-A: 57156->57156 B (2026-12-26T07:36:42.344Z -> 2026-12-26T08:59:15.025Z)",
+    "LANE-C: 61476->71798 B (2026-12-26T06:00:43.153Z -> 2026-12-26T09:23:08.295Z)",
+    "LANE-D: 45804->45804 B (2026-12-26T07:23:46.026Z -> 2026-12-26T09:23:24.043Z)",
+    "LANE-J: 31526->31526 B (2026-12-26T07:23:23.411Z -> 2026-12-26T09:23:35.707Z)",
+    "LANE-K: 50261->50261 B (2026-12-26T07:55:03.038Z -> 2026-12-26T09:28:08.549Z)",
+    "LANE-M: 44880->44880 B (2026-12-26T07:37:00.252Z -> 2026-12-26T08:59:28.984Z)",
+    "LANE-B-V8-ADDENDUM: 46024->46024 B (2026-12-26T06:49:00.281Z -> 2026-12-26T09:19:00.041Z)",
+    "LANE-E-V8-ADDENDUM: 31500->31500 B (2026-12-26T08:00:34.922Z -> 2026-12-26T09:32:53.068Z)",
+    "LANE-F-V9-ADDENDUM: 17766->19632 B (2026-12-26T08:04:39.255Z -> 2026-12-26T09:38:31.331Z)",
+    "LANE-G-V9-ADDENDUM: 13525->16318 B (2026-12-26T08:04:53.896Z -> 2026-12-26T09:38:48.123Z)",
+    "LANE-H-V8-ADDENDUM: 6323->8445 B (2026-12-26T07:17:35.729Z -> 2026-12-26T08:59:44.997Z)",
+    "LANE-I-V8-ADDENDUM: 29889->29889 B (2026-12-26T08:00:56.099Z -> 2026-12-26T09:33:17.008Z)",
+    "LANE-L-V8-ADDENDUM: 16555->17780 B (2026-12-26T08:00:14.455Z -> 2026-12-26T09:33:03.888Z)"
+  ],
+  "changes_since_r10": [
+    "LANE-A: 57156->67744 B (2026-12-26T08:59:15.025Z -> 2026-12-26T10:33:25.794Z)",
+    "LANE-C: 71798->71798 B (2026-12-26T09:23:08.295Z -> 2026-12-26T10:26:18.587Z)",
+    "LANE-D: 45804->45804 B (2026-12-26T09:23:24.043Z -> 2026-12-26T10:26:40.281Z)",
+    "LANE-J: 31526->31526 B (2026-12-26T09:23:35.707Z -> 2026-12-26T10:26:54.741Z)",
+    "LANE-K: 50261->50261 B (2026-12-26T09:28:08.549Z -> 2026-12-26T11:31:47.473Z)",
+    "LANE-M: 44880->44880 B (2026-12-26T08:59:28.984Z -> 2026-12-26T10:33:37.828Z)",
+    "LANE-B-V8-ADDENDUM: 46024->57371 B (2026-12-26T09:19:00.041Z -> 2026-12-26T11:00:52.816Z)",
+    "LANE-E-V8-ADDENDUM: 31500->31500 B (2026-12-26T09:32:53.068Z -> 2026-12-26T11:03:43.806Z)",
+    "LANE-H-V8-ADDENDUM: 8445->9629 B (2026-12-26T08:59:44.997Z -> 2026-12-26T10:33:51.956Z)",
+    "LANE-I-V8-ADDENDUM: 29889->29889 B (2026-12-26T09:33:17.008Z -> 2026-12-26T11:36:48.740Z)"
+  ],
+  "archived_merged_addenda": {
+    "LANE-H-V8-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-H-V8-ADDENDUM-DT-CMB-ASYM-01-ECON-05.md",
+      "base_lane": "LANE-H",
+      "bytes": 9629,
+      "modifiedTime": "2026-12-26T10:33:51.956Z",
+      "merged_into": "retired-drive-doc",
+      "archived_at_manifest": "2026-12-26-r12"
+    },
+    "LANE-B-V8-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-B-V8-ADDENDUM-DT-RIP-CMP-01-COM-01-TIM-01.md",
+      "base_lane": "LANE-B",
+      "bytes": 57371,
+      "modifiedTime": "2026-12-26T11:00:52.816Z",
+      "merged_into": "retired-drive-doc",
+      "archived_at_manifest": "2026-12-26-r13"
+    },
+    "LANE-G-V8-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-G-V8-ADDENDUM-DT-WORLD-SIM-03-GF-02.md",
+      "base_lane": "LANE-G",
+      "bytes": 5849,
+      "modifiedTime": "2026-12-25T22:11:46.860Z",
+      "merged_into": "retired-drive-doc",
+      "archived_at_manifest": "2026-12-26-r13"
+    },
+    "LANE-G-V9-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-G-V9-ADDENDUM-DT-DISC-H03-J04.md",
+      "base_lane": "LANE-G",
+      "bytes": 16318,
+      "modifiedTime": "2026-12-26T09:38:48.123Z",
+      "merged_into": "retired-drive-doc",
+      "archived_at_manifest": "2026-12-26-r13"
+    },
+    "LANE-L-V7-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-L-V7-ADDENDUM-DT-WORLD-SIM-04-SEAM-S2-01-SRX18-02.md",
+      "base_lane": "LANE-L",
+      "bytes": 6809,
+      "modifiedTime": "2026-12-25T21:23:54.988Z",
+      "merged_into": "retired-drive-doc",
+      "archived_at_manifest": "2026-12-26-r14"
+    },
+    "LANE-L-V8-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-L-V8-ADDENDUM-DT-DISC-E03-E06.md",
+      "base_lane": "LANE-L",
+      "bytes": 17780,
+      "modifiedTime": "2026-12-26T09:33:03.888Z",
+      "merged_into": "retired-drive-doc",
+      "archived_at_manifest": "2026-12-26-r14"
+    },
+    "LANE-I-V7-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-I-V7-ADDENDUM-DT-SRX19-01-E03.md",
+      "base_lane": "LANE-I",
+      "bytes": 7288,
+      "modifiedTime": "2026-12-25T21:54:34.518Z",
+      "merged_into": "retired-drive-doc",
+      "archived_at_manifest": "2026-12-26-r14"
+    },
+    "LANE-I-V8-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-I-V8-ADDENDUM-DT-DISC-N03-O01-O02.md",
+      "base_lane": "LANE-I",
+      "bytes": 29889,
+      "modifiedTime": "2026-12-26T15:11:40.491Z",
+      "merged_into": "retired-drive-doc",
+      "archived_at_manifest": "2026-12-26-r14"
+    },
+    "LANE-E-V6-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-E-V6-ADDENDUM-DT-SRX18-02-ANCHOR-CAST.md",
+      "base_lane": "LANE-E",
+      "bytes": 4926,
+      "modifiedTime": "2026-12-25T21:23:55.054Z",
+      "archived_reason": "MERGE-SPRINT-01 CLOSED-VERIFIED S152-25/S152-55"
+    },
+    "LANE-E-V7-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-E-V7-ADDENDUM-DT-SRX19-01-E06.md",
+      "base_lane": "LANE-E",
+      "bytes": 7448,
+      "modifiedTime": "2026-12-25T21:54:02.161Z",
+      "archived_reason": "MERGE-SPRINT-01 CLOSED-VERIFIED S152-25/S152-55"
+    },
+    "LANE-E-V8-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-E-V8-ADDENDUM-DT-DISC-N03-O01-O02.md",
+      "base_lane": "LANE-E",
+      "bytes": 31500,
+      "modifiedTime": "2026-12-26T11:03:43.806Z",
+      "archived_reason": "MERGE-SPRINT-01 CLOSED-VERIFIED S152-25/S152-55"
+    },
+    "LANE-F-V8-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-F-V8-ADDENDUM-DT-WORLD-SIM-02-03-GF-02.md",
+      "base_lane": "LANE-F",
+      "bytes": 8723,
+      "modifiedTime": "2026-12-25T22:12:01.161Z",
+      "archived_reason": "MERGE-SPRINT-01 CLOSED-VERIFIED S152-25/S152-55"
+    },
+    "LANE-F-V9-ADDENDUM": {
+      "drive_id": "retired-drive-doc",
+      "title": "LANE-F-V9-ADDENDUM-DT-DISC-H03-I03.md",
+      "base_lane": "LANE-F",
+      "bytes": 19632,
+      "modifiedTime": "2026-12-26T09:38:31.331Z",
+      "archived_reason": "MERGE-SPRINT-01 CLOSED-VERIFIED S152-25/S152-55"
+    }
+  },
+  "changes_since_r11": [
+    {
+      "lane": "LANE-H",
+      "change_type": "MERGED_TO_GOOGLE_DOC",
+      "old_drive_id": "retired-drive-doc",
+      "new_drive_id": "retired-drive-doc",
+      "old_bytes": 77704,
+      "new_bytes": 57551,
+      "modifiedTime": "2026-12-26T13:01:05.176Z"
+    },
+    {
+      "addendum": "LANE-H-V8-ADDENDUM",
+      "change_type": "MERGED_AND_ARCHIVED",
+      "old_drive_id": "retired-drive-doc",
+      "merged_into": "retired-drive-doc",
+      "old_bytes": 9629
+    }
+  ],
+  "changes_since_r12": [
+    "LANE-B updated from archived raw .md retired-drive-doc (80,230 B) to merged living Google Doc retired-drive-doc (86,526 B, modified 2026-12-26T15:48:26.429Z); LANE-B-V8-ADDENDUM (retired-drive-doc) moved to archived_merged_addenda.",
+    "LANE-G updated from archived raw .md retired-drive-doc (68,373 B) to merged living Google Doc retired-drive-doc (51,606 B, modified 2026-12-26T15:48:26.032Z); LANE-G-V8-ADDENDUM and LANE-G-V9-ADDENDUM moved to archived_merged_addenda.",
+    "Active unmerged addenda dropped from 12 (6 base lanes: B, E, F, G, I, L) to 9 (4 base lanes: E, F, I, L).",
+    "Synced live modifiedTime/bytes for LANE-A, LANE-C, LANE-H (MERGE-CLEANUP-H-01 closed-verified), LANE-K (v23 Sec 28), and LANE-I-V8-ADDENDUM (DG-9 closed-verified)."
+  ],
+  "changes_since_r13": "v16 Evolution Pass (2026-12-26T13:25:00-05:00): Captured MERGE-SPRINT-01 Items 4 and 5. LANE-L merged into living Doc retired-drive-doc (16,231 B, closed-verified S150-55); LANE-I merged into living Doc retired-drive-doc (25,048 B, implemented-unverified). Moved 4 merged addenda (LANE-L v7/v8, LANE-I v7/v8) to archived_merged_addenda; 5 unmerged addenda remain (72,229 B across LANE-E and LANE-F). Synced live modifiedTime/bytes for LANE-A (v17 Sec 16), LANE-B (MERGE-CLEANUP-B-01 and DT-SEAM-S4-01 closed-verified S150-55), LANE-G (v9.9 Sec 28), and LANE-K (v25 Sec 30).",
+  "changes_since_r14": "v17 Evolution Pass (2026-12-26T14:33:00-05:00): Synced live modifiedTime/bytes/versions for LANE-I (MERGE-CLEANUP-I-01, 2026-12-26T19:06:03.240Z), LANE-L (18,577 B, DT-WLD-CHRON-01, 2026-12-26T19:06:18.343Z), LANE-K (v26 Sec 31, 97 flags, 2026-12-26T19:13:54.638Z), LANE-B (merged_v8.13 Sec 16, 2026-12-26T19:20:26.261Z), and LANE-G (merged_v9.9 DT-DISC-E04-P2 equations, 2026-12-26T19:20:40.514Z). Active unmerged addenda remain 5 (72,229 B across LANE-E and LANE-F).",
+  "changes_since_r15": "Closes DT-SEAM-S14-01 following MERGE-SPRINT-01 completion (S152-55): ALL 12 subsystem lanes (A..M) are now native living Google Docs with 0 active unmerged addenda (0 B remaining). Migrated LANE-F -> retired-drive-doc (93,525 B) and LANE-E -> retired-drive-doc (94,044 B); moved final 5 addenda (72,229 B) to archived_merged_addenda. Synced live modifiedTime/bytes/versions for LANE-B (v8.14), LANE-C (v18), LANE-G (v9.12), LANE-I (36,260 B), LANE-J, LANE-K (v28, 95,613 B), and LANE-L.",
+  "changes_since_r16": "v19 Evolution Pass synced 8 updated living Google Docs in 02_Subsystem_Lanes/ (LANE-A v22, LANE-B merged_v8.17, LANE-C v19, LANE-E merged_v8.11, LANE-G merged_v9.15, LANE-I merged_v8_s11, LANE-K v29, LANE-L merged_v8_p3) clearing post-v18 drift flagged by SIM-RUN-15. Active unmerged addenda remain 0 (0 B).",
+  "changes_since_r17": "v20 Evolution Pass synced 5 updated living Google Docs in 02_Subsystem_Lanes/ (LANE-E, LANE-G v9.16, LANE-I 51,812 B, LANE-K v31 with L74 humanoid fix cleared, LANE-L 41,412 B) clearing post-r17 drift flagged by SIM-RUN-16. Active unmerged addenda remain 0 (0 B).",
+  "changes_since_r18": "Synced 4 updated living Google Docs in 02_Subsystem_Lanes/ since r18: LANE-B (merged_v8.19 Sec 21/22, 97,070 B, 2026-12-27T03:36:09.410Z), LANE-C (v23 Sec 21/22/23, 83,032 B, 2026-12-27T03:36:48.022Z), LANE-G (merged_v9.16+ Sec 36/37/38/39, 73,546 B, 2026-12-27T03:36:30.239Z), and LANE-L (merged_v8_p5 CHRON-01-P2/P3 & GEO-01-P2/P3, 52,332 B, 2026-12-27T03:32:03.631Z). Active unmerged addenda remain 0 (0 B).",
+  "changes_since_r19": "Updated live Drive timestamps/bytes for 7 post-r19 lanes: LANE-A, LANE-B, LANE-C, LANE-F, LANE-G, LANE-H, LANE-M.",
+  "changes_since_r20": "Updated live Drive timestamps/bytes for 3 post-r20 lanes: LANE-A, LANE-H, LANE-I.",
+  "changes_since_r21": "Updated live Drive timestamps/bytes for 6 post-r21 lanes: LANE-A, LANE-B, LANE-E, LANE-H, LANE-I, LANE-L.",
+  "changes_since_r22": [
+    "LANE-A: 2026-12-27T08:56:16.710Z (92505 B) -> 2026-12-27T15:19:27.580Z (92505 B)",
+    "LANE-B: 2026-12-27T08:55:55.530Z (97070 B) -> 2026-12-27T14:26:06.700Z (97070 B)",
+    "LANE-E: 2026-12-27T08:40:43.576Z (107053 B) -> 2026-12-27T15:52:50.311Z (107053 B)",
+    "LANE-H: 2026-12-27T08:07:51.819Z (57551 B) -> 2026-12-27T14:26:37.622Z (57551 B)",
+    "LANE-I: 2026-12-27T09:33:11.421Z (62900 B) -> 2026-12-27T15:53:21.247Z (62900 B)",
+    "LANE-K: 2026-12-27T01:11:05.840Z (95613 B) -> 2026-12-27T15:52:18.781Z (121657 B)",
+    "LANE-L: 2026-12-27T09:32:40.728Z (65986 B) -> 2026-12-27T15:53:08.627Z (65986 B)",
+    "LANE-M: 2026-12-27T05:12:48.766Z (55740 B) -> 2026-12-27T14:26:25.514Z (55740 B)"
+  ],
+  "changes_since_r23": [
+    {
+      "lane": "LANE-L",
+      "drive_id": "retired-drive-doc",
+      "old_modifiedTime": "2026-12-27T15:53:08.627Z",
+      "new_modifiedTime": "2026-12-27T17:05:25.350Z",
+      "old_size_bytes": 65986,
+      "new_size_bytes": 65986,
+      "delta_bytes": 0
+    },
+    {
+      "lane": "LANE-M",
+      "drive_id": "retired-drive-doc",
+      "old_modifiedTime": "2026-12-27T14:26:25.514Z",
+      "new_modifiedTime": "2026-12-27T17:06:08.030Z",
+      "old_size_bytes": 55740,
+      "new_size_bytes": 55740,
+      "delta_bytes": 0
+    },
+    {
+      "lane": "LANE-I",
+      "drive_id": "retired-drive-doc",
+      "old_modifiedTime": "2026-12-27T15:53:21.247Z",
+      "new_modifiedTime": "2026-12-27T17:35:55.324Z",
+      "old_size_bytes": 62900,
+      "new_size_bytes": 79863,
+      "delta_bytes": 16963
+    },
+    {
+      "lane": "LANE-E",
+      "drive_id": "retired-drive-doc",
+      "old_modifiedTime": "2026-12-27T15:52:50.311Z",
+      "new_modifiedTime": "2026-12-27T17:36:10.344Z",
+      "old_size_bytes": 107053,
+      "new_size_bytes": 107053,
+      "delta_bytes": 0
+    },
+    {
+      "lane": "LANE-G",
+      "drive_id": "retired-drive-doc",
+      "old_modifiedTime": "2026-12-27T04:15:38.673Z",
+      "new_modifiedTime": "2026-12-27T17:36:17.192Z",
+      "old_size_bytes": 73546,
+      "new_size_bytes": 73546,
+      "delta_bytes": 0
+    },
+    {
+      "lane": "LANE-K",
+      "drive_id": "retired-drive-doc",
+      "old_modifiedTime": "2026-12-27T15:52:18.781Z",
+      "new_modifiedTime": "2026-12-27T17:36:28.036Z",
+      "old_size_bytes": 121657,
+      "new_size_bytes": 133123,
+      "delta_bytes": 11466
+    }
+  ]
+}

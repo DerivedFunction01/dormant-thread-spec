@@ -92,9 +92,10 @@
         "bath house",
         "tannery",
         "kiln",
-        "beacon"
+        "beacon",
+        "corral"
       ],
-      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document. Value 'corral' admitted at the founding dimension challenge: Adopt as a new member of the set-valued buildings axis. Recurrence is met by two independent settlement instances (CAMP-07, a living Act 2+ settlement, and TOWN-07), it is an enumerable member of the building/structure set that coverage and pricing read (docs/schema-evolution.md, set-valued axis admission), and it is not the register value 'stable': both instances corral draft/caravan animals in open pens at caravan settlements, with no stable building stated."
     },
     {
       "axis_id": "external_relation",
@@ -103,17 +104,173 @@
         "independent",
         "guild chartered",
         "contested",
-        "tributary"
+        "tributary",
+        "neutral"
       ],
-      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document."
+      "admission_basis": "Worked contract in docs/schema-evolution.md (settlement dimensions): axis enumerated from seed references before any settlement instance is written; admission criteria for new values on this axis are the key criteria in the same document. Value 'neutral' admitted at the founding dimension challenge: Adopt as a new value on external_relation. Recurrence under the key criteria in docs/schema-evolution.md (one instance and one independent seed reference) is met: TOWN-06 is a neutral settlement instance and the Venetian lazaretto seed supplies neutrality as a settlement's relation to rival polities. No existing register value covers it: TOWN-06 is chartered (:1155) yet its defining relation is neutrality between competitors, which 'guild chartered' alone does not state, and Lane I :1163 prices it (neutral-ground entry fee, waived for patients), so the value carries a pricing consequence."
+    },
+    {
+      "axis_id": "commons_governance",
+      "form": "vocabulary",
+      "values": [
+        "inspection board",
+        "endowment",
+        "household rotation",
+        "corvee levy"
+      ],
+      "admission_basis": "Adopted at the founding dimension challenge: who maintains the shared asset and who may inspect, levy, or veto varies independently of external_relation, across at least four seed references (Dordrecht schouw inspection board, Byzantine waqf endowment, Edo sukego household rotation, Audit 19 functional commons governance) and multiple Lane I and Lane E instances, with pricing consequence (missed inspection converts to repair debt; commutation trades labor for coin or grain levies) and a constraint surface (levy, inspection, and sanction ladders). Values are the governance forms the cited evidence names."
+    },
+    {
+      "axis_id": "occupancy_seasonality",
+      "form": "vocabulary",
+      "values": [
+        "permanent",
+        "seasonal"
+      ],
+      "admission_basis": "Adopted at the founding dimension challenge: TOWN-07 (Lane I) is inhabited only in the dry-season trade months and mothballed the rest of the year, against permanent populations for TOWN-01..06, and the caravanserai seed supplies the same seasonal form independently; route activity and watch strength change with the value, so coverage and prices move when the axis is added."
     }
   ],
   "challenge": {
     "last_round": 0,
-    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
-    "records": []
+    "challenger": "founding dimension challenge (begin-programme coordinator's challenge lane; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
+    "records": [
+      {
+        "round": 0,
+        "candidate_axis": "commons_governance",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "occupancy_seasonality",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "quarantine_status",
+        "outcome": "axis_refused",
+        "reason": "Refused. The evidence shows quarantine as a time-bound operating state or a facility, not a stable property settlements are enumerated by: the Venetian supply is a fixed isolation period imposed on arrivals, the Eyam supply is an episode a population undergoes, TOWN-03's quarantine is a perimeter rule on relics, and TOWN-06's is two clinic rooms. Lane E's quarantined-settlement material is carried by state counters (internal_compliance_score / external_constable_alert, Lane E Act 2+ section as read by grep), i.e. a derived state, not an axis; it fails the not-derivable / independent-variation test for a dimension and stays a state and a building/facility detail."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "corvee_strain_index",
+        "outcome": "axis_refused",
+        "reason": "Refused as a separate axis. Lane E :860 defines the index as computed from keys already present (requisition, surplus, weather), so it is a derived measure, not an independent dimension (docs/schema-evolution.md: a derivable value is a generated view, not a key; dimension criterion 1). Its variation is the pricing consequence of the adopted commons_governance axis, where it belongs as telemetry."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "unique_functional_asset_class",
+        "outcome": "axis_refused",
+        "reason": "Refused. The audit class classifies each town's one unique asset, not the settlement: it is determined by that asset's function, which the economic_base and buildings axes already carry, so it fails independent variation (docs/schema-evolution.md dimension criterion 1: a variation fully determined by an existing axis is a value or derived field on that axis). It is an audit instrument (the Zero Recycled Town Kit Rule, Lane I :1019), not a coverage dimension."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "population_band",
+        "outcome": "axis_refused",
+        "reason": "Refused. The population bands track size_tier monotonically across all seven instances (city largest, hamlet/crossing smallest), so population is derivable from the existing size_tier axis and fails independent variation and the not-derivable criterion; it stays instance data under each town, not a dimension."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "catalyst",
+        "outcome": "axis_refused",
+        "reason": "Refused as unevidenced for settlements: no settlement instance in Lane I or Lane E and no settlements-class seed supply varies on a first-contact catalyst; the axis belongs to the first_contact class's encounter enumeration (docs/expansion.md specimen paragraph), not to settlements."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "return_state",
+        "outcome": "axis_refused",
+        "reason": "Refused as unevidenced for settlements, on the same basis as catalyst above: no instance or seed supply for the settlements class varies on it."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "boundary_mode",
+        "outcome": "axis_refused",
+        "reason": "Refused as unevidenced for settlements, on the same basis as catalyst above: settlement boundaries in the evidence are carried by defense_form and external_relation; no instance or seed supply varies on a first-contact boundary mode."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "external_relation: neutral",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "buildings: corral",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "water_source: aqueduct",
+        "outcome": "axis_refused",
+        "reason": "Refused as a water_source value. All citations describe one and the same settlement (TOWN-02 / REGION_GUILD_CITY) in two lanes, so recurrence across independent settlements (docs/schema-evolution.md key criterion 1) fails. The aqueduct is also distribution infrastructure, not a source: neither citation names where the water originates, so the value would be derivable structure on the buildings/civil side rather than a source value on this axis."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "water_source: qanat",
+        "outcome": "axis_refused",
+        "reason": "Refused. The qanat appears in one seed reference only and in no settlement instance, so recurrence (at least two independent places, docs/schema-evolution.md) fails; the supply itself describes the reserve in register terms already covered by 'cistern' (a stored/subterranean reserve). A single-seed channel type stays seed remainder, not a register value."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "defense_form: perimeter ditch",
+        "outcome": "axis_refused",
+        "reason": "Refused. Only one settlement instance carries it, so it fails recurrence and stays instance detail under docs/schema-evolution.md ('a value that only ever describes one instance is instance detail'). SITE_Z6M_BERM_DITCH in the same lane is a commons site, not a settlement instance, and does not supply a second settlement recurrence."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "defense_form: gatehouse",
+        "outcome": "axis_refused",
+        "reason": "Refused. Single-instance (TOWN-05 only), failing recurrence; as a structure it is already reachable through the buildings axis values 'gate' and 'watch post' in the register, so a defense_form value would duplicate an existing carrier."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "buildings: scriptorium",
+        "outcome": "axis_refused",
+        "reason": "Refused. Both mentions are the same single settlement (TOWN-03), failing recurrence across instances; the register already carries 'archive', which is the building function the scriptorium vaults perform (restricted-stack custody, Lane I :1036-1039 audit entry for TOWN-03). Instance detail, not a register value."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "buildings: drying shed",
+        "outcome": "axis_refused",
+        "reason": "Refused. Single settlement (TOWN-06) in both mentions, failing recurrence; TOWN-01's 'fish-drying racks' at Lane I :112 are racks, not the same enumerable building type, and do not supply a second instance of a drying shed."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "economic_base: quarrying",
+        "outcome": "axis_refused",
+        "reason": "Refused as an economic_base value on this evidence. TOWN-04 is the only settlement whose stated base is quarrying; TOWN-02's 'lime-quarry river bluff' at Lane I :1151 is a geographic descriptor of a craft/guild city, not its economic base, so recurrence as an economic base fails. TOWN-04's stone-and-timber output is recorded in the instances under the existing 'craft' value."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "economic_base: fishing",
+        "outcome": "axis_refused",
+        "reason": "Refused. Single settlement (TOWN-01) only, failing recurrence; a one-instance base stays instance detail under docs/schema-evolution.md."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "economic_base: healing",
+        "outcome": "axis_refused",
+        "reason": "Refused. Single settlement (TOWN-06) only, failing recurrence; its stated activity is processing (craft) of medicinal flora, already covered by the register value 'craft'."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "external_relation: dual-jurisdiction",
+        "outcome": "axis_refused",
+        "reason": "Refused. The seed supply governs authority over the bridge span (a structure both polities need), not the settlement's external relation, and the one instance it feeds, TOWN-05, already carries its relation in the register's terms as a joint guild charter ('guild chartered'). The variation is a value-level detail of an existing charter, not an independently varying relation; admission would fail independent variation (docs/schema-evolution.md dimension criterion 1, applied to values by the register's admission basis)."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "size_tier: enclave",
+        "outcome": "axis_refused",
+        "reason": "Refused. 'Enclave' names TOWN-03's polity/relation (an academy seat on an isolated plateau, Lane I :121), not its size: its population of 380 to 440 permanent (Lane I :1152) sits in the village band beside TOWN-04's 420 to 490 (:1153). Admitting it to size_tier would conflate the external_relation/polity distinction with size and fail independent variation."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "size_tier: depot",
+        "outcome": "axis_refused",
+        "reason": "Refused. 'Depot' names TOWN-07's function/founding (a caravan trade post, already a founding_reason value), not its size; its peak population of 180 to 220 (Lane I :1156) is hamlet-band. Same conflation defect as 'enclave' above."
+      }
+    ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Re-derive when the founding dimension challenge runs on this class, and thereafter on the cadence declared for this class in loop config (dimension_challenge_cadences): axes re-enumerated from settlement instances and seed rows per docs/expansion.md."
+    "rederivation_trigger": "Derived at the founding dimension challenge from the class's instances and seed rows (the record stands in the challenge block). Re-derive thereafter on the cadence declared for this class in loop config (dimension_challenge_cadences), and on any addition to the class."
   }
 }

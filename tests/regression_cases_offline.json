@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.2.0",
+  "project": "Dormant Thread",
+  "updated_at": "2026-12-27T16:10:00-05:00",
+  "purpose": "Offline repo-relative regression fixture for sim/dt_sim_validator.py --regression-set tests/regression_cases_offline.json --fixture-root . --ssot-path sim/dormant_thread_ssot.py --strict-gates",
+  "cases": [
+    {
+      "id": "RC-SLICE-02-PASS",
+      "case_id": "RC-SLICE-02-PASS",
+      "title": "Live slice_02 Act 1 to Act 2 transition stays green",
+      "category": "playability_slice",
+      "owning_skill": "autonomous_improvement_loop",
+      "rule_anchor": "Headless playability contract / slice_02",
+      "kind": "slice_assertion",
+      "slice_path": "data/slices/slice_02_act1_to_act2_transition.json",
+      "assertion": {
+        "expected_verdict": "PASS",
+        "max_p0": 0,
+        "max_p1": 0,
+        "exit_reachable": true
+      },
+      "slice_sha256": "cd7363813a40a908eccbcb92c4ab9f5a528ab79449323bb3f0ef9b915f902060"
+    },
+    {
+      "id": "RC-SLICE-05-ZERO-BATTERY",
+      "case_id": "RC-SLICE-05-ZERO-BATTERY",
+      "title": "Live slice_05 zero-battery failure recovery stays green (no energy inversion)",
+      "category": "conservation_invariant",
+      "owning_skill": "systemic_balance_and_limits",
+      "rule_anchor": "Fail-forward zero-battery recovery invariant",
+      "kind": "slice_assertion",
+      "slice_path": "data/slices/slice_05_zero_battery_failure_recovery.json",
+      "assertion": {
+        "expected_verdict": "PASS",
+        "max_p0": 0,
+        "max_p1": 0,
+        "exit_reachable": true
+      },
+      "slice_sha256": "0e66ce32bb86ad60711da72d9501758f38524606e114022acf457af5a71b8b38"
+    },
+    {
+      "id": "RC-SLICE-01-KNOWN-GAPS",
+      "case_id": "RC-SLICE-01-KNOWN-GAPS",
+      "title": "Live slice_01 Act 1 opening tracks known spec gaps (3 P0, 0 P1, 0 P2 post-SSOT remediation)",
+      "category": "false_green_guard",
+      "owning_skill": "adversarial_challenger",
+      "rule_anchor": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT P0 slice_01 finding",
+      "kind": "slice_assertion",
+      "slice_path": "data/slices/slice_01_act1_opening.json",
+      "assertion": {
+        "expected_verdict": "FAIL_BLOCKED_BY_SPEC_GAPS",
+        "exit_reachable": true,
+        "exact_p0": 3,
+        "exact_p1": 0,
+        "exact_p2": 0
+      },
+      "resolution_note": "Updated 2026-12-27 Pass 2 after SSOT remediation cleared SCHEMA-PRE-01 on slice_01: live expectation is 3 P0 / 0 P1 / 0 P2.",
+      "slice_sha256": "4d97bc709711afa18aa5be0f8e03f0c14c0ab982dd8db6eb210d580857ca0e30"
+    },
+    {
+      "id": "RC-SLICE-03-OPEN-SEAMS",
+      "case_id": "RC-SLICE-03-OPEN-SEAMS",
+      "title": "Live slice_03 Act 2 regional loops preserves 0 P0 and tracks <=4 open P1 seams",
+      "category": "seam_defect",
+      "owning_skill": "correction_loop",
+      "rule_anchor": "contradiction-sweep-before-round-close",
+      "kind": "slice_assertion",
+      "slice_path": "data/slices/slice_03_act2_regional_loops.json",
+      "assertion": {
+        "expected_verdict": "PASS_WITH_OPEN_SEAMS",
+        "max_p0": 0,
+        "max_p1": 4,
+        "exit_reachable": true
+      },
+      "slice_sha256": "95d566df7d15a2e1969b328d95c9cee5b7a7d30e62fa918bdd2776d34fb88720"
+    },
+    {
+      "id": "RC-SLICE-04-PIONEER-SEAM",
+      "case_id": "RC-SLICE-04-PIONEER-SEAM",
+      "title": "Live slice_04 Pioneer origin mana/compute preserves 0 P0 and <=1 open P1 seam",
+      "category": "seam_defect",
+      "owning_skill": "correction_loop",
+      "rule_anchor": "DT-SEAM-S4-01 Pioneer origin mana/compute seam",
+      "kind": "slice_assertion",
+      "slice_path": "data/slices/slice_04_pioneer_origin_mana_compute.json",
+      "assertion": {
+        "expected_verdict": "PASS_WITH_OPEN_SEAMS",
+        "max_p0": 0,
+        "max_p1": 1,
+        "exit_reachable": true
+      },
+      "slice_sha256": "a448da34bfe44fc775e53f1d38eea255c9333f8b0d8a6b5297b3b2ffe55e3723"
+    },
+    {
+      "id": "RC-BOARD-LIVE-COUNT",
+      "case_id": "RC-BOARD-LIVE-COUNT",
+      "title": "Live board.json maintains expected schema_version and non-zero total",
+      "category": "board_integrity",
+      "owning_skill": "spec_governance_and_hygiene",
+      "rule_anchor": "Live board.json single source of truth",
+      "kind": "json_field",
+      "path": "archive/board_snapshot.json",
+      "assertion": {
+        "field": "total",
+        "exists": true,
+        "gte": 309
+      }
+    },
+    {
+      "id": "RC-SCOPE-CAP-LIVE",
+      "case_id": "RC-SCOPE-CAP-LIVE",
+      "title": "Live autonomous_improvement_loop.json enforces max_iterative_pass_depth == 4",
+      "category": "infinite_pass_ratchet",
+      "owning_skill": "autonomous_improvement_loop",
+      "rule_anchor": "Anti-no-op proof-of-work ledger and iterative pass cap",
+      "kind": "json_field",
+      "path": "tests/autonomous_improvement_loop.json",
+      "assertion": {
+        "field": "0.value.max_iterative_pass_depth",
+        "exists": true,
+        "equals": 4
+      }
+    },
+    {
+      "id": "RC-CONVERGED-CAP-GUARD-LIVE",
+      "case_id": "RC-CONVERGED-CAP-GUARD-LIVE",
+      "title": "Live autonomous_improvement_loop.json blocks CONVERGED_CAP on non-narrative scope churn",
+      "category": "false_convergence",
+      "owning_skill": "autonomous_improvement_loop",
+      "rule_anchor": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT anti-false-convergence rule",
+      "kind": "json_field",
+      "path": "tests/autonomous_improvement_loop.json",
+      "assertion": {
+        "field": "1.value.block_converged_cap_on_non_narrative_scope_churn",
+        "exists": true,
+        "equals": true
+      }
+    },
+    {
+      "id": "RC-ENTITY-PARITY-LIVE",
+      "case_id": "RC-ENTITY-PARITY-LIVE",
+      "title": "Live autonomous_improvement_loop.json declares cross_lane_entity_parity_check",
+      "category": "entity_parity",
+      "owning_skill": "adversarial_challenger",
+      "rule_anchor": "LANE-E vs LANE-K 1-to-1 persona ID reconciliation",
+      "kind": "json_field",
+      "path": "tests/autonomous_improvement_loop.json",
+      "assertion": {
+        "field": "6.value.check_id",
+        "exists": true,
+        "equals": "cross_lane_entity_parity_check"
+      }
+    },
+    {
+      "id": "RC-GENSHIN-BAR-LIVE",
+      "case_id": "RC-GENSHIN-BAR-LIVE",
+      "title": "Live pillar_breadth_audit.json includes genshin_bar alongside Skyrim/BotW/Subnautica",
+      "category": "design_bar_coverage",
+      "owning_skill": "pillar_breadth_audit",
+      "rule_anchor": "Four-Game Pre-Code Design Bar",
+      "kind": "text_guard",
+      "path": "tests/pillar_breadth_audit.json",
+      "assertion": {
+        "must_contain": [
+          "genshin_bar",
+          "skyrim_bar",
+          "botw_bar",
+          "subnautica_bar"
+        ]
+      }
+    },
+    {
+      "id": "RC-SLICE-06-ENDINGS-R20",
+      "case_id": "RC-SLICE-06-ENDINGS-R20",
+      "title": "Live slice_06 Act 3 endings matrix r20 guards teaching_balance disjointness, post_ending_return_state_mode, and open seams (0 P0, 1 P1 INV-L3, 1 P2)",
+      "category": "endings_matrix",
+      "owning_skill": "verification_gate",
+      "rule_anchor": "PROP-CHK-01 / GAP-PAYLOAD-01 / DT-SEAM-S6-01",
+      "kind": "slice_assertion",
+      "slice_sha256": "227a862f055240a45d47d30e3fe6c1f935d0c4ca251031b94dd77e227ae23c91",
+      "slice_path": "data/slices/slice_06_act3_endings_matrix_r20.json",
+      "assertion": {
+        "required_variables": [
+          "teaching_balance",
+          "zone_7b_entry_floor_wh",
+          "post_ending_return_state_mode"
+        ],
+        "teaching_balance_disjoint_bands": {
+          "E2": "<= -40",
+          "E1": "[-39, +39]",
+          "E3": ">= +40"
+        },
+        "expected_verdict": "PASS_WITH_OPEN_SEAMS",
+        "post_ending_return_state_mode": "PRE_COMMIT_AUTOSAVE_ROLLBACK",
+        "zone_7b_entry_floor_wh": 120.0,
+        "max_p0": 0,
+        "max_p1": 1,
+        "max_p2": 0
+      },
+      "resolution_note": "Synced 2026-12-27 to live patched slice_06 (retired-drive-doc); all SSOT-PARITY-01 and SCHEMA-PRE-01 P2 findings cleared (0 P0, 1 P1 INV-L3, 0 P2)."
+    }
+  ]
+}

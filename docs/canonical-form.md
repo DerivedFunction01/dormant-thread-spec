@@ -75,3 +75,18 @@ Every authored JSON file in this repo stands pretty-printed: indented, one key p
 ## (k) Authored text carries no banned separators
 
 Authored text in this repo uses no em dash, en dash, middot, bullet glyph, or triple-dash rule as a separator or decoration. Separation is structural: each item stands in its own row, field, or section. Temporary files are cleaned up with a standalone script, never a shell delete command.
+
+
+## (l) Every register declares a read form
+
+Beside the completeness declaration rule (e) requires, every register declares a read form, one of whole-read, index, slice set, or status surface, and the declaration stands where the register's completeness is declared. A register that passes its declared bound (a row or size bound stated in its own declaration) must ship a generated bounded surface, and consumers read the surface; whole reads are reserved to the register's owner role and to the gate. A register read whole by every consumer is the Drive payload failure in repo form: dozens of surfaces cold-read per tick for one surface's slice.
+
+The founding declarations, each with its bound:
+
+- `assets/classes.json`: whole-read; a generated per-class slice set is mandatory past 100 rows.
+- `assets/seeds.json`: whole-read; a generated per-class slice set is mandatory past 100 rows, declared now, before the register's first growth makes the cure expensive.
+- `checklists/completeness-map.md`: whole-read; a generated per-role extract (the rows whose detector a role owns or invokes) is mandatory past 100 rows.
+- `loop/round_ledger.jsonl`: whole-scan by its owner and the gate; a generated per-round status surface, in the ledger STATUS pattern, is mandatory past 50 rounds.
+- `ledger/defects.jsonl`: no change; its generated `ledger/STATUS.md` already is the bounded form, and it is the pattern the other registers copy.
+- `graph/storyline.json`: index and slice set, generated at founding (`exports/storyline/`, generator in the generation register), because it is the repo's largest cold read and no consumer needs all of it at once.
+- `enums/vocabularies.json` and `loop/pin-manifest.json`: whole-read stands, recorded as a decision, not an oversight. The vocabulary is small and closed by design; the pin manifest is read whole because pin verification is a whole-manifest act.

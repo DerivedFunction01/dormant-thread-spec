@@ -17,6 +17,7 @@ One row per surface: the surface; its generator with its version and command (bo
 | Distance matrix (in `exports/`) | map renderer (`tools/`) | `assets/map.json`, `assets/zones.jsonl`, `assets/routes.jsonl` | configuration fingerprint | L-07 regeneration diff | World-Merger |
 | Zone index and per-zone neighborhood slices (in `exports/`) | index generator (`tools/`) | `assets/zones.jsonl`, `assets/routes.jsonl`, `assets/constants.json` zone IDs, storyline graph zone references | configuration fingerprint | L-07 regeneration diff | World-Merger |
 | Schedule inventory (`loop/schedule_inventory.md`) | index generator (`tools/`) | loop config, schedule records, the pin manifest | configuration fingerprint | L-06 fingerprint staleness | Manager |
+| Storyline index and per-act slices (`exports/storyline/`) | storyline index generator (`tools/storyline_index.py`) | `graph/storyline.json` | configuration fingerprint (the input graph's SHA-256, carried in each output) | L-07 regeneration diff | World-Merger |
 | Tasks index (`exports/tasks-index.json`) | tasks index builder (`tools/tasks_index.py`) | `tasks/*/TASK.md` | per-task computed hash, carried in the index itself | L-07 regeneration diff, L-27 tasks form scan | Manager |
 | Gemini export (`bindings/gemini/export.json`) | tasks index builder (`tools/tasks_index.py`) | `tasks/*/TASK.md`, `bindings/gemini/schedule-config.json` | per-task computed hash, carried in the index itself | L-07 regeneration diff, L-27 tasks form scan | Manager |
 
@@ -79,6 +80,7 @@ Coverage classes for the reference checks, stated once here and binding on every
 | L-25 | JSON printed form | authored JSON files and scripted writers' output, vendored skill files excluded | a JSON file that parses but stands on a single line, beyond a bare empty container, against the printed form its writer must emit | `docs/canonical-form.md` rule (j) | `drift` | yes |
 | L-26 | Prompt-literal scan | role trigger prompt strings | ticket IDs, slice names, freeze lists, or snapshot labels inside prompt strings, against the board and ledger vocabularies | `checklists/completeness-map.md` row D9 | `restated_canonical_value` | yes |
 | L-27 | Tasks form scan | `tasks/*/TASK.md` | hash-like hex runs, schedule_id strings, harness identifiers, and minute-mark spacing patterns in canonical task files, against the rule that hashes, harness identifiers, and spacing live only in the generated index and the binding | `tasks/OWNERSHIP.md`, `bindings/gemini/OWNERSHIP.md` | `drift` | yes |
+| L-28 | Pin verification | vendored skill files | every pin-manifest file present with a matching SHA-256, the manifest's file count agreeing with its entries, and no unlisted file under a vendored skill directory | `loop/pin-manifest.json` | `drift` | yes |
 
 ## Lint rule form
 

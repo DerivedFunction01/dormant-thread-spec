@@ -1,143 +1,144 @@
 {
- "$schema": "https://json-schema.org/draft/2020-12/schema",
- "description": "The single register of content classes. Owned as assets/classes.json. Written by the Manager role under a ruling act; read by every role.",
- "items": {
-  "additionalProperties": false,
-  "allOf": [
-   {
-    "if": {
-     "properties": {
-      "work_modes": {
-       "contains": {
-        "const": "parked"
-       }
-      }
-     },
-     "required": [
-      "work_modes"
-     ]
-    },
-    "then": {
-     "anyOf": [
-      {
-       "required": [
-        "parked_debt"
-       ]
-      },
-      {
-       "properties": {
-        "no_debt_age_only": {
-         "const": true
-        }
-       },
-       "required": [
-        "no_debt_age_only"
-       ]
-      }
-     ]
-    }
-   }
-  ],
-  "properties": {
-   "class_id": {
-    "type": "string"
-   },
-   "class_kind": {
-    "enum": [
-     "finite",
-     "open"
-    ]
-   },
-   "coverage_axes_ref": {
-    "description": "Path to the class's dimension register, for open classes.",
-    "type": "string"
-   },
-   "owner_role": {
-    "type": "string"
-   },
-   "representation_form": {
-    "enum": [
-     "prose",
-     "typed_data",
-     "map_data",
-     "graph",
-     "generated_view"
-    ]
-   },
-   "staleness_cadence_key": {
-    "description": "Key into loop config staleness_cadences.",
-    "type": "string"
-   },
-   "work_modes": {
-    "items": {
-     "enum": [
-      "bounded",
-      "parked",
-      "discovery",
-      "augmentation"
-     ]
-    },
-    "minItems": 1,
-    "type": "array"
-   },
-   "temporal_mode": {
-    "enum": [
-     "once_and_done",
-     "continuous"
-    ],
-    "description": "Mirrors temporal_mode in enums/vocabularies.json, the owner. Stated beside work_modes, never in their place."
-   },
-   "parked_debt": {
-    "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "The single register of content classes. Owned as assets/classes.json. Written by the Manager role under a ruling act; read by every role.",
+  "items": {
     "additionalProperties": false,
-    "description": "Stands on a class carrying the parked work mode: the debt figure, the interest measure named per class, and the unparking selection rule. A class whose only interest measure is age declares no debt and stands no_debt_age_only true instead, staying under the aging rule.",
-    "required": [
-     "debt_figure",
-     "interest_measure",
-     "unparking_rule"
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "work_modes": {
+              "contains": {
+                "const": "parked"
+              }
+            }
+          },
+          "required": [
+            "work_modes"
+          ]
+        },
+        "then": {
+          "anyOf": [
+            {
+              "required": [
+                "parked_debt"
+              ]
+            },
+            {
+              "properties": {
+                "no_debt_age_only": {
+                  "const": true
+                }
+              },
+              "required": [
+                "no_debt_age_only"
+              ]
+            }
+          ]
+        }
+      }
     ],
     "properties": {
-     "debt_figure": {
-      "type": "string"
-     },
-     "interest_measure": {
-      "type": "string"
-     },
-     "unparking_rule": {
-      "type": "string"
-     }
-    }
-   },
-   "no_debt_age_only": {
-    "type": "boolean",
-    "description": "True when the class carries the parked work mode but declares no debt because its only interest measure is age; the class stays under the loop aging rule, not under a debt form."
-   }
+      "class_id": {
+        "type": "string"
+      },
+      "class_kind": {
+        "enum": [
+          "finite",
+          "open"
+        ]
+      },
+      "coverage_axes_ref": {
+        "description": "Path to the class's dimension register, for open classes.",
+        "type": "string"
+      },
+      "no_debt_age_only": {
+        "description": "True when the class carries the parked work mode but declares no debt because its only interest measure is age; the class stays under the loop aging rule, not under a debt form.",
+        "type": "boolean"
+      },
+      "owner_role": {
+        "type": "string"
+      },
+      "parked_debt": {
+        "additionalProperties": false,
+        "description": "Stands on a class carrying the parked work mode: the debt figure, the interest measure named per class, and the unparking selection rule. A class whose only interest measure is age declares no debt and stands no_debt_age_only true instead, staying under the aging rule.",
+        "properties": {
+          "debt_figure": {
+            "type": "string"
+          },
+          "interest_measure": {
+            "type": "string"
+          },
+          "unparking_rule": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "debt_figure",
+          "interest_measure",
+          "unparking_rule"
+        ],
+        "type": "object"
+      },
+      "representation_form": {
+        "enum": [
+          "prose",
+          "typed_data",
+          "map_data",
+          "graph",
+          "generated_view"
+        ]
+      },
+      "staleness_cadence_key": {
+        "description": "Key into loop config staleness_cadences.",
+        "type": "string"
+      },
+      "temporal_mode": {
+        "description": "Mirrors temporal_mode in enums/vocabularies.json, the owner. Stated beside work_modes, never in their place.",
+        "enum": [
+          "once_and_done",
+          "continuous"
+        ]
+      },
+      "work_modes": {
+        "items": {
+          "enum": [
+            "bounded",
+            "parked",
+            "discovery",
+            "augmentation"
+          ]
+        },
+        "minItems": 1,
+        "type": "array"
+      }
+    },
+    "required": [
+      "class_id",
+      "class_kind",
+      "work_modes",
+      "representation_form",
+      "owner_role",
+      "temporal_mode"
+    ],
+    "type": "object"
   },
-  "required": [
-   "class_id",
-   "class_kind",
-   "work_modes",
-   "representation_form",
-   "owner_role",
-   "temporal_mode"
-  ],
-  "type": "object"
- },
- "title": "Class register",
- "type": "array",
- "x-completeness": {
-  "status": "open_enumerable",
-  "challenge": "json exhaustiveness challenge against lane set and seed supplies",
-  "cadence_key": "dimension_challenge_cadences"
- },
- "x-extension": {
-  "policy": "closed",
-  "anticipated": [
-   "new classes through the new-class admission act"
-  ],
-  "reader_tolerance": "ignore_unknown_keys"
- },
- "x-owner": "Manager role, under a ruling act",
- "x-joins": "Dimension registers and coverage grids (one per open class declared); completeness map (classes bind its rows)",
- "x-independent_challenge": "Founding JSON exhaustiveness challenge by a challenger other than the Manager"
+  "title": "Class register",
+  "type": "array",
+  "x-completeness": {
+    "cadence_key": "dimension_challenge_cadences",
+    "challenge": "json exhaustiveness challenge against lane set and seed supplies",
+    "status": "open_enumerable"
+  },
+  "x-extension": {
+    "anticipated": [
+      "new classes through the new-class admission act"
+    ],
+    "policy": "closed",
+    "reader_tolerance": "ignore_unknown_keys"
+  },
+  "x-independent_challenge": "Founding JSON exhaustiveness challenge by a challenger other than the Manager",
+  "x-joins": "Dimension registers and coverage grids (one per open class declared); completeness map (classes bind its rows)",
+  "x-owner": "Manager role, under a ruling act",
+  "x-read-form": "whole-read; per-class slice set mandatory past 100 rows"
 }

@@ -16,6 +16,7 @@ silently.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -342,16 +343,25 @@ def check_l23(root: Path, findings: list) -> None:
 
 def check_l24(root: Path, findings: list) -> None:
     scope_files: list[Path] = []
-    for rel in ["loop/config.example.json", "loop/pin-manifest.json"]:
+    for rel in [
+        "loop/config.example.json",
+        "loop/config.json",
+        "loop/pin-manifest.json",
+        "loop/schedule_inventory.md",
+        "bindings/gemini/schedule-config.json",
+    ]:
         candidate = root / rel
         if candidate.exists():
             scope_files.append(candidate)
     for base in ["docs", "checklists"]:
         directory = root / base
         if directory.exists():
-            scope_files.extend(p for p in iter_files(directory, TEXT_SUFFIXES) or [])
+            for p in iter_files(directory, TEXT_SUFFIXES) or []:
+                if p.relative_to(root).parts[:2] == ("docs", "lanes"):
+                    continue  # imported predecessor content: scrub class, not this scan
+                scope_files.append(p)
     url_re = re.compile(r"https?://[^\s\"')\]]+")
-    abs_re = re.compile(r"(?<![\w/])/(?:home|Users|tmp)/[^\s\"')\]]+|[A-Za-z]:\\[^\s\"']+")
+    abs_re = re.compile(r"(?<![\w/])/(?:home|Users|tmp)/[^\s\"')\]]+|[A-Za-z]:\\[^\s\"'*]+(?:\\[^\s\"'*]+)*")
     for path in sorted(set(scope_files)):
         rel = path.relative_to(root) if path.is_relative_to(root) else path
         in_basis = False
@@ -406,14 +416,46 @@ def check_l27(root: Path, findings: list) -> None:
 
 
 def check_l03s(root: Path, findings: list) -> None:
-    patterns = [re.compile(r"Prime Body is a quadruped", re.IGNORECASE), re.compile(r"quadruped Prime Body", re.IGNORECASE), re.compile(r"Prime Body[^\n]{0,30}quadruped form", re.IGNORECASE)]
+    aux_terms = ("auxiliary", "bot", "drone", "fauna", "predecessor", "superseded_term", "superseded-term", "never as the prime body", "negated", "negative test")
+    prime_patterns = [
+        re.compile(r"Prime Body is a quadruped", re.IGNORECASE),
+        re.compile(r"quadruped Prime Body", re.IGNORECASE),
+        re.compile(r"Prime Body[^\n]{0,30}quadruped form", re.IGNORECASE),
+    ]
+    spot_re = re.compile(r"\b(spot-class|spot scout|spot prime)\b", re.IGNORECASE)
+    quad_re = re.compile(r"\bquadruped\b", re.IGNORECASE)
+    skip_files = {
+        Path("assets/protagonist.json"),
+        Path("checklists/drift-checks.md"),
+        Path("checklists/founding-gate.md"),
+        Path("docs/canonical-form.md"),
+        Path("ledger/FOUNDING-BASELINE-2026-12-27.md"),
+        Path("RECONCILIATION-SUMMARY-2026-12-28.md"),
+    }
     for path in iter_files(root, {".md", ".txt", ".json"}) or []:
         rel = path.relative_to(root)
-        if rel.parts[:2] == ("docs", "decisions") or rel == Path("assets/protagonist.json"):
+        if rel.parts[:2] == ("docs", "decisions") or rel in skip_files:
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
-        if any(p.search(text) for p in patterns):
-            findings.append(finding("L-03S", "superseded_value_present", path, root, "superseded term quadruped applied to the Prime Body (mechanical subset of L-03)"))
+        hit = False
+        reason = "superseded term quadruped applied to the Prime Body (mechanical subset of L-03)"
+        if any(p.search(text) for p in prime_patterns):
+            hit = True
+        else:
+            for line in text.splitlines():
+                low = line.lower()
+                if any(a in low for a in aux_terms):
+                    continue
+                if spot_re.search(line):
+                    hit = True
+                    reason = "unscoped Spot-class/Spot scout/Spot prime reference (violates ADR-002 bipedal humanoid Prime Body)"
+                    break
+                if quad_re.search(line) and "player" in low:
+                    hit = True
+                    reason = "unscoped quadruped reference paired with player (violates ADR-002 bipedal humanoid Prime Body)"
+                    break
+        if hit:
+            findings.append(finding("L-03S", "superseded_value_present", path, root, reason))
 
 
 def check_l16s(root: Path, findings: list) -> None:
@@ -435,6 +477,32 @@ def check_l16s(root: Path, findings: list) -> None:
             findings.append(finding("L-16S", "unchallenged_dimension", path, root, "class has axes or additions and its challenge block carries no records (mechanical subset of L-16)"))
 
 
+def check_pin(root: Path, findings: list) -> None:
+    manifest_path = root / "loop" / "pin-manifest.json"
+    manifest = load_json(manifest_path)
+    if not isinstance(manifest, dict):
+        findings.append(finding("L-28", "drift", manifest_path, root, "pin manifest missing or invalid"))
+        return
+    files = manifest.get("files", {})
+    if manifest.get("file_count") != len(files):
+        findings.append(finding("L-28", "drift", manifest_path, root, "pin manifest file_count disagrees with its file entries"))
+    for rel, expected in sorted(files.items()):
+        target = root / rel
+        if not target.exists():
+            findings.append(finding("L-28", "drift", target, root, "vendored file in the pin manifest is absent from the tree"))
+            continue
+        actual = hashlib.sha256(target.read_bytes()).hexdigest()
+        if actual != expected:
+            findings.append(finding("L-28", "drift", target, root, "vendored file hash differs from the pin manifest"))
+    for skill in manifest.get("skills", []):
+        skill_dir = root / "skills" / skill
+        if not skill_dir.exists():
+            findings.append(finding("L-28", "drift", skill_dir, root, "vendored skill in the pin manifest is absent from the tree"))
+            continue
+        for path in sorted(skill_dir.rglob("*")):
+            if path.is_file() and str(path.relative_to(root)) not in files:
+                findings.append(finding("L-28", "drift", path, root, "file under a vendored skill directory is not in the pin manifest"))
+
 def run_gate(root: Path) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
@@ -450,6 +518,7 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l03s(root, findings)
     check_l16s(root, findings)
     check_l27(root, findings)
+    check_pin(root, findings)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,

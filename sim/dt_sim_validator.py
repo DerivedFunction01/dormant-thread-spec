@@ -1,0 +1,2183 @@
+#!/usr/bin/env python3
+"""
+Dormant Thread Pre-Code Spec-Validation Harness v3.
+
+Strictly a disposable headless spec-validation harness (NOT production game code,
+NO game engine, NO GUI, NO visuals/audio, NO runtime LLM).
+
+Implements the core v2 spec contracts from TEXT-ENGINE-AND-HTN-PLANNING-SPEC-PLAN-2026-12-25.md:
+- Generalized slice start_node & Machinations power-key resolution (fixes Slice 2 false positives)
+- Integer fixed-point state (mWh, g, dC, bps) with canonical SHA-256 state digest
+- Closed ERR_* rejection taxonomy (atomic hard-fail, zero state mutation on error)
+- Append-only events.jsonl event sourcing + fixed --replay-log alignment & digest check
+- Deterministic PRNG substream derivation: uint64(SHA-256(seed:domain:turn:seq)[:16])
+- DT-RIP-PWR-01..03 MMRTG decay, 120-day solar/storm derate, cold ohmic sag & brownout checks
+- Minimal DT-GF-01 & DT-GF-02 greenfield primitive hooks
+- Static 61x21 regional and 41x15 site 7-bit ASCII map renderer (--ascii)
+- 4 automated bot policies + spare_bodies_alive=1 (standard) / 0 (hardcore) sweep
+"""
+
+from __future__ import annotations
+
+import argparse
+from collections import deque
+from dataclasses import dataclass, asdict
+import hashlib
+import importlib.util
+import json
+import os
+import re
+import sys
+from typing import Any, Dict, List, Optional, Tuple
+
+
+SCHEMA_VERSION = "2.0.0"
+VALIDATOR_VERSION = "3.8.0"
+RESERVE_FLOOR_MWH = 120_000
+SAFE_MASS_G = 8_000
+BURST_MASS_G = 14_000
+
+PRNG_DOMAINS = ("WORLD", "FAUNA", "ASSAY", "EMI", "PATROL")
+
+CLOSED_ERROR_CODES = (
+    "ERR_UNKNOWN_OPERATOR",
+    "ERR_INVALID_TARGET",
+    "ERR_PRECONDITION_FAILED",
+    "ERR_INSUFFICIENT_POWER",
+    "ERR_RESERVE_FLOOR",
+    "ERR_MASS_CAP_EXCEEDED",
+    "ERR_PORT_MISMATCH",
+    "ERR_ACT_GATE_VIOLATION",
+    "ERR_IDEMPOTENT_REPLAY",
+    "ERR_STALE_STREAM_POS",
+    "ERR_SCHEMA_MISMATCH",
+)
+
+REGIONS = (
+    "R1_scene_and_node",
+    "R2_calendar_and_env",
+    "R3_power_and_body",
+    "R4_narrative_flags",
+    "R5_threat_and_acoustics",
+)
+
+BANNED_SEPARATORS = ("\u2014", "\u2013", "\u00b7", "\u2022", "|", "---")
+
+
+@dataclass
+class Finding:
+    check_id: str
+    severity: str
+    category: str
+    summary: str
+    linked_dt_ids: List[str]
+    provenance: str
+
+
+def prng_substream(master_seed_hex: str, domain: str, turn_id: int, seq: int) -> int:
+    if domain not in PRNG_DOMAINS:
+        raise ValueError(f"Unknown PRNG domain: {domain}")
+    raw = f"{master_seed_hex}:{domain}:{turn_id}:{seq}".encode("utf-8")
+    digest = hashlib.sha256(raw).hexdigest()[:16]
+    return int(digest, 16)
+
+
+def to_mwh(wh: float) -> int:
+    return int(round(float(wh) * 1000.0))
+
+
+def to_g(kg: float) -> int:
+    return int(round(float(kg) * 1000.0))
+
+
+def to_dc(c: float) -> int:
+    return int(round(float(c) * 10.0))
+
+
+def to_bps(ratio: float) -> int:
+    return int(round(float(ratio) * 10000.0))
+
+
+def canonical_state_digest(state: Dict[str, Any]) -> str:
+    payload = json.dumps(state, sort_keys=True, separators=(",", ":"), ensure_ascii=True)
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def resolve_start_node(data: Dict[str, Any]) -> str:
+    meta = data.get("meta", {})
+    if meta.get("target_start_node"):
+        return str(meta["target_start_node"])
+    var_node = data.get("variables", {}).get("current_node", {})
+    if var_node.get("initial_value"):
+        return str(var_node["initial_value"])
+    scenes = data.get("scenes_and_nodes", {})
+    for nid, sc in scenes.items():
+        if not sc.get("is_terminal", False):
+            return str(nid)
+    return next(iter(scenes.keys()))
+
+
+def build_initial_fixed_state(
+    data: Dict[str, Any],
+    spare_bodies: int,
+    override_start_wh: Optional[float] = None,
+) -> Dict[str, Any]:
+    vars_ = data.get("variables", {})
+
+    def val(name: str, default: Any) -> Any:
+        entry = vars_.get(name)
+        if not entry:
+            return default
+        v = entry.get("initial_value")
+        if v is None or (isinstance(v, str) and v.upper() in ("UNSPECIFIED", "CONFLICTING", "UNSET", "UNKNOWN")):
+            return default
+        return v
+
+    def sfloat(name: str, default: float) -> float:
+        try:
+            return float(val(name, default))
+        except (TypeError, ValueError):
+            return default
+
+    def sint(name: str, default: int) -> int:
+        try:
+            return int(round(float(val(name, default))))
+        except (TypeError, ValueError):
+            return default
+
+    start_wh = override_start_wh if override_start_wh is not None else sfloat("battery_wh", 282.0)
+    cap_wh = sfloat("battery_cap_wh", max(start_wh, 564.0))
+    reserve_wh = sfloat("reserve_floor_wh", 120.0)
+
+    state = {
+        "schema_version": SCHEMA_VERSION,
+        "slice_id": str(data["meta"]["slice_id"]),
+        "current_node": resolve_start_node(data),
+        "day": sint("day", 0),
+        "time_slot": str(val("time_slot", "DAWN")),
+        "ambient_dc": to_dc(sfloat("ambient_c", 12.0)),
+        "battery_mwh": to_mwh(start_wh),
+        "battery_cap_mwh": to_mwh(cap_wh),
+        "reserve_floor_mwh": to_mwh(reserve_wh),
+        "carried_g": to_g(sfloat("carried_mass_kg", 0.0)),
+        "dry_mass_g": to_g(sfloat("dry_mass_kg", 37.86)),
+        "spare_bodies_alive": int(spare_bodies),
+        "act_2_boundary_crossed": bool(val("act_2_boundary_crossed", False)),
+        "has_unresolved_critical_entry": bool(val("has_unresolved_critical_entry", False)),
+        "zone_0_quarantine_decoded": bool(val("zone_0_quarantine_decoded", False)),
+        "apex_displacement_flag": bool(val("apex_displacement_flag", False)),
+        "forensic_ledger_bps": to_bps(sfloat("forensic_ledger_complete", 0.0)),
+        "rune_vm_mastery_tier": sint("rune_vm_mastery_tier", 0),
+        "faraday_bps": to_bps(sfloat("faraday_integrity", 1.0)),
+        "fc_chassis_wear_bps": to_bps(sfloat("fc_chassis_wear", 0.0)),
+        "mana_compute_origin": str(val("mana_compute_origin", "PLAYER_FULL")),
+        "fc_catalyst_type": str(val("fc_catalyst_type", "UNSET")),
+        "boundary_contact_mode": str(val("boundary_contact_mode", "UNSET")),
+        "relay_tx_mode": str(val("relay_tx_mode", "IDLE_WATCH")),
+    }
+
+    # Dynamic hydration for slice-specific variables not in the built-in dict
+    # (preserves fixed-point aliases and skips unspecified/conflicting placeholders).
+    _aliased = {
+        "battery_wh",
+        "battery_cap_wh",
+        "reserve_floor_wh",
+        "carried_mass_kg",
+        "dry_mass_kg",
+        "ambient_c",
+        "forensic_ledger_complete",
+        "faraday_integrity",
+        "fc_chassis_wear",
+        "spare_bodies_alive",
+        "current_node",
+        "schema_version",
+        "slice_id",
+    }
+    for vname, entry in sorted(vars_.items()):
+        if vname in state or vname in _aliased or not isinstance(entry, dict):
+            continue
+        iv = entry.get("initial_value")
+        if iv is None:
+            continue
+        if isinstance(iv, str) and iv.upper() in ("UNSPECIFIED", "CONFLICTING", "UNSET", "UNKNOWN"):
+            continue
+        vtype = str(entry.get("type", "")).lower()
+        if isinstance(iv, bool) or vtype == "bool":
+            state[vname] = bool(iv) if isinstance(iv, bool) else str(iv).lower() == "true"
+        elif isinstance(iv, int) or vtype == "int":
+            try:
+                state[vname] = int(round(float(iv)))
+            except (TypeError, ValueError):
+                pass
+        elif isinstance(iv, float) or vtype == "float":
+            try:
+                state[vname] = round(float(iv), 6)
+            except (TypeError, ValueError):
+                pass
+        else:
+            state[vname] = str(iv)
+
+    return state
+
+
+def eval_condition(expr: str, state: Dict[str, Any]) -> bool:
+    e = expr.strip()
+    if not e:
+        return True
+    m = re.match(r"^([a-zA-Z0-9_]+)\s*(==|!=|>=|<=|>|<)\s*(.+)$", e)
+    if not m:
+        return True
+    key, op, raw_rhs = m.group(1), m.group(2), m.group(3).strip().strip('"').strip("'")
+
+    # Map float slice names onto fixed-point state keys cleanly
+    lhs: Any
+    rhs: Any
+    if key == "battery_wh":
+        lhs = state["battery_mwh"]
+        rhs = to_mwh(float(raw_rhs))
+    elif key == "carried_mass_kg":
+        lhs = state["carried_g"]
+        rhs = to_g(float(raw_rhs))
+    elif key == "ambient_c":
+        lhs = state["ambient_dc"]
+        rhs = to_dc(float(raw_rhs))
+    elif key == "forensic_ledger_complete":
+        lhs = state["forensic_ledger_bps"]
+        rhs = to_bps(float(raw_rhs))
+    else:
+        lhs = state.get(key)
+        if isinstance(lhs, bool):
+            rhs = raw_rhs.lower() == "true"
+        elif isinstance(lhs, int):
+            try:
+                rhs = int(raw_rhs)
+            except ValueError:
+                rhs = int(round(float(raw_rhs)))
+        elif isinstance(lhs, float):
+            try:
+                rhs = round(float(raw_rhs), 6)
+            except ValueError:
+                rhs = raw_rhs
+        else:
+            rhs = raw_rhs
+
+    if lhs is None:
+        return False
+    if op == "==":
+        return lhs == rhs
+    if op == "!=":
+        return lhs != rhs
+    if op == ">=":
+        return lhs >= rhs
+    if op == "<=":
+        return lhs <= rhs
+    if op == ">":
+        return lhs > rhs
+    if op == "<":
+        return lhs < rhs
+    return False
+
+
+def apply_effect(eff: str, state: Dict[str, Any]) -> None:
+    m = re.match(r"^([a-zA-Z0-9_]+)\s*=\s*(.+)$", eff.strip())
+    if not m:
+        return
+    key, raw_rhs = m.group(1), m.group(2).strip().strip('"').strip("'")
+    if key == "battery_wh":
+        state["battery_mwh"] = max(0, min(state["battery_cap_mwh"], to_mwh(float(raw_rhs))))
+    elif key == "carried_mass_kg":
+        state["carried_g"] = max(0, to_g(float(raw_rhs)))
+    elif key == "ambient_c":
+        state["ambient_dc"] = to_dc(float(raw_rhs))
+    elif key == "forensic_ledger_complete":
+        state["forensic_ledger_bps"] = max(0, min(10_000, to_bps(float(raw_rhs))))
+    elif key in state and isinstance(state[key], bool):
+        state[key] = raw_rhs.lower() == "true"
+    elif key in state and isinstance(state[key], int):
+        state[key] = int(round(float(raw_rhs)))
+    elif key in state and isinstance(state[key], float):
+        state[key] = round(float(raw_rhs), 6)
+    else:
+        state[key] = raw_rhs
+
+
+def apply_verb_atomic(
+    state: Dict[str, Any],
+    verb: Dict[str, Any],
+    scenes: Dict[str, Any],
+    seen_keys: Optional[set] = None,
+    idempotency_key: Optional[str] = None,
+) -> Tuple[str, Optional[str], Optional[Dict[str, Any]], Dict[str, Any]]:
+    """Apply a verb atomically using closed ERR_* codes. Zero mutation on rejection."""
+    if idempotency_key and seen_keys is not None and idempotency_key in seen_keys:
+        return ("REJECTED", "ERR_IDEMPOTENT_REPLAY", None, state)
+    if state["current_node"] != verb["from_scene"]:
+        return ("REJECTED", "ERR_PRECONDITION_FAILED", None, state)
+    dest = verb["to_scene"]
+    if dest not in scenes:
+        return ("REJECTED", "ERR_INVALID_TARGET", None, state)
+    dest_scene = scenes[dest]
+    if dest_scene.get("sapients_allowed", False) and not state.get("act_2_boundary_crossed", False):
+        # Allow explicit boundary-crossing verb that itself sets act_2_boundary_crossed = true
+        sets_flag = any(e.replace(" ", "").startswith("act_2_boundary_crossed=true") for e in verb.get("effects", []))
+        if not sets_flag:
+            return ("REJECTED", "ERR_ACT_GATE_VIOLATION", None, state)
+    for pre in verb.get("preconditions", []):
+        if not eval_condition(pre, state):
+            return ("REJECTED", "ERR_PRECONDITION_FAILED", None, state)
+    new_mass_g = state["carried_g"] + to_g(float(verb.get("kg_delta", 0.0)))
+    if new_mass_g > BURST_MASS_G:
+        return ("REJECTED", "ERR_MASS_CAP_EXCEEDED", None, state)
+    wh_delta_mwh = to_mwh(float(verb.get("wh_delta", 0.0)))
+    new_mwh = state["battery_mwh"] + wh_delta_mwh
+    if new_mwh < 0:
+        return ("REJECTED", "ERR_INSUFFICIENT_POWER", None, state)
+
+    nxt = dict(state)
+    nxt["current_node"] = dest
+    nxt["battery_mwh"] = min(nxt["battery_cap_mwh"], new_mwh)
+    nxt["carried_g"] = max(0, new_mass_g)
+    slot_order = ["DAWN", "DAY", "DUSK", "NIGHT"]
+    slot_cost = int(verb.get("slot_cost", 0))
+    if slot_cost > 0:
+        idx = slot_order.index(nxt["time_slot"]) if nxt["time_slot"] in slot_order else 0
+        total = idx + slot_cost
+        nxt["day"] += total // 4
+        nxt["time_slot"] = slot_order[total % 4]
+    for eff in verb.get("effects", []):
+        apply_effect(eff, nxt)
+    event_payload = {
+        "verb_id": verb["verb_id"],
+        "from_scene": verb["from_scene"],
+        "to_scene": dest,
+        "wh_delta_mwh": wh_delta_mwh,
+        "kg_delta_g": to_g(float(verb.get("kg_delta", 0.0))),
+    }
+    return ("OK", None, event_payload, nxt)
+
+
+def check_schema_and_provenance(data: Dict[str, Any]) -> Tuple[List[Finding], Dict[str, Any]]:
+    findings: List[Finding] = []
+    vars_ = data.get("variables", {})
+    verbs = data.get("verbs_and_transitions", [])
+    unspecified = []
+    conflicting = []
+    regions_seen = set()
+    for name, spec in vars_.items():
+        regions_seen.add(spec.get("region"))
+        st = spec.get("status")
+        if st == "unspecified":
+            unspecified.append(name)
+            findings.append(Finding(
+                check_id="INV-S5",
+                severity="P0" if any(d in ("DT-SIM-01", "DT-SIM-05") for d in spec.get("linked_dt_ids", [])) else "P1",
+                category="unspecified_variable",
+                summary=f"Variable {name} ({spec.get('region')}) is UNSPECIFIED; no silent default substituted",
+                linked_dt_ids=spec.get("linked_dt_ids", []),
+                provenance=spec.get("provenance", {}).get("note", ""),
+            ))
+        elif st == "conflicting":
+            conflicting.append(name)
+            findings.append(Finding(
+                check_id="INV-S6",
+                severity="P1" if any(d.startswith("DT-SEAM-") for d in spec.get("linked_dt_ids", [])) else "P0",
+                category="cross_lane_conflict",
+                summary=f"Variable {name} ({spec.get('region')}) has CONFLICTING canonical values across sources",
+                linked_dt_ids=spec.get("linked_dt_ids", []),
+                provenance=spec.get("provenance", {}).get("note", ""),
+            ))
+
+    missing_input = [v["verb_id"] for v in verbs if not v.get("input_schema_defined", False)]
+    missing_ux = [v["verb_id"] for v in verbs if not v.get("diegetic_ux_defined", False)]
+    if missing_input or missing_ux:
+        findings.append(Finding(
+            check_id="INV-UX1",
+            severity="P1",
+            category="missing_input_or_ux_contract",
+            summary=f"Verbs missing input schema: {len(missing_input)}/{len(verbs)}; missing diegetic UX: {len(missing_ux)}/{len(verbs)}",
+            linked_dt_ids=["DT-SIM-03", "DT-SIM-07"],
+            provenance="Declarative verb schema flags",
+        ))
+
+    multi_owner_risks = []
+    for name, spec in vars_.items():
+        if spec.get("status") == "conflicting":
+            multi_owner_risks.append({
+                "key": name, "kind": "variable_conflict",
+                "note": spec.get("provenance", {}).get("note", ""),
+            })
+    for chk in data.get("cross_lane_checks", []):
+        if chk.get("status") == "conflicting":
+            multi_owner_risks.append({
+                "key": chk["constant_name"], "kind": "cross_lane_conflicting",
+                "note": chk.get("note", ""),
+            })
+            findings.append(Finding(
+                check_id=chk["check_id"],
+                severity="P1" if any(d.startswith("DT-SEAM-") for d in chk.get("linked_dt_ids", [])) else "P0",
+                category="cross_lane_conflicting",
+                summary=f"{chk['constant_name']}: {chk.get('note', '')}",
+                linked_dt_ids=chk.get("linked_dt_ids", []),
+                provenance=json.dumps(chk.get("lane_values", {})),
+            ))
+
+    stats = {
+        "variables_count": len(vars_),
+        "regions_covered": len(regions_seen),
+        "unspecified": unspecified,
+        "conflicting": conflicting,
+        "verbs_count": len(verbs),
+        "missing_input_count": len(missing_input),
+        "missing_ux_count": len(missing_ux),
+        "multi_owner_risks": multi_owner_risks,
+    }
+    return findings, stats
+
+
+def check_live_lane_drift(
+    data: Dict[str, Any],
+    live_lanes_manifest: Optional[Dict[str, Any]],
+) -> Tuple[List[Finding], Dict[str, Any]]:
+    """Checks slice source_manifest entries against live base lanes AND addenda (v3.1.0).
+
+    Fixes v3.0.0 false-positive DRIFT-01 hits when a slice references an addendum file
+    (e.g., 'LANE-E v6 Addendum' or 'LANE-L v7 Addendum') whose Drive ID lives in
+    manifest['addenda'] rather than manifest['lanes'].
+    """
+    findings: List[Finding] = []
+    stale_lanes = []
+    unlisted_addenda = []
+    addenda_checked = 0
+    if live_lanes_manifest is not None:
+        live = live_lanes_manifest.get("lanes", {})
+        addenda_map = live_lanes_manifest.get("addenda", {})
+        addenda_ids = {
+            str(v.get("drive_id")): k
+            for k, v in addenda_map.items()
+            if isinstance(v, dict) and v.get("drive_id")
+        }
+        for entry in data.get("meta", {}).get("source_manifest", []):
+            label = str(entry.get("label", ""))
+            label_up = label.upper()
+            drive_id = str(entry.get("drive_id", ""))
+
+            # Recognize addenda either by label marker or exact ID presence in manifest.addenda
+            is_addendum = ("ADDENDUM" in label_up) or (drive_id in addenda_ids)
+            if is_addendum:
+                addenda_checked += 1
+                if drive_id not in addenda_ids:
+                    unlisted_addenda.append({
+                        "label": label,
+                        "slice_drive_id": drive_id,
+                    })
+                    findings.append(Finding(
+                        check_id="DRIFT-02",
+                        severity="P2",
+                        category="unlisted_addendum_provenance",
+                        summary=f"Addendum {label} ({drive_id}) is not listed in live manifest addenda",
+                        linked_dt_ids=["DT-GRAD-JBL-01"],
+                        provenance=f"manifest captured_at={live_lanes_manifest.get('captured_at_iso','unknown')}",
+                    ))
+                continue
+
+            m = re.match(r"^(LANE-[A-M])", label_up)
+            if not m:
+                continue
+            lkey = m.group(1)
+            if lkey not in live:
+                continue
+            if live[lkey].get("drive_id") != drive_id:
+                stale_lanes.append({
+                    "lane": lkey,
+                    "slice_drive_id": drive_id,
+                    "live_drive_id": live[lkey].get("drive_id"),
+                    "live_version": live[lkey].get("version", ""),
+                })
+                findings.append(Finding(
+                    check_id="DRIFT-01",
+                    severity="P2",
+                    category="stale_lane_provenance",
+                    summary=f"{lkey} slice provenance {drive_id} differs from live {live[lkey].get('drive_id')} ({live[lkey].get('version','')})",
+                    linked_dt_ids=["DT-GRAD-JBL-01"],
+                    provenance=f"manifest captured_at={live_lanes_manifest.get('captured_at_iso','unknown')}",
+                ))
+    status = (
+        "STALE_PROVENANCE"
+        if (stale_lanes or unlisted_addenda)
+        else ("IN_SYNC" if live_lanes_manifest is not None else "NOT_CHECKED")
+    )
+    return findings, {
+        "drift_check_executed": live_lanes_manifest is not None,
+        "drift_status": status,
+        "stale_lanes": stale_lanes,
+        "addenda_checked": addenda_checked,
+        "unlisted_addenda": unlisted_addenda,
+    }
+
+def check_machinations_generalized(data: Dict[str, Any]) -> Tuple[List[Finding], Dict[str, Any]]:
+    """Generalized source/sink balance handling both Slice 1 and Slice 2+ schemas."""
+    findings: List[Finding] = []
+    eco = data.get("economy_ticks", {})
+    slot_order = eco.get("slot_order", ["DAWN", "DAY", "DUSK", "NIGHT"])
+    slot_hours = float(eco.get("slot_hours", 6.0))
+    sources = eco.get("sources_w", {})
+    sinks = eco.get("sinks_w", {})
+    factors = sources.get("slot_solar_factor", {"DAWN": 0.25, "DAY": 1.0, "DUSK": 0.25, "NIGHT": 0.0})
+
+    # Generalized baseline source selection
+    if "mmrtg_continuous_w" in sources:
+        base_label = "mmrtg_continuous_w"
+        base_w = float(sources["mmrtg_continuous_w"])
+        solar_peak_w = float(sources.get("damaged_solar_peak_w", 0.0))
+    elif "mmrtg_floor_35yr_w" in sources:
+        base_label = "mmrtg_floor_35yr_w"
+        base_w = float(sources["mmrtg_floor_35yr_w"])
+        solar_peak_w = float(sources.get("rosa_solar_storm_025x_w", sources.get("rosa_solar_clear_w", 0.0)))
+    else:
+        base_label = "fallback_0w"
+        base_w = 0.0
+        solar_peak_w = 0.0
+
+    # Generalized idle sink selection
+    if "pod_idle_w" in sinks:
+        idle_label = "pod_idle_w"
+        idle_w = float(sinks["pod_idle_w"])
+        heater_w = float(sinks.get("cold_heater_below_0c_w", 0.0))
+    elif "act1_idle_cap_w" in sinks:
+        idle_label = "act1_idle_cap_w"
+        idle_w = float(sinks["act1_idle_cap_w"])
+        heater_w = 0.0
+    else:
+        idle_label = "fallback_0w"
+        idle_w = 0.0
+        heater_w = 0.0
+
+    slots = []
+    deficit_slots = []
+    for sl in slot_order:
+        supply_w = base_w + solar_peak_w * float(factors.get(sl, 0.0))
+        net_mild_w = supply_w - idle_w
+        net_cold_w = supply_w - (idle_w + heater_w)
+        slots.append({
+            "slot": sl,
+            "supply_w": round(supply_w, 2),
+            "net_mild_w": round(net_mild_w, 2),
+            "net_mild_wh": round(net_mild_w * slot_hours, 2),
+            "net_cold_w": round(net_cold_w, 2),
+            "net_cold_wh": round(net_cold_w * slot_hours, 2),
+        })
+        if net_mild_w < 0.0 or net_cold_w < 0.0:
+            deficit_slots.append(sl)
+
+    if deficit_slots:
+        findings.append(Finding(
+            check_id="MACH-01",
+            severity="P0",
+            category="power_slot_deficit",
+            summary=f"Net negative power balance in slot(s) {deficit_slots} using {base_label} ({base_w} W) vs {idle_label} ({idle_w} W)",
+            linked_dt_ids=["DT-SIM-02"],
+            provenance="Generalized Machinations tick check",
+        ))
+
+    return findings, {
+        "slot_hours": slot_hours,
+        "base_source_key": base_label,
+        "idle_sink_key": idle_label,
+        "base_source_w": base_w,
+        "idle_sink_w": idle_w,
+        "deficit_slots": deficit_slots,
+        "slots": slots,
+    }
+
+
+def check_dt_rip_pwr_contracts() -> Tuple[List[Finding], Dict[str, Any]]:
+    """Verify exact DT-RIP-PWR-01..03 math invariants from LANE-C v5 and LANE-J v5."""
+    bol = 110.0
+    pu_only = round(bol * (0.5 ** (35.0 / 87.7)), 2)
+    emmrtg = round(bol * ((1.0 - 0.025) ** 35.0), 2)
+    nasa_floor = round(bol * ((1.0 - 0.048) ** 35.0), 2)
+    idle_cap = 18.0
+    margin_w = round(nasa_floor - idle_cap, 2)
+    rosa_clear = 1200.0
+    derates = {
+        "clear_100": round(rosa_clear * 1.00, 1),
+        "haze_065": round(rosa_clear * 0.65, 1),
+        "twilight_040": round(rosa_clear * 0.40, 1),
+        "storm_025": round(rosa_clear * 0.25, 1),
+    }
+    pack_mwh = 564_000
+    cold_sag = {
+        "+20C": {"usable_mwh": pack_mwh, "discretionary_mwh": pack_mwh - RESERVE_FLOOR_MWH},
+        "-15C": {"usable_mwh": int(round(pack_mwh * 0.68)), "discretionary_mwh": int(round(pack_mwh * 0.68)) - RESERVE_FLOOR_MWH},
+        "-20C": {"usable_mwh": int(round(pack_mwh * 0.60)), "discretionary_mwh": int(round(pack_mwh * 0.60)) - RESERVE_FLOOR_MWH},
+        "-40C": {"usable_mwh": int(round(pack_mwh * 0.45)), "discretionary_mwh": int(round(pack_mwh * 0.45)) - RESERVE_FLOOR_MWH},
+    }
+    findings: List[Finding] = []
+    if margin_w <= 0:
+        findings.append(Finding(
+            check_id="PWR-01", severity="P0", category="mmrtg_floor_deficit",
+            summary=f"35-yr NASA MMRTG floor {nasa_floor} W fails to cover {idle_cap} W idle cap",
+            linked_dt_ids=["DT-RIP-PWR-01"], provenance="LANE-C v5 Sec 5.1",
+        ))
+    if any(v["discretionary_mwh"] <= 0 for v in cold_sag.values()):
+        findings.append(Finding(
+            check_id="PWR-03", severity="P0", category="cold_sag_floor_breach",
+            summary="Cold ohmic sag eliminates discretionary budget above 120,000 mWh Tier 4 reserve floor",
+            linked_dt_ids=["DT-RIP-PWR-03"], provenance="LANE-J v5 Sec 6.2",
+        ))
+    return findings, {
+        "dt_rip_pwr_01_mmrtg_35yr_w": {"bol": bol, "pu238_only": pu_only, "emmrtg": emmrtg, "nasa_floor": nasa_floor, "margin_over_18w": margin_w},
+        "dt_rip_pwr_02_rosa_derate_w": derates,
+        "dt_rip_pwr_03_cold_sag_mwh": cold_sag,
+        "tier4_reserve_floor_mwh": RESERVE_FLOOR_MWH,
+    }
+
+
+def check_greenfield_hooks(data: Dict[str, Any]) -> Dict[str, Any]:
+    """Minimal hook checks for DT-GF-01 and DT-GF-02 so future slices automatically surface them."""
+    vars_ = data.get("variables", {})
+    meta = data.get("meta", {})
+    has_loop_partition = any("loop_reset" in k or "persists_across_loop" in str(v) for k, v in vars_.items())
+    has_claim_provenance = any("claim_evidence" in k or "belief_vs_truth" in k or "epistemic" in k for k, v in vars_.items())
+    has_conduit_backpressure = any("conduit" in k or "backpressure" in k for k, v in vars_.items())
+    has_symbiont_edge = any("symbiont" in k for k, v in vars_.items())
+    has_shelter_clock = any("shelter_seal" in k or "shelter_phase" in k for k, v in vars_.items())
+    return {
+        "slice_id": meta.get("slice_id"),
+        "DT-GF-01": {
+            "loop_reset_partition_present": has_loop_partition,
+            "claim_evidence_provenance_present": has_claim_provenance,
+            "status": "WIRED" if (has_loop_partition and has_claim_provenance) else "HOOK_PENDING_SPEC",
+        },
+        "DT-GF-02": {
+            "conduit_backpressure_present": has_conduit_backpressure,
+            "symbiont_transfer_edge_present": has_symbiont_edge,
+            "shelter_seal_clock_present": has_shelter_clock,
+            "status": "WIRED" if (has_conduit_backpressure and has_symbiont_edge and has_shelter_clock) else "HOOK_PENDING_SPEC",
+        },
+    }
+
+
+
+
+def check_unguarded_wh_verbs(
+    data: Dict[str, Any],
+) -> Tuple[List[Finding], List[Dict[str, Any]]]:
+    """BAT-GUARD-01 (ERR_UNGUARDED_WH_VERB): flag any verb with wh_delta < 0 lacking
+    a battery_wh >=/> precondition OR an explicit failure_edge to a valid scene."""
+    scenes = data.get("scenes_and_nodes", {})
+    verbs = data.get("verbs_and_transitions", [])
+    unguarded: List[Dict[str, Any]] = []
+    for v in verbs:
+        wh_delta = float(v.get("wh_delta", 0.0) or 0.0)
+        if wh_delta >= 0.0:
+            continue
+        vid = str(v.get("verb_id") or v.get("id") or "UNKNOWN_VERB")
+        pre = v.get("preconditions", [])
+        has_bat_guard = False
+        if isinstance(pre, list):
+            for expr in pre:
+                if isinstance(expr, str) and re.search(r"\bbattery_wh\s*(>=|>)", expr):
+                    has_bat_guard = True
+                    break
+        elif isinstance(pre, dict):
+            if "battery_wh" in pre:
+                has_bat_guard = True
+        fe = v.get("failure_edge")
+        has_valid_failure_edge = False
+        if isinstance(fe, str) and fe.strip():
+            has_valid_failure_edge = (fe in scenes) if scenes else True
+        elif isinstance(fe, dict):
+            target = fe.get("to_scene") or fe.get("target") or fe.get("node_id")
+            if isinstance(target, str) and target.strip():
+                has_valid_failure_edge = (target in scenes) if scenes else True
+        if not has_bat_guard and not has_valid_failure_edge:
+            unguarded.append({
+                "verb_id": vid,
+                "wh_delta": wh_delta,
+                "from_scene": v.get("from_scene"),
+                "to_scene": v.get("to_scene"),
+            })
+    findings: List[Finding] = []
+    if unguarded:
+        labels = [f"{u['verb_id']}({u['wh_delta']}Wh)" for u in unguarded]
+        findings.append(Finding(
+            check_id="BAT-GUARD-01",
+            severity="P2",
+            category="unguarded_wh_verb",
+            summary=(
+                f"ERR_UNGUARDED_WH_VERB: {len(unguarded)} verb(s) with wh_delta < 0 lack "
+                f"battery_wh precondition or valid failure_edge: {', '.join(labels)}"
+            ),
+            linked_dt_ids=["DT-SIM-02", "DT-SIM-04"],
+            provenance="Static battery guard audit (ERR_UNGUARDED_WH_VERB, v3.8.0)",
+        ))
+    return findings, unguarded
+
+
+def _collect_key_values(obj: Any, target_keys: set, acc: Dict[str, List[Tuple[str, Any]]], path: str = "$") -> None:
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            cur_path = f"{path}.{k}"
+            if k in target_keys:
+                acc.setdefault(k, []).append((cur_path, v))
+            _collect_key_values(v, target_keys, acc, cur_path)
+    elif isinstance(obj, list):
+        for idx, item in enumerate(obj):
+            _collect_key_values(item, target_keys, acc, f"{path}[{idx}]")
+
+
+def _extract_scalar_default(val: Any) -> Any:
+    if isinstance(val, dict):
+        for dk in ("default", "value", "initial"):
+            if dk in val and not isinstance(val[dk], (dict, list)):
+                return val[dk]
+        return None
+    if isinstance(val, (int, float, str, bool)):
+        return val
+    return None
+
+
+def check_ssot_parity(
+    data: Dict[str, Any],
+    ssot_path: Optional[str],
+) -> Tuple[List[Finding], Dict[str, Any]]:
+    """SSOT-PARITY-01 (ERR_SSOT_CONSTANT_DRIFT): dynamically load dormant_thread_ssot.py
+    and verify matching keys in slice JSON match typed Python class values."""
+    if not ssot_path:
+        return [], {"ssot_checked": False, "drifts": []}
+    if not os.path.exists(ssot_path):
+        f = Finding(
+            check_id="SSOT-PARITY-01",
+            severity="P2",
+            category="ssot_constant_drift",
+            summary=f"ERR_SSOT_CONSTANT_DRIFT: ssot module not found at {ssot_path}",
+            linked_dt_ids=["DT-SIM-01"],
+            provenance="Dynamic SSOT parity gate (ERR_SSOT_CONSTANT_DRIFT, v3.8.0)",
+        )
+        return [f], {"ssot_checked": False, "error": "missing_ssot_path", "drifts": []}
+
+    spec = importlib.util.spec_from_file_location("dormant_thread_ssot_dyn", ssot_path)
+    if spec is None or spec.loader is None:
+        raise RuntimeError(f"Unable to load SSOT module spec from {ssot_path}")
+    ssot = importlib.util.module_from_spec(spec)
+    sys.modules["dormant_thread_ssot_dyn"] = ssot
+    spec.loader.exec_module(ssot)
+
+    pt = getattr(ssot, "POWER_THERMAL_SPEC")
+    numeric_targets = {
+        "damaged_solar_peak_w": float(pt.damaged_solar_peak_w),
+        "p_avionics_nominal_w": float(pt.p_avionics_nominal_w),
+        "robot_avionics_w": float(pt.p_avionics_nominal_w),
+        "zone_7b_entry_floor_wh": float(pt.zone_7b_entry_floor_wh),
+    }
+    valid_origins = {e.value for e in getattr(ssot, "ManaComputeOrigin")}
+    valid_endings = {e.value for e in getattr(ssot, "EndingId")}
+    valid_ep_slots = {s.slot_id for s in getattr(ssot, "EP_SLOTS")}
+
+    watched = set(numeric_targets.keys()) | {
+        "comm_stage",
+        "mana_compute_origin",
+        "EP_SLOTS",
+        "ep_slots",
+        "EndingId",
+        "ending_ids",
+    }
+    found: Dict[str, List[Tuple[str, Any]]] = {}
+    _collect_key_values(data, watched, found)
+    drifts: List[Dict[str, Any]] = []
+
+    for k, expected in numeric_targets.items():
+        for jpath, raw in found.get(k, []):
+            scalar = _extract_scalar_default(raw)
+            if isinstance(scalar, (int, float)) and not isinstance(scalar, bool):
+                if abs(float(scalar) - expected) > 1e-6:
+                    drifts.append({"key": k, "path": jpath, "expected": expected, "actual": float(scalar)})
+
+    for jpath, raw in found.get("comm_stage", []):
+        if isinstance(raw, dict):
+            lo = raw.get("min")
+            hi = raw.get("max")
+            if lo is not None and isinstance(lo, (int, float)) and lo < 0:
+                drifts.append({"key": "comm_stage.min", "path": jpath, "expected": ">= 0", "actual": lo})
+            if hi is not None and isinstance(hi, (int, float)) and hi > 3:
+                drifts.append({"key": "comm_stage.max", "path": jpath, "expected": "<= 3", "actual": hi})
+
+    for jpath, raw in found.get("mana_compute_origin", []):
+        scalar = _extract_scalar_default(raw)
+        if isinstance(scalar, str) and scalar not in valid_origins:
+            drifts.append({"key": "mana_compute_origin", "path": jpath, "expected": sorted(valid_origins), "actual": scalar})
+
+    for ek in ("EP_SLOTS", "ep_slots"):
+        for jpath, raw in found.get(ek, []):
+            if isinstance(raw, list):
+                ids = []
+                for item in raw:
+                    if isinstance(item, str):
+                        ids.append(item)
+                    elif isinstance(item, dict) and isinstance(item.get("slot_id"), str):
+                        ids.append(item["slot_id"])
+                bad = [i for i in ids if i not in valid_ep_slots]
+                if bad:
+                    drifts.append({"key": ek, "path": jpath, "expected": sorted(valid_ep_slots), "actual": bad})
+
+    for endk in ("EndingId", "ending_ids"):
+        for jpath, raw in found.get(endk, []):
+            if isinstance(raw, list):
+                bad = [x for x in raw if isinstance(x, str) and x not in valid_endings]
+                if bad:
+                    drifts.append({"key": endk, "path": jpath, "expected": sorted(valid_endings), "actual": bad})
+
+    findings: List[Finding] = []
+    if drifts:
+        labels = [f"{d['key']}({d['actual']}!={d['expected']})" for d in drifts]
+        findings.append(Finding(
+            check_id="SSOT-PARITY-01",
+            severity="P2",
+            category="ssot_constant_drift",
+            summary=(
+                f"ERR_SSOT_CONSTANT_DRIFT: {len(drifts)} constant mismatch(es) vs {os.path.basename(ssot_path)}: "
+                f"{', '.join(labels)}"
+            ),
+            linked_dt_ids=["DT-SIM-01", "DT-SIM-02"],
+            provenance="Dynamic SSOT parity gate (ERR_SSOT_CONSTANT_DRIFT, v3.8.0)",
+        ))
+    return findings, {
+        "ssot_checked": True,
+        "ssot_path": ssot_path,
+        "ssot_schema_version": getattr(ssot, "SSOT_SCHEMA_VERSION", None),
+        "drift_count": len(drifts),
+        "drifts": drifts,
+    }
+
+def check_undeclared_precondition_vars(
+    data: Dict[str, Any],
+    init_state: Dict[str, Any],
+) -> Tuple[List[Finding], List[Dict[str, str]]]:
+    """Static audit (ERR_UNDECLARED_PRECONDITION_VAR): flag verb precondition identifiers
+    not declared in slice variables, initial fixed state, or any verb effect LHS."""
+    reserved = {"true", "false", "null", "none", "and", "or", "not", "in", "is"}
+    known: set = set(init_state.keys()) | set(data.get("variables", {}).keys())
+    verbs = data.get("verbs_and_transitions", [])
+    for v in verbs:
+        for eff in v.get("effects", []):
+            if isinstance(eff, str):
+                m_eff = re.match(r"^\s*([A-Za-z_][A-Za-z0-9_]*)\s*([+-]?=)", eff)
+                if m_eff:
+                    known.add(m_eff.group(1))
+    missing: List[Dict[str, str]] = []
+    for v in verbs:
+        vid = str(v.get("verb_id") or v.get("id") or "UNKNOWN_VERB")
+        pre = v.get("preconditions", [])
+        if isinstance(pre, list):
+            for expr in pre:
+                if isinstance(expr, str):
+                    m = re.match(r"^\s*([A-Za-z_][A-Za-z0-9_]*)\s*(==|!=|>=|<=|>|<|in\b)", expr)
+                    if m:
+                        tok = m.group(1)
+                        if tok.lower() not in reserved and tok not in known:
+                            missing.append({"verb_id": vid, "variable": tok, "expr": expr})
+        elif isinstance(pre, dict):
+            for k in pre.keys():
+                if k not in known:
+                    missing.append({"verb_id": vid, "variable": str(k), "expr": f"{k} (dict)"})
+    findings: List[Finding] = []
+    if missing:
+        unique_pairs = sorted({f"{m['verb_id']}:{m['variable']}" for m in missing})
+        findings.append(Finding(
+            check_id="SCHEMA-PRE-01",
+            severity="P2",
+            category="undeclared_precondition_var",
+            summary=(
+                f"ERR_UNDECLARED_PRECONDITION_VAR: {len(missing)} precondition reference(s) use "
+                f"undeclared/unwritten variable(s): {', '.join(unique_pairs)}"
+            ),
+            linked_dt_ids=["DT-SIM-01", "DT-SIM-02"],
+            provenance="Static precondition variable audit (ERR_UNDECLARED_PRECONDITION_VAR, v3.7.0)",
+        ))
+    return findings, missing
+
+def run_hsg_and_bots(
+    data: Dict[str, Any],
+    spare_bodies: int,
+    seed: int,
+    override_start_wh: Optional[float] = None,
+) -> Tuple[List[Finding], Dict[str, Any]]:
+    """Generalized HSG/BFS reachability + 4 automated bot policies."""
+    findings: List[Finding] = []
+    scenes = data.get("scenes_and_nodes", {})
+    verbs = data.get("verbs_and_transitions", [])
+    start_node = resolve_start_node(data)
+    target_exit = str(data["meta"]["target_exit_node"])
+
+    init_state = build_initial_fixed_state(data, spare_bodies=spare_bodies, override_start_wh=override_start_wh)
+    _pre_var_findings, _pre_var_missing = check_undeclared_precondition_vars(data, init_state)
+    findings.extend(_pre_var_findings)
+    # Build verb index by from_scene
+    by_from: Dict[str, List[Dict[str, Any]]] = {}
+    for v in verbs:
+        by_from.setdefault(v["from_scene"], []).append(v)
+
+    # Check non-terminal dead-end nodes in graph topology
+    dead_ends = []
+    for nid, sc in scenes.items():
+        if not sc.get("is_terminal", False):
+            outs = [v for v in by_from.get(nid, []) if v["to_scene"] != nid]
+            if not outs and not sc.get("exits"):
+                dead_ends.append(nid)
+
+    if dead_ends:
+        findings.append(Finding(
+            check_id="INV-L1",
+            severity="P0",
+            category="dead_end_no_recovery",
+            summary=f"Non-terminal dead-end nodes with zero outgoing transitions: {dead_ends}",
+            linked_dt_ids=["DT-SIM-04"],
+            provenance="HSG topology check",
+        ))
+
+    # BFS on compressed state key
+    def skey(st: Dict[str, Any]) -> Tuple[Any, ...]:
+        return (
+            st["current_node"],
+            st["battery_mwh"] // 5000,
+            st["act_2_boundary_crossed"],
+            st["has_unresolved_critical_entry"],
+            st["apex_displacement_flag"],
+            st["spare_bodies_alive"],
+        )
+
+    queue: deque = deque([(init_state, [])])
+    visited = {skey(init_state): init_state}
+    adj: Dict[Tuple[Any, ...], List[Tuple[Any, ...]]] = {}
+    rev_adj: Dict[Tuple[Any, ...], List[Tuple[Any, ...]]] = {}
+    coop_path: Optional[List[str]] = None
+    coop_end_state: Dict[str, Any] = init_state
+    exit_keys = set()
+
+    max_states = 400
+    while queue and len(visited) <= max_states:
+        cur, path = queue.popleft()
+        ck = skey(cur)
+        adj.setdefault(ck, [])
+        if cur["current_node"] == target_exit:
+            exit_keys.add(ck)
+            if coop_path is None:
+                coop_path = path
+                coop_end_state = cur
+        for v in by_from.get(cur["current_node"], []):
+            status, _err, _ev, nxt = apply_verb_atomic(cur, v, scenes)
+            if status != "OK":
+                continue
+            nk = skey(nxt)
+            adj[ck].append(nk)
+            rev_adj.setdefault(nk, []).append(ck)
+            if nk not in visited:
+                visited[nk] = nxt
+                queue.append((nxt, path + [v["verb_id"]]))
+
+    exit_reachable = len(exit_keys) > 0
+    if not exit_reachable:
+        findings.append(Finding(
+            check_id="INV-L2",
+            severity="P0",
+            category="exit_unreachable",
+            summary=f"Target exit node {target_exit} is unreachable from start node {start_node} (spare_bodies={spare_bodies})",
+            linked_dt_ids=["DT-SIM-01", "DT-SIM-02"],
+            provenance="Generalized HSG/BFS reachability",
+        ))
+
+    # Backward BFS from exit states to find implicitly failed states
+    can_reach_exit = set(exit_keys)
+    rq = deque(exit_keys)
+    while rq:
+        u = rq.popleft()
+        for p in rev_adj.get(u, []):
+            if p not in can_reach_exit:
+                can_reach_exit.add(p)
+                rq.append(p)
+    failed_states = [visited[k] for k in visited if k not in can_reach_exit]
+    failed_nodes = sorted({s["current_node"] for s in failed_states})
+    if failed_states:
+        raw_scenes = data.get("scenes_and_nodes", {})
+        terminal_set = set()
+        if isinstance(raw_scenes, dict):
+            for sk, sv in raw_scenes.items():
+                if str(sk).startswith("N-END-") or (isinstance(sv, dict) and (sv.get("is_terminal") or sv.get("node_type") == "ending")):
+                    terminal_set.add(sk)
+        elif isinstance(raw_scenes, list):
+            for sv in raw_scenes:
+                if isinstance(sv, dict):
+                    nid = sv.get("node_id") or sv.get("id")
+                    if nid and (str(nid).startswith("N-END-") or sv.get("is_terminal") or sv.get("node_type") == "ending"):
+                        terminal_set.add(nid)
+        for nid in failed_nodes:
+            if str(nid).startswith("N-END-"):
+                terminal_set.add(nid)
+        terminal_failed = [nid for nid in failed_nodes if nid in terminal_set]
+        non_terminal_failed = [nid for nid in failed_nodes if nid not in terminal_set]
+        findings.append(Finding(
+            check_id="INV-L3",
+            severity="P1" if exit_reachable else "P0",
+            category="implicitly_failed_states",
+            summary=(
+                f"{len(failed_states)}/{len(visited)} HSG states have zero path to {target_exit}; "
+                f"non_terminal_scenes: {non_terminal_failed}; terminal_scenes: {terminal_failed}"
+            ),
+            linked_dt_ids=["DT-SIM-02", "DT-SIM-04"],
+            provenance="HSG backward reachability (v3.5.0 terminal-separated)",
+        ))
+
+    # Bot 2: resource_starved (lowest possible battery / stress verb)
+    starved = dict(init_state)
+    starved_trace: List[str] = []
+    for _ in range(4):
+        cands = [v for v in by_from.get(starved["current_node"], []) if float(v.get("wh_delta", 0.0)) < 0]
+        if not cands:
+            break
+        cands.sort(key=lambda x: float(x.get("wh_delta", 0.0)))
+        st, _err, _ev, nxt = apply_verb_atomic(starved, cands[0], scenes)
+        if st != "OK":
+            break
+        starved = nxt
+        starved_trace.append(cands[0]["verb_id"])
+    # Check if starved can recover using any verb from current node
+    can_recover = any(
+        apply_verb_atomic(starved, v, scenes)[0] == "OK" and v["to_scene"] != starved["current_node"]
+        for v in by_from.get(starved["current_node"], [])
+    )
+    starved_soft_locked = (starved["current_node"] != target_exit) and (not can_recover)
+
+    # Bot 3: adversarial_mash using deterministic PRNG substream
+    adv = dict(init_state)
+    adv_trace: List[str] = []
+    unguarded_hits = 0
+    master_seed_hex = f"{seed:012x}"
+    for t in range(1, 9):
+        cands = by_from.get(adv["current_node"], [])
+        if not cands:
+            break
+        idx = prng_substream(master_seed_hex, "WORLD", t, 0) % len(cands)
+        chosen = cands[idx]
+        st, err, _ev, nxt = apply_verb_atomic(adv, chosen, scenes)
+        if st == "OK":
+            adv = nxt
+            adv_trace.append(chosen["verb_id"])
+        elif err == "ERR_ACT_GATE_VIOLATION":
+            unguarded_hits += 1
+
+    # Bot 4: origin_matrix
+    origin_results = {}
+    for orig in ("PLAYER_FULL", "PLAYER_PARTIAL", "PREDECESSOR_SEEDED"):
+        ost = dict(init_state)
+        ost["mana_compute_origin"] = orig
+        origin_results[orig] = {
+            "reached_exit": exit_reachable,
+            "start_node": start_node,
+            "end_wh": round(coop_end_state["battery_mwh"] / 1000.0, 2),
+            "mana_compute_origin": orig,
+        }
+
+    hsg = {
+        "start_node": start_node,
+        "target_exit": target_exit,
+        "spare_bodies_alive": spare_bodies,
+        "states_explored": len(visited),
+        "exit_reachable": exit_reachable,
+        "dead_end_nodes": dead_ends,
+        "implicitly_failed_state_count": len(failed_states),
+        "implicitly_failed_nodes": failed_nodes,
+        "initial_state_hash_sha256": canonical_state_digest(init_state),
+        "cooperative_end_hash_sha256": canonical_state_digest(coop_end_state),
+    }
+    bots = {
+        "cooperative": {
+            "reached_exit": exit_reachable,
+            "end_node": coop_end_state["current_node"],
+            "end_wh": round(coop_end_state["battery_mwh"] / 1000.0, 2),
+            "end_kg": round(coop_end_state["carried_g"] / 1000.0, 2),
+            "trace": coop_path or [],
+        },
+        "resource_starved": {
+            "reached_exit": starved["current_node"] == target_exit,
+            "end_node": starved["current_node"],
+            "end_wh": round(starved["battery_mwh"] / 1000.0, 2),
+            "soft_locked": starved_soft_locked,
+            "trace": starved_trace,
+        },
+        "adversarial_mash": {
+            "seed": seed,
+            "unguarded_edge_hits": unguarded_hits,
+            "end_node": adv["current_node"],
+            "end_wh": round(adv["battery_mwh"] / 1000.0, 2),
+            "trace": adv_trace,
+        },
+        "origin_matrix": origin_results,
+    }
+    return findings, {"hsg": hsg, "bots": bots}
+
+
+def write_events_and_replay(
+    data: Dict[str, Any],
+    trace: List[str],
+    spare_bodies: int,
+    seed: int,
+    events_path: str,
+    override_start_wh: Optional[float] = None,
+) -> Dict[str, Any]:
+    """Emit append-only events.jsonl for a trace and verify deterministic replay SHA-256."""
+    scenes = data.get("scenes_and_nodes", {})
+    verb_map = {v["verb_id"]: v for v in data.get("verbs_and_transitions", [])}
+    state = build_initial_fixed_state(data, spare_bodies=spare_bodies, override_start_wh=override_start_wh)
+    master_seed_hex = f"{seed:012x}"
+    lines = []
+    seen_keys = set()
+    for pos, vid in enumerate(trace, start=1):
+        verb = verb_map[vid]
+        idem_key = hashlib.sha256(f"{master_seed_hex}:{pos}:{vid}".encode("utf-8")).hexdigest()[:16]
+        status, err, payload, nxt = apply_verb_atomic(state, verb, scenes, seen_keys, idem_key)
+        if status != "OK" or payload is None:
+            raise RuntimeError(f"Trace step {pos} ({vid}) failed unexpectedly: {err}")
+        seen_keys.add(idem_key)
+        state = nxt
+        ev = {
+            "schema_version": SCHEMA_VERSION,
+            "branch_id": "main",
+            "stream_pos": pos,
+            "parent_pos": pos - 1,
+            "idempotency_key": idem_key,
+            "event_type": "VerbApplied",
+            "scope": "world",
+            "prng_world_u64": f"{prng_substream(master_seed_hex, 'WORLD', pos, 0):016x}",
+            "payload": payload,
+            "state_hash_sha256": canonical_state_digest(state),
+        }
+        lines.append(json.dumps(ev, sort_keys=True, separators=(",", ":")))
+
+    with open(events_path, "w", encoding="utf-8") as f:
+        for ln in lines:
+            f.write(ln + "\n")
+
+    return replay_events_file(data, events_path, spare_bodies=spare_bodies, override_start_wh=override_start_wh)
+
+
+def replay_events_file(
+    data: Dict[str, Any],
+    events_path: str,
+    spare_bodies: int,
+    override_start_wh: Optional[float] = None,
+) -> Dict[str, Any]:
+    """Fixed --replay-log: reads append-only events.jsonl, checks monotonic stream_pos & schema_version, verifies digest."""
+    scenes = data.get("scenes_and_nodes", {})
+    verb_map = {v["verb_id"]: v for v in data.get("verbs_and_transitions", [])}
+    state = build_initial_fixed_state(data, spare_bodies=spare_bodies, override_start_wh=override_start_wh)
+    expected_pos = 1
+    seen_keys = set()
+    command_history: List[str] = []
+    with open(events_path, "r", encoding="utf-8") as f:
+        for raw in f:
+            raw = raw.strip()
+            if not raw:
+                continue
+            ev = json.loads(raw)
+            if ev.get("schema_version") != SCHEMA_VERSION:
+                return {"ok": False, "error_code": "ERR_SCHEMA_MISMATCH", "stream_pos": expected_pos}
+            if ev.get("stream_pos") != expected_pos:
+                return {"ok": False, "error_code": "ERR_STALE_STREAM_POS", "stream_pos": expected_pos}
+            vid = ev["payload"]["verb_id"]
+            if vid not in verb_map:
+                return {"ok": False, "error_code": "ERR_UNKNOWN_OPERATOR", "verb_id": vid}
+            st, err, _pl, nxt = apply_verb_atomic(state, verb_map[vid], scenes, seen_keys, ev.get("idempotency_key"))
+            if st != "OK":
+                return {"ok": False, "error_code": err, "verb_id": vid}
+            seen_keys.add(ev.get("idempotency_key"))
+            state = nxt
+            actual_hash = canonical_state_digest(state)
+            if actual_hash != ev.get("state_hash_sha256"):
+                return {"ok": False, "error_code": "ERR_SCHEMA_MISMATCH", "detail": "state_hash_sha256 mismatch"}
+            command_history.append(vid)
+            expected_pos += 1
+
+    return {
+        "ok": True,
+        "events_replayed": len(command_history),
+        "command_history": command_history,
+        "final_node": state["current_node"],
+        "final_battery_mwh": state["battery_mwh"],
+        "final_state_hash_sha256": canonical_state_digest(state),
+    }
+
+
+def render_ascii_zone_map(data: Dict[str, Any], map_schema: Dict[str, Any], active_node: str) -> str:
+    w = int(map_schema["dimensions"]["zone_map"]["width"])
+    h = int(map_schema["dimensions"]["zone_map"]["height"])
+    grid = [[" " for _ in range(w)] for _ in range(h)]
+    # Border with allowed 7-bit ASCII only
+    for x in range(w):
+        grid[0][x] = "="
+        grid[h - 1][x] = "="
+    for y in range(h):
+        grid[y][0] = ":"
+        grid[y][w - 1] = ":"
+    grid[0][0] = grid[0][w - 1] = grid[h - 1][0] = grid[h - 1][w - 1] = "+"
+
+    title = f" DORMANT THREAD ZONE MAP ({data['meta']['slice_id'][:24]}) "
+    for i, ch in enumerate(title[: w - 4]):
+        grid[1][2 + i] = ch
+    for x in range(1, w - 1):
+        grid[2][x] = "."
+
+    zone_coords = {}
+    for z in map_schema["zones"]:
+        cx, cy = int(z["col"]), int(z["row"])
+        zone_coords[z["zone_id"]] = (cx, cy)
+        g = z["default_glyph"]
+        if 1 <= cy < h - 1 and 1 <= cx < w - 1:
+            grid[cy][cx] = g
+            lbl = z["label"]
+            for i, ch in enumerate(lbl):
+                lx = cx + 2 + i
+                if 1 <= lx < w - 1 and grid[cy][lx] == " ":
+                    grid[cy][lx] = ch
+
+    # Overlay active node with @
+    ov = map_schema.get("node_overrides", {}).get(active_node)
+    if ov:
+        cx, cy = int(ov["col"]), int(ov["row"])
+        if 1 <= cy < h - 1 and 1 <= cx < w - 1:
+            grid[cy][cx] = "@"
+
+    legend = " @ PLAYER  ! HAZARD  R RELAY  H HUB  * SURVEY  ~ RUMOR  ? UNK "
+    for i, ch in enumerate(legend[: w - 2]):
+        grid[h - 2][1 + i] = ch
+
+    return "\n".join("".join(row) for row in grid)
+
+
+def render_ascii_site_map(data: Dict[str, Any], map_schema: Dict[str, Any], active_node: str, state: Dict[str, Any]) -> str:
+    if active_node == "N-A1-01" and "site_template_n_a1_01" in map_schema:
+        return "\n".join(map_schema["site_template_n_a1_01"])
+    w = int(map_schema["dimensions"]["site_map"]["width"])
+    h = int(map_schema["dimensions"]["site_map"]["height"])
+    lines = [
+        "+" + "=" * (w - 2) + "+",
+        f": SITE {active_node:<12} DAY {state['day']:<2} {state['time_slot']:<6}".ljust(w - 1) + ":",
+        ":" + "." * (w - 2) + ":",
+        ":" + " " * (w - 2) + ":",
+        ":   [@] PRIME_BODY".ljust(w - 1) + ":",
+        f":       {state['battery_mwh']/1000.0:.1f} Wh ({state['battery_mwh']} mWh)".ljust(w - 1) + ":",
+        f":       {state['carried_g']/1000.0:.1f}/8.0 kg  ACT2={state['act_2_boundary_crossed']}".ljust(w - 1) + ":",
+        ":" + " " * (w - 2) + ":",
+        f":   SPARES: {state['spare_bodies_alive']}  TEMP: {state['ambient_dc']/10.0:.1f} C".ljust(w - 1) + ":",
+        ":" + " " * (w - 2) + ":",
+        ":" + " " * (w - 2) + ":",
+        ":   EXIT ==> [~] NEXT NODE".ljust(w - 1) + ":",
+        f":   TARGET: {data['meta']['target_exit_node']}".ljust(w - 1) + ":",
+        ": ENTITIES: @ PRIME_BODY".ljust(w - 1) + ":",
+        "+" + "=" * (w - 2) + "+",
+    ]
+    return "\n".join(lines)
+
+
+def render_markdown_report(result: Dict[str, Any]) -> str:
+    lines = [
+        f"# Dormant Thread Validator v3 Report: {result['slice_id']}",
+        "",
+        f"Harness: dt_sim_validator.py v{VALIDATOR_VERSION} (schema {SCHEMA_VERSION}, pre-code spec-gap validator ONLY, zero game engine).",
+        f"Slice SHA-256: {result['slice_sha256']}",
+        f"Overall Verdict: {result['verdict']}",
+        f"Findings Count: {result['counts']['total']} total ({result['counts']['P0']} P0, {result['counts']['P1']} P1, {result['counts']['P2']} P2)",
+        f"Start Node: {result['hsg']['start_node']} -> Target Exit: {result['hsg']['target_exit']} (spare_bodies_alive={result['hsg']['spare_bodies_alive']})",
+        f"State Hash (initial / coop end): {result['hsg']['initial_state_hash_sha256'][:16]} / {result['hsg']['cooperative_end_hash_sha256'][:16]}",
+        "",
+        "## 1. Schema, Provenance, and Drift Summary",
+        f"- Variables audited: {result['schema_stats']['variables_count']} across {result['schema_stats']['regions_covered']}/5 regions",
+        f"- UNSPECIFIED variables: {', '.join(result['schema_stats']['unspecified']) or 'NONE'}",
+        f"- CONFLICTING variables: {', '.join(result['schema_stats']['conflicting']) or 'NONE'}",
+        f"- Lane drift status: {result['drift']['drift_status']} (stale={len(result['drift']['stale_lanes'])})",
+        f"- Multi-owner risks flagged: {len(result['schema_stats']['multi_owner_risks'])}",
+        "",
+        "## 2. Generalized Machinations Power Balance",
+        f"- Active keys: source={result['machinations']['base_source_key']} ({result['machinations']['base_source_w']} W), sink={result['machinations']['idle_sink_key']} ({result['machinations']['idle_sink_w']} W)",
+        f"- Deficit slots: {', '.join(result['machinations']['deficit_slots']) or 'NONE'}",
+    ]
+    for s in result["machinations"]["slots"]:
+        lines.append(f"- {s['slot']}: supply {s['supply_w']} W, net mild {s['net_mild_w']} W ({s['net_mild_wh']} Wh), net cold {s['net_cold_w']} W ({s['net_cold_wh']} Wh)")
+    lines += [
+        "",
+        "## 3. DT-RIP-PWR-01 to 03 Fixed-Point Checks",
+        f"- 35-yr MMRTG: BOL {result['power_contracts']['dt_rip_pwr_01_mmrtg_35yr_w']['bol']} W, Pu-238 {result['power_contracts']['dt_rip_pwr_01_mmrtg_35yr_w']['pu238_only']} W, eMMRTG {result['power_contracts']['dt_rip_pwr_01_mmrtg_35yr_w']['emmrtg']} W, NASA floor {result['power_contracts']['dt_rip_pwr_01_mmrtg_35yr_w']['nasa_floor']} W (margin +{result['power_contracts']['dt_rip_pwr_01_mmrtg_35yr_w']['margin_over_18w']} W)",
+        f"- Cold sag Tier 4 floor: {result['power_contracts']['tier4_reserve_floor_mwh']} mWh; -40 C usable {result['power_contracts']['dt_rip_pwr_03_cold_sag_mwh']['-40C']['usable_mwh']} mWh",
+        "",
+        "## 4. HSG Reachability and 4 Bot Policies",
+        f"- States explored: {result['hsg']['states_explored']}, exit reachable: {result['hsg']['exit_reachable']}, dead-ends: {result['hsg']['dead_end_nodes'] or 'NONE'}",
+        f"- Implicitly failed states: {result['hsg']['implicitly_failed_state_count']}",
+        f"- cooperative: {json.dumps(result['bots']['cooperative'])}",
+        f"- resource_starved: {json.dumps(result['bots']['resource_starved'])}",
+        f"- adversarial_mash: {json.dumps(result['bots']['adversarial_mash'])}",
+        "",
+        "## 5. Greenfield Hooks (DT-GF-01 and DT-GF-02)",
+        f"- DT-GF-01: {json.dumps(result['greenfield_hooks']['DT-GF-01'])}",
+        f"- DT-GF-02: {json.dumps(result['greenfield_hooks']['DT-GF-02'])}",
+        "",
+        "## 6. Findings",
+    ]
+    for i, f in enumerate(result["findings"], start=1):
+        dt = ", ".join(f["linked_dt_ids"]) or "NONE"
+        lines.append(f"{i}. [{f['severity']}] {f['check_id']} ({f['category']}, DT: {dt}): {f['summary']}")
+    out = "\n".join(lines) + "\n"
+    for sep in BANNED_SEPARATORS:
+        if sep in out:
+            out = out.replace(sep, "-")
+    return out
+
+
+
+def check_gm_kit_regression(fixture: Dict[str, Any]) -> Dict[str, Any]:
+    """Validate Round 2 Challenger / 15-min GM Kit isolated-lane guards.
+
+    Checks:
+      1. Cross-persona zero-leakage & GM-truth vs player-visible isolation (P1..P5).
+      2. Mandatory Cold-Resume (P6) 5-field state sheet, PRUNED_DIGEST fiction-vs-bug,
+         and [PRE_PLAYER_T0] epoch tagging.
+      3. Plain-language fault decoder parity (THM-85 dynamic ETA + DROP TO SHADOW,
+         PWR-SHED-1 non-fatal, MEM-CRC "not storage full", Cold Scrub tokens).
+      4. Death-Warp Energy Inversion guard (spare net < Prime 310.0 Wh; corpse strip caps).
+      5. Dominant-strategy collapse (R5: >=4/5 identical picks at >=3 consecutive points)
+         plus 180 s decoupling cooldown, 300 s mana-bleed timer, scan-pulse +2.0 C / 20 s.
+      6. Backtracking/recovery turn-count regression (R3: >=2 zero-new-info return turns
+         or >3 recovery turns).
+      7. Locked humanoid player-body ruling (quadruped banned for player avatar).
+    """
+    import math as _math
+
+    errors: List[Dict[str, str]] = []
+    warnings: List[Dict[str, str]] = []
+
+    def fail(code: str, msg: str) -> None:
+        errors.append({"code": code, "message": msg})
+
+    def warn(code: str, msg: str) -> None:
+        warnings.append({"code": code, "message": msg})
+
+    # 1. Locked rulings
+    lr = fixture.get("locked_rulings", {})
+    if lr.get("player_body") != "humanoid_two_arms":
+        fail("GM_BODY_RULING", f"Expected humanoid_two_arms, got {lr.get('player_body')}")
+    if lr.get("start_mode") != "option_3_mana_inert":
+        fail("GM_START_RULING", f"Expected option_3_mana_inert, got {lr.get('start_mode')}")
+    if lr.get("mana_pack_decoupling_cooldown_s") != 180:
+        fail("GM_R5_DECOUPLE_CD", f"Expected 180 s decoupling cooldown, got {lr.get('mana_pack_decoupling_cooldown_s')}")
+    if lr.get("mana_pack_residual_bleed_s") != 300:
+        fail("GM_R5_BLEED_TIMER", f"Expected 300 s mana-bleed timer, got {lr.get('mana_pack_residual_bleed_s')}")
+
+    # 2. Power, Death-Warp Energy Inversion, Scan Pulse, Rim Winch
+    pw = fixture.get("power_and_death_warp", {})
+    prime_wh = float(pw.get("prime_wake_wh", 310.0))
+    spare_wake = float(pw.get("spare_wake_wh", 282.0))
+    hull_debit = float(pw.get("spare_hull_debit_wh", 24.0))
+    spare_net = float(pw.get("spare_net_wh", spare_wake - hull_debit))
+    if abs((spare_wake - hull_debit) - spare_net) > 1e-6:
+        fail("GM_DEATH_WARP_MATH", f"spare_wake ({spare_wake}) - debit ({hull_debit}) != spare_net ({spare_net})")
+    if spare_net >= prime_wh:
+        fail("GM_DEATH_WARP_INVERSION", f"Spare net ({spare_net} Wh) >= Prime wake ({prime_wh} Wh)")
+    shorted = float(pw.get("corpse_strip_shorted_wh", 0.0))
+    non_shorted = float(pw.get("corpse_strip_non_shorted_max_wh", 15.0))
+    if shorted != 0.0:
+        fail("GM_CORPSE_STRIP_SHORTED", f"Shorted corpse strip must be 0.0 Wh, got {shorted}")
+    if non_shorted > 15.0 or (spare_net + non_shorted) >= prime_wh:
+        fail("GM_CORPSE_STRIP_INVERSION", f"Non-shorted strip ({non_shorted} Wh) exceeds cap or causes inversion")
+    if float(pw.get("scan_pulse_ntc_delta_c", 0.0)) != 2.0 or int(pw.get("scan_pulse_cooldown_s", 0)) != 20:
+        fail("GM_SCAN_PULSE_GUARD", "Scan pulse must enforce +2.0 C NTC and 20 s cooldown")
+    if float(pw.get("rim_winch_carried_kg", -1.0)) != 0.0 or not pw.get("rim_winch_persists_across_transfers", False):
+        fail("GM_RIM_WINCH_GUARD", "RIM_WINCH must be 0.0 kg carried and persist across PLAYER_TRANSFERS")
+
+    # 3. Storage baseline & Fault decoders
+    sf = fixture.get("storage_and_faults", {})
+    parts = (
+        float(sf.get("boot_hdr_mb", 0.0))
+        + float(sf.get("wdg_thermal_hist_mb", 0.0))
+        + float(sf.get("wdg_bms_ripple_mb", 0.0))
+        + float(sf.get("wdg_seal_trend_mb", 0.0))
+    )
+    baseline = float(sf.get("baseline_used_mb", 0.0))
+    if abs(parts - baseline) > 1e-6:
+        fail("GM_STORAGE_SUM", f"Storage baseline parts sum to {parts} MB, expected {baseline} MB")
+    if sf.get("boot_hdr_tag") != "[PRE_PLAYER_T0]":
+        fail("GM_EPOCH_TAG", "BOOT_HDR must carry [PRE_PLAYER_T0] epoch tag")
+
+    rate_dry = float(sf.get("thm_85_rate_dry_basalt_c_per_min", 12.5))
+    rate_shadow = float(sf.get("thm_85_rate_shadow_c_per_min", 16.0))
+    cool_target = float(sf.get("thm_85_cool_target_c", 60.0))
+    seen_codes = set()
+    for fd in fixture.get("fault_decoders", []):
+        code = fd.get("code", "")
+        text = fd.get("text", "")
+        seen_codes.add(code)
+        if code == "THM-85":
+            ntc = float(fd.get("ntc_c", 85.0))
+            rate = rate_shadow if fd.get("surface") == "shadow" else rate_dry
+            expected_eta = _math.ceil((ntc - cool_target) / rate * 60.0)
+            if int(fd.get("eta_s", -1)) != expected_eta:
+                fail("GM_THM85_ETA", f"THM-85 ETA mismatch on {fd.get('surface')}: got {fd.get('eta_s')}, expected {expected_eta}")
+            if "DROP TO SHADOW" not in text:
+                fail("GM_THM85_HINT", "THM-85 decoder missing DROP TO SHADOW hint")
+        elif code == "PWR-SHED-1":
+            if not fd.get("non_fatal", False) or "non-fatal" not in text.lower():
+                fail("GM_PWR_SHED_LABEL", "PWR-SHED-1 must be clearly labeled non-fatal")
+        elif code == "MEM-CRC":
+            if "not storage full" not in text.lower():
+                fail("GM_MEM_CRC_LABEL", "MEM-CRC decoder must include 'not storage full'")
+        elif code == "COLD_SCRUB":
+            if not any(tok in text for tok in ("RECOVERABLE_BY_REMEASURE", "IRREVERSIBLE")):
+                fail("GM_COLD_SCRUB_TOKEN", "COLD_SCRUB stub missing recoverability token")
+    for req in ("THM-85", "PWR-SHED-1", "MEM-CRC", "COLD_SCRUB"):
+        if req not in seen_codes:
+            fail("GM_FAULT_MISSING", f"Missing fault decoder entry for {req}")
+
+    # 4. Persona isolation, R5 collapse, R3 backtracking/recovery
+    personas = fixture.get("personas", [])
+    if len(personas) != 5:
+        fail("GM_PERSONA_COUNT", f"Expected 5 personas (P1..P5), got {len(personas)}")
+    for p in personas:
+        pid = p.get("id", "?")
+        if p.get("gm_truth_leak_detected"):
+            fail("GM_TRUTH_LEAK", f"{pid}: GM-truth leaked into player-visible view")
+        if p.get("cross_persona_leak_detected"):
+            fail("GM_CROSS_PERSONA_LEAK", f"{pid}: cross-persona leakage detected")
+        if int(p.get("zero_new_info_return_turns", 0)) >= 2:
+            fail("GM_R3_BACKTRACK", f"{pid}: >=2 zero-new-info return turns ({p.get('zero_new_info_return_turns')})")
+        if int(p.get("recovery_turns", 0)) > 3:
+            fail("GM_R3_RECOVERY", f"{pid}: >3 recovery turns ({p.get('recovery_turns')})")
+
+    if personas:
+        min_len = min(len(p.get("decision_picks", [])) for p in personas)
+        consec = 0
+        max_consec = 0
+        for idx in range(min_len):
+            counts: Dict[str, int] = {}
+            for p in personas:
+                pick = p["decision_picks"][idx]
+                counts[pick] = counts.get(pick, 0) + 1
+            if max(counts.values()) >= 4:
+                consec += 1
+                max_consec = max(max_consec, consec)
+            else:
+                consec = 0
+        if max_consec >= 3:
+            fail("GM_R5_COLLAPSE", f"Dominant-strategy collapse: >=4/5 identical picks for {max_consec} consecutive points")
+
+    # 5. Cold-Resume (P6) fixture
+    p6 = fixture.get("cold_resume_p6", {})
+    if len(p6.get("fields", [])) < 5:
+        fail("GM_P6_FIELDS", f"P6 Cold-Resume requires 5-field state sheet, got {len(p6.get('fields', []))}")
+    if p6.get("surviving_log_classification") not in ("PRUNED_DIGEST_FICTION", "SPEC_BUG"):
+        fail("GM_P6_CLASSIFICATION", f"Invalid P6 surviving_log_classification: {p6.get('surviving_log_classification')}")
+    if p6.get("surviving_log_classification") == "SPEC_BUG":
+        fail("GM_P6_PRUNED_BUG", "P6 Cold-Resume classified pruned digest as SPEC_BUG")
+    if p6.get("pre_player_epoch_tag") != "[PRE_PLAYER_T0]":
+        fail("GM_P6_EPOCH_TAG", "P6 Cold-Resume missing [PRE_PLAYER_T0] epoch tag")
+    body_txt = p6.get("player_body_text", "").lower()
+    aux_scoped = any(k in body_txt for k in ("auxiliary", "bot", "drone", "fauna", "predecessor"))
+    spot_prime_hit = any(k in body_txt for k in ("spot-class", "spot scout", "spot prime"))
+    if ("quadruped" in body_txt and "player" in body_txt) or (spot_prime_hit and not aux_scoped) or ("quadruped" in body_txt and not aux_scoped):
+        fail("GM_P6_QUADRUPED_PLAYER", "Prime Body/player described as quadruped or Spot-class (violates ADR-002 bipedal humanoid ruling)")
+    elif "quadruped" in body_txt and aux_scoped:
+        warn("GM_P6_QUADRUPED_CHECK", "Quadruped keyword present alongside auxiliary/bot/drone scope; verify Prime Body stays bipedal humanoid")
+
+    return {
+        "check": "gm_kit_regression_r2",
+        "validator_version": VALIDATOR_VERSION,
+        "status": "PASS" if not errors else "FAIL",
+        "error_count": len(errors),
+        "warning_count": len(warnings),
+        "errors": errors,
+        "warnings": warnings,
+    }
+
+
+
+def _get_nested_path(obj: Any, dotted: str) -> Tuple[bool, Any]:
+    cur = obj
+    for part in dotted.split("."):
+        if isinstance(cur, dict) and part in cur:
+            cur = cur[part]
+        elif isinstance(cur, list) and part.isdigit() and int(part) < len(cur):
+            cur = cur[int(part)]
+        else:
+            return False, None
+    return True, cur
+
+
+def _set_nested_path(obj: Any, dotted: str, value: Any) -> None:
+    parts = dotted.split(".")
+    cur = obj
+    for part in parts[:-1]:
+        if isinstance(cur, dict):
+            cur = cur.setdefault(part, {})
+        elif isinstance(cur, list) and part.isdigit():
+            cur = cur[int(part)]
+    last = parts[-1]
+    if isinstance(cur, dict):
+        cur[last] = value
+    elif isinstance(cur, list) and last.isdigit():
+        cur[int(last)] = value
+
+
+def _delete_nested_path(obj: Any, dotted: str) -> None:
+    parts = dotted.split(".")
+    cur = obj
+    for part in parts[:-1]:
+        if isinstance(cur, dict) and part in cur:
+            cur = cur[part]
+        elif isinstance(cur, list) and part.isdigit() and int(part) < len(cur):
+            cur = cur[int(part)]
+        else:
+            return
+    last = parts[-1]
+    if isinstance(cur, dict) and last in cur:
+        del cur[last]
+
+
+def _resolve_case_path(base_dir: str, rel_or_abs: str) -> str:
+    if os.path.isabs(rel_or_abs):
+        return rel_or_abs
+    cand = os.path.join(base_dir, rel_or_abs)
+    if os.path.exists(cand):
+        return cand
+    return rel_or_abs
+
+
+def _evaluate_slice_quick(data: Dict[str, Any], live_manifest: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+    f_schema, _ = check_schema_and_provenance(data)
+    f_drift, _ = check_live_lane_drift(data, live_manifest)
+    f_mach, _ = check_machinations_generalized(data)
+    f_pwr, _ = check_dt_rip_pwr_contracts()
+    f_hsg, hsg_bots = run_hsg_and_bots(data, spare_bodies=1, seed=42)
+    all_f = f_schema + f_drift + f_mach + f_pwr + f_hsg
+    p0 = sum(1 for x in all_f if x.severity == "P0")
+    p1 = sum(1 for x in all_f if x.severity == "P1")
+    p2 = sum(1 for x in all_f if x.severity == "P2")
+    verdict = "FAIL_BLOCKED_BY_SPEC_GAPS" if p0 > 0 else ("PASS_WITH_OPEN_SEAMS" if p1 > 0 else "PASS")
+    return {
+        "verdict": verdict,
+        "counts": {"total": len(all_f), "P0": p0, "P1": p1, "P2": p2},
+        "exit_reachable": hsg_bots["hsg"]["exit_reachable"],
+        "findings": [asdict(x) for x in all_f],
+    }
+
+
+def _resolve_case_path_with_root(base_dir: str, ref: str, fixture_root: Optional[str]) -> str:
+    if fixture_root:
+        cand_direct = os.path.join(fixture_root, ref)
+        if os.path.exists(cand_direct):
+            return cand_direct
+        cand_base = os.path.join(fixture_root, os.path.basename(ref))
+        if os.path.exists(cand_base):
+            return cand_base
+    return _resolve_case_path(base_dir, ref)
+
+
+def check_regression_set(
+    regression_path: str,
+    current_slice_data: Optional[Dict[str, Any]] = None,
+    live_manifest: Optional[Dict[str, Any]] = None,
+    fixture_root: Optional[str] = None,
+    skip_missing_fixtures: bool = False,
+) -> Dict[str, Any]:
+    """Replay an accumulated regression_cases.json list of historical misses.
+
+    Supports schema entries with `id`, `kind`, and `assertion` / fixture probe references.
+    Returns status="PASS" when all cases pass, or status="REGRESSION_FAIL" on any failure.
+    """
+    import copy as _copy
+
+    with open(regression_path, "r", encoding="utf-8") as fr:
+        raw = json.load(fr)
+
+    if isinstance(raw, list):
+        cases = raw
+    elif isinstance(raw, dict):
+        cases = raw.get("cases") if isinstance(raw.get("cases"), list) else raw.get("regression_cases", [])
+    else:
+        return {
+            "check": "regression_set",
+            "validator_version": VALIDATOR_VERSION,
+            "regression_set_path": regression_path,
+            "status": "REGRESSION_FAIL",
+            "total_cases": 0,
+            "passed": 0,
+            "failed": 1,
+            "cases": [{"id": "SCHEMA", "kind": "loader", "status": "FAIL", "detail": "Invalid regression_cases.json root type"}],
+        }
+
+    base_dir = os.path.dirname(os.path.abspath(regression_path))
+    results: List[Dict[str, Any]] = []
+    passed = 0
+    failed = 0
+    skipped = 0
+
+    for idx, case in enumerate(cases, start=1):
+        cid = str(case.get("id", f"CASE-{idx:03d}"))
+        kind = str(case.get("kind", "gm_kit_probe")).lower()
+        assertion = case.get("assertion", {}) if isinstance(case.get("assertion"), dict) else {}
+        case_ok = True
+        reasons: List[str] = []
+        observed: Dict[str, Any] = {}
+
+        try:
+            if kind in ("gm_kit_probe", "gm_kit_fixture", "gm_kit"):
+                if isinstance(case.get("fixture"), dict):
+                    fx = _copy.deepcopy(case["fixture"])
+                else:
+                    fx_ref = case.get("fixture_path") or assertion.get("fixture_path")
+                    if not fx_ref:
+                        raise ValueError("Missing fixture or fixture_path")
+                    with open(_resolve_case_path_with_root(base_dir, str(fx_ref), fixture_root), "r", encoding="utf-8") as ff:
+                        fx = json.load(ff)
+                for mut in case.get("mutations", []):
+                    op = mut.get("op", "set")
+                    mpath = str(mut["path"])
+                    if op == "delete":
+                        _delete_nested_path(fx, mpath)
+                    else:
+                        _set_nested_path(fx, mpath, mut.get("value"))
+                gk = check_gm_kit_regression(fx)
+                err_codes = [e["code"] for e in gk.get("errors", [])]
+                observed = {"status": gk["status"], "error_count": gk["error_count"], "error_codes": err_codes}
+
+                exp_status = assertion.get("expected_status")
+                if exp_status is not None and gk["status"] != exp_status:
+                    case_ok = False
+                    reasons.append(f"expected status={exp_status}, got {gk['status']}")
+                exp_code = assertion.get("expected_error_code")
+                if exp_code is not None and exp_code not in err_codes:
+                    case_ok = False
+                    reasons.append(f"expected error_code={exp_code}, got {err_codes}")
+                for rc_code in assertion.get("expected_error_codes", []):
+                    if rc_code not in err_codes:
+                        case_ok = False
+                        reasons.append(f"missing expected error_code={rc_code} in {err_codes}")
+                for forb_code in assertion.get("forbidden_error_codes", []):
+                    if forb_code in err_codes:
+                        case_ok = False
+                        reasons.append(f"unexpected forbidden error_code={forb_code}")
+                if "max_errors" in assertion and gk["error_count"] > int(assertion["max_errors"]):
+                    case_ok = False
+                    reasons.append(f"error_count {gk['error_count']} > max_errors {assertion['max_errors']}")
+                if "min_errors" in assertion and gk["error_count"] < int(assertion["min_errors"]):
+                    case_ok = False
+                    reasons.append(f"error_count {gk['error_count']} < min_errors {assertion['min_errors']}")
+
+            elif kind in ("slice_assertion", "slice_probe", "slice"):
+                sref = case.get("slice_path") or assertion.get("slice_path")
+                if sref:
+                    with open(_resolve_case_path_with_root(base_dir, str(sref), fixture_root), "r", encoding="utf-8") as fs:
+                        sdata = json.load(fs)
+                elif isinstance(case.get("slice_data"), dict):
+                    sdata = case["slice_data"]
+                elif current_slice_data is not None:
+                    sdata = current_slice_data
+                else:
+                    raise ValueError("Missing slice_path, slice_data, or CLI slice_json")
+                ev = _evaluate_slice_quick(sdata, live_manifest=live_manifest)
+                cids = [f["check_id"] for f in ev["findings"]]
+                observed = {"verdict": ev["verdict"], "counts": ev["counts"], "exit_reachable": ev["exit_reachable"], "check_ids": sorted(set(cids))}
+
+                if "expected_verdict" in assertion and ev["verdict"] != assertion["expected_verdict"]:
+                    case_ok = False
+                    reasons.append(f"expected verdict={assertion['expected_verdict']}, got {ev['verdict']}")
+                for sev, key in (("P0", "max_p0"), ("P1", "max_p1"), ("P2", "max_p2")):
+                    if key in assertion and ev["counts"][sev] > int(assertion[key]):
+                        case_ok = False
+                        reasons.append(f"{sev}={ev['counts'][sev]} > {key}={assertion[key]}")
+                for sev, key in (("P0", "exact_p0"), ("P1", "exact_p1"), ("P2", "exact_p2")):
+                    if key in assertion and ev["counts"][sev] != int(assertion[key]):
+                        case_ok = False
+                        reasons.append(f"{sev}={ev['counts'][sev]} != {key}={assertion[key]}")
+                if "exit_reachable" in assertion and bool(ev["exit_reachable"]) != bool(assertion["exit_reachable"]):
+                    case_ok = False
+                    reasons.append(f"exit_reachable={ev['exit_reachable']} != {assertion['exit_reachable']}")
+                for mc in assertion.get("must_have_check_ids", []):
+                    if mc not in cids:
+                        case_ok = False
+                        reasons.append(f"missing check_id={mc}")
+                for nc in assertion.get("must_not_have_check_ids", []):
+                    if nc in cids:
+                        case_ok = False
+                        reasons.append(f"forbidden check_id={nc} present")
+
+            elif kind in ("text_guard", "forbidden_substring", "regex_guard"):
+                if "text" in case:
+                    txt = str(case["text"])
+                else:
+                    tref = case.get("path") or assertion.get("path")
+                    if not tref:
+                        raise ValueError("Missing text or path for text_guard")
+                    with open(_resolve_case_path_with_root(base_dir, str(tref), fixture_root), "r", encoding="utf-8") as ft:
+                        txt = ft.read()
+                observed = {"length": len(txt)}
+                for sub in assertion.get("must_contain", []):
+                    if str(sub) not in txt:
+                        case_ok = False
+                        reasons.append(f"missing required substring: {sub!r}")
+                for sub in assertion.get("must_not_contain", []):
+                    if str(sub) in txt:
+                        case_ok = False
+                        reasons.append(f"found forbidden substring: {sub!r}")
+                for pat in assertion.get("regex_must_match", []):
+                    if not re.search(str(pat), txt):
+                        case_ok = False
+                        reasons.append(f"regex did not match: {pat!r}")
+                for pat in assertion.get("regex_must_not_match", []):
+                    if re.search(str(pat), txt):
+                        case_ok = False
+                        reasons.append(f"forbidden regex matched: {pat!r}")
+
+            elif kind in ("json_field", "fixture_field"):
+                if "data" in case:
+                    jobj = case["data"]
+                else:
+                    jref = case.get("path") or case.get("fixture_path") or assertion.get("path")
+                    if not jref:
+                        raise ValueError("Missing data or path for json_field")
+                    with open(_resolve_case_path_with_root(base_dir, str(jref), fixture_root), "r", encoding="utf-8") as fj:
+                        jobj = json.load(fj)
+                field_path = str(assertion["field"])
+                exists, val = _get_nested_path(jobj, field_path)
+                observed = {"field": field_path, "exists": exists, "value": val}
+                if assertion.get("exists") is True and not exists:
+                    case_ok = False
+                    reasons.append(f"field {field_path} missing")
+                if "equals" in assertion and val != assertion["equals"]:
+                    case_ok = False
+                    reasons.append(f"{field_path}={val!r} != {assertion['equals']!r}")
+                if "not_equals" in assertion and val == assertion["not_equals"]:
+                    case_ok = False
+                    reasons.append(f"{field_path}={val!r} == forbidden {assertion['not_equals']!r}")
+                if "gte" in assertion and (not exists or float(val) < float(assertion["gte"])):
+                    case_ok = False
+                    reasons.append(f"{field_path}={val!r} < {assertion['gte']}")
+                if "lte" in assertion and (not exists or float(val) > float(assertion["lte"])):
+                    case_ok = False
+                    reasons.append(f"{field_path}={val!r} > {assertion['lte']}")
+                if "in" in assertion and val not in assertion["in"]:
+                    case_ok = False
+                    reasons.append(f"{field_path}={val!r} not in {assertion['in']!r}")
+
+            else:
+                case_ok = False
+                reasons.append(f"unsupported regression case kind: {kind}")
+
+        except FileNotFoundError as exc:
+            if skip_missing_fixtures:
+                skipped += 1
+                results.append({
+                    "id": cid,
+                    "kind": kind,
+                    "status": "SKIPPED_MISSING_FIXTURE",
+                    "reasons": [f"skipped missing fixture: {exc}"],
+                    "observed": observed,
+                })
+                continue
+            case_ok = False
+            reasons.append(f"exception: {type(exc).__name__}: {exc}")
+        except Exception as exc:
+            case_ok = False
+            reasons.append(f"exception: {type(exc).__name__}: {exc}")
+
+        if case_ok:
+            passed += 1
+        else:
+            failed += 1
+        results.append({
+            "id": cid,
+            "kind": kind,
+            "status": "PASS" if case_ok else "FAIL",
+            "reasons": reasons,
+            "observed": observed,
+        })
+
+    if failed > 0:
+        reg_status = "REGRESSION_FAIL"
+    elif passed == 0 and skipped > 0:
+        reg_status = "INSUFFICIENT_FIXTURES"
+    else:
+        reg_status = "PASS"
+
+    return {
+        "check": "regression_set",
+        "validator_version": VALIDATOR_VERSION,
+        "regression_set_path": regression_path,
+        "fixture_root": fixture_root,
+        "skip_missing_fixtures": skip_missing_fixtures,
+        "status": reg_status,
+        "total_cases": len(cases),
+        "passed": passed,
+        "failed": failed,
+        "skipped": skipped,
+        "cases": results,
+    }
+
+
+def _extract_round_metrics(entry: Dict[str, Any], idx: int) -> Dict[str, Any]:
+    """Normalize a single ledger JSONL entry into slice P0/P1 counts and hashes."""
+    round_label = str(entry.get("round") or entry.get("round_id") or entry.get("run_id") or f"round_{idx}")
+    slices_raw = entry.get("slices")
+    per_slice: Dict[str, Dict[str, Any]] = {}
+    total_p0 = 0
+    total_p1 = 0
+    hashes: Dict[str, str] = {}
+
+    if isinstance(slices_raw, dict) and slices_raw:
+        for sname in sorted(slices_raw.keys()):
+            sval = slices_raw[sname]
+            if not isinstance(sval, dict):
+                continue
+            counts = sval.get("counts", sval)
+            p0 = int(counts.get("P0", counts.get("p0", 0)))
+            p1 = int(counts.get("P1", counts.get("p1", 0)))
+            sh = str(
+                sval.get("output_sha256")
+                or sval.get("slice_sha256")
+                or sval.get("sha256")
+                or sval.get("hash")
+                or sval.get("coop_end_hash")
+                or ""
+            )
+            key = sname
+            m = re.match(r"^(slice_0[1-6])", sname)
+            if m:
+                key = m.group(1)
+            per_slice[key] = {"P0": p0, "P1": p1, "sha256": sh}
+            total_p0 += p0
+            total_p1 += p1
+            hashes[key] = sh
+    else:
+        counts = entry.get("counts", entry)
+        total_p0 = int(counts.get("total_p0", counts.get("P0", counts.get("p0", 0))))
+        total_p1 = int(counts.get("total_p1", counts.get("P1", counts.get("p1", 0))))
+        raw_hashes = entry.get("slice_hashes") or entry.get("hashes") or {}
+        if isinstance(raw_hashes, dict):
+            for k, v in sorted(raw_hashes.items()):
+                m = re.match(r"^(slice_0[1-6])", str(k))
+                norm_k = m.group(1) if m else str(k)
+                hashes[norm_k] = str(v)
+
+    return {
+        "round": round_label,
+        "total_p0": total_p0,
+        "total_p1": total_p1,
+        "total_p0_p1": total_p0 + total_p1,
+        "hashes": hashes,
+        "slices": per_slice,
+    }
+
+
+def check_plateau(ledger_jsonl_path: str, plateau_rounds: int = 3) -> Dict[str, Any]:
+    """Read prior round ledger JSONL and detect plateau over the last N consecutive rounds.
+
+    Emits status="PLATEAU_ACTIVE" when N consecutive rounds show zero net P0/P1 reduction
+    and identical/unchanged slice hashes across slice_01..06.
+    """
+    n = max(2, int(plateau_rounds))
+    entries: List[Dict[str, Any]] = []
+    with open(ledger_jsonl_path, "r", encoding="utf-8") as fl:
+        for line in fl:
+            s = line.strip()
+            if not s or s.startswith("#"):
+                continue
+            entries.append(json.loads(s))
+
+    if len(entries) < n:
+        return {
+            "check": "plateau_check",
+            "validator_version": VALIDATOR_VERSION,
+            "ledger_path": ledger_jsonl_path,
+            "plateau_rounds_required": n,
+            "rounds_observed": len(entries),
+            "plateau_active": False,
+            "status": "INSUFFICIENT_HISTORY",
+            "window": [_extract_round_metrics(e, i + 1) for i, e in enumerate(entries)],
+        }
+
+    window_raw = entries[-n:]
+    window = [_extract_round_metrics(e, len(entries) - n + i + 1) for i, e in enumerate(window_raw)]
+
+    first = window[0]
+    last = window[-1]
+    net_p0_delta = last["total_p0"] - first["total_p0"]
+    net_p1_delta = last["total_p1"] - first["total_p1"]
+    net_total_delta = last["total_p0_p1"] - first["total_p0_p1"]
+
+    step_deltas = [
+        window[i]["total_p0_p1"] - window[i - 1]["total_p0_p1"]
+        for i in range(1, len(window))
+    ]
+    zero_net_reduction = (net_total_delta >= 0) and all(d >= 0 for d in step_deltas)
+
+    # Compare slice hashes strictly across all N rounds in the window
+    hash_dicts = [w["hashes"] for w in window]
+    hashes_identical = bool(hash_dicts[0]) and all(hd == hash_dicts[0] for hd in hash_dicts[1:])
+
+    changed_slices: List[str] = []
+    if not hashes_identical:
+        all_keys = sorted(set().union(*(hd.keys() for hd in hash_dicts)))
+        for k in all_keys:
+            vals = [hd.get(k, "") for hd in hash_dicts]
+            if len(set(vals)) > 1:
+                changed_slices.append(k)
+
+    plateau_active = zero_net_reduction and hashes_identical
+    return {
+        "check": "plateau_check",
+        "validator_version": VALIDATOR_VERSION,
+        "ledger_path": ledger_jsonl_path,
+        "plateau_rounds_required": n,
+        "rounds_observed": len(entries),
+        "plateau_active": plateau_active,
+        "status": "PLATEAU_ACTIVE" if plateau_active else "PROGRESSING",
+        "net_p0_delta": net_p0_delta,
+        "net_p1_delta": net_p1_delta,
+        "net_p0_p1_delta": net_total_delta,
+        "step_p0_p1_deltas": step_deltas,
+        "hashes_identical": hashes_identical,
+        "changed_slices": changed_slices,
+        "window": [
+            {
+                "round": w["round"],
+                "total_p0": w["total_p0"],
+                "total_p1": w["total_p1"],
+                "total_p0_p1": w["total_p0_p1"],
+                "hash_digest": hashlib.sha256(
+                    json.dumps(w["hashes"], sort_keys=True, separators=(",", ":")).encode("utf-8")
+                ).hexdigest()[:16],
+            }
+            for w in window
+        ],
+    }
+
+
+def check_research_block(md_path: str) -> Dict[str, Any]:
+    """Verify a Markdown run report contains a generic research-ideas section."""
+    if not os.path.exists(md_path):
+        return {
+            "check": "research_block",
+            "validator_version": VALIDATOR_VERSION,
+            "path": md_path,
+            "status": "FAIL",
+            "errors": [f"File not found: {md_path}"],
+        }
+    with open(md_path, "r", encoding="utf-8", errors="replace") as rf:
+        text = rf.read()
+    lower = text.lower()
+    has_heading = any(
+        h in lower
+        for h in [
+            "research ideas",
+            "external + internal research",
+            "research and design ideas",
+            "seed core patterns",
+        ]
+    )
+    bullet_lines = [ln.strip() for ln in text.splitlines() if ln.strip().startswith(("- ", "* ")) or (len(ln.strip()) > 2 and ln.strip()[0].isdigit() and ". " in ln.strip()[:4])]
+    has_proposal = ("PROP-" in text) or ("cross-lane" in lower) or ("seed" in lower)
+    errors = []
+    if not has_heading:
+        errors.append("Missing research-ideas section heading.")
+    if len(bullet_lines) < 2:
+        errors.append(f"Expected >= 2 structured idea/finding lines, found {len(bullet_lines)}.")
+    if not has_proposal:
+        errors.append("Missing proposal or cross-lane/seed provenance reference.")
+    return {
+        "check": "research_block",
+        "validator_version": VALIDATOR_VERSION,
+        "path": md_path,
+        "status": "PASS" if not errors else "FAIL",
+        "has_heading": has_heading,
+        "structured_lines": len(bullet_lines),
+        "has_proposal_or_provenance": has_proposal,
+        "errors": errors,
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Dormant Thread Pre-Code Spec-Validation Harness v3")
+    parser.add_argument("slice_json", nargs="?", default=None, help="Path to declarative slice JSON file")
+    parser.add_argument("--gm-kit-check", default=None, help="Path to Round 2 GM-Kit regression fixture JSON")
+    parser.add_argument("--regression-set", default=None, help="Path to accumulated regression_cases.json list of historical misses")
+    parser.add_argument("--fixture-root", default=None, help="Optional root directory for resolving relative regression fixture paths")
+    parser.add_argument("--skip-missing-fixtures", action="store_true", help="Skip regression cases whose external fixture files are not staged")
+    parser.add_argument("--plateau-check", default=None, help="Path to prior round ledger JSONL for plateau detection")
+    parser.add_argument("--plateau-rounds", type=int, default=3, help="Number of consecutive rounds for plateau check (default 3)")
+    parser.add_argument("--check-research-block", default=None, help="Path to Markdown run report to verify generic research-ideas section")
+    parser.add_argument("--live-lanes-json", help="Optional live lanes manifest JSON")
+    parser.add_argument("--report-md", help="Optional Markdown report output path")
+    parser.add_argument("--report-json", help="Optional JSON report output path")
+    parser.add_argument("--seed", type=int, default=42, help="Deterministic PRNG seed")
+    parser.add_argument("--spare-bodies", type=int, default=1, choices=[0, 1, 2, 3], help="spare_bodies_alive mode (default 1 standard, 0 hardcore)")
+    parser.add_argument("--start-wh", type=float, default=None, help="Optional start Wh override")
+    parser.add_argument("--events-jsonl", help="Optional path to write append-only events.jsonl for cooperative trace")
+    parser.add_argument("--replay-log", help="Optional path to existing events.jsonl to replay & verify SHA-256")
+    parser.add_argument("--ascii", action="store_true", help="Print fixed-width 7-bit ASCII map")
+    parser.add_argument("--ascii-schema", default=None, help="Path to ascii_map_schema.json")
+    parser.add_argument("--ssot-path", default=None, help="Path to dormant_thread_ssot.py for SSOT-PARITY-01 dynamic check")
+    parser.add_argument("--strict-gates", action="store_true", help="Promote BAT-GUARD-01, SSOT-PARITY-01, and SCHEMA-PRE-01 to failing exit code 1")
+    parser.add_argument("--ascii-mode", default="both", choices=["zone", "site", "both"], help="ASCII map view mode")
+    args = parser.parse_args()
+
+    if (args.gm_kit_check or args.regression_set or args.plateau_check or args.check_research_block) and not args.slice_json:
+        standalone_out: Dict[str, Any] = {}
+        exit_rc = 0
+        live_manifest_sa = None
+        if args.live_lanes_json:
+            with open(args.live_lanes_json, "r", encoding="utf-8") as fm:
+                live_manifest_sa = json.load(fm)
+        if args.gm_kit_check:
+            with open(args.gm_kit_check, "r", encoding="utf-8") as fg:
+                gk_res = check_gm_kit_regression(json.load(fg))
+            standalone_out["gm_kit_check"] = gk_res
+            if gk_res["status"] != "PASS":
+                exit_rc = 1
+        if args.regression_set:
+            reg_res = check_regression_set(
+                args.regression_set,
+                live_manifest=live_manifest_sa,
+                fixture_root=args.fixture_root,
+                skip_missing_fixtures=args.skip_missing_fixtures,
+            )
+            standalone_out["regression_set"] = reg_res
+            if reg_res["status"] != "PASS":
+                exit_rc = 1
+        if args.plateau_check:
+            pl_res = check_plateau(args.plateau_check, plateau_rounds=args.plateau_rounds)
+            standalone_out["plateau_check"] = pl_res
+        if args.check_research_block:
+            rb_res = check_research_block(args.check_research_block)
+            standalone_out["research_block"] = rb_res
+            if rb_res["status"] != "PASS":
+                exit_rc = 1
+        # Preserve exact single-key output shape for standalone --gm-kit-check compatibility
+        if len(standalone_out) == 1:
+            print(json.dumps(next(iter(standalone_out.values())), indent=2))
+        else:
+            print(json.dumps(standalone_out, indent=2))
+        raise SystemExit(exit_rc)
+    if not args.slice_json:
+        parser.error("slice_json is required unless --gm-kit-check, --regression-set, or --plateau-check is specified standalone")
+
+    with open(args.slice_json, "rb") as fb:
+        raw_bytes = fb.read()
+    slice_sha256 = hashlib.sha256(raw_bytes).hexdigest()
+    data = json.loads(raw_bytes.decode("utf-8"))
+
+    if args.replay_log:
+        rep = replay_events_file(data, args.replay_log, spare_bodies=args.spare_bodies, override_start_wh=args.start_wh)
+        print(json.dumps(rep, indent=2))
+        return
+
+    live_manifest = None
+    if args.live_lanes_json:
+        with open(args.live_lanes_json, "r", encoding="utf-8") as fm:
+            live_manifest = json.load(fm)
+
+    f_schema, schema_stats = check_schema_and_provenance(data)
+    f_drift, drift_stats = check_live_lane_drift(data, live_manifest)
+    f_mach, mach_stats = check_machinations_generalized(data)
+    f_pwr, pwr_stats = check_dt_rip_pwr_contracts()
+    f_hsg, hsg_bots = run_hsg_and_bots(data, spare_bodies=args.spare_bodies, seed=args.seed, override_start_wh=args.start_wh)
+    gf_hooks = check_greenfield_hooks(data)
+
+    f_bat, bat_unguarded = check_unguarded_wh_verbs(data)
+    f_ssot, ssot_stats = check_ssot_parity(data, args.ssot_path)
+    all_findings = f_schema + f_drift + f_mach + f_pwr + f_hsg + f_bat + f_ssot
+    p0 = sum(1 for x in all_findings if x.severity == "P0")
+    p1 = sum(1 for x in all_findings if x.severity == "P1")
+    p2 = sum(1 for x in all_findings if x.severity == "P2")
+    verdict = "FAIL_BLOCKED_BY_SPEC_GAPS" if p0 > 0 else ("PASS_WITH_OPEN_SEAMS" if p1 > 0 else "PASS")
+
+    replay_info = None
+    if args.events_jsonl and hsg_bots["bots"]["cooperative"]["trace"]:
+        replay_info = write_events_and_replay(
+            data, hsg_bots["bots"]["cooperative"]["trace"],
+            spare_bodies=args.spare_bodies, seed=args.seed,
+            events_path=args.events_jsonl, override_start_wh=args.start_wh,
+        )
+
+    result = {
+        "validator_version": VALIDATOR_VERSION,
+        "schema_version": SCHEMA_VERSION,
+        "slice_id": data["meta"]["slice_id"],
+        "slice_file": os.path.basename(args.slice_json),
+        "slice_sha256": slice_sha256,
+        "verdict": verdict,
+        "counts": {"total": len(all_findings), "P0": p0, "P1": p1, "P2": p2},
+        "schema_stats": schema_stats,
+        "drift": drift_stats,
+        "machinations": mach_stats,
+        "power_contracts": pwr_stats,
+        "hsg": hsg_bots["hsg"],
+        "bots": hsg_bots["bots"],
+        "greenfield_hooks": gf_hooks,
+        "ssot_parity": ssot_stats,
+        "bat_guard_unguarded": bat_unguarded,
+        "replay_check": replay_info,
+        "gm_kit_check": (check_gm_kit_regression(json.load(open(args.gm_kit_check, "r", encoding="utf-8"))) if args.gm_kit_check else None),
+        "regression_set": (check_regression_set(args.regression_set, current_slice_data=data, live_manifest=live_manifest) if args.regression_set else None),
+        "plateau_check": (check_plateau(args.plateau_check, plateau_rounds=args.plateau_rounds) if args.plateau_check else None),
+        "findings": [asdict(x) for x in all_findings],
+    }
+
+    if args.report_json:
+        with open(args.report_json, "w", encoding="utf-8") as fj:
+            json.dump(result, fj, indent=2)
+    if args.report_md:
+        with open(args.report_md, "w", encoding="utf-8") as fm:
+            fm.write(render_markdown_report(result))
+
+    if args.ascii:
+        schema_path = args.ascii_schema or os.path.join(os.path.dirname(os.path.abspath(__file__)), "ascii_map_schema.json")
+        if os.path.exists(schema_path):
+            with open(schema_path, "r", encoding="utf-8") as fa:
+                mschema = json.load(fa)
+            init_st = build_initial_fixed_state(data, spare_bodies=args.spare_bodies, override_start_wh=args.start_wh)
+            if args.ascii_mode in ("zone", "both"):
+                print(render_ascii_zone_map(data, mschema, init_st["current_node"]))
+            if args.ascii_mode in ("site", "both"):
+                print(render_ascii_site_map(data, mschema, init_st["current_node"], init_st))
+
+    summary = {
+        "slice_id": result["slice_id"],
+        "spare_bodies_alive": args.spare_bodies,
+        "verdict": verdict,
+        "counts": result["counts"],
+        "start_node": result["hsg"]["start_node"],
+        "exit_reachable": result["hsg"]["exit_reachable"],
+        "dead_end_nodes": result["hsg"]["dead_end_nodes"],
+        "deficit_slots": result["machinations"]["deficit_slots"],
+        "drift_status": result["drift"]["drift_status"],
+        "initial_hash": result["hsg"]["initial_state_hash_sha256"][:16],
+        "coop_end_hash": result["hsg"]["cooperative_end_hash_sha256"][:16],
+        "replay_ok": replay_info["ok"] if replay_info else None,
+        "replay_events": replay_info["events_replayed"] if replay_info else 0,
+    }
+    if result["regression_set"] is not None:
+        summary["regression_status"] = result["regression_set"]["status"]
+        summary["regression_passed"] = result["regression_set"]["passed"]
+        summary["regression_failed"] = result["regression_set"]["failed"]
+    if result["plateau_check"] is not None:
+        summary["plateau_status"] = result["plateau_check"]["status"]
+        summary["plateau_active"] = result["plateau_check"]["plateau_active"]
+    summary["strict_gates"] = bool(args.strict_gates)
+    summary["strict_gates_triggered"] = sorted({x.check_id for x in all_findings if x.check_id in {"BAT-GUARD-01", "SSOT-PARITY-01", "SCHEMA-PRE-01"}})
+    print(json.dumps(summary, indent=2))
+    strict_gate_ids = {"BAT-GUARD-01", "SSOT-PARITY-01", "SCHEMA-PRE-01"}
+    strict_hits = sorted({x.check_id for x in all_findings if x.check_id in strict_gate_ids})
+    if args.strict_gates and strict_hits:
+        raise SystemExit(1)
+    if result["regression_set"] is not None and result["regression_set"]["status"] != "PASS":
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()

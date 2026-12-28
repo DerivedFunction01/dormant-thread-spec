@@ -68,9 +68,11 @@ def tally_rows(rows: list[dict[str, Any]]) -> dict[str, Any]:
     by_state: Counter[str] = Counter()
     by_finding_class: Counter[str] = Counter()
     for row in rows:
-        by_state[str(row.get("state", "unknown"))] += 1
-        if row.get("finding_class"):
-            by_finding_class[str(row["finding_class"])] += 1
+        state_val = row.get("state") or row.get("status") or "unknown"
+        by_state[str(state_val)] += 1
+        fclass = row.get("finding_class") or row.get("type")
+        if fclass:
+            by_finding_class[str(fclass)] += 1
     return {
         "total": len(rows),
         "by_state": dict(sorted(by_state.items())),

@@ -1,0 +1,272 @@
+{
+  "act_phase": "ACT_2_TRAVEL",
+  "edges": [
+    {
+      "Branch_Impact": "Enters Guild Trade City",
+      "Choice_Or_Condition": "Travel east along canal road",
+      "Edge_ID": "E-36",
+      "Irreversible_Cost": "Travel battery/ration cost",
+      "Return_Ripple": "Prosperity contrast",
+      "from": "N-MR-01",
+      "to": "N-MR-02"
+    },
+    {
+      "Branch_Impact": "Enters Academy Enclave",
+      "Choice_Or_Condition": "Present stamped transit pass at scriptoria",
+      "Edge_ID": "E-37",
+      "Irreversible_Cost": "Permit fee",
+      "Return_Ripple": "Scholar faction unlocks",
+      "from": "N-MR-02",
+      "to": "N-MR-03"
+    },
+    {
+      "Branch_Impact": "Enters aftermath camp",
+      "Choice_Or_Condition": "Escort wounded conscripts off bridge",
+      "Edge_ID": "E-41",
+      "Irreversible_Cost": "Pod charge drained",
+      "Return_Ripple": "Lower grief debt",
+      "from": "N-MR-04",
+      "to": "N-MR-05"
+    }
+  ],
+  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "flags": [
+    {
+      "Default_Value": "0.0",
+      "Domain": "0 to 2",
+      "Flag_Name": "bounty_tier",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "Guild recovery bounty escalation from impound or monopoly clashes.",
+      "Readers_Count": "6",
+      "Type": "int",
+      "Writers_Count": "9"
+    },
+    {
+      "Default_Value": "crisis",
+      "Domain": "crisis|minimum_floor|buffered|stand_down_safe",
+      "Flag_Name": "buffer_stock_state",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Mutex fallback: default crisis on missing save key; never skip directly from crisis to stand_down_safe.",
+      "Notes_Or_Conflict_Risk": "DT-DISC-H02 (Cluster D v9, implemented-unverified): post-crisis buffer-stock continuation state for Zone 6M and winter hamlet relief nodes; anchor schemas/relief_contracts.schema.json.",
+      "Readers_Count": "1",
+      "Type": "enum",
+      "Writers_Count": "1"
+    },
+    {
+      "Default_Value": "0.0",
+      "Domain": "0 to 3",
+      "Flag_Name": "comm_stage",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Deterministic 4-stage communication bootstrap ladder (zero LLM).",
+      "Readers_Count": "10",
+      "Type": "int",
+      "Writers_Count": "5"
+    },
+    {
+      "Default_Value": "0.0",
+      "Domain": "0.0 to 1.0",
+      "Flag_Name": "fc_imprint_ratio",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Coupled robot-framework imprint (Earth culture, tech, tools, rationalized magic); rises with readiness delay.",
+      "Readers_Count": "8",
+      "Type": "float",
+      "Writers_Count": "5"
+    },
+    {
+      "Default_Value": "0.0",
+      "Domain": "0 to 240",
+      "Flag_Name": "fc_readiness_delay_days",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Coupled deterministic days of raising, recovery, and preparation before Act 2 town entry.",
+      "Readers_Count": "11",
+      "Type": "int",
+      "Writers_Count": "3"
+    },
+    {
+      "Default_Value": "0.0",
+      "Domain": "0.0 to 1.0",
+      "Flag_Name": "fc_world_fog_level",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Coupled unseen world-fog (seasons and geopolitics shifting off-screen during delay); rises with readiness delay.",
+      "Readers_Count": "10",
+      "Type": "float",
+      "Writers_Count": "6"
+    },
+    {
+      "Default_Value": "20.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "grain_acceptance",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Cursed Zone 0 grain taboo meter; rises via blind taste test or famine.",
+      "Readers_Count": "7",
+      "Type": "int",
+      "Writers_Count": "2"
+    },
+    {
+      "Default_Value": "10.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "grief_debt",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Tracks lost lives, stripped predecessors, and failed winter aid.",
+      "Readers_Count": "7",
+      "Type": "int",
+      "Writers_Count": "13"
+    },
+    {
+      "Default_Value": "True",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "local_lore_preserved",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Turns FALSE if rapid Earth uplift erases folk rune and farm lore.",
+      "Readers_Count": "4",
+      "Type": "bool",
+      "Writers_Count": "5"
+    },
+    {
+      "Default_Value": "35.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "regional_hope",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Tracks settlement rebuilding progress across 120-day calendar.",
+      "Readers_Count": "10",
+      "Type": "int",
+      "Writers_Count": "11"
+    },
+    {
+      "Default_Value": "0.0",
+      "Domain": "0 to 5",
+      "Flag_Name": "rune_vm_mastery_tier",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Bounded Rune VM compilation mastery; gates S-04 and E4.",
+      "Readers_Count": "8",
+      "Type": "int",
+      "Writers_Count": "5"
+    },
+    {
+      "Default_Value": "quarantined",
+      "Domain": "open_commons/guild_patent/noble_toll/quarantined",
+      "Flag_Name": "seed_monopoly_status",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "Drives bridge customs checkpoints and border smuggling ripples.",
+      "Readers_Count": "3",
+      "Type": "enum",
+      "Writers_Count": "8"
+    },
+    {
+      "Default_Value": "0.0",
+      "Domain": "-100 to 100",
+      "Flag_Name": "teaching_balance",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "INV-FLAG-03 (Lane K Sec 10, v5 implemented-unverified): clamped range; disjoint bands (<0.35 / 0.35-0.65 / >0.65 normalized).",
+      "Notes_Or_Conflict_Risk": "Negative preserves stasis, -40..+40 balanced bridge, >+40 over-overwrite.",
+      "Readers_Count": "8",
+      "Type": "int",
+      "Writers_Count": "8"
+    },
+    {
+      "Default_Value": "10.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "trust_score",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Cross-settlement deterministic trust delta counter.",
+      "Readers_Count": "5",
+      "Type": "int",
+      "Writers_Count": "24"
+    }
+  ],
+  "nodes": [
+    {
+      "Act_Phase": "ACT_2_TRAVEL",
+      "Branch_Tag": "MULTI_REGION",
+      "Entry_Condition": "comm_stage >= 1",
+      "Iteration_Note": "Anchor distinct low-prosperity silhouette against Guild City.",
+      "Node_Type": "STORYLET",
+      "Outgoing_Edges": "E-35, E-36",
+      "Pacing_Depth": "STANDARD",
+      "Reads_Flags": "comm_stage, regional_hope, grain_acceptance, fc_readiness_delay_days, fc_world_fog_level, fc_imprint_ratio",
+      "Region_Zone": "REGION_FRONTIER_HAMLETS",
+      "Seed_Source": "Mushoku Tensei",
+      "Summary_Beat": "Seasonal Mud-Window in the Frontier Hamlet: Elder Corin Hale inspects the cracked brine well and smoked-fungus racks as autumn rains turn cart ruts into axle-deep soup, setting the tone of an impoverished border village fearing Zone 0.",
+      "Unique_Asset_Kit": "Hand-dug brine well, split-log palisade, rusted ox-cart sleds, carved taboo stones",
+      "Writes_Flags": "regional_hope, teaching_balance",
+      "id": "N-MR-01"
+    },
+    {
+      "Act_Phase": "ACT_2_TRAVEL",
+      "Branch_Tag": "MULTI_REGION",
+      "Entry_Condition": "comm_stage >= 1",
+      "Iteration_Note": "Pair prosperity visuals with quiet bureaucratic exclusion of border villagers.",
+      "Node_Type": "STORYLET",
+      "Outgoing_Edges": "E-37, E-38",
+      "Pacing_Depth": "STANDARD",
+      "Reads_Flags": "comm_stage, bounty_tier, seed_monopoly_status, fc_world_fog_level, fc_imprint_ratio",
+      "Region_Zone": "REGION_GUILD_CITY",
+      "Seed_Source": "Spice and Wolf + Log Horizon",
+      "Summary_Beat": "Market Square & Canal Docks: Dressed limestone arcades bustle with crane-loaded barges, oil-lamp curfew bells, and stamped wax trade permits, showing sharp economic inequality compared to the mud-plaster frontier.",
+      "Unique_Asset_Kit": "Limestone canal arcades, brass tally-weighing scales, pulley crane docks, curfew bell tower",
+      "Writes_Flags": "trust_score, seed_monopoly_status",
+      "id": "N-MR-02"
+    },
+    {
+      "Act_Phase": "ACT_2_TRAVEL",
+      "Branch_Tag": "MULTI_REGION",
+      "Entry_Condition": "comm_stage >= 2",
+      "Iteration_Note": "Contrast institutional arrogance with genuinely brilliant local acoustic cadence craft.",
+      "Node_Type": "STORYLET",
+      "Outgoing_Edges": "E-39, E-40",
+      "Pacing_Depth": "STANDARD",
+      "Reads_Flags": "comm_stage, teaching_balance, rune_vm_mastery_tier",
+      "Region_Zone": "REGION_ACADEMY_ENCLAVE",
+      "Seed_Source": "Ascendance of a Bookworm + Fullmetal Alchemist",
+      "Summary_Beat": "Basalt Lecture Rings & Scriptoria: Water-clock metronomes tick steady casting cadences beside quartz tuning racks and lead-lined vaults where scholars treat rune circles as sacred heritage rather than Turing-complete machines.",
+      "Unique_Asset_Kit": "Etched basalt lecture ring, silver-salt ink scriptoria, quartz tuning racks, water-clock metronome",
+      "Writes_Flags": "teaching_balance, rune_vm_mastery_tier, local_lore_preserved",
+      "id": "N-MR-03"
+    },
+    {
+      "Act_Phase": "ACT_2_TRAVEL",
+      "Branch_Tag": "MULTI_REGION",
+      "Entry_Condition": "act_2_boundary_crossed == TRUE and comm_stage >= 1",
+      "Iteration_Note": "DEEPENED (:30 tick 2026-12-25, implemented-unverified): Two grounded non-lethal evacuation/repair tasks replace generic combat shooting gallery. 6-channel Ripple Ledger logs UNALIGNED_SAPPER_AID, DISRUPTED_SIEGE_TIMING, or ABANDONED_SLUICE without instant kingdom-wide alignment switches. Play-test check: completing Task A alone leaves ballista crews intact yet preserves triage tent; Task B triggers I^2R thermal throttle only if player exceeds 14.0 kg burst load without sapper assist.",
+      "Node_Type": "STORYLET",
+      "Outgoing_Edges": "E-41, E-42",
+      "Pacing_Depth": "DEEP",
+      "Reads_Flags": "regional_hope, grief_debt, teaching_balance",
+      "Region_Zone": "REGION_CONTESTED_MARCH",
+      "Seed_Source": "86: Eighty-Six + This War of Mine",
+      "Summary_Beat": "Active War Outpost at the Corduroy Bridge: Earth-berm ballista emplacements, mud-slick plank roads, and shattered aqueduct sluices frame a brutal border skirmish. Features two non-lethal deterministic rescue/repair tasks: (A) Sluice Shoring and Flood Diversion (brace aqueduct sluice with timber/winch line to spare the boiled-linen triage tent; grief_debt -12, regional_hope +10 across Contested March and downstream hamlets), and (B) Smoke-Veiled Corduroy Stretcher Tow (low-acoustic <=38 dB crawl + cold-smoke flare dragging wounded conscripts; respects 8.0 kg continuous / 14.0 kg burst cap for wheeled litter assist, aided by local sappers if teaching_balance > 0).",
+      "Unique_Asset_Kit": "Earth-berm ballista pit, muddy corduroy road, boiled-linen triage tent, shattered aqueduct sluice",
+      "Writes_Flags": "grief_debt, regional_hope, bounty_tier",
+      "id": "N-MR-04"
+    },
+    {
+      "Act_Phase": "ACT_2_TRAVEL",
+      "Branch_Tag": "MULTI_REGION",
+      "Entry_Condition": "N-MR-04 complete or N-FC-05 complete",
+      "Iteration_Note": "Anchor zero-cost virtue rule: real Pod energy/copper cost displayed cleanly.; DT-DISC-H02 (Cluster D v9, implemented-unverified): writes buffer_stock_state for post-crisis winter hamlet relief.",
+      "Node_Type": "STORYLET",
+      "Outgoing_Edges": "E-43, E-44",
+      "Pacing_Depth": "DEEP",
+      "Reads_Flags": "grief_debt, regional_hope, grain_acceptance",
+      "Region_Zone": "REGION_AFTERMATH_CAMP",
+      "Seed_Source": "Grave of the Fireflies + Frostpunk",
+      "Summary_Beat": "Rebuilding Refugee Camp After the Skirmish: Patched canvas lean-tos hug scorched foundations around communal rain-cistern tarps and chalkboard missing-person walls; every kilogram of salvaged copper or water handed over drains Pod reserves.",
+      "Unique_Asset_Kit": "Patched canvas lean-tos, rain-cistern tarp, missing-person chalkboard, hand-mill grain quern",
+      "Writes_Flags": "grief_debt, regional_hope, trust_score, buffer_stock_state",
+      "id": "N-MR-05"
+    }
+  ],
+  "source": "graph/storyline.json"
+}

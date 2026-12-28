@@ -1889,5 +1889,33 @@
     ],
     "draw_events": [],
     "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-PRIOR-FREEZE-2026-12-27",
+    "source": {
+      "kind": "prior_corpus",
+      "title": "Dormant Thread repo freeze 2026-12-27, storyline node graph CSV set",
+      "locator": "graph/storyline.json seed_provenance (source archive dormant-thread-repo-freeze-2026-12-27.zip, SHA-256 f39ed71e62c14f2834e7d75680279a7822626340e8f6b23b4cf4f23130d7039d)"
+    },
+    "supplies": [
+      "branching node graph with a flag ledger as its state surface: nodes carry entry conditions and flag reads and writes, edges carry choice or condition text with irreversibility stated per edge; transfer limit: the pattern transfers only with the flag ledger populated, an edge list without flag semantics does not carry it"
+    ],
+    "extracted": [
+      {
+        "what": "Node_Graph.csv, Edges.csv, and Flag_Ledger.csv converted whole into the repo storyline graph (62 nodes, 98 edges, 122 flags, counts as converted in the graph's own counts field)",
+        "into": "graph/storyline.json",
+        "round": 0
+      }
+    ],
+    "remainder": [
+      "Dashboard_Lint.csv from the same freeze folder, not converted; it lands as a generated lint surface or not at all, per the freeze import assessment",
+      "the freeze's remaining corpus (lane specs, slices, SSOT module, validator) stands extracted under its own surfaces and rows, not under this row"
+    ],
+    "classes": [
+      "storyline_spine",
+      "endings_matrix"
+    ],
+    "draw_events": [],
+    "provenance_class": "self_generated"
   }
 ]

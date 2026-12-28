@@ -1,260 +1,261 @@
 {
- "$schema": "https://json-schema.org/draft/2020-12/schema",
- "description": "The single source for seed references. One row per seed reference. Owned as assets/seeds.json under ADR-001.",
- "items": {
-  "additionalProperties": false,
-  "properties": {
-   "classes": {
-    "items": {
-     "type": "string"
-    },
-    "type": "array"
-   },
-   "draw_events": {
-    "items": {
-     "additionalProperties": false,
-     "allOf": [
-      {
-       "if": {
-        "properties": {
-         "decision": {
-          "const": "drawn"
-         }
-        }
-       },
-       "then": {
-        "properties": {
-         "draw_reason": {
-          "type": "string"
-         },
-         "no_draw_reason": {
-          "type": "null"
-         }
-        },
-        "required": [
-         "round",
-         "decision",
-         "draw_reason",
-         "provenance_class"
-        ]
-       }
-      },
-      {
-       "if": {
-        "properties": {
-         "decision": {
-          "const": "refused"
-         }
-        }
-       },
-       "then": {
-        "properties": {
-         "draw_reason": {
-          "type": "null"
-         },
-         "no_draw_reason": {
-          "type": "string"
-         }
-        },
-        "required": [
-         "round",
-         "decision",
-         "no_draw_reason"
-        ]
-       }
-      }
-     ],
-     "properties": {
-      "decision": {
-       "description": "Mirrors draw_decision in enums/vocabularies.json, the owner.",
-       "enum": [
-        "drawn",
-        "refused"
-       ]
-      },
-      "draw_reason": {
-       "description": "A draw_reason value from enums/vocabularies.json. Required when decision is drawn, null when refused.",
-       "type": [
-        "string",
-        "null"
-       ]
-      },
-      "no_draw_reason": {
-       "description": "A no_draw_reason value from enums/vocabularies.json. Required when decision is refused, null when drawn.",
-       "type": [
-        "string",
-        "null"
-       ]
-      },
-      "round": {
-       "type": "integer"
-      },
-      "provenance_class": {
-       "enum": [
-        "external",
-        "self_generated",
-        "adversarially_supplied"
-       ],
-       "description": "The drawn seed provenance class, recorded on the event."
-      },
-      "yield": {
-       "type": "object",
-       "additionalProperties": false,
-       "description": "Yield per draw: the new properties, dimensions, and relations the extraction adds and the connectivity links it adds. An empty array records a yield of none on that figure; none is an admissible recorded yield. Extraction depth is these figures, never the volume processed and never a decision delta.",
-       "properties": {
-        "new_properties": {
-         "type": "array",
-         "items": {
-          "type": "string"
-         }
-        },
-        "new_dimensions": {
-         "type": "array",
-         "items": {
-          "type": "string"
-         }
-        },
-        "new_relations": {
-         "type": "array",
-         "items": {
-          "type": "string"
-         }
-        },
-        "connectivity_links": {
-         "type": "array",
-         "items": {
-          "type": "string"
-         }
-        }
-       }
-      }
-     },
-     "required": [
-      "round",
-      "decision"
-     ],
-     "type": "object"
-    },
-    "type": "array"
-   },
-   "extracted": {
-    "items": {
-     "additionalProperties": false,
-     "properties": {
-      "into": {
-       "type": "string"
-      },
-      "round": {
-       "type": "integer"
-      },
-      "what": {
-       "type": "string"
-      }
-     },
-     "required": [
-      "what",
-      "into",
-      "round"
-     ],
-     "type": "object"
-    },
-    "type": "array"
-   },
-   "remainder": {
-    "description": "Unextracted supply, stated as enumerable items, not a summary. Empty array means exhausted, which is a computed state.",
-    "items": {
-     "type": "string"
-    },
-    "type": "array"
-   },
-   "seed_id": {
-    "pattern": "^SEED-[A-Z0-9-]+$",
-    "type": "string"
-   },
-   "source": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "The single source for seed references. One row per seed reference. Owned as assets/seeds.json under ADR-001.",
+  "items": {
     "additionalProperties": false,
     "properties": {
-     "kind": {
-      "description": "Mirrors seed_source_kind in enums/vocabularies.json, the owner.",
-      "enum": [
-       "game",
-       "book",
-       "film",
-       "real_system",
-       "prior_corpus",
-       "other"
-      ]
-     },
-     "locator": {
-      "type": "string"
-     },
-     "title": {
-      "type": "string"
-     }
+      "classes": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "draw_events": {
+        "items": {
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "decision": {
+                    "const": "drawn"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "draw_reason": {
+                    "type": "string"
+                  },
+                  "no_draw_reason": {
+                    "type": "null"
+                  }
+                },
+                "required": [
+                  "round",
+                  "decision",
+                  "draw_reason",
+                  "provenance_class"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "decision": {
+                    "const": "refused"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "draw_reason": {
+                    "type": "null"
+                  },
+                  "no_draw_reason": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "round",
+                  "decision",
+                  "no_draw_reason"
+                ]
+              }
+            }
+          ],
+          "properties": {
+            "decision": {
+              "description": "Mirrors draw_decision in enums/vocabularies.json, the owner.",
+              "enum": [
+                "drawn",
+                "refused"
+              ]
+            },
+            "draw_reason": {
+              "description": "A draw_reason value from enums/vocabularies.json. Required when decision is drawn, null when refused.",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "no_draw_reason": {
+              "description": "A no_draw_reason value from enums/vocabularies.json. Required when decision is refused, null when drawn.",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "provenance_class": {
+              "description": "The drawn seed provenance class, recorded on the event.",
+              "enum": [
+                "external",
+                "self_generated",
+                "adversarially_supplied"
+              ]
+            },
+            "round": {
+              "type": "integer"
+            },
+            "yield": {
+              "additionalProperties": false,
+              "description": "Yield per draw: the new properties, dimensions, and relations the extraction adds and the connectivity links it adds. An empty array records a yield of none on that figure; none is an admissible recorded yield. Extraction depth is these figures, never the volume processed and never a decision delta.",
+              "properties": {
+                "connectivity_links": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "new_dimensions": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "new_properties": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "new_relations": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "required": [
+            "round",
+            "decision"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "extracted": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "into": {
+              "type": "string"
+            },
+            "round": {
+              "type": "integer"
+            },
+            "what": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "what",
+            "into",
+            "round"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "provenance_class": {
+        "description": "Mirrors seed_provenance_class in enums/vocabularies.json, the owner. Provenance class is distinct from source.kind, which names the medium. A draw on a self_generated seed is recorded as one, and self-generated material never counts toward a diversity-stretching pass or a saturation claim.",
+        "enum": [
+          "external",
+          "self_generated",
+          "adversarially_supplied"
+        ]
+      },
+      "remainder": {
+        "description": "Unextracted supply, stated as enumerable items, not a summary. Empty array means exhausted, which is a computed state.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "remainder_as_of_pin": {
+        "description": "The pin the remainder enumeration stands as of. Remainder claims carry this pin and the staleness date.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "remainder_staleness_date": {
+        "description": "The date the remainder enumeration goes stale and is re-derived.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "seed_id": {
+        "pattern": "^SEED-[A-Z0-9-]+$",
+        "type": "string"
+      },
+      "source": {
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "description": "Mirrors seed_source_kind in enums/vocabularies.json, the owner.",
+            "enum": [
+              "game",
+              "book",
+              "film",
+              "real_system",
+              "prior_corpus",
+              "other"
+            ]
+          },
+          "locator": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "title"
+        ],
+        "type": "object"
+      },
+      "supplies": {
+        "description": "Dimension or mechanism names this seed can supply, in structural form.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      }
     },
     "required": [
-     "kind",
-     "title"
+      "seed_id",
+      "source",
+      "supplies",
+      "extracted",
+      "remainder",
+      "classes",
+      "draw_events",
+      "provenance_class"
     ],
     "type": "object"
-   },
-   "supplies": {
-    "description": "Dimension or mechanism names this seed can supply, in structural form.",
-    "items": {
-     "type": "string"
-    },
-    "type": "array"
-   },
-   "provenance_class": {
-    "enum": [
-     "external",
-     "self_generated",
-     "adversarially_supplied"
-    ],
-    "description": "Mirrors seed_provenance_class in enums/vocabularies.json, the owner. Provenance class is distinct from source.kind, which names the medium. A draw on a self_generated seed is recorded as one, and self-generated material never counts toward a diversity-stretching pass or a saturation claim."
-   },
-   "remainder_as_of_pin": {
-    "type": [
-     "string",
-     "null"
-    ],
-    "description": "The pin the remainder enumeration stands as of. Remainder claims carry this pin and the staleness date."
-   },
-   "remainder_staleness_date": {
-    "type": [
-     "string",
-     "null"
-    ],
-    "description": "The date the remainder enumeration goes stale and is re-derived."
-   }
   },
-  "required": [
-   "seed_id",
-   "source",
-   "supplies",
-   "extracted",
-   "remainder",
-   "classes",
-   "draw_events",
-   "provenance_class"
-  ],
-  "type": "object"
- },
- "title": "Seed register",
- "type": "array",
- "x-completeness": {
-  "status": "open_enumerable",
-  "challenge": "seed draw policy and discovery cadence",
-  "cadence_key": "discovery_cadence"
- },
- "x-extension": {
-  "policy": "closed",
-  "anticipated": [
-   "new seed rows through the draw policy"
-  ],
-  "reader_tolerance": "ignore_unknown_keys"
- },
- "x-owner": "Manager role",
- "x-joins": "Dimension registers and coverage grids (supplies feed both); draw policy in docs/expansion.md",
- "x-independent_challenge": "JSON exhaustiveness challenge (checklists/json-exhaustiveness.md) by a challenger who did not produce the register"
+  "title": "Seed register",
+  "type": "array",
+  "x-completeness": {
+    "cadence_key": "discovery_cadence",
+    "challenge": "seed draw policy and discovery cadence",
+    "status": "open_enumerable"
+  },
+  "x-extension": {
+    "anticipated": [
+      "new seed rows through the draw policy"
+    ],
+    "policy": "closed",
+    "reader_tolerance": "ignore_unknown_keys"
+  },
+  "x-independent_challenge": "JSON exhaustiveness challenge (checklists/json-exhaustiveness.md) by a challenger who did not produce the register",
+  "x-joins": "Dimension registers and coverage grids (supplies feed both); draw policy in docs/expansion.md",
+  "x-owner": "Manager role",
+  "x-read-form": "whole-read; per-class slice set mandatory past 100 rows"
 }

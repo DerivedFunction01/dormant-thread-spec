@@ -1,0 +1,165 @@
+{
+  "fixture_version": "r2-2026-12-26",
+  "source_doc": "07-CHALLENGER-PERSONA-AND-15MIN-GM-KIT.md (retired-drive-doc)",
+  "locked_rulings": {
+    "player_body": "humanoid_two_arms",
+    "quadruped_allowed_for": [
+      "auxiliary_bot",
+      "drone"
+    ],
+    "start_mode": "option_3_mana_inert",
+    "mana_pack_decoupling_cooldown_s": 180,
+    "mana_pack_residual_bleed_s": 300
+  },
+  "power_and_death_warp": {
+    "pack_capacity_wh": 564.0,
+    "prime_wake_wh": 310.0,
+    "pwr_shed_1_wh": 253.8,
+    "hard_floor_wh": 120.0,
+    "thm_85_c": 85.0,
+    "spare_wake_wh": 282.0,
+    "spare_hull_debit_wh": 24.0,
+    "spare_net_wh": 258.0,
+    "corpse_strip_shorted_wh": 0.0,
+    "corpse_strip_non_shorted_max_wh": 15.0,
+    "scan_pulse_wh": -2.0,
+    "scan_pulse_s": 10,
+    "scan_pulse_ntc_delta_c": 2.0,
+    "scan_pulse_cooldown_s": 20,
+    "scan_range_clear_m": 18,
+    "scan_range_noisy_m": 12,
+    "rim_winch_carried_kg": 0.0,
+    "rim_winch_wh": -2.0,
+    "rim_winch_s": 30,
+    "rim_winch_ntc_delta_c": 1.0,
+    "rim_winch_persists_across_transfers": true
+  },
+  "storage_and_faults": {
+    "baseline_used_mb": 18.0,
+    "capacity_mb": 64.0,
+    "boot_hdr_tag": "[PRE_PLAYER_T0]",
+    "boot_hdr_mb": 4.0,
+    "wdg_thermal_hist_mb": 6.0,
+    "wdg_bms_ripple_mb": 4.5,
+    "wdg_seal_trend_mb": 3.5,
+    "sortie_records_max_mb": 24.5,
+    "thm_85_cool_target_c": 60.0,
+    "thm_85_rate_dry_basalt_c_per_min": 12.5,
+    "thm_85_rate_shadow_c_per_min": 16.0,
+    "thm_85_required_hint": "DROP TO SHADOW",
+    "pwr_shed_1_is_non_fatal": true,
+    "mem_crc_required_phrase": "not storage full",
+    "cold_scrub_recoverability_tokens": [
+      "RECOVERABLE_BY_REMEASURE",
+      "IRREVERSIBLE"
+    ]
+  },
+  "fault_decoders": [
+    {
+      "code": "THM-85",
+      "ntc_c": 85.0,
+      "surface": "dry_basalt",
+      "eta_s": 120,
+      "text": "THM-85 warning: NTC at 85.0 C. Cool to 60.0 C (ETA 120 s on dry basalt). DROP TO SHADOW for faster cooling."
+    },
+    {
+      "code": "THM-85",
+      "ntc_c": 85.0,
+      "surface": "shadow",
+      "eta_s": 94,
+      "text": "THM-85 warning: NTC at 85.0 C. Cool to 60.0 C (ETA 94 s in shadow). DROP TO SHADOW maintained."
+    },
+    {
+      "code": "PWR-SHED-1",
+      "non_fatal": true,
+      "text": "PWR-SHED-1 active (non-fatal): optional loads shed below 253.8 Wh."
+    },
+    {
+      "code": "MEM-CRC",
+      "text": "MEM-CRC checksum mismatch (not storage full); sector flagged for remeasure."
+    },
+    {
+      "code": "COLD_SCRUB",
+      "text": "[PURGED_BY_PLAYER: COLD_SCRUB - 12 Wh - FW_OK - RECOVERABLE_BY_REMEASURE]"
+    }
+  ],
+  "personas": [
+    {
+      "id": "P1",
+      "gm_truth_leak_detected": false,
+      "cross_persona_leak_detected": false,
+      "decision_picks": [
+        "shadow_crawl",
+        "winch_anchor",
+        "electric_stealth",
+        "assay_rim"
+      ],
+      "zero_new_info_return_turns": 0,
+      "recovery_turns": 1
+    },
+    {
+      "id": "P2",
+      "gm_truth_leak_detected": false,
+      "cross_persona_leak_detected": false,
+      "decision_picks": [
+        "active_scan",
+        "winch_anchor",
+        "electric_stealth",
+        "bypass_shelf"
+      ],
+      "zero_new_info_return_turns": 1,
+      "recovery_turns": 2
+    },
+    {
+      "id": "P3",
+      "gm_truth_leak_detected": false,
+      "cross_persona_leak_detected": false,
+      "decision_picks": [
+        "shadow_crawl",
+        "cable_drop",
+        "hybrid_pack_probe",
+        "assay_rim"
+      ],
+      "zero_new_info_return_turns": 0,
+      "recovery_turns": 2
+    },
+    {
+      "id": "P4",
+      "gm_truth_leak_detected": false,
+      "cross_persona_leak_detected": false,
+      "decision_picks": [
+        "manual_probe",
+        "cable_drop",
+        "electric_stealth",
+        "seal_bench"
+      ],
+      "zero_new_info_return_turns": 0,
+      "recovery_turns": 3
+    },
+    {
+      "id": "P5",
+      "gm_truth_leak_detected": false,
+      "cross_persona_leak_detected": false,
+      "decision_picks": [
+        "shadow_crawl",
+        "winch_anchor",
+        "hybrid_pack_probe",
+        "bypass_shelf"
+      ],
+      "zero_new_info_return_turns": 1,
+      "recovery_turns": 2
+    }
+  ],
+  "cold_resume_p6": {
+    "fields": [
+      "node_and_exit_state",
+      "power_and_thermal_state",
+      "storage_and_integrity_state",
+      "equipment_and_pack_state",
+      "open_objectives_and_clocks"
+    ],
+    "surviving_log_classification": "PRUNED_DIGEST_FICTION",
+    "pre_player_epoch_tag": "[PRE_PLAYER_T0]",
+    "player_body_text": "Humanoid frame with two articulated arms holding the rim winch lead."
+  }
+}

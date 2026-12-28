@@ -1,0 +1,868 @@
+{
+  "meta": {
+    "slice_id": "SLICE-02-ACT1-TO-ACT2-TRANSITION",
+    "slice_title": "Act 1 to Act 2 Transition: Zone 4 Pass, Ridge Stalker, First Contact Gate & Cold-Sag Brownout",
+    "act_scope": "ACT_1_END -> ACT_2_ENTRY (Zones 3, 4, 5 boundary)",
+    "schema_version": "1.0",
+    "target_exit_node": "N-A2-CROSSING",
+    "pre_code_only": true,
+    "source_manifest": [
+      {
+        "label": "DORMANT-THREAD-DEADLINE",
+        "role": "Sole dynamic deadline anchor",
+        "source_ref": "predecessor corpus: DORMANT-THREAD-DEADLINE"
+      },
+      {
+        "label": "CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+        "role": "Physics, mass, zero-sapient Act 1 lock",
+        "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK"
+      },
+      {
+        "label": "Storyline Node Graph & Flag Ledger",
+        "role": "N-A1-06..08, E-12..17, E-74..78, Flag_Ledger",
+        "source_ref": "predecessor corpus: Storyline Node Graph & Flag Ledger"
+      },
+      {
+        "label": "LANE-C",
+        "role": "v5 Zone 4 vents, Sec 5.1 MMRTG decay, Sec 5.2 T0-T4 ladder",
+        "source_ref": "predecessor corpus: LANE-C"
+      },
+      {
+        "label": "LANE-J",
+        "role": "v5 Ridge Stalker contract, Sec 6.1-6.3 TX duty & cold sag",
+        "source_ref": "predecessor corpus: LANE-J"
+      },
+      {
+        "label": "LANE-K v26 (r15 live, 84,263 B)",
+        "role": "v4 act_2_boundary_crossed, has_unresolved_critical_entry, branches",
+        "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)"
+      },
+      {
+        "label": "LANE-L merged v8 (r15 live, 18,577 B)",
+        "role": "v6 open-form First Contact catalysts N-FC-15..19 & boundary modes",
+        "source_ref": "predecessor corpus: LANE-L merged v8 (r15 live, 18,577 B)"
+      }
+    ],
+    "ssot_refs": {
+      "module": "dormant_thread_ssot.py",
+      "sha256": "aeaa0aeb513519e75eaf2727e2a65d155c057efe90fe696e298b8eb83c8a8984",
+      "schema_version": "1.1.0",
+      "symbols": {
+        "battery_capacity_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:84",
+        "battery_start_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_start_wh:85",
+        "damaged_solar_peak_w": "dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:88",
+        "day0_throttled_compute_ceiling_w": "dormant_thread_ssot.py:PowerThermalSpec.day0_throttled_compute_ceiling_w:89",
+        "p_avionics_nominal_w": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:90",
+        "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:98",
+        "mana_compute_origin_enum": "dormant_thread_ssot.py:ManaComputeOrigin:65",
+        "mana_compute_origin_default": "dormant_thread_ssot.py:MANA_COMPUTE_ORIGIN_DEFAULT:74"
+      },
+      "source_ref": "assets/constants.json"
+    },
+    "reconciliation_note": "2026-12-27 Pass 2 SSOT remediation: bound constants to dormant_thread_ssot.py v1.1.0 (declared-absent: predecessor Drive document, retired); added battery_wh >= abs(wh_delta) preconditions on 3 unguarded Wh-consuming verbs; aligned mana_compute_origin unresolved sentinel to UNSET_ACT1.",
+    "deadline_ref": "archive/DORMANT-THREAD-DEADLINE-2026-12-28.md"
+  },
+  "variables": {
+    "current_node": {
+      "region": "R1_scene_and_node",
+      "type": "string",
+      "domain": [
+        "N-A1-06",
+        "N-A1-08",
+        "N-A2-CROSSING",
+        "N-A1-FAIL-BROWNOUT"
+      ],
+      "category": "progress_stat",
+      "initial_value": "N-A1-06",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Node_Graph Row 7",
+        "note": "Zone 3 Split Hull entry to Act 1-2 crossing"
+      }
+    },
+    "day": {
+      "region": "R2_calendar_and_env",
+      "type": "int",
+      "domain": "0..120",
+      "category": "env_state",
+      "initial_value": 4,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5.2",
+        "note": "Continuous 120-day solar/storm derate window"
+      }
+    },
+    "time_slot": {
+      "region": "R2_calendar_and_env",
+      "type": "enum",
+      "domain": [
+        "DAWN",
+        "DAY",
+        "DUSK",
+        "NIGHT"
+      ],
+      "category": "env_state",
+      "initial_value": "DAY",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Node_Graph N-A1-01",
+        "note": "4-slot day cycle"
+      }
+    },
+    "ambient_c": {
+      "region": "R2_calendar_and_env",
+      "type": "float",
+      "domain": "-40.0..135.0",
+      "category": "env_state",
+      "initial_value": -15.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2",
+        "note": "Zone 4 high-pass cold snap -15 C (-32% usable pack derate) vs vent spikes +75..+135 C"
+      }
+    },
+    "battery_wh": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..564.0",
+      "category": "resource_pool",
+      "initial_value": 383.52,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2",
+        "note": "-15 C cold derate: 383.52 Wh usable (68% of 564.00 Wh nominal)"
+      }
+    },
+    "battery_cap_wh": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "253.80..564.00",
+      "category": "resource_pool",
+      "initial_value": 383.52,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2",
+        "note": "Dynamic effective capacity at -15 C; +20 C nominal 564.00, -20 C 338.40, -40 C 253.80"
+      }
+    },
+    "reserve_floor_wh": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "120.0",
+      "category": "system_contract",
+      "initial_value": 120.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2-6.3",
+        "note": "Protected Tier 4 hard floor (beacon 2.0 W + thermal survival)"
+      }
+    },
+    "carried_mass_kg": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..14.0",
+      "category": "resource_pool",
+      "initial_value": 6.5,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Payload lock",
+        "note": "8.0 kg continuous / 14.0 kg burst cap"
+      }
+    },
+    "dry_mass_kg": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "33.8..37.86",
+      "category": "system_contract",
+      "initial_value": 37.86,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Shielded mass",
+        "note": "Prime Body shielded dry mass 37.86 kg"
+      }
+    },
+    "spare_bodies_alive": {
+      "region": "R3_power_and_body",
+      "type": "int",
+      "domain": "0..3",
+      "category": "resource_pool",
+      "initial_value": 1,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Flag_Ledger Row 6",
+        "note": "Reconciled default 1 standard / 0 hardcore"
+      }
+    },
+    "forensic_ledger_complete": {
+      "region": "R4_narrative_flags",
+      "type": "float",
+      "domain": "0.0..1.0",
+      "category": "progress_stat",
+      "initial_value": 0.55,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Flag_Ledger Row 4",
+        "note": "Must progress toward >= 0.70/0.90 for Act 2/3 endings"
+      }
+    },
+    "rune_vm_mastery_tier": {
+      "region": "R4_narrative_flags",
+      "type": "int",
+      "domain": "0..5",
+      "category": "progress_stat",
+      "initial_value": 1,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Flag_Ledger Row 7",
+        "note": "Required by N-A1-08"
+      }
+    },
+    "has_unresolved_critical_entry": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        true,
+        false
+      ],
+      "category": "progress_stat",
+      "initial_value": true,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 9.3",
+        "note": "Non-spoiler sentinel DT-DISC-N04 active until Zone 4 satchel timeline proof scanned"
+      }
+    },
+    "zone_0_quarantine_decoded": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        true,
+        false
+      ],
+      "category": "progress_stat",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Node_Graph N-A1-08",
+        "note": "Set on completing Zone 4 courier satchel proof"
+      }
+    },
+    "apex_displacement_flag": {
+      "region": "R5_threat_and_acoustics",
+      "type": "bool",
+      "domain": [
+        true,
+        false
+      ],
+      "category": "env_state",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5.2 L190",
+        "note": "Zone 7 resonance corruption displaces Ridge Stalker east to open Zone 5 trail"
+      }
+    },
+    "act_2_boundary_crossed": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        true,
+        false
+      ],
+      "category": "origin_flag",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1 L37-38",
+        "note": "Hard zero-sapient gate while FALSE"
+      }
+    },
+    "fc_catalyst_type": {
+      "region": "R4_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "UNSET",
+        "BOTCHED_RAID_HEIST",
+        "WEATHER_WRECK_STRANDED",
+        "FRACTURED_EXPEDITION",
+        "DELIBERATE_EXILE_DUMP",
+        "MUTUAL_TRESPASS",
+        "ROUTINE_CROSSING",
+        "OPEN_FORM_EXT"
+      ],
+      "category": "origin_flag",
+      "initial_value": "UNSET",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SEAM-S2-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 2 L62-91",
+        "note": "Updated per CHALLENGE-LOG Snapshot 109 (DT-SEAM-S2-01): Cluster D closed-verified (LANE-K v6 Sec 11.1 + Node Graph N-FC-17/N-FC-19 Col N); Cluster E Lane L v7 Addendum Sec 2 implemented-unverified."
+      }
+    },
+    "boundary_contact_mode": {
+      "region": "R4_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "UNSET",
+        "DIRECT",
+        "PASSIVE",
+        "RUMOR_ONLY",
+        "OPEN_FORM_EXT"
+      ],
+      "category": "origin_flag",
+      "initial_value": "UNSET",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3.1 L97-102",
+        "note": "Event-specific signal mode at boundary"
+      }
+    },
+    "mana_compute_origin": {
+      "region": "R4_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "UNSET_ACT1",
+        "PLAYER_FULL",
+        "PLAYER_PARTIAL",
+        "PREDECESSOR_SEEDED"
+      ],
+      "category": "origin_flag",
+      "initial_value": "PLAYER_FULL",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 7 L237",
+        "note": "Pioneer origin branch from N-A1-06/07"
+      },
+      "ssot_ref": "dormant_thread_ssot.py:MANA_COMPUTE_ORIGIN_DEFAULT:74"
+    },
+    "relay_tx_mode": {
+      "region": "R5_threat_and_acoustics",
+      "type": "enum",
+      "domain": [
+        "IDLE_WATCH",
+        "STEALTH_PING",
+        "ENCRYPTED_BURST",
+        "SUSTAINED_RELAY"
+      ],
+      "category": "env_state",
+      "initial_value": "STEALTH_PING",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.1 L209-213",
+        "note": "2.0 W / 0.8 W / 5.0 W / 22.5 W average TX budgets"
+      }
+    },
+    "fc_posture_mode": {
+      "region": "R4_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "RETURN_MAIN_BASE",
+        "OPEN_POSTURE",
+        "DEFENSIVE_POSTURE",
+        "OBSERVE_ONLY"
+      ],
+      "category": "narrative_flag",
+      "initial_value": "RETURN_MAIN_BASE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-FC-POSTURE-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K v14 Sec 19.1",
+        "note": "CHALLENGE-LOG Snapshot 109 (DT-FC-POSTURE-01 closed-verified; VC-FC-POST-01 Act 1 lock)"
+      }
+    },
+    "lexicon_entry_state": {
+      "region": "R4_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "UNINITIATED",
+        "PASSIVE_TRACE",
+        "PARTIAL_GLOSS",
+        "SHARED_LEXICON"
+      ],
+      "category": "narrative_flag",
+      "initial_value": "UNINITIATED",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-ACT2-ARRIVAL-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-L v8.5 Sec 25",
+        "note": "CHALLENGE-LOG Snapshot 109 (DT-ACT2-ARRIVAL-01 closed-verified)"
+      }
+    },
+    "quarantine_exit_state": {
+      "region": "R4_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "LOCKED",
+        "EVALUATING",
+        "CLEARED"
+      ],
+      "category": "narrative_flag",
+      "initial_value": "LOCKED",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-ACT2-ARRIVAL-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K v16 Sec 21.1",
+        "note": "CHALLENGE-LOG Snapshot 109 (DT-ACT2-ARRIVAL-01 closed-verified)"
+      }
+    },
+    "player_window_disposition": {
+      "region": "R4_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "OPEN",
+        "DEFERRED",
+        "CLOSED"
+      ],
+      "category": "narrative_flag",
+      "initial_value": "OPEN",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-ACT2-GUILD-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K v16 Sec 21.2",
+        "note": "CHALLENGE-LOG Snapshot 109 (DT-ACT2-GUILD-01 closed-verified)"
+      }
+    }
+  },
+  "scenes_and_nodes": {
+    "N-A1-06": {
+      "zone_id": "ZONE_3_SPLIT_HULL",
+      "act": 1,
+      "sapients_allowed": false,
+      "is_terminal": false,
+      "summary": "Split Mars-mission conduit hull beside scorched relay trenches; prepares player for Zone 4 mountain pass.",
+      "reversible_verbs": [
+        "V-CHECK-TX-BUDGET"
+      ],
+      "state_verbs": [
+        "V-ASCEND-ZONE4-PASS",
+        "V-DEEP-COLD-TX-STRESS"
+      ],
+      "exits": [
+        "N-A1-08",
+        "N-A1-FAIL-BROWNOUT"
+      ],
+      "entry_guards": [
+        "act_2_boundary_crossed == false"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Node_Graph Row 7",
+        "note": "BOTTLENECK / DEEP"
+      }
+    },
+    "N-A1-08": {
+      "zone_id": "ZONE_4_PASS",
+      "act": 1,
+      "sapients_allowed": false,
+      "is_terminal": false,
+      "summary": "Zone 4 Thermal-Vent Scree and Guardian Ridge. Ridge Stalker blocks pass until apex_displacement_flag shifts patrol east; ink-dated courier satchel closes Act 1 timeline proof.",
+      "reversible_verbs": [
+        "V-CHECK-TX-BUDGET"
+      ],
+      "state_verbs": [
+        "V-SCAN-COURIER-SATCHEL",
+        "V-WAIT-RESONANCE-SHIFT",
+        "V-CROSS-ACT2-BOUNDARY",
+        "V-DEEP-COLD-TX-STRESS"
+      ],
+      "exits": [
+        "N-A2-CROSSING",
+        "N-A1-FAIL-BROWNOUT"
+      ],
+      "entry_guards": [
+        "rune_vm_mastery_tier >= 1"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Node_Graph Row 9",
+        "note": "Act 1 to Act 2 gate"
+      }
+    },
+    "N-A2-CROSSING": {
+      "zone_id": "ZONE_5_FRONTIER_EDGE",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "First crossing past Zone 4 ridge into inhabited frontier (fresh campfire ash, non-robot tracks). Sets act_2_boundary_crossed == true and dispatches deterministic First Contact catalyst.",
+      "reversible_verbs": [
+        "V-CHECK-TX-BUDGET"
+      ],
+      "state_verbs": [],
+      "exits": [],
+      "entry_guards": [
+        "act_2_boundary_crossed == true"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1 L37 & Sec 2",
+        "note": "Act 2+ unlock node"
+      }
+    },
+    "N-A1-FAIL-BROWNOUT": {
+      "zone_id": "ZONE_4_PASS",
+      "act": 1,
+      "sapients_allowed": false,
+      "is_terminal": false,
+      "summary": "Cold ohmic sag brownout ladder active: Tier 1-3 shed before Tier 4 protected 120.0 Wh reserve floor (2.0 W distress beacon + thermal loop). Recoverable via return to thermal vent/pod.",
+      "reversible_verbs": [
+        "V-CHECK-TX-BUDGET"
+      ],
+      "state_verbs": [
+        "V-RECOVER-BROWNOUT-TO-PASS"
+      ],
+      "exits": [
+        "N-A1-08"
+      ],
+      "entry_guards": [
+        "battery_wh <= 120.0"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.3 L222-226",
+        "note": "4-tier brownout ladder prevents silent softlock"
+      }
+    }
+  },
+  "verbs_and_transitions": [
+    {
+      "verb_id": "V-CHECK-TX-BUDGET",
+      "from_scene": "N-A1-06",
+      "to_scene": "N-A1-06",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-RIP-PWR-03"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.1",
+        "note": "Read-only TX duty budget check"
+      }
+    },
+    {
+      "verb_id": "V-ASCEND-ZONE4-PASS",
+      "from_scene": "N-A1-06",
+      "to_scene": "N-A1-08",
+      "slot_cost": 1,
+      "wh_delta": -33.33,
+      "kg_delta": 0.0,
+      "db_peak": 42.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 153.33"
+      ],
+      "effects": [
+        "current_node = N-A1-08"
+      ],
+      "failure_edge": "N-A1-FAIL-BROWNOUT",
+      "status": "canonical",
+      "linked_dt_ids": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Zone 4 route",
+        "note": "1.0 km shielded transit (~33.33 Wh)"
+      }
+    },
+    {
+      "verb_id": "V-SCAN-COURIER-SATCHEL",
+      "from_scene": "N-A1-08",
+      "to_scene": "N-A1-08",
+      "slot_cost": 0,
+      "wh_delta": -4.0,
+      "kg_delta": 0.4,
+      "db_peak": 18.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "has_unresolved_critical_entry == true",
+        "battery_wh >= 4.0"
+      ],
+      "effects": [
+        "has_unresolved_critical_entry = false",
+        "zone_0_quarantine_decoded = true",
+        "forensic_ledger_complete = 0.72"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-N04"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Node_Graph N-A1-08",
+        "note": "Completes Act 1 timeline proof"
+      }
+    },
+    {
+      "verb_id": "V-WAIT-RESONANCE-SHIFT",
+      "from_scene": "N-A1-08",
+      "to_scene": "N-A1-08",
+      "slot_cost": 1,
+      "wh_delta": -18.0,
+      "kg_delta": 0.0,
+      "db_peak": 12.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "apex_displacement_flag == false",
+        "battery_wh >= 18.0"
+      ],
+      "effects": [
+        "apex_displacement_flag = true"
+      ],
+      "failure_edge": "N-A1-FAIL-BROWNOUT",
+      "status": "canonical",
+      "linked_dt_ids": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5.2 L190",
+        "note": "Zone 7 resonance corruption displaces Ridge Stalker east"
+      }
+    },
+    {
+      "verb_id": "V-CROSS-ACT2-BOUNDARY",
+      "from_scene": "N-A1-08",
+      "to_scene": "N-A2-CROSSING",
+      "slot_cost": 1,
+      "wh_delta": -28.0,
+      "kg_delta": 0.0,
+      "db_peak": 36.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "apex_displacement_flag == true",
+        "has_unresolved_critical_entry == false",
+        "battery_wh >= 148.0"
+      ],
+      "effects": [
+        "act_2_boundary_crossed = true",
+        "fc_catalyst_type = BOTCHED_RAID_HEIST",
+        "boundary_contact_mode = DIRECT"
+      ],
+      "failure_edge": "N-A1-FAIL-BROWNOUT",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SEAM-S2-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 2 L63 & Sec 3.2 L105",
+        "note": "Crosses into Act 2; zero-sapient lock lifts"
+      }
+    },
+    {
+      "verb_id": "V-DEEP-COLD-TX-STRESS",
+      "from_scene": "N-A1-08",
+      "to_scene": "N-A1-FAIL-BROWNOUT",
+      "slot_cost": 2,
+      "wh_delta": -270.0,
+      "kg_delta": 0.0,
+      "db_peak": 58.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "ambient_c <= -15.0",
+        "battery_wh >= 270.0"
+      ],
+      "effects": [
+        "battery_wh = 113.52"
+      ],
+      "failure_edge": "N-A1-FAIL-BROWNOUT",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-RIP-PWR-03"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.1-6.3",
+        "note": "Sustained Relay Forward 22.5 W avg at -15 C drains past 120 Wh floor into brownout ladder"
+      }
+    },
+    {
+      "verb_id": "V-RECOVER-BROWNOUT-TO-PASS",
+      "from_scene": "N-A1-FAIL-BROWNOUT",
+      "to_scene": "N-A1-08",
+      "slot_cost": 1,
+      "wh_delta": 60.0,
+      "kg_delta": 0.0,
+      "db_peak": 15.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "spare_bodies_alive >= 1"
+      ],
+      "effects": [
+        "battery_wh = 180.0",
+        "relay_tx_mode = STEALTH_PING"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-RIP-PWR-03",
+        "DT-SIM-04"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.3 L226",
+        "note": "Protected Tier 4 distress beacon enables non-softlock recovery"
+      }
+    }
+  ],
+  "economy_ticks": {
+    "slot_order": [
+      "DAWN",
+      "DAY",
+      "DUSK",
+      "NIGHT"
+    ],
+    "slot_hours": 6.0,
+    "sources_w": {
+      "mmrtg_floor_35yr_w": 19.66,
+      "emmrtg_optimistic_35yr_w": 45.35,
+      "rosa_solar_clear_w": 1200.0,
+      "rosa_solar_storm_025x_w": 300.0,
+      "slot_solar_factor": {
+        "DAWN": 0.25,
+        "DAY": 1.0,
+        "DUSK": 0.25,
+        "NIGHT": 0.0
+      }
+    },
+    "sinks_w": {
+      "act1_idle_cap_w": 18.0,
+      "beacon_tier4_w": 2.0,
+      "stealth_ping_avg_w": 0.8,
+      "encrypted_burst_avg_w": 5.0,
+      "sustained_relay_avg_w": 22.5
+    },
+    "claims_to_verify": [
+      {
+        "claim_id": "CLM-PWR-01-FLOOR",
+        "source": "LANE-C v5 Sec 5.1 L506-507",
+        "description": "35-yr NASA MMRTG floor (19.66 W) remains net-positive (+1.66 W / +39.8 Wh/day) above 18.0 W Act 1 idle cap.",
+        "linked_dt_ids": [
+          "DT-RIP-PWR-01"
+        ]
+      },
+      {
+        "claim_id": "CLM-PWR-03-COLD-SAG",
+        "source": "LANE-J v5 Sec 6.2 L216-219",
+        "description": "564.00 Wh nominal derates to 383.52 Wh (-15 C), 338.40 Wh (-20 C), 253.80 Wh (-40 C), preserving 120.0 Wh Tier 4 floor.",
+        "linked_dt_ids": [
+          "DT-RIP-PWR-03"
+        ]
+      }
+    ]
+  },
+  "cross_lane_checks": [
+    {
+      "check_id": "XL-S2-01",
+      "constant_name": "fc_catalyst_zone_vs_act1_zero_sapient_gate",
+      "lane_values": {
+        "LANE_K_v4_L37": "ZERO live humans in Zones 0-4 while act_2_boundary_crossed==false",
+        "LANE_L_v6_L37": "Catalysts unlock when act_2_boundary_crossed==true",
+        "LANE_L_v6_L73_N_FC_17": "ZONE_3_SPLIT_HULL (missing return-zone unlock guard)",
+        "LANE_L_v6_L86_N_FC_19": "ZONE_1_APPROACH (missing return-zone unlock guard)"
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-SEAM-S2-01"
+      ],
+      "note": "Refreshed per CHALLENGE-LOG Snapshot 109: Cluster D slice closed-verified (LANE-K v6 Sec 11.1 + Node Graph N-FC-17/N-FC-19); Cluster E Lane L v7 Addendum Sec 2 implemented-unverified."
+    },
+    {
+      "check_id": "XL-S2-02",
+      "constant_name": "lane_j_v5_section_6_numbering_and_eof_placement",
+      "lane_values": {
+        "LANE_J_v5_L192": "## 6. Act 2+ Social Stealth, Curfew...",
+        "LANE_J_v5_L203": "End of LANE-J-COMBAT-STEALTH-DETECTION.md.",
+        "LANE_J_v5_L205": "## 6. Combat/Stealth Relay TX Duty-Cycle... (duplicate heading after EOF marker)"
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-SEAM-S2-02"
+      ],
+      "note": "Refreshed per CHALLENGE-LOG Snapshot 109: DT-SEAM-S2-02 closed-verified (1 active copy per lane verified across 02_Subsystem_Lanes/, duplicate older copies removed)."
+    },
+    {
+      "check_id": "XL-S2-03",
+      "constant_name": "mmrtg_35yr_floor_vs_act1_idle_cap",
+      "lane_values": {
+        "LANE_C_v5_L506_nasa_floor_w": 19.66,
+        "LANE_C_v5_L507_idle_cap_w": 18.0,
+        "net_margin_w": 1.66
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-RIP-PWR-01"
+      ],
+      "note": "Verified net-positive +1.66 W (+39.84 Wh/day)"
+    },
+    {
+      "check_id": "XL-S2-04",
+      "constant_name": "cold_ohmic_sag_564wh_pack",
+      "lane_values": {
+        "nominal_20c_wh": 564.0,
+        "derate_m15c_wh": 383.52,
+        "derate_m20c_wh": 338.4,
+        "derate_m40c_wh": 253.8,
+        "reserve_floor_wh": 120.0
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-RIP-PWR-03"
+      ],
+      "note": "Exact percentages verified: 100%, 68%, 60%, 45%"
+    }
+  ]
+}

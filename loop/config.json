@@ -1,0 +1,92 @@
+{
+  "comment": "Loop configuration re-stamped at the founding merge from the Gemini reconciliation config, itself derived from the Drive schedule exports. Pause state is owned by loop/schedule_inventory.md and stands in no field here.",
+  "analysis_corpus_manifest": {
+    "corpus_id": "dormant-thread-spec-founding-2026-12-27",
+    "commit": "71ffb0a8ea9f6ea30a4fc6e1d2e4b6dc2a89538a",
+    "enumeration_count": 19,
+    "files": [
+      "data/slices/slice_01_act1_opening.json",
+      "data/slices/slice_02_act1_to_act2_transition.json",
+      "data/slices/slice_03_act2_regional_loops.json",
+      "data/slices/slice_04_pioneer_origin_mana_compute.json",
+      "data/slices/slice_05_zero_battery_failure_recovery.json",
+      "data/slices/slice_06_act3_endings_matrix_r20.json",
+      "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md",
+      "docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md",
+      "docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md",
+      "docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md",
+      "docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md",
+      "docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md",
+      "docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md",
+      "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md",
+      "docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md",
+      "docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md",
+      "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md",
+      "docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md",
+      "docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md"
+    ],
+    "non_file_surfaces": []
+  },
+  "dispatch": {
+    "anti_starvation_bound": 4,
+    "governance_reserved_capacity": 1,
+    "idle_draw_weight": "rises_with_time_inactive",
+    "precedence": [
+      "bounded_ready",
+      "revisit_due",
+      "governance",
+      "discovery_cadence",
+      "idle_draw"
+    ]
+  },
+  "operating_cost_measure": "wakes_per_hour_and_tokens_per_round",
+  "roles": {
+    "manager": {
+      "cadence": "every_30m_at_00_30"
+    },
+    "narrative": {
+      "cadence": "every_30m_at_15_45"
+    },
+    "systems": {
+      "cadence": "every_30m_at_05_35"
+    },
+    "world_merger": {
+      "cadence": "every_30m_at_05_35"
+    },
+    "verifier": {
+      "cadence": "every_30m_at_25_55"
+    },
+    "playthrough": {
+      "cadence": "every_2h_at_02"
+    },
+    "sim_harness": {
+      "cadence": "every_2h_at_32"
+    }
+  },
+  "seed_draw": {
+    "unextracted_bound": 2
+  },
+  "discovery_cadence": "every_6_rounds",
+  "dimension_challenge_cadences": {
+    "first_contact": "on_addition_or_every_12_rounds",
+    "zones": "on_addition_or_every_24_rounds",
+    "factions": "on_addition_or_every_24_rounds",
+    "creatures": "on_addition_or_every_24_rounds"
+  },
+  "morphological_assessment_cadences": {
+    "first_contact": "every_12_rounds",
+    "zones": "every_24_rounds"
+  },
+  "staleness_cadences": {
+    "protagonist": "on_adr_change",
+    "hardware_specs": "every_24_rounds",
+    "rune_magic_vm": "every_24_rounds",
+    "mission_manifest_isru": "every_24_rounds",
+    "zones": "every_24_rounds",
+    "first_contact": "every_12_rounds",
+    "factions": "every_24_rounds",
+    "creatures": "every_24_rounds",
+    "storyline_graph": "every_12_rounds",
+    "vertical_slices": "on_sim_change"
+  }
+}

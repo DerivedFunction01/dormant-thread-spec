@@ -6,7 +6,7 @@ This file carries no spec content of its own.
 - Canonical form per class and the reference mechanism: `docs/canonical-form.md`
 - Content lifecycle (classes, work modes, revisits, idle draw): `docs/lifecycle.md`
 - Expansion (seed register, combination pricing, dimension challenge, draw policy): `docs/expansion.md`
-- Loop definition, founding gates, and schedule roles: `docs/loop-definition.md`, `roles/schedule-roles.md`
+- Loop definition, founding gates, and schedule roles: `docs/loop-definition.md`, `docs/roles.md`, `docs/loop-flow.md`
 - Schema evolution (key, value, and dimension admission criteria; settlement worked contract): `docs/schema-evolution.md`
 - Generation, indexes, and lint (generator register, regeneration rule, drift check register): `docs/generation-and-lint.md`
 - Founding decisions: `docs/decisions/`

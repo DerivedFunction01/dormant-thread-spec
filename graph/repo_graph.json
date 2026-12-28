@@ -1,5 +1,5 @@
 {
-  "configuration_fingerprint": "a7430ee2971dfe9037b2b47ace8f6bb0469fdfeeef0a1e133c53a83743891a67",
+  "configuration_fingerprint": "7e8dab6c162cf3de20ce78fd39ba4e6741749d219c82ea763f3d38504948b60f",
   "edges": [
     {
       "from": "assets/classes.json",
@@ -374,6 +374,42 @@
       "type": "owns"
     },
     {
+      "from": "data/slices/slice_01_act1_opening.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/slices/slice_02_act1_to_act2_transition.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/slices/slice_03_act2_regional_loops.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/slices/slice_04_pioneer_origin_mana_compute.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/slices/slice_05_zero_battery_failure_recovery.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "data/slices/slice_06_act3_endings_matrix_r20.json",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
       "from": "docs/generation-and-lint.md",
       "register": "Generation register",
       "to": "Systems",
@@ -389,6 +425,84 @@
       "from": "docs/identifiers.md",
       "register": "Identifier register",
       "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md",
+      "register": null,
+      "to": "Systems",
       "type": "owns"
     },
     {
@@ -410,9 +524,27 @@
       "type": "owns"
     },
     {
+      "from": "graph/storyline.json",
+      "register": null,
+      "to": "World-Merger",
+      "type": "owns"
+    },
+    {
       "from": "ledger/",
       "register": "Defect and round ledger",
       "to": "Manager",
+      "type": "owns"
+    },
+    {
+      "from": "sim/dormant_thread_ssot.py",
+      "register": null,
+      "to": "Systems",
+      "type": "owns"
+    },
+    {
+      "from": "sim/dt_sim_validator.py",
+      "register": null,
+      "to": "Systems",
       "type": "owns"
     }
   ],
@@ -476,6 +608,28 @@
     "data/schemas/protagonist.schema.json",
     "data/schemas/routes.schema.json",
     "data/schemas/seed-register.schema.json",
-    "data/schemas/zones.schema.json"
+    "data/schemas/zones.schema.json",
+    "data/slices/slice_01_act1_opening.json",
+    "data/slices/slice_02_act1_to_act2_transition.json",
+    "data/slices/slice_03_act2_regional_loops.json",
+    "data/slices/slice_04_pioneer_origin_mana_compute.json",
+    "data/slices/slice_05_zero_battery_failure_recovery.json",
+    "data/slices/slice_06_act3_endings_matrix_r20.json",
+    "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md",
+    "docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md",
+    "docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md",
+    "docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md",
+    "docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md",
+    "docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md",
+    "docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md",
+    "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md",
+    "docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md",
+    "docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md",
+    "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md",
+    "docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md",
+    "docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md",
+    "graph/storyline.json",
+    "sim/dormant_thread_ssot.py",
+    "sim/dt_sim_validator.py"
   ]
 }

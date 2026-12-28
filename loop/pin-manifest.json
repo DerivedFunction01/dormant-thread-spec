@@ -1,7 +1,7 @@
 {
-  "starter_commit": "b794a98d6141e7bb3d5d6b84d5967c4ef1768072",
-  "tree_hash": "eb349d55bf2930d57e7d3041520c17bc19300e9b",
-  "pinned_at": "2026-12-27",
+  "starter_commit": "d1519b256d164a98de07662365fd0cf6decbb397",
+  "tree_hash": "860f5689720c29e0d7aaa3018067cb2ab4e9f62a",
+  "pinned_at": "2026-12-28",
   "file_count": 38,
   "skills": [
     "autonomous_improvement_loop",
@@ -43,7 +43,7 @@
     "skills/spec_governance_and_hygiene/evolution-and-registers.md": "16bdb5274586869ca3cac8531ac033e9e5b0f61dab8458ca9cddda290ba3ff19",
     "skills/spec_governance_and_hygiene/skill.yaml": "6dd0a0cee928732c99d274dfe34f23bdd357a5b0cc944628bb345acb58810ec5",
     "skills/spec_governance_and_hygiene/checklists.md": "04c50b1d45fb06a7eda234e23271fdc291a0bdae51b30acf6c7c94480fff81dc",
-    "skills/spec_governance_and_hygiene/templates/scan_state_record.md": "3e59e301e2864b786e2e7bb014464f26f03431ea79f0a402023c702d3165faea",
+    "skills/spec_governance_and_hygiene/templates/scan_state_record.md": "fbf046f8dbc174a6a5268c0c41376d8ec96a5654d08de8e3f62bb65995c92284",
     "skills/correction_loop/SKILL.md": "9b2ae6d8b312bbf12a39f19c1f45f7a73d4c423d4023490fd156bffae2a752f4",
     "skills/correction_loop/skill.yaml": "0d8c5c6fc4fb8f0bbb46879d89dfbe4e874a8911232f31b070c6fa88dac84d83",
     "skills/correction_loop/checklists.md": "82d2030d28cd148ba64fd4ad3e53ffcafde1b6c73f51689bce94a28f7e2d86fc",

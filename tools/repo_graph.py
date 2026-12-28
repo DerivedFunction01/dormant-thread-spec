@@ -56,10 +56,24 @@ def parse_registers(org_text: str) -> list[dict[str, str]]:
 
 def canonical_files(root: Path) -> list[Path]:
     found: list[Path] = []
-    for base, pattern in (("assets", "**/*.json"), ("enums", "*.json"), ("data/schemas", "*.json")):
+    for base, pattern in (
+        ("assets", "**/*.json"),
+        ("enums", "*.json"),
+        ("data/schemas", "*.json"),
+        ("data/slices", "slice_*.json"),
+        ("docs/lanes", "LANE-*.md"),
+    ):
         directory = root / base
         if directory.exists():
             found.extend(sorted(directory.glob(pattern)))
+    for rel in (
+        "graph/storyline.json",
+        "sim/dormant_thread_ssot.py",
+        "sim/dt_sim_validator.py",
+    ):
+        candidate = root / rel
+        if candidate.exists():
+            found.append(candidate)
     return found
 
 
@@ -80,7 +94,7 @@ def build(root: Path) -> tuple[dict, str]:
     for path in files:
         rel = path.relative_to(root).as_posix()
         owner = OWNER_BY_TOP_DIR.get(rel.split("/")[0], "Systems")
-        if rel.startswith("assets/dimensions/") or rel.startswith("assets/coverage/"):
+        if rel.startswith("assets/dimensions/") or rel.startswith("assets/coverage/") or rel == "graph/storyline.json":
             owner = "World-Merger"
         edges.append({"from": rel, "to": owner, "type": "owns", "register": None})
     edges.sort(key=lambda e: (e["from"], e["to"], e["register"] or ""))

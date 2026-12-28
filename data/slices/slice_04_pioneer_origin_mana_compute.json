@@ -1,0 +1,914 @@
+{
+  "meta": {
+    "slice_id": "SLICE-04-PIONEER-ORIGIN-MANA-COMPUTE",
+    "slice_title": "Pioneer-Origin and Mana-Compute Branches: PLAYER_FULL, PLAYER_PARTIAL, PREDECESSOR_SEEDED, SAL-07 Offload & E4 Wiring",
+    "act_scope": "ACT_1_LATE -> ACT_3_E4_PRECONDITION (N-A1-06, N-A1-07, Z3/Z4 Ruins, Branch S-04, Ending E4 Gate)",
+    "schema_version": "1.0",
+    "target_exit_node": "N-S4-E4-ORIGIN-READY",
+    "pre_code_only": true,
+    "source_manifest": [
+      {
+        "label": "DORMANT-THREAD-DEADLINE",
+        "role": "Sole authoritative deadline anchor (extended to 2026-12-28T20:38:00-05:00)",
+        "source_ref": "predecessor corpus: DORMANT-THREAD-DEADLINE"
+      },
+      {
+        "label": "CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+        "role": "Physics, mass, Act 1 vs Act 2 zone lock",
+        "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK"
+      },
+      {
+        "label": "LANE-A (r11 live, 67,744 B)",
+        "role": "Silicon wear-out, COTS+watchdog compute stack, DT-AI-TIER-01, DT-AI-PRUNE-01, DT-END-ONBOARD-01",
+        "source_ref": "predecessor corpus: LANE-A (r11 live, 67,744 B)"
+      },
+      {
+        "label": "LANE-B merged v8 (r13 live, 86,526 B)",
+        "role": "64 ops/tick thermal throttle, DT-AI-TIER-01, DT-AI-PRUNE-01, DT-AI-DRIFT-01",
+        "source_ref": "predecessor corpus: LANE-B merged v8 (r13 live, 86,526 B)"
+      },
+      {
+        "label": "LANE-K (r11 live, 50,261 B)",
+        "role": "mana_compute_origin enum, S-04/E4 origin branch matrix, Blackout Vault final zone",
+        "source_ref": "predecessor corpus: LANE-K (r11 live, 50,261 B)"
+      },
+      {
+        "label": "LANE-M (r11 live, 44,880 B)",
+        "role": "64,000 MB flash / 65,536 KB ring buffer / 12.5 W avionics partition, DT-AI-PRUNE-01, DT-END-ONBOARD-01",
+        "source_ref": "predecessor corpus: LANE-M (r11 live, 44,880 B)"
+      },
+      {
+        "label": "LANE-H merged v8 (r12 live, 57,551 B)",
+        "role": "Merged base + DT-CMB-ASYM-01/ECON-05 crafting and quartz purity rules",
+        "source_ref": "predecessor corpus: LANE-H merged v8 (r12 live, 57,551 B)"
+      }
+    ],
+    "last_refreshed_manifest": "2026-12-26-r18",
+    "challenge_log_snapshot": "Snapshot 146-00 (2026-12-26T06:38:19-05:00)",
+    "ssot_refs": {
+      "module": "dormant_thread_ssot.py",
+      "sha256": "aeaa0aeb513519e75eaf2727e2a65d155c057efe90fe696e298b8eb83c8a8984",
+      "schema_version": "1.1.0",
+      "symbols": {
+        "battery_capacity_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:84",
+        "battery_start_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_start_wh:85",
+        "damaged_solar_peak_w": "dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:88",
+        "day0_throttled_compute_ceiling_w": "dormant_thread_ssot.py:PowerThermalSpec.day0_throttled_compute_ceiling_w:89",
+        "p_avionics_nominal_w": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:90",
+        "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:98",
+        "mana_compute_origin_enum": "dormant_thread_ssot.py:ManaComputeOrigin:65",
+        "mana_compute_origin_default": "dormant_thread_ssot.py:MANA_COMPUTE_ORIGIN_DEFAULT:74",
+        "xl_s4_01_placeholder": "dormant_thread_ssot.py:XL_S4_01_PLACEHOLDER:225",
+        "xl_s4_02_bounds": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:227"
+      },
+      "source_ref": "assets/constants.json"
+    },
+    "reconciliation_note": "2026-12-27 Pass 2 SSOT remediation: bound constants to dormant_thread_ssot.py v1.1.0 (declared-absent: predecessor Drive document, retired); added battery_wh >= abs(wh_delta) preconditions on 11 unguarded Wh-consuming verbs; aligned mana_compute_origin default UNSET to UNSET_ACT1; tagged XL-S4-01 and XL-S4-02 with typed SSOT refs.",
+    "deadline_ref": "archive/DORMANT-THREAD-DEADLINE-2026-12-28.md"
+  },
+  "variables": {
+    "current_node": {
+      "region": "R1_scene_and_node",
+      "type": "string",
+      "domain": [
+        "N-A1-06",
+        "N-A1-07",
+        "N-Z3-PREDECESSOR-RUIN",
+        "N-S4-ORIGIN-SYNTHESIS",
+        "N-S4-E4-ORIGIN-READY",
+        "N-S4-FAIL-SILICON-CLIFF"
+      ],
+      "category": "progress_stat",
+      "initial_value": "N-A1-06",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L235-238 & Sec 12.1",
+        "note": "Start at N-A1-06 independent bench proof hub branching to N-A1-07 and Z3/Z4 precursor ruin"
+      }
+    },
+    "day": {
+      "region": "R2_calendar_and_env",
+      "type": "int",
+      "domain": "0..120",
+      "category": "env_state",
+      "initial_value": 12,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 0",
+        "note": "120-day 4-season calendar"
+      }
+    },
+    "time_slot": {
+      "region": "R2_calendar_and_env",
+      "type": "enum",
+      "domain": [
+        "DAWN",
+        "DAY",
+        "DUSK",
+        "NIGHT"
+      ],
+      "category": "env_state",
+      "initial_value": "DAY",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 0",
+        "note": "4-slot day cycle"
+      }
+    },
+    "core_temp_c": {
+      "region": "R2_calendar_and_env",
+      "type": "float",
+      "domain": "15.0..85.0",
+      "category": "env_state",
+      "initial_value": 45.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.1 L505",
+        "note": "Thermal acceleration reference; throttle triggers at >= 65 C, hard halt at 85 C"
+      }
+    },
+    "battery_wh": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..564.0",
+      "category": "resource_pool",
+      "initial_value": 480.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "L529",
+        "note": "Prime Body 564.0 Wh nominal Li-ion pack"
+      }
+    },
+    "inventory_kg": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..14.0",
+      "category": "resource_pool",
+      "initial_value": 2.4,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2 L527",
+        "note": "High-purity quartz stock (0.60 kg per latch bank) and assay probes"
+      }
+    },
+    "silicon_fault_ratio": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..1.0",
+      "category": "resource_pool",
+      "initial_value": 0.08,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-01",
+        "DT-DISC-SILICON-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2 L533",
+        "note": "Triggers SAL-07 mineral-lattice offload at >= 0.15"
+      }
+    },
+    "nand_pe_wear": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..1.0",
+      "category": "resource_pool",
+      "initial_value": 0.35,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-01",
+        "DT-DISC-SILICON-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.1 L507",
+        "note": "3,000 P/E nominal NVMe RAID; offload flag at >= 0.80"
+      }
+    },
+    "mana_compute_origin": {
+      "region": "R4_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "UNSET_ACT1",
+        "PLAYER_FULL",
+        "PLAYER_PARTIAL",
+        "PREDECESSOR_SEEDED"
+      ],
+      "category": "origin_flag",
+      "initial_value": "UNSET_ACT1",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-04"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L235 & INV-FLAG-02 L462-464",
+        "note": "Mutually exclusive enum; monotonic upgrade PREDECESSOR_SEEDED < PLAYER_PARTIAL < PLAYER_FULL"
+      },
+      "ssot_ref": "dormant_thread_ssot.py:MANA_COMPUTE_ORIGIN_DEFAULT:74"
+    },
+    "e4_thermal_penalty_delta": {
+      "region": "R4_narrative_flags",
+      "type": "int",
+      "unit": "bps_per_macro_tick",
+      "domain": "0..1200",
+      "category": "origin_flag",
+      "initial_value": 0,
+      "nominal_e4": 450,
+      "hardcore_e4": 562,
+      "passive_cool_bps": 300,
+      "shunt_throttle_at_bps": 9500,
+      "status": "specified",
+      "linked_dt_ids": [
+        "DT-SEAM-S4-01",
+        "DT-SEAM-S16-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-B v8.12 Sec 15.1 (closed-verified S150-55)",
+        "note": "Backfilled canonical bps_per_macro_tick contract from closed-verified DT-SEAM-S4-01; fail-forward shunt_throttle at >=9500 bps gives net -75 bps/tick."
+      },
+      "ssot_ref": "dormant_thread_ssot.py:XL_S4_01_PLACEHOLDER:225"
+    },
+    "sal07_t3_ops_per_tick": {
+      "region": "R3_power_and_body",
+      "type": "int",
+      "domain": "0..64",
+      "category": "system_contract",
+      "initial_value": 16,
+      "default": 16,
+      "sustained_cap": 32,
+      "burst_max": 64,
+      "thermal_stepdown_ticks": 3,
+      "shed_tier3_soc_pct": 25,
+      "status": "specified",
+      "linked_dt_ids": [
+        "DT-SEAM-S4-02",
+        "DT-SEAM-S16-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-A Sec 9.2 + CANONICAL-CONSTANTS-AND-ZONE-LOCK Sec 7.7 (closed-verified S149-25)",
+        "note": "Backfilled canonical int ops/tick contract from closed-verified DT-SEAM-S4-02; thermal >32 for 3 ticks steps down to 16, Shed Tier 3 SOC<=25% clamps to 0."
+      },
+      "ssot_ref": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:227"
+    },
+    "rune_vm_mastery_tier": {
+      "region": "R4_narrative_flags",
+      "type": "int",
+      "domain": "0..4",
+      "category": "progress_stat",
+      "initial_value": 2,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "E4 L187",
+        "note": "Ending E4 requires rune_vm_mastery_tier >= 4"
+      }
+    },
+    "acoustic_db": {
+      "region": "R5_threat_and_acoustics",
+      "type": "float",
+      "domain": "0.0..120.0",
+      "category": "env_state",
+      "initial_value": 26.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3",
+        "note": "Bench experimentation acoustics during Act 1/2 transition"
+      }
+    },
+    "act_2_boundary_crossed": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        true,
+        false
+      ],
+      "category": "system_contract",
+      "initial_value": true,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 0 & Sec 12.1",
+        "note": "True during Act 2 S-04 synthesis evaluation; Act 1 origin nodes remain sapients_allowed=false"
+      }
+    }
+  },
+  "scenes_and_nodes": {
+    "N-A1-06": {
+      "zone_id": "ZONE_3_SPLIT_HULL",
+      "act": 1,
+      "sapients_allowed": false,
+      "is_terminal": false,
+      "summary": "Independent bounded Minsky-machine bench proof node (PLAYER_FULL trigger without prior-bot archives).",
+      "reversible_verbs": [
+        "V-CHECK-SILICON-HEALTH"
+      ],
+      "state_verbs": [
+        "V-PROVE-MINSKY-FULL",
+        "V-ENTER-LOG-NODE-07",
+        "V-ENTER-PREDECESSOR-RUIN"
+      ],
+      "exits": [
+        "N-S4-ORIGIN-SYNTHESIS",
+        "N-A1-07",
+        "N-Z3-PREDECESSOR-RUIN"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L236",
+        "note": "PLAYER_FULL independent proof trigger"
+      }
+    },
+    "N-A1-07": {
+      "zone_id": "ZONE_3_SPLIT_HULL",
+      "act": 1,
+      "sapients_allowed": false,
+      "is_terminal": false,
+      "summary": "Corrupted prior-bot 120-baud patrol log decoding node (PLAYER_PARTIAL trigger).",
+      "reversible_verbs": [
+        "V-CHECK-LOG-CRC"
+      ],
+      "state_verbs": [
+        "V-DECODE-LOG-PARTIAL",
+        "V-RETURN-07-TO-06"
+      ],
+      "exits": [
+        "N-S4-ORIGIN-SYNTHESIS",
+        "N-A1-06"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L237",
+        "note": "PLAYER_PARTIAL trigger"
+      }
+    },
+    "N-Z3-PREDECESSOR-RUIN": {
+      "zone_id": "ZONE_3_SPLIT_HULL",
+      "act": 1,
+      "sapients_allowed": false,
+      "is_terminal": false,
+      "summary": "Intact precursor rune computer layout inside Zone 3/4 conduit ruins (PREDECESSOR_SEEDED trigger).",
+      "reversible_verbs": [
+        "V-SCAN-QUARTZ-LATTICE"
+      ],
+      "state_verbs": [
+        "V-ADOPT-PREDECESSOR-SEED",
+        "V-RETURN-RUIN-TO-06"
+      ],
+      "exits": [
+        "N-S4-ORIGIN-SYNTHESIS",
+        "N-A1-06"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L238",
+        "note": "PREDECESSOR_SEEDED trigger"
+      }
+    },
+    "N-S4-ORIGIN-SYNTHESIS": {
+      "zone_id": "ZONE_6_ACADEMY_BASIN",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Branch S-04 origin reader node evaluating mana_compute_origin and SAL-07 mineral offload headroom.",
+      "reversible_verbs": [
+        "V-CHECK-ORIGIN-ENUM"
+      ],
+      "state_verbs": [
+        "V-CALIBRATE-SAL07-OFFLOAD",
+        "V-TRIGGER-SILICON-CLIFF"
+      ],
+      "exits": [
+        "N-S4-E4-ORIGIN-READY",
+        "N-S4-FAIL-SILICON-CLIFF"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 12.1 L537",
+        "note": "Reads_Flags wired for mana_compute_origin"
+      }
+    },
+    "N-S4-E4-ORIGIN-READY": {
+      "zone_id": "ZONE_6_ACADEMY_BASIN",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "Origin-resolved S-04/E4 synthesis state ready for Zone 7B damper migration.",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 12.1 & E4 L187",
+        "note": "Target exit node for Slice 4 verification"
+      }
+    },
+    "N-S4-FAIL-SILICON-CLIFF": {
+      "zone_id": "ZONE_6_ACADEMY_BASIN",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Degraded silicon fault state (silicon_fault_ratio >= 0.15) requiring SAL-07 Tier 2/3 mineral offload recovery.",
+      "reversible_verbs": [
+        "V-CHECK-QUARTZ-PURITY"
+      ],
+      "state_verbs": [
+        "V-RECOVER-VIA-SAL07-T3"
+      ],
+      "exits": [
+        "N-S4-ORIGIN-SYNTHESIS"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2 & 6.3 L538",
+        "note": "No hard cliff invariant: mineral-lattice offload restores deterministic navigation and crafting"
+      }
+    }
+  },
+  "verbs_and_transitions": [
+    {
+      "verb_id": "V-CHECK-SILICON-HEALTH",
+      "from_scene": "N-A1-06",
+      "to_scene": "N-A1-06",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.1",
+        "note": "Read-only fault ratio and P/E wear inspection"
+      }
+    },
+    {
+      "verb_id": "V-PROVE-MINSKY-FULL",
+      "from_scene": "N-A1-06",
+      "to_scene": "N-S4-ORIGIN-SYNTHESIS",
+      "slot_cost": 1,
+      "wh_delta": -24.0,
+      "kg_delta": 0.0,
+      "db_peak": 22.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 24.0"
+      ],
+      "effects": [
+        "mana_compute_origin = PLAYER_FULL",
+        "rune_vm_mastery_tier = 4"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-04"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L236",
+        "note": "Independent bounded Minsky-machine proof"
+      }
+    },
+    {
+      "verb_id": "V-ENTER-LOG-NODE-07",
+      "from_scene": "N-A1-06",
+      "to_scene": "N-A1-07",
+      "slot_cost": 1,
+      "wh_delta": -10.0,
+      "kg_delta": 0.0,
+      "db_peak": 28.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 10.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L237",
+        "note": "Move to corrupted prior-bot log node"
+      }
+    },
+    {
+      "verb_id": "V-ENTER-PREDECESSOR-RUIN",
+      "from_scene": "N-A1-06",
+      "to_scene": "N-Z3-PREDECESSOR-RUIN",
+      "slot_cost": 1,
+      "wh_delta": -14.0,
+      "kg_delta": 0.0,
+      "db_peak": 30.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 14.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L238",
+        "note": "Move to intact precursor rune computer layout"
+      }
+    },
+    {
+      "verb_id": "V-CHECK-LOG-CRC",
+      "from_scene": "N-A1-07",
+      "to_scene": "N-A1-07",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 14.1.1",
+        "note": "CRC-32 / SHA-256 read-only log verification"
+      }
+    },
+    {
+      "verb_id": "V-DECODE-LOG-PARTIAL",
+      "from_scene": "N-A1-07",
+      "to_scene": "N-S4-ORIGIN-SYNTHESIS",
+      "slot_cost": 1,
+      "wh_delta": -18.0,
+      "kg_delta": 0.0,
+      "db_peak": 24.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 18.0"
+      ],
+      "effects": [
+        "mana_compute_origin = PLAYER_PARTIAL"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-04"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L237",
+        "note": "Decode 120-baud stale ping and finish missing register transition"
+      }
+    },
+    {
+      "verb_id": "V-RETURN-07-TO-06",
+      "from_scene": "N-A1-07",
+      "to_scene": "N-A1-06",
+      "slot_cost": 1,
+      "wh_delta": -10.0,
+      "kg_delta": 0.0,
+      "db_peak": 26.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 10.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3",
+        "note": "Return to N-A1-06"
+      }
+    },
+    {
+      "verb_id": "V-SCAN-QUARTZ-LATTICE",
+      "from_scene": "N-Z3-PREDECESSOR-RUIN",
+      "to_scene": "N-Z3-PREDECESSOR-RUIN",
+      "slot_cost": 0,
+      "wh_delta": -2.0,
+      "kg_delta": 0.0,
+      "db_peak": 12.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 2.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 7.3 L660",
+        "note": "Inspect precursor faceted mana-quartz lattice"
+      }
+    },
+    {
+      "verb_id": "V-ADOPT-PREDECESSOR-SEED",
+      "from_scene": "N-Z3-PREDECESSOR-RUIN",
+      "to_scene": "N-S4-ORIGIN-SYNTHESIS",
+      "slot_cost": 1,
+      "wh_delta": -12.0,
+      "kg_delta": 0.0,
+      "db_peak": 20.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 12.0"
+      ],
+      "effects": [
+        "mana_compute_origin = PREDECESSOR_SEEDED"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-04"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3 L238",
+        "note": "Adopt intact precursor rune computer layout"
+      }
+    },
+    {
+      "verb_id": "V-RETURN-RUIN-TO-06",
+      "from_scene": "N-Z3-PREDECESSOR-RUIN",
+      "to_scene": "N-A1-06",
+      "slot_cost": 1,
+      "wh_delta": -14.0,
+      "kg_delta": 0.0,
+      "db_peak": 28.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 14.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 8.3",
+        "note": "Return to N-A1-06"
+      }
+    },
+    {
+      "verb_id": "V-CHECK-ORIGIN-ENUM",
+      "from_scene": "N-S4-ORIGIN-SYNTHESIS",
+      "to_scene": "N-S4-ORIGIN-SYNTHESIS",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "INV-FLAG-02 L462-464",
+        "note": "Verify mutual exclusivity and monotonic upgrade precedence"
+      }
+    },
+    {
+      "verb_id": "V-CALIBRATE-SAL07-OFFLOAD",
+      "from_scene": "N-S4-ORIGIN-SYNTHESIS",
+      "to_scene": "N-S4-E4-ORIGIN-READY",
+      "slot_cost": 1,
+      "wh_delta": -12.0,
+      "kg_delta": -0.6,
+      "db_peak": 18.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 12.0"
+      ],
+      "effects": [],
+      "failure_edge": "N-S4-FAIL-SILICON-CLIFF",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-02",
+        "DT-DISC-SILICON-03"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2 L527",
+        "note": "12 Wh calibration + 0.60 kg high-purity quartz offload bank"
+      }
+    },
+    {
+      "verb_id": "V-TRIGGER-SILICON-CLIFF",
+      "from_scene": "N-S4-ORIGIN-SYNTHESIS",
+      "to_scene": "N-S4-FAIL-SILICON-CLIFF",
+      "slot_cost": 1,
+      "wh_delta": -30.0,
+      "kg_delta": 0.0,
+      "db_peak": 35.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 30.0"
+      ],
+      "effects": [
+        "silicon_fault_ratio = 0.20"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.2 L533",
+        "note": "Stress edge hitting silicon_fault_ratio >= 0.15"
+      }
+    },
+    {
+      "verb_id": "V-CHECK-QUARTZ-PURITY",
+      "from_scene": "N-S4-FAIL-SILICON-CLIFF",
+      "to_scene": "N-S4-FAIL-SILICON-CLIFF",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 7.3 L666",
+        "note": "Check >= 99.5% silica/quartz purity gate for Tier 3"
+      }
+    },
+    {
+      "verb_id": "V-RECOVER-VIA-SAL07-T3",
+      "from_scene": "N-S4-FAIL-SILICON-CLIFF",
+      "to_scene": "N-S4-ORIGIN-SYNTHESIS",
+      "slot_cost": 1,
+      "wh_delta": -12.0,
+      "kg_delta": -0.6,
+      "db_peak": 22.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 12.0"
+      ],
+      "effects": [
+        "silicon_fault_ratio = 0.05"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-02",
+        "DT-DISC-SILICON-03"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6.3 L538",
+        "note": "No hard cliff: SAL-07 Tier 3 offload restores deterministic operation"
+      }
+    }
+  ],
+  "economy_ticks": {
+    "slot_order": [
+      "DAWN",
+      "DAY",
+      "DUSK",
+      "NIGHT"
+    ],
+    "slot_hours": 6.0,
+    "sources_w": {
+      "mmrtg_floor_35yr_w": 19.66,
+      "emmrtg_optimistic_35yr_w": 45.35,
+      "rosa_solar_clear_w": 1200.0,
+      "slot_solar_factor": {
+        "DAWN": 0.25,
+        "DAY": 1.0,
+        "DUSK": 0.25,
+        "NIGHT": 0.0
+      }
+    },
+    "sinks_w": {
+      "act1_idle_cap_w": 18.0,
+      "rad750_board_w": 12.2,
+      "sal07_calibration_wh": 12.0,
+      "dock_cold_scrub_wh": 12.0
+    },
+    "claims_to_verify": [
+      {
+        "claim_id": "CLM-SILICON-RAD750-RATIO",
+        "source": "LANE-H v7 Sec 7.3 L665",
+        "description": "RAD750 (435 DMIPS) vs Tier 3 Mana-Quartz Lattice (0.28 DMIPS) ratio = 1,553.6x (~1,550x slower).",
+        "linked_dt_ids": [
+          "DT-DISC-SILICON-03"
+        ]
+      },
+      {
+        "claim_id": "CLM-ORIGIN-PRECEDENCE",
+        "source": "LANE-K v9 INV-FLAG-02 L462-464",
+        "description": "mana_compute_origin enum values strictly mutually exclusive; monotonic upgrade PREDECESSOR_SEEDED < PLAYER_PARTIAL < PLAYER_FULL.",
+        "linked_dt_ids": [
+          "DT-DISC-SILICON-04"
+        ]
+      }
+    ]
+  },
+  "cross_lane_checks": [
+    {
+      "check_id": "XL-S4-01",
+      "constant_name": "mana_compute_origin_numeric_branch_deltas",
+      "lane_values": {
+        "LANE_K_v9_Sec12_1": "Qualitative deltas only (lowers E4 thermal penalty, faster Z7B convergence, elevated drift susceptibility)",
+        "LANE_B_v7_v8_1": "No numeric penalty/bonus constants for PLAYER_FULL vs PLAYER_PARTIAL vs PREDECESSOR_SEEDED"
+      },
+      "status": "unspecified",
+      "linked_dt_ids": [
+        "DT-SEAM-S4-01"
+      ],
+      "note": "Exact numeric constants for E4 calibration penalty, drift multiplier, and corrupted-log reconciliation cost remain unspecified.",
+      "ssot_ref": "dormant_thread_ssot.py:XL_S4_01_PLACEHOLDER:225"
+    },
+    {
+      "check_id": "XL-S4-02",
+      "constant_name": "sal07_t3_ops_per_tick_vs_thermal_throttle",
+      "lane_values": {
+        "LANE_H_v7_Sec7_3": "Tier 3 Mana-Quartz Lattice = 0.28 DMIPS (1,553.6x slower than RAD750)",
+        "LANE_B_v8_1_Sec14_1_2": "Rune Bench preview throttles 256 -> 64 ops/tick at core_temp_c >= 65 C"
+      },
+      "status": "unspecified",
+      "linked_dt_ids": [
+        "DT-SEAM-S4-02"
+      ],
+      "note": "No explicit ops/tick cap mapped for SAL-07 Tier 2/3 mineral offload under silicon_fault_ratio >= 0.15.",
+      "ssot_ref": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:227"
+    },
+    {
+      "check_id": "XL-S4-03",
+      "constant_name": "silicon_fault_and_nand_pe_thresholds",
+      "lane_values": {
+        "LANE_A_v9_Sec6_1_6_2": "silicon_fault_ratio >= 0.15, nand_pe_wear >= 0.80 (3,000 P/E)",
+        "LANE_H_v7_Sec4_6_7_3": "silicon_fault_ratio >= 0.15, nand_pe_wear >= 0.80 (12 Wh + 0.60 kg quartz)"
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-DISC-SILICON-01",
+        "DT-DISC-SILICON-02"
+      ],
+      "note": "Exact parity between LANE-A v9 and LANE-H v7."
+    },
+    {
+      "check_id": "XL-S4-04",
+      "constant_name": "ai_tier_pruning_drift_and_onboard_vault_closed_verified_contracts",
+      "lane_values": {
+        "DT-AI-TIER-01": "closed-verified Snapshot 101 (A v17 Sec 16.1, M v18 Sec 18.1, B S93)",
+        "DT-AI-PRUNE-01": "closed-verified Snapshot 101 (A v17 Sec 16.2, M v18 Sec 18.2, B S93: 64,000 MB / 65,536 KB / 12.5 W)",
+        "DT-AI-DRIFT-01": "closed-verified Snapshot 93 (Cluster E S87, LANE-B v8.6 Sec 14.21: 5-type drift taxonomy)",
+        "DT-END-ONBOARD-01": "closed-verified Snapshot 101 (A v17 Sec 16.3, M v18 Sec 18.3, D S87: Blackout Vault link_tier=NONE)",
+        "DT-DISC-SILICON-01_to_04": "tracked in CHALLENGE-LOG Snapshot 146-00 (9 / 3 / 7 / 5 hits)"
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-AI-TIER-01",
+        "DT-AI-PRUNE-01",
+        "DT-AI-DRIFT-01",
+        "DT-END-ONBOARD-01"
+      ],
+      "note": "Provenance hydrated from CHALLENGE-LOG Snapshot 146-00 without altering or masking open seam flags DT-SEAM-S4-01 (e4_thermal_penalty_delta) or DT-SEAM-S4-02 (sal07_t3_ops_per_tick)."
+    }
+  ]
+}

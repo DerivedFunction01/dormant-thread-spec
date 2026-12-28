@@ -1,0 +1,1149 @@
+{
+  "meta": {
+    "slice_id": "SLICE-06-ACT3-ENDINGS-MATRIX",
+    "slice_title": "Act 3 and Endings Matrix: Convergence Gates, Gate R20 Anti-Generic Finale, E1 to E4 Mutual Exclusivity, and Return States",
+    "act_scope": "ACT_3_CONVERGENCE_AND_FINALE (N-S1-03..N-S4-03, ZONE_7A_APPROACH, ZONE_7B_CALDERA, N-END-E1..N-END-E4)",
+    "schema_version": "1.2.1",
+    "target_exit_node": "N-END-E4",
+    "pre_code_only": true,
+    "source_manifest": [
+      {
+        "label": "DORMANT-THREAD-DEADLINE",
+        "role": "Sole authoritative deadline anchor",
+        "source_ref": "predecessor corpus: DORMANT-THREAD-DEADLINE"
+      },
+      {
+        "label": "CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+        "role": "Zone 7A/7B IP67 Ex-Proof + >85 dB Faraday lock, 8 TB NVMe RAID / 10 GB active working set",
+        "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK"
+      },
+      {
+        "label": "LANE-K",
+        "role": "Sec 5 Gate R20 4-ending reachability matrix (E1..E4), precedence E4 > E3 > E2 > E1, Act 3 branch setups",
+        "source_ref": "predecessor corpus: LANE-K"
+      },
+      {
+        "label": "Storyline Node Graph and Flag Ledger Sheet",
+        "role": "N-S1-03..N-S4-03 and N-END-E1..N-END-E4 terminal nodes",
+        "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger Sheet"
+      }
+    ],
+    "reconciliation_note": "2026-12-27 SSOT Remediation Pass: bound Act 3 endings matrix to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); declared ending_e1_eligible..ending_e4_eligible, battery_wh, hw_ready, ending_id, mana_compute_origin (F-S171-05), stalemate_plaque_visible, and unmet_gate_list_rendered; enforced battery_wh >= 120.0 on V-ENTER-S01..S04-CLIMAX; wired hw_ready (0..5, <2 ABORT_SCUTTLE, >=4 SOLO_INTACT) with dedicated terminal nodes N-END-SOLO-INTACT and N-END-ABORT-SCUTTLE; inlined EP-SLOT-01..06; fixed stale CLM-TEACHING-BOUNDARY-40 prose; added explicit canonical alias note on N-Z7B-STALEMATE-UNSPECIFIED.",
+    "ssot_refs": {
+      "module": "dormant_thread_ssot.py",
+      "sha256": "3579db4780c9f599b993034b8a6bec4043b5be33d8bfc7b8555b83ed9facc2af",
+      "symbols": {
+        "ending_id": "dormant_thread_ssot.py:EndingId:53",
+        "hw_ready_gate": "dormant_thread_ssot.py:HW_READY_GATE:172",
+        "ep_slots": "dormant_thread_ssot.py:EP_SLOTS:174",
+        "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:90",
+        "corridor_abort_floor_wh_historical": "dormant_thread_ssot.py:PowerThermalSpec.corridor_abort_floor_wh_historical:89",
+        "battery_capacity_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:77",
+        "mana_compute_origin_enum": "dormant_thread_ssot.py:ManaComputeOrigin:65"
+      },
+      "source_ref": "assets/constants.json"
+    },
+    "deadline_ref": "archive/DORMANT-THREAD-DEADLINE-2026-12-28.md"
+  },
+  "variables": {
+    "current_node": {
+      "region": "R1_scene_and_node",
+      "type": "string",
+      "domain": [
+        "N-Z7A-CONVERGENCE",
+        "N-S1-03",
+        "N-S2-03",
+        "N-S3-03",
+        "N-S4-03",
+        "N-END-E1",
+        "N-END-E2",
+        "N-END-E3",
+        "N-END-E4",
+        "N-Z7B-STALEMATE-UNSPECIFIED",
+        "N-END-SOLO-INTACT",
+        "N-END-ABORT-SCUTTLE"
+      ],
+      "category": "progress_stat",
+      "initial_value": "N-Z7A-CONVERGENCE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L157-187 & Node_Graph L37-50",
+        "note": "Act 3 convergence hub routing into S-01..S-04 climax nodes and E1..E4 terminals"
+      }
+    },
+    "teaching_balance": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "int",
+      "domain": [
+        -100,
+        100
+      ],
+      "category": "narrative_axis",
+      "initial_value": 40,
+      "status": "specified",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K Section: PROP-STORY-02",
+        "note": "RESOLVED (PROP-STORY-02): Disjoint bands E2 <= -40, E1 in [-39, +39], E3 >= +40; E4 > E3 > E2 > E1 > STALEMATE_FALLBACK."
+      }
+    },
+    "act_2_boundary_crossed": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progression_gate",
+      "initial_value": true,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L169,175,181,187",
+        "note": "Required true for all four endings E1..E4"
+      }
+    },
+    "comm_stage": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "int",
+      "domain": [
+        0,
+        3
+      ],
+      "category": "progression_gate",
+      "initial_value": 3,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L169",
+        "note": "E1 requires comm_stage == 3"
+      }
+    },
+    "forensic_ledger_complete": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "float",
+      "domain": [
+        0.0,
+        1.0
+      ],
+      "category": "progression_gate",
+      "initial_value": 0.9,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L169,175",
+        "note": "E1 requires >= 0.70; E2 requires >= 0.90"
+      }
+    },
+    "kilopower_secured": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progression_gate",
+      "initial_value": true,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L175",
+        "note": "E2 requires kilopower_secured == true"
+      }
+    },
+    "regional_hope": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "int",
+      "domain": [
+        0,
+        100
+      ],
+      "category": "narrative_axis",
+      "initial_value": 75,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L181",
+        "note": "E3 requires regional_hope >= 70"
+      }
+    },
+    "grief_debt": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "int",
+      "domain": [
+        0,
+        100
+      ],
+      "category": "narrative_axis",
+      "initial_value": 20,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L181",
+        "note": "E3 requires grief_debt <= 35"
+      }
+    },
+    "rune_vm_mastery_tier": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "int",
+      "domain": [
+        0,
+        5
+      ],
+      "category": "progression_gate",
+      "initial_value": 4,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L187",
+        "note": "E4 requires rune_vm_mastery_tier >= 4"
+      }
+    },
+    "predecessor_threads_resolved": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "int",
+      "domain": [
+        0,
+        5
+      ],
+      "category": "progression_gate",
+      "initial_value": 2,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L187",
+        "note": "E4 requires predecessor_threads_resolved >= 2"
+      }
+    },
+    "zone_7b_entry_floor_wh": {
+      "region": "R2_energy_and_thermal",
+      "type": "float",
+      "domain": [
+        0.0,
+        564.0
+      ],
+      "category": "safety_invariant",
+      "initial_value": 120.0,
+      "status": "specified",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K Section: PROP-STORY-02",
+        "note": "PROP-STORY-02 locked entry floor 120.0 Wh (canonical Tier-4 protected reserve floor; prior corridor abort floor 74.49 Wh retained as historical reference)."
+      }
+    },
+    "post_ending_return_state_mode": {
+      "region": "R5_save_and_determinism",
+      "type": "string",
+      "domain": [
+        "PRE_COMMIT_AUTOSAVE_ROLLBACK",
+        "TERMINAL_CREDITS_ONLY",
+        "POST_ENDING_FREE_ROAM"
+      ],
+      "category": "determinism",
+      "initial_value": "PRE_COMMIT_AUTOSAVE_ROLLBACK",
+      "status": "specified",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K Section: PROP-STORY-02",
+        "note": "PROP-STORY-02 resolved: PRE_COMMIT_AUTOSAVE_ROLLBACK allows exploration from pre-ZONE_7B_CALDERA snapshot while keeping committed ending epilogue irreversible."
+      }
+    },
+    "ending_core_ready": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progression_gate",
+      "initial_value": true,
+      "status": "specified",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K Section: PROP-STORY-02 / Sec 38.6",
+        "note": "RESOLVED (SIM-RUN-24 / PROP-S24-01): Explicit declaration of ending_core_ready in variables so V-TRIGGER-E1..E4 share consistent schema closure and N-END-E4 is reachable."
+      }
+    },
+    "battery_wh": {
+      "region": "R2_energy_and_thermal",
+      "type": "float",
+      "domain": [
+        0.0,
+        564.0
+      ],
+      "category": "resource_pool",
+      "initial_value": 380.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:PowerThermalSpec.battery_start_wh:78",
+        "note": "Enforces >= zone_7b_entry_floor_wh (120.0 Wh) on V-ENTER-S01..S04-CLIMAX."
+      }
+    },
+    "hw_ready": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "int",
+      "domain": [
+        0,
+        5
+      ],
+      "category": "progression_gate",
+      "initial_value": 4,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:HW_READY_GATE:170",
+        "note": "0..5 hardware readiness gate: <2 routes ABORT_SCUTTLE, >=4 allows SOLO_INTACT/E4."
+      }
+    },
+    "ending_id": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "UNCOMMITTED",
+        "E1_DAMPED",
+        "E2_CONTAINED",
+        "E3_SHUNTED",
+        "E4_HYBRID",
+        "SOLO_INTACT",
+        "ABORT_SCUTTLE",
+        "STALEMATE_FALLBACK"
+      ],
+      "category": "progress_stat",
+      "initial_value": "UNCOMMITTED",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId:53",
+        "note": "All 7 canonical endings plus UNCOMMITTED pre-finale state."
+      }
+    },
+    "mana_compute_origin": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "enum",
+      "domain": [
+        "PLAYER_FULL",
+        "PLAYER_PARTIAL",
+        "PREDECESSOR_SEEDED"
+      ],
+      "category": "origin_flag",
+      "initial_value": "PLAYER_FULL",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:ManaComputeOrigin:65",
+        "note": "F-S171-05 inlined canonical mana_compute_origin enum values."
+      }
+    },
+    "ending_e1_eligible": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progression_gate",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId.E1_DAMPED:56",
+        "note": "Declared eligibility gate for ending E1 referenced by V-ENTER-STALEMATE."
+      }
+    },
+    "ending_e2_eligible": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progression_gate",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId.E2_CONTAINED:57",
+        "note": "Declared eligibility gate for ending E2 referenced by V-ENTER-STALEMATE."
+      }
+    },
+    "ending_e3_eligible": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progression_gate",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId.E3_SHUNTED:58",
+        "note": "Declared eligibility gate for ending E3 referenced by V-ENTER-STALEMATE."
+      }
+    },
+    "ending_e4_eligible": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progression_gate",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId.E4_HYBRID:59",
+        "note": "Declared eligibility gate for ending E4 referenced by V-ENTER-STALEMATE."
+      }
+    },
+    "stalemate_plaque_visible": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "system_contract",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId.STALEMATE_FALLBACK:62",
+        "note": "Diegetic visor plaque visibility flag for stalemate fallback."
+      }
+    },
+    "unmet_gate_list_rendered": {
+      "region": "R4_world_and_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "system_contract",
+      "initial_value": false,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId.STALEMATE_FALLBACK:62",
+        "note": "Diegetic list of unmet Gate R20 flags rendered on stalemate."
+      }
+    }
+  },
+  "scenes_and_nodes": {
+    "N-Z7A-CONVERGENCE": {
+      "zone_id": "ZONE_7A_APPROACH",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Act 3 convergence hub at Zone 7A Approach Ridge routing into the four parallel branch climaxes (S-01..S-04) or stalemate fallback.",
+      "reversible_verbs": [
+        "V-CHECK-ENDING-GATES"
+      ],
+      "state_verbs": [
+        "V-ENTER-S01-CLIMAX",
+        "V-ENTER-S02-CLIMAX",
+        "V-ENTER-S03-CLIMAX",
+        "V-ENTER-S04-CLIMAX",
+        "V-ENTER-STALEMATE",
+        "V-TRIGGER-SOLO-INTACT",
+        "V-TRIGGER-ABORT-SCUTTLE"
+      ],
+      "exits": [
+        "N-S1-03",
+        "N-S2-03",
+        "N-S3-03",
+        "N-S4-03",
+        "N-Z7B-STALEMATE-UNSPECIFIED",
+        "N-END-SOLO-INTACT",
+        "N-END-ABORT-SCUTTLE"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L123-153",
+        "note": "Act 3 branch climax setups"
+      }
+    },
+    "N-S1-03": {
+      "zone_id": "ZONE_7A_APPROACH",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "S-01 Beat 3: Joint human-robot expedition pairs bronze metronomes with Faraday-shielded relays to clear Zone 7A ridge debris.",
+      "reversible_verbs": [],
+      "state_verbs": [
+        "V-TRIGGER-E1"
+      ],
+      "exits": [
+        "N-END-E1"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Row L37",
+        "note": "S-01 Beat 3 node"
+      }
+    },
+    "N-S2-03": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "S-02 Beat 3: Solo mu-metal stealth infiltration into Zone 7B Caldera Core with subagent decoys.",
+      "reversible_verbs": [],
+      "state_verbs": [
+        "V-TRIGGER-E2"
+      ],
+      "exits": [
+        "N-END-E2"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Row L40",
+        "note": "S-02 Beat 3 node"
+      }
+    },
+    "N-S3-03": {
+      "zone_id": "ZONE_7A_APPROACH",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "S-03 Beat 3: Sacrificial logistics shunt cannibalizing spare quadrupeds (spare_bodies_alive -> 0) and Mars archives.",
+      "reversible_verbs": [],
+      "state_verbs": [
+        "V-TRIGGER-E3"
+      ],
+      "exits": [
+        "N-END-E3"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Row L43",
+        "note": "S-03 Beat 3 node"
+      }
+    },
+    "N-S4-03": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "S-04 Beat 3: Live-tuned multi-ring physical counter-resonance damper array around Zone 7B (zero HP sponge).",
+      "reversible_verbs": [],
+      "state_verbs": [
+        "V-TRIGGER-E4"
+      ],
+      "exits": [
+        "N-END-E4"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Row L46",
+        "note": "S-04 Beat 3 node"
+      }
+    },
+    "N-END-E1": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "E1 Harmonized Accord (Gate R20): multi-polity treaty, irreversible surrender of unilateral Pod sovereignty.",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L168-169, L346",
+        "note": "Ending E1 terminal"
+      }
+    },
+    "N-END-E2": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "E2 Quarantine Beacon (Gate R20): verified historical ledger, irreversible rupture with local keeper hierarchy.",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L174-175, L353",
+        "note": "Ending E2 terminal"
+      }
+    },
+    "N-END-E3": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "E3 Open Foundry (Gate R20): restored trade lifeline, permanent loss of backup chassis (spare_bodies_alive = 0) and 8 TB Mars archive.",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L180-181, L360, L472",
+        "note": "Ending E3 terminal"
+      }
+    },
+    "N-END-E4": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "E4 Dormant Anchor (Gate R20): hybrid mana-silicon baseline, irreversible migration of Mars firmware identity (highest precedence).",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L186-187, L367, L476",
+        "note": "Ending E4 terminal (highest precedence on multi-eligibility)"
+      }
+    },
+    "N-Z7B-STALEMATE-UNSPECIFIED": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Specified fallback hold state reached when all four Gate R20 ending predicates (E1..E4) evaluate false at Zone 7B approach. Visor displays an amber unmet-gate plaque listing missing flags; player may retreat to N-Z7A-CONVERGENCE (-12.0 Wh) or explicitly commit STALEMATE_FALLBACK epilogue.",
+      "reversible_verbs": [],
+      "state_verbs": [
+        "V-RETURN-FROM-STALEMATE"
+      ],
+      "exits": [
+        "N-Z7A-CONVERGENCE"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L168-187",
+        "note": "RESOLVED (2026-12-27 Depth-Audit P0): concrete stalemate/retreat contract replacing UNSPECIFIED placeholder; paired with full STALEMATE_FALLBACK epilogue in LANE-K Sec 38."
+      },
+      "canonical_alias": "N-Z7B-STALEMATE-FALLBACK",
+      "status": "specified",
+      "diegetic_ux_defined": true,
+      "storylet_header": {
+        "storylet_id": "STL-Z7B-STALEMATE-01",
+        "entry_state": "current_node == N-Z7B-STALEMATE-UNSPECIFIED",
+        "exit_state": "current_node == N-Z7A-CONVERGENCE OR ending_id == STALEMATE_FALLBACK",
+        "flag_delta": "on retreat: battery_wh -= 12.0; on commit: ending_id = STALEMATE_FALLBACK, rollback_snapshot_preserved = true",
+        "voice_owner": "INTERNAL_RIG_VOICE",
+        "prose_mode": "bible_and_sample_scenes"
+      },
+      "alias_note": "Legacy identifier N-Z7B-STALEMATE-UNSPECIFIED retained solely for backward-compatible graph edges; canonical semantic alias is N-Z7B-STALEMATE-FALLBACK (status=specified)."
+    },
+    "N-END-SOLO-INTACT": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "SOLO_INTACT terminal ending (hw_ready >= 4): intact chassis solo completion without external treaty concession.",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId.SOLO_INTACT:60",
+        "note": "Added dedicated SOLO_INTACT terminal node wired to hw_ready >= 4."
+      }
+    },
+    "N-END-ABORT-SCUTTLE": {
+      "zone_id": "ZONE_7B_CALDERA",
+      "act": 3,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "ABORT_SCUTTLE terminal ending (hw_ready < 2): controlled hardware scuttle and archive seal under insufficient readiness.",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:EndingId.ABORT_SCUTTLE:61",
+        "note": "Added dedicated ABORT_SCUTTLE terminal node wired to hw_ready < 2."
+      }
+    }
+  },
+  "verbs_and_transitions": [
+    {
+      "verb_id": "V-CHECK-ENDING-GATES",
+      "from_scene": "N-Z7A-CONVERGENCE",
+      "to_scene": "N-Z7A-CONVERGENCE",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L168-187",
+        "note": "Read-only Gate R20 ending predicate check"
+      }
+    },
+    {
+      "verb_id": "V-ENTER-S01-CLIMAX",
+      "from_scene": "N-Z7A-CONVERGENCE",
+      "to_scene": "N-S1-03",
+      "slot_cost": 1,
+      "wh_delta": -33.3,
+      "kg_delta": 0.0,
+      "db_peak": 62.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "act_2_boundary_crossed==true",
+        "comm_stage==3",
+        "battery_wh>=120.0"
+      ],
+      "effects": [],
+      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L123, L169",
+        "note": "Enter S-01 Act 3 climax (enforces battery_wh >= zone_7b_entry_floor_wh 120.0 Wh per dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:88)."
+      }
+    },
+    {
+      "verb_id": "V-ENTER-S02-CLIMAX",
+      "from_scene": "N-Z7A-CONVERGENCE",
+      "to_scene": "N-S2-03",
+      "slot_cost": 1,
+      "wh_delta": -33.3,
+      "kg_delta": 0.0,
+      "db_peak": 40.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "act_2_boundary_crossed==true",
+        "kilopower_secured==true",
+        "battery_wh>=120.0"
+      ],
+      "effects": [],
+      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L133, L175",
+        "note": "Enter S-02 Act 3 climax (enforces battery_wh >= zone_7b_entry_floor_wh 120.0 Wh per dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:88)."
+      }
+    },
+    {
+      "verb_id": "V-ENTER-S03-CLIMAX",
+      "from_scene": "N-Z7A-CONVERGENCE",
+      "to_scene": "N-S3-03",
+      "slot_cost": 1,
+      "wh_delta": -33.3,
+      "kg_delta": 0.0,
+      "db_peak": 68.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "act_2_boundary_crossed==true",
+        "regional_hope>=70",
+        "battery_wh>=120.0"
+      ],
+      "effects": [],
+      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L143, L181",
+        "note": "Enter S-03 Act 3 climax (enforces battery_wh >= zone_7b_entry_floor_wh 120.0 Wh per dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:88)."
+      }
+    },
+    {
+      "verb_id": "V-ENTER-S04-CLIMAX",
+      "from_scene": "N-Z7A-CONVERGENCE",
+      "to_scene": "N-S4-03",
+      "slot_cost": 1,
+      "wh_delta": -33.3,
+      "kg_delta": 0.0,
+      "db_peak": 48.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "act_2_boundary_crossed==true",
+        "rune_vm_mastery_tier>=4",
+        "battery_wh>=120.0"
+      ],
+      "effects": [],
+      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L153, L187",
+        "note": "Enter S-04 Act 3 climax (enforces battery_wh >= zone_7b_entry_floor_wh 120.0 Wh per dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:88)."
+      }
+    },
+    {
+      "verb_id": "V-ENTER-STALEMATE",
+      "from_scene": "N-Z7A-CONVERGENCE",
+      "to_scene": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "ending_e1_eligible == false",
+        "ending_e2_eligible == false",
+        "ending_e3_eligible == false",
+        "ending_e4_eligible == false"
+      ],
+      "effects": [
+        "stalemate_plaque_visible = true",
+        "unmet_gate_list_rendered = true"
+      ],
+      "failure_edge": "NONE",
+      "status": "specified",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L168-187",
+        "note": "RESOLVED: amber diagnostic plaque enumerating exact unmet E1..E4 Gate R20 requirements."
+      }
+    },
+    {
+      "verb_id": "V-RETURN-FROM-STALEMATE",
+      "from_scene": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "to_scene": "N-Z7A-CONVERGENCE",
+      "slot_cost": 1,
+      "wh_delta": -12.0,
+      "kg_delta": 0.0,
+      "db_peak": 45.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 12.0"
+      ],
+      "effects": [
+        "current_node = N-Z7A-CONVERGENCE",
+        "stalemate_plaque_visible = false"
+      ],
+      "failure_edge": "NONE",
+      "status": "specified",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5 L168-187",
+        "note": "RESOLVED: deterministic retreat loop back to Zone 7A convergence hub (-12.0 Wh)."
+      }
+    },
+    {
+      "verb_id": "V-TRIGGER-E1",
+      "from_scene": "N-S1-03",
+      "to_scene": "N-END-E1",
+      "slot_cost": 1,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 55.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "teaching_balance >= -39",
+        "teaching_balance <= 39",
+        "comm_stage == 3",
+        "forensic_ledger_complete >= 0.70",
+        "ending_core_ready == true"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K Section: PROP-STORY-02",
+        "note": "PROP-STORY-02 resolved: E1 Harmonized Accord strictly disjoint from E2 (-40) and E3 (+40)."
+      }
+    },
+    {
+      "verb_id": "V-TRIGGER-E2",
+      "from_scene": "N-S2-03",
+      "to_scene": "N-END-E2",
+      "slot_cost": 1,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 35.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "teaching_balance <= -40",
+        "forensic_ledger_complete >= 0.90",
+        "kilopower_secured == true",
+        "ending_core_ready == true"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K Section: PROP-STORY-02",
+        "note": "PROP-STORY-02 resolved: E2 Quarantine Beacon."
+      }
+    },
+    {
+      "verb_id": "V-TRIGGER-E3",
+      "from_scene": "N-S3-03",
+      "to_scene": "N-END-E3",
+      "slot_cost": 1,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 70.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "teaching_balance >= 40",
+        "regional_hope >= 70",
+        "grief_debt <= 35",
+        "ending_core_ready == true"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K Section: PROP-STORY-02",
+        "note": "PROP-STORY-02 resolved: E3 Open Foundry strictly disjoint from E1 ([-39, +39]). Permanent cost: spare_bodies_alive = 0 and 8 TB Mars archive lost."
+      }
+    },
+    {
+      "verb_id": "V-TRIGGER-E4",
+      "from_scene": "N-S4-03",
+      "to_scene": "N-END-E4",
+      "slot_cost": 1,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 45.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "rune_vm_mastery_tier >= 4",
+        "predecessor_threads_resolved >= 2",
+        "ending_core_ready == true"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "LANE-K Section: PROP-STORY-02",
+        "note": "PROP-STORY-02 resolved: E4 Dormant Anchor (highest precedence; irreversible Mars firmware migration)."
+      }
+    },
+    {
+      "verb_id": "V-TRIGGER-SOLO-INTACT",
+      "from_scene": "N-Z7A-CONVERGENCE",
+      "to_scene": "N-END-SOLO-INTACT",
+      "slot_cost": 1,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 40.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "act_2_boundary_crossed == true",
+        "hw_ready >= 4",
+        "battery_wh >= 120.0"
+      ],
+      "effects": [
+        "ending_id = SOLO_INTACT"
+      ],
+      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:HW_READY_GATE:170",
+        "note": "hw_ready >= 4 intact/solo ending gate."
+      }
+    },
+    {
+      "verb_id": "V-TRIGGER-ABORT-SCUTTLE",
+      "from_scene": "N-Z7A-CONVERGENCE",
+      "to_scene": "N-END-ABORT-SCUTTLE",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 65.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "hw_ready < 2"
+      ],
+      "effects": [
+        "ending_id = ABORT_SCUTTLE"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "sim/dormant_thread_ssot.py",
+        "location": "dormant_thread_ssot.py:HW_READY_GATE:170",
+        "note": "hw_ready < 2 abort/scuttle ending gate."
+      }
+    }
+  ],
+  "economy_ticks": {
+    "slot_order": [
+      "DAWN",
+      "DAY",
+      "DUSK",
+      "NIGHT"
+    ],
+    "slot_hours": 6.0,
+    "sources_w": {
+      "mmrtg_continuous_w": 110.0,
+      "rosa_solar_clear_w": 1600.0,
+      "slot_solar_factor": {
+        "DAWN": 0.25,
+        "DAY": 1.0,
+        "DUSK": 0.25,
+        "NIGHT": 0.0
+      }
+    },
+    "sinks_w": {
+      "act1_idle_cap_w": 18.0,
+      "dock_cold_scrub_wh": 12.0,
+      "zone_7b_entry_floor_wh": 120.0,
+      "zone_7b_damper_tap_w": 80.0,
+      "zone_7b_damper_tune_slot_wh": 40.0
+    },
+    "claims_to_verify": [
+      {
+        "claim_id": "CLM-ENDING-EXCLUSIVITY",
+        "source": "LANE-K Sec 5 L474-476",
+        "description": "Endings E1..E4 are strictly mutually exclusive terminal states under precedence E4 > E3 > E2 > E1.",
+        "linked_dt_ids": [
+          "DT-SEAM-S6-01"
+        ]
+      },
+      {
+        "claim_id": "CLM-TEACHING-BOUNDARY-40",
+        "source": "LANE-K Sec 5 L169 vs L181",
+        "description": "RESOLVED (DT-END-DEPTH-01 / PROP-STORY-02): Disjoint teaching_balance bands E2 <= -40, E1 in [-39, +39], E3 >= +40 (zero overlap at +40); precedence E4 > E3 > E2 > E1 > STALEMATE_FALLBACK.",
+        "linked_dt_ids": [
+          "DT-SEAM-S6-01"
+        ]
+      }
+    ]
+  },
+  "cross_lane_checks": [
+    {
+      "check_id": "XL-S6-01",
+      "constant_name": "ending_e1_e3_teaching_balance_boundary_and_stalemate",
+      "lane_values": {
+        "LANE_K_Sec5_L169": "E1 Harmonized Accord: -39 <= teaching_balance <= +39 (disjoint)",
+        "LANE_K_Sec5_L181": "E3 Open Foundry: teaching_balance >= +40 (no overlap with E1)"
+      },
+      "status": "aligned",
+      "linked_dt_ids": [
+        "DT-SEAM-S6-01"
+      ],
+      "note": "RESOLVED by DT-END-DEPTH-01: E2 <= -40, E1 [-39, +39], E3 >= +40, STALEMATE_FALLBACK."
+    },
+    {
+      "check_id": "XL-S6-02",
+      "constant_name": "zone_7b_ending_power_budget_and_return_state",
+      "lane_values": {
+        "LANE_K_Sec5": "No explicit Zone 7B per-ending Wh entry floor, counter-resonance damper tuning W/Wh draw, or post-ending return-state flag table",
+        "CANONICAL_CONSTANTS": "Locks IP67 Ex-Proof + >85 dB Faraday for Zone 7 and 8 TB / 10 GB storage cap only",
+        "ZONE_7B_LOCKED_SPEC": "entry_floor_wh = 120.0 Wh; damper_tap = 80.0 W; damper_tune_slot = 40.0 Wh; return_state_mode = PRE_COMMIT_AUTOSAVE_ROLLBACK"
+      },
+      "status": "specified",
+      "linked_dt_ids": [
+        "DT-SEAM-S6-02"
+      ],
+      "note": "RESOLVED (2026-12-27 Depth-Audit P0): concrete Zone 7B power budget and PRE_COMMIT_AUTOSAVE_ROLLBACK parity locked across all 7 endings.",
+      "diegetic_ux_defined": true
+    }
+  ],
+  "post_ending_contract": {
+    "return_state_mode": "PRE_COMMIT_AUTOSAVE_ROLLBACK",
+    "committed_epilogue_irreversible": true,
+    "snapshot_anchor_node": "N-Z7A-CONVERGENCE",
+    "covered_endings": [
+      "E1_DAMPED",
+      "E2_CONTAINED",
+      "E3_SHUNTED",
+      "E4_HYBRID",
+      "SOLO_INTACT",
+      "ABORT_SCUTTLE",
+      "STALEMATE_FALLBACK"
+    ],
+    "epilogue_schema_ref": "LANE-K Sec 38.1 (unified canonical EP-SLOT-01..06)",
+    "diegetic_ux_defined": true,
+    "ux_distinction_rule": "Committed epilogue ledger carries an iron-wax archive stamp labeled FINAL RECORD. Loading the pre-Zone-7B autosave opens under a brass margin label PRE-COMMIT ROLLBACK without overwriting or erasing the committed epilogue footer.",
+    "ep_slots": [
+      {
+        "slot_id": "EP-SLOT-01",
+        "title": "Primary Ending Commitment Record",
+        "required_axis": "ending_id",
+        "note": "Locked committed ending ledger entry across all 7 endings.",
+        "ssot_ref": "dormant_thread_ssot.py:EP_SLOTS:172"
+      },
+      {
+        "slot_id": "EP-SLOT-02",
+        "title": "Regional Polity & Treaty Aftermath",
+        "required_axis": "teaching_balance",
+        "note": "Disjoint bands: E2 <= -40, E1 in [-39, 39], E3 >= 40.",
+        "ssot_ref": "dormant_thread_ssot.py:EP_SLOTS:172"
+      },
+      {
+        "slot_id": "EP-SLOT-03",
+        "title": "Chassis & Spare-Body Ledger",
+        "required_axis": "spare_bodies_alive",
+        "note": "Records surviving backup chassis count and E3 sacrifice state.",
+        "ssot_ref": "dormant_thread_ssot.py:EP_SLOTS:172"
+      },
+      {
+        "slot_id": "EP-SLOT-04",
+        "title": "Mana-Compute Provenance Seal",
+        "required_axis": "mana_compute_origin",
+        "note": "Resolved enum from ManaComputeOrigin (PLAYER_FULL, PLAYER_PARTIAL, PREDECESSOR_SEEDED).",
+        "ssot_ref": "dormant_thread_ssot.py:EP_SLOTS:172"
+      },
+      {
+        "slot_id": "EP-SLOT-05",
+        "title": "Hardware Readiness & Scuttle State",
+        "required_axis": "hw_ready",
+        "note": "Reflects 0..5 gate (<2 ABORT_SCUTTLE, >=4 SOLO_INTACT/E4 eligibility).",
+        "ssot_ref": "dormant_thread_ssot.py:EP_SLOTS:172"
+      },
+      {
+        "slot_id": "EP-SLOT-06",
+        "title": "Seed-Bank Yield & Long-Horizon Colony Note",
+        "required_axis": "seed_bank_lot_yield_kg",
+        "note": "Binds Act 2 farming yield and starter 1.4 kg seed vial continuity.",
+        "ssot_ref": "dormant_thread_ssot.py:EP_SLOTS:172"
+      }
+    ],
+    "mana_compute_origin_enum": [
+      "PLAYER_FULL",
+      "PLAYER_PARTIAL",
+      "PREDECESSOR_SEEDED"
+    ],
+    "hw_ready_gate": {
+      "min_value": 0,
+      "max_value": 5,
+      "abort_lt": 2,
+      "intact_solo_gte": 4,
+      "ssot_ref": "dormant_thread_ssot.py:HW_READY_GATE:170"
+    }
+  }
+}

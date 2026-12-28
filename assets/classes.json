@@ -1,95 +1,5 @@
 [
   {
-    "class_id": "storyline_spine",
-    "class_kind": "finite",
-    "temporal_mode": "once_and_done",
-    "work_modes": [
-      "bounded"
-    ],
-    "representation_form": "graph",
-    "owner_role": "World-Merger"
-  },
-  {
-    "class_id": "endings_matrix",
-    "class_kind": "finite",
-    "temporal_mode": "once_and_done",
-    "work_modes": [
-      "bounded"
-    ],
-    "representation_form": "graph",
-    "owner_role": "World-Merger"
-  },
-  {
-    "class_id": "lane_specs",
-    "class_kind": "finite",
-    "temporal_mode": "once_and_done",
-    "work_modes": [
-      "bounded"
-    ],
-    "representation_form": "prose",
-    "owner_role": "Narrative"
-  },
-  {
-    "class_id": "npc_backstory",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "prose",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/npc_backstory.json",
-    "staleness_cadence_key": "npc_backstory",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "events",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "typed_data",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/events.json",
-    "staleness_cadence_key": "events",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "settlements",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "typed_data",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/settlements.json",
-    "staleness_cadence_key": "settlements",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "worlds",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "map_data",
-    "owner_role": "World-Merger",
-    "coverage_axes_ref": "assets/dimensions/worlds.json",
-    "staleness_cadence_key": "worlds",
-    "no_debt_age_only": true
-  },
-  {
     "class_id": "bestiary",
     "class_kind": "open",
     "temporal_mode": "continuous",
@@ -105,7 +15,7 @@
     "no_debt_age_only": true
   },
   {
-    "class_id": "flora",
+    "class_id": "civil_engineering",
     "class_kind": "open",
     "temporal_mode": "continuous",
     "work_modes": [
@@ -115,68 +25,8 @@
     ],
     "representation_form": "typed_data",
     "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/flora.json",
-    "staleness_cadence_key": "flora",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "personas",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "prose",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/personas.json",
-    "staleness_cadence_key": "personas",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "factions",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "typed_data",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/factions.json",
-    "staleness_cadence_key": "factions",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "sites",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "map_data",
-    "owner_role": "World-Merger",
-    "coverage_axes_ref": "assets/dimensions/sites.json",
-    "staleness_cadence_key": "sites",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "missions",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "typed_data",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/missions.json",
-    "staleness_cadence_key": "missions",
+    "coverage_axes_ref": "assets/dimensions/civil_engineering.json",
+    "staleness_cadence_key": "civil_engineering",
     "no_debt_age_only": true
   },
   {
@@ -225,22 +75,17 @@
     "no_debt_age_only": true
   },
   {
-    "class_id": "physics",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
+    "class_id": "endings_matrix",
+    "class_kind": "finite",
+    "temporal_mode": "once_and_done",
     "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
+      "bounded"
     ],
-    "representation_form": "typed_data",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/physics.json",
-    "staleness_cadence_key": "physics",
-    "no_debt_age_only": true
+    "representation_form": "graph",
+    "owner_role": "World-Merger"
   },
   {
-    "class_id": "mobility",
+    "class_id": "events",
     "class_kind": "open",
     "temporal_mode": "continuous",
     "work_modes": [
@@ -250,53 +95,8 @@
     ],
     "representation_form": "typed_data",
     "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/mobility.json",
-    "staleness_cadence_key": "mobility",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "hardware",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "typed_data",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/hardware.json",
-    "staleness_cadence_key": "hardware",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "rune_magic",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "typed_data",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/rune_magic.json",
-    "staleness_cadence_key": "rune_magic",
-    "no_debt_age_only": true
-  },
-  {
-    "class_id": "first_contact",
-    "class_kind": "open",
-    "temporal_mode": "continuous",
-    "work_modes": [
-      "augmentation",
-      "discovery",
-      "parked"
-    ],
-    "representation_form": "typed_data",
-    "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/first_contact.json",
-    "staleness_cadence_key": "first_contact",
+    "coverage_axes_ref": "assets/dimensions/events.json",
+    "staleness_cadence_key": "events",
     "no_debt_age_only": true
   },
   {
@@ -315,6 +115,66 @@
     "no_debt_age_only": true
   },
   {
+    "class_id": "factions",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/factions.json",
+    "staleness_cadence_key": "factions",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "first_contact",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/first_contact.json",
+    "staleness_cadence_key": "first_contact",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "flora",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/flora.json",
+    "staleness_cadence_key": "flora",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "hardware",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/hardware.json",
+    "staleness_cadence_key": "hardware",
+    "no_debt_age_only": true
+  },
+  {
     "class_id": "interactions",
     "class_kind": "open",
     "temporal_mode": "continuous",
@@ -330,7 +190,17 @@
     "no_debt_age_only": true
   },
   {
-    "class_id": "civil_engineering",
+    "class_id": "lane_specs",
+    "class_kind": "finite",
+    "temporal_mode": "once_and_done",
+    "work_modes": [
+      "bounded"
+    ],
+    "representation_form": "prose",
+    "owner_role": "Narrative"
+  },
+  {
+    "class_id": "missions",
     "class_kind": "open",
     "temporal_mode": "continuous",
     "work_modes": [
@@ -340,8 +210,158 @@
     ],
     "representation_form": "typed_data",
     "owner_role": "Narrative",
-    "coverage_axes_ref": "assets/dimensions/civil_engineering.json",
-    "staleness_cadence_key": "civil_engineering",
+    "coverage_axes_ref": "assets/dimensions/missions.json",
+    "staleness_cadence_key": "missions",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "mobility",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/mobility.json",
+    "staleness_cadence_key": "mobility",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "npc_backstory",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "prose",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/npc_backstory.json",
+    "staleness_cadence_key": "npc_backstory",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "personas",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "prose",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/personas.json",
+    "staleness_cadence_key": "personas",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "physics",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/physics.json",
+    "staleness_cadence_key": "physics",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "protagonist",
+    "class_kind": "finite",
+    "temporal_mode": "once_and_done",
+    "work_modes": [
+      "bounded"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Systems"
+  },
+  {
+    "class_id": "rune_magic",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/rune_magic.json",
+    "staleness_cadence_key": "rune_magic",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "settlements",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Narrative",
+    "coverage_axes_ref": "assets/dimensions/settlements.json",
+    "staleness_cadence_key": "settlements",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "sites",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "map_data",
+    "owner_role": "World-Merger",
+    "coverage_axes_ref": "assets/dimensions/sites.json",
+    "staleness_cadence_key": "sites",
+    "no_debt_age_only": true
+  },
+  {
+    "class_id": "storyline_spine",
+    "class_kind": "finite",
+    "temporal_mode": "once_and_done",
+    "work_modes": [
+      "bounded"
+    ],
+    "representation_form": "graph",
+    "owner_role": "World-Merger"
+  },
+  {
+    "class_id": "vertical_slices",
+    "class_kind": "finite",
+    "temporal_mode": "once_and_done",
+    "work_modes": [
+      "bounded"
+    ],
+    "representation_form": "typed_data",
+    "owner_role": "Systems"
+  },
+  {
+    "class_id": "worlds",
+    "class_kind": "open",
+    "temporal_mode": "continuous",
+    "work_modes": [
+      "augmentation",
+      "discovery",
+      "parked"
+    ],
+    "representation_form": "map_data",
+    "owner_role": "World-Merger",
+    "coverage_axes_ref": "assets/dimensions/worlds.json",
+    "staleness_cadence_key": "worlds",
     "no_debt_age_only": true
   },
   {

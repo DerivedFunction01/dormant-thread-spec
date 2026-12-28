@@ -22,7 +22,7 @@ Every analysis verdict rests on a pin block for the corpus it read, recorded wit
 
 ## (d) Scheduling definition
 
-Dispatch precedence, tick cadences per role, and the anti-starvation bound, all declared in `loop/config.json` (shape: `loop/config.example.json`). Roles and their order are contract (`roles/schedule-roles.md`); cadences are configuration and are not hardcoded in any contract document. A schedule that exists only as prose in a plan is the old corpus's failure repeated.
+Dispatch precedence, tick cadences per role, and the anti-starvation bound, all declared in `loop/config.json` (shape: `loop/config.example.json`). Roles are contract in the roles place (`docs/roles.md`) and their order in the loop-flow place (`docs/loop-flow.md`); cadences are configuration and are not hardcoded in any contract document. A schedule that exists only as prose in a plan is the old corpus's failure repeated.
 
 The recurring governance acts these contracts create (dimension challenges, completeness-map upkeep, re-pins and their propagation acts, regeneration checks) are dispatched work in the governance dispatch class (`governance` in `enums/vocabularies.json`, `dispatch_source`), with capacity reserved for that class in the loop config's dispatch declaration. An obligation with no dispatch class and no reserved capacity is recorded as an unstaffed intention, not landed as an obligation.
 

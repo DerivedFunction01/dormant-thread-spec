@@ -1,0 +1,1188 @@
+{
+  "meta": {
+    "slice_id": "SLICE-03-ACT2-REGIONAL-LOOPS",
+    "slice_title": "Act 2 Regional Loops: Zones 5-6 Settlements, Seed Bank, T2-T4 Power Ladder, Comm Stage & Edict Ratchet",
+    "act_scope": "ACT_2_CORE (Zones 5, 6, 6M; post-crossing regional loops)",
+    "schema_version": "1.0",
+    "target_exit_node": "N-A2-REGIONAL-LOOP-COMPLETE",
+    "pre_code_only": true,
+    "source_manifest": [
+      {
+        "label": "DORMANT-THREAD-DEADLINE",
+        "role": "Sole authoritative deadline anchor (extended to 2026-12-28T20:38:00-05:00)",
+        "source_ref": "predecessor corpus: DORMANT-THREAD-DEADLINE"
+      },
+      {
+        "label": "CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+        "role": "Physics, mass, Act 1 vs Act 2 zone lock",
+        "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK"
+      },
+      {
+        "label": "LANE-C v18 (r16 live, 71,798 B)",
+        "role": "Zone 5/6 resources, Sec 4.5 Tier 2 economy table, Sec 5.2 T0-T4 ladder, 0.60x arbitrage guard, DT-RLY-TIER-01",
+        "source_ref": "predecessor corpus: LANE-C v18 (r16 live, 71,798 B)"
+      },
+      {
+        "label": "LANE-K v28 (r16 live, 95,613 B)",
+        "role": "5 settlement archetypes, comm_stage, S-01..S-04 branches, Sec 11-12 arrival bands & variable-N cast, DT-ACT2-ARRIVAL-01, DT-ACT2-GUILD-01",
+        "source_ref": "predecessor corpus: LANE-K v28 (r16 live, 95,613 B)"
+      },
+      {
+        "label": "LANE-E merged v8.10 (r16 live, 94,044 B)",
+        "role": "edict_cooldown_ticks >= 3, emergency_ratchet_level cap 3, overdrive bands, NO_SHARED_LEXICON hooks, DT-OUTPOST-AUTO-01, DT-BASE-CEILING-01, DT-RLY-ENV-01",
+        "source_ref": "predecessor corpus: LANE-E merged v8.10 (r16 live, 94,044 B)"
+      },
+      {
+        "label": "LANE-L merged v8 (r15 live, 18,577 B)",
+        "role": "Variable-N anchor cast, N-FC-17/N-FC-19 return-zone unlock guards, First Contact non-freeze rule, DT-OUTPOST-AUTO-01",
+        "source_ref": "predecessor corpus: LANE-L merged v8 (r15 live, 18,577 B)"
+      },
+      {
+        "label": "LANE-F merged v9.7 (r16 live, 93,525 B)",
+        "role": "DT-RLY-TIER-01 (5 relay archetypes), DT-PWR-ALT-01 (non-solar/wind outpost power), DT-BASE-CEILING-01, DT-RLY-ENV-01",
+        "source_ref": "predecessor corpus: LANE-F merged v9.7 (r16 live, 93,525 B)"
+      },
+      {
+        "label": "LANE-I merged v8 (r16 live, 36,260 B)",
+        "role": "DT-OUTPOST-AUTO-01 (T0 +0.01/d, T1 +0.05/d), DT-BASE-CEILING-01 (MODULAR_NODE_ONLY 4 m x 4 m CAMP-05 pads), DT-RLY-ENV-01 (12/18/22 m/s wind, 1.2 kg lightning rod)",
+        "source_ref": "predecessor corpus: LANE-I merged v8 (r16 live, 36,260 B)"
+      }
+    ],
+    "last_refreshed_manifest": "2026-12-26-r16",
+    "challenge_log_snapshot": "Snapshot 127 (2026-12-26T04:21:25-05:00)",
+    "ssot_refs": {
+      "module": "dormant_thread_ssot.py",
+      "sha256": "aeaa0aeb513519e75eaf2727e2a65d155c057efe90fe696e298b8eb83c8a8984",
+      "schema_version": "1.1.0",
+      "symbols": {
+        "battery_capacity_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:84",
+        "battery_start_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_start_wh:85",
+        "damaged_solar_peak_w": "dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:88",
+        "day0_throttled_compute_ceiling_w": "dormant_thread_ssot.py:PowerThermalSpec.day0_throttled_compute_ceiling_w:89",
+        "p_avionics_nominal_w": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:90",
+        "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:98",
+        "comm_stage_range": "dormant_thread_ssot.py:COMM_STAGE_RANGE:77",
+        "seed_bank_travel_bounds": "dormant_thread_ssot.py:SEED_BANK_TRAVEL_BOUNDS:223",
+        "starter_seed_lockbox": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:216"
+      },
+      "source_ref": "assets/constants.json"
+    },
+    "reconciliation_note": "2026-12-27 Pass 2 SSOT remediation: bound constants to dormant_thread_ssot.py v1.1.0 (declared-absent: predecessor Drive document, retired); added battery_wh >= abs(wh_delta) preconditions on 16 unguarded Wh-consuming verbs; fixed comm_stage domain 0..4 to 0..3; clarified N-A2-FAIL-OVERDRIVE-FAULT terminal recovery contract; aligned seed_bank_lot_yield_kg to SEED_BANK_TRAVEL_BOUNDS.",
+    "deadline_ref": "archive/DORMANT-THREAD-DEADLINE-2026-12-28.md"
+  },
+  "variables": {
+    "current_node": {
+      "region": "R1_scene_and_node",
+      "type": "string",
+      "domain": [
+        "N-A2-Z5-CAUSEWAY",
+        "N-A2-FRONTIER-HAMLETS",
+        "N-A2-GUILD-CITY",
+        "N-A2-ACADEMY-ENCLAVE",
+        "N-A2-CONTESTED-MARCH",
+        "N-A2-AFTERMATH-CAMP",
+        "N-A2-Z6M-RIDGE-SCREE",
+        "N-A2-REGIONAL-LOOP-COMPLETE",
+        "N-A2-FAIL-OVERDRIVE-FAULT"
+      ],
+      "category": "progress_stat",
+      "initial_value": "N-A2-Z5-CAUSEWAY",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L96-108",
+        "note": "5 contrasting Act 2 settlement archetypes plus Zone 5 entry and uninhabited Zone 6M wreck"
+      }
+    },
+    "day": {
+      "region": "R2_calendar_and_env",
+      "type": "int",
+      "domain": "0..120",
+      "category": "env_state",
+      "initial_value": 10,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5.2",
+        "note": "Continuous 120-day 4-season Act 2 calendar"
+      }
+    },
+    "time_slot": {
+      "region": "R2_calendar_and_env",
+      "type": "enum",
+      "domain": [
+        "DAWN",
+        "DAY",
+        "DUSK",
+        "NIGHT"
+      ],
+      "category": "env_state",
+      "initial_value": "DAY",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 6",
+        "note": "4-slot day cycle on 6.0 hr macro_world_tick cadence"
+      }
+    },
+    "ambient_c": {
+      "region": "R2_calendar_and_env",
+      "type": "float",
+      "domain": "-10.0..30.0",
+      "category": "env_state",
+      "initial_value": 19.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "L387",
+        "note": "Zone 6 mild ambient +15 C to +24 C"
+      }
+    },
+    "battery_wh": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..564.0",
+      "category": "resource_pool",
+      "initial_value": 420.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4.5 & Sec 5.2",
+        "note": "Mid-game portable pack Wh reserve inside Tier 2 Act 2 hub loop"
+      }
+    },
+    "inventory_kg": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..35.0",
+      "category": "resource_pool",
+      "initial_value": 14.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Mass budget",
+        "note": "Field load carrying seed packets, copper wire, and reagents"
+      }
+    },
+    "overdrive_stress_pct": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..100.0",
+      "category": "resource_pool",
+      "initial_value": 25.0,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SRX18-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1.2",
+        "note": "0-69% nominal, 70-99% fatigue wear band, 100% fault shutdown"
+      }
+    },
+    "act_2_boundary_crossed": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        true,
+        false
+      ],
+      "category": "system_contract",
+      "initial_value": true,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1 L39",
+        "note": "True upon Act 2 entry; unlocks multi-region settlements and First Contact"
+      }
+    },
+    "comm_stage": {
+      "region": "R4_narrative_flags",
+      "type": "int",
+      "domain": "0..3",
+      "category": "progress_stat",
+      "initial_value": 1,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 2.1 L77-90 vs Ending E1 L169",
+        "note": "Resolved off-by-one: 4 stages numbered 0, 1, 2, 3 matching Four-Stage heading, slice_06, and Ending E1 (comm_stage == 3)."
+      },
+      "ssot_ref": "dormant_thread_ssot.py:COMM_STAGE_RANGE:77"
+    },
+    "edict_cooldown_ticks": {
+      "region": "R4_narrative_flags",
+      "type": "int",
+      "domain": "0..3",
+      "category": "system_contract",
+      "initial_value": 3,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SRX18-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1.1",
+        "note": "Minimum 3 macro ticks (18.0 hr) between emergency edicts in the same polity"
+      }
+    },
+    "emergency_ratchet_level": {
+      "region": "R4_narrative_flags",
+      "type": "int",
+      "domain": "0..3",
+      "category": "progress_stat",
+      "initial_value": 0,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SRX18-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1.1",
+        "note": "Capped at 3; de-escalates via 3-of-4 Civic Council vote or 3 surplus ticks"
+      }
+    },
+    "post_N_A1_08_return_visit": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        true,
+        false
+      ],
+      "category": "progress_stat",
+      "initial_value": false,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SEAM-S2-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 2",
+        "note": "Gates DIRECT First Contact on return visits to N-FC-17 and N-FC-19"
+      }
+    },
+    "seed_bank_lot_yield_kg": {
+      "region": "R3_power_and_body",
+      "type": "float",
+      "domain": "0.0..50.0",
+      "category": "resource_pool",
+      "initial_value": 0.0,
+      "status": "unspecified",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4.5",
+        "note": "Seed bank germination yield and byproduct ratios per biome remain unquantified in LANE-C v7"
+      },
+      "ssot_ref": "dormant_thread_ssot.py:SEED_BANK_TRAVEL_BOUNDS:223"
+    },
+    "unrest_idx": {
+      "region": "R5_threat_and_acoustics",
+      "type": "int",
+      "domain": "0..100",
+      "category": "env_state",
+      "initial_value": 38,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-WORLD-SIM-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 11.2 L511",
+        "note": "QUIET_EQUILIBRIUM arrival band (< 45) for Act 2 baseline"
+      }
+    },
+    "acoustic_db": {
+      "region": "R5_threat_and_acoustics",
+      "type": "float",
+      "domain": "0.0..120.0",
+      "category": "env_state",
+      "initial_value": 32.0,
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 11.3",
+        "note": "Baseline ambient acoustics during Act 2 settlement transit"
+      }
+    }
+  },
+  "scenes_and_nodes": {
+    "N-A2-Z5-CAUSEWAY": {
+      "zone_id": "ZONE_5_MISTED_TIMBERLAND",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Flooded causeways and timberland approach into inhabited Zone 6 basin; IP67 gating enforced.",
+      "reversible_verbs": [
+        "V-CHECK-SEED-MANIFEST"
+      ],
+      "state_verbs": [
+        "V-TRAVERSE-Z5-TO-HAMLETS",
+        "V-TRAVERSE-Z5-TO-SCREE"
+      ],
+      "exits": [
+        "N-A2-FRONTIER-HAMLETS",
+        "N-A2-Z6M-RIDGE-SCREE"
+      ],
+      "entry_guards": [
+        "act_2_boundary_crossed == true"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "L131-147",
+        "note": "Zone 5 early Act 2 timberland and causeway"
+      }
+    },
+    "N-A2-FRONTIER-HAMLETS": {
+      "zone_id": "REGION_FRONTIER_HAMLETS",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Frontier border village with split-log palisade, Elder Corin boundary stones, and axiom comm_stage 0-1 onboarding.",
+      "reversible_verbs": [
+        "V-CHECK-LEXICON-POSTURE"
+      ],
+      "state_verbs": [
+        "V-AXIOM-DEMO-COMM",
+        "V-TRAVEL-HAMLETS-TO-GUILD",
+        "V-TRAVEL-HAMLETS-TO-AFTERMATH"
+      ],
+      "exits": [
+        "N-A2-GUILD-CITY",
+        "N-A2-AFTERMATH-CAMP"
+      ],
+      "entry_guards": [
+        "act_2_boundary_crossed == true"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L99-100",
+        "note": "Low prosperity, high taboo fear"
+      }
+    },
+    "N-A2-GUILD-CITY": {
+      "zone_id": "REGION_GUILD_CITY",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "High-bureaucracy limestone trade city hosting Tier 2 economy hub, 0.60x arbitrage guard, and escrow charters.",
+      "reversible_verbs": [
+        "V-INSPECT-ARBITRAGE-LEDGER"
+      ],
+      "state_verbs": [
+        "V-ESCROW-RECIPE-CHARTER",
+        "V-TRAVEL-GUILD-TO-ACADEMY",
+        "V-TRAVEL-GUILD-TO-CONTESTED"
+      ],
+      "exits": [
+        "N-A2-ACADEMY-ENCLAVE",
+        "N-A2-CONTESTED-MARCH"
+      ],
+      "entry_guards": [
+        "act_2_boundary_crossed == true"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L101-102",
+        "note": "High prosperity, high bureaucracy"
+      }
+    },
+    "N-A2-ACADEMY-ENCLAVE": {
+      "zone_id": "REGION_ACADEMY_ENCLAVE",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Basalt lecture rings and scriptoria evaluating teaching_balance and balanced glossary disputation.",
+      "reversible_verbs": [
+        "V-CHECK-GLOSSARY-BALANCE"
+      ],
+      "state_verbs": [
+        "V-COMPLETE-REGIONAL-LOOP",
+        "V-TRIGGER-OVERDRIVE-EMERGENCY"
+      ],
+      "exits": [
+        "N-A2-REGIONAL-LOOP-COMPLETE",
+        "N-A2-FAIL-OVERDRIVE-FAULT"
+      ],
+      "entry_guards": [
+        "act_2_boundary_crossed == true"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L103-104",
+        "note": "High knowledge, rigid dogma"
+      }
+    },
+    "N-A2-CONTESTED-MARCH": {
+      "zone_id": "REGION_CONTESTED_MARCH",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Scarcity-bound active border outpost hosting S-03 logistics relief and war-state monitoring.",
+      "reversible_verbs": [
+        "V-CHECK-CONVOY-STATUS"
+      ],
+      "state_verbs": [
+        "V-DELIVER-RELIEF-PACK",
+        "V-RETURN-CONTESTED-TO-GUILD"
+      ],
+      "exits": [
+        "N-A2-AFTERMATH-CAMP",
+        "N-A2-GUILD-CITY"
+      ],
+      "entry_guards": [
+        "act_2_boundary_crossed == true"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L105-106",
+        "note": "High danger, acute scarcity"
+      }
+    },
+    "N-A2-AFTERMATH-CAMP": {
+      "zone_id": "REGION_AFTERMATH_CAMP",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": false,
+      "summary": "Recovering refugee camp with cistern tarps, ration lockers, and seed-bank relief hooks.",
+      "reversible_verbs": [
+        "V-CHECK-RATION-LOCKER"
+      ],
+      "state_verbs": [
+        "V-PLANT-SEED-LOT",
+        "V-RETURN-AFTERMATH-TO-HAMLETS"
+      ],
+      "exits": [
+        "N-A2-FRONTIER-HAMLETS",
+        "N-A2-REGIONAL-LOOP-COMPLETE"
+      ],
+      "entry_guards": [
+        "act_2_boundary_crossed == true"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L107-108",
+        "note": "Recovering, moral friction"
+      }
+    },
+    "N-A2-Z6M-RIDGE-SCREE": {
+      "zone_id": "ZONE_6M_RIDGE_SCREE",
+      "act": 2,
+      "sapients_allowed": false,
+      "is_terminal": false,
+      "summary": "Uninhabited Kilopower 10 kWe wreck ridge strictly separated from inhabited Zone 6 valleys.",
+      "reversible_verbs": [
+        "V-SCAN-KILOPOWER-RAD"
+      ],
+      "state_verbs": [
+        "V-RETURN-SCREE-TO-CAUSEWAY"
+      ],
+      "exits": [
+        "N-A2-Z5-CAUSEWAY"
+      ],
+      "entry_guards": [
+        "act_2_boundary_crossed == true"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1 L40",
+        "note": "Zone 6 separation enforced; no inhabited settlement on wreck ridge"
+      }
+    },
+    "N-A2-REGIONAL-LOOP-COMPLETE": {
+      "zone_id": "REGION_ACADEMY_ENCLAVE",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "Completed Act 2 regional loop with verified settlement visits, Tier 2 economy balance, and non-frozen anchor cast.",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4 & Sec 12.2",
+        "note": "Act 2 loop target exit node for slice validation"
+      }
+    },
+    "N-A2-FAIL-OVERDRIVE-FAULT": {
+      "zone_id": "REGION_ACADEMY_ENCLAVE",
+      "act": 2,
+      "sapients_allowed": true,
+      "is_terminal": true,
+      "summary": "Forced stand-down / cooldown fault state triggered when overdrive_stress_pct hits 100%.",
+      "reversible_verbs": [],
+      "state_verbs": [],
+      "exits": [],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1.2",
+        "note": "100% stress mandatory offline cooldown / fault state"
+      },
+      "recovery_note": "Terminal fault stand-down state when overdrive_stress_pct reaches 100%; exits are intentionally empty pending pre-commit autosave rollback or cooldown reset per LANE-E Sec 1.2.",
+      "pre_commit_autosave_recovery": true
+    }
+  },
+  "verbs_and_transitions": [
+    {
+      "verb_id": "V-CHECK-SEED-MANIFEST",
+      "from_scene": "N-A2-Z5-CAUSEWAY",
+      "to_scene": "N-A2-Z5-CAUSEWAY",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4.5",
+        "note": "Read-only manifest inspection"
+      }
+    },
+    {
+      "verb_id": "V-TRAVERSE-Z5-TO-HAMLETS",
+      "from_scene": "N-A2-Z5-CAUSEWAY",
+      "to_scene": "N-A2-FRONTIER-HAMLETS",
+      "slot_cost": 1,
+      "wh_delta": -32.0,
+      "kg_delta": 0.0,
+      "db_peak": 36.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "act_2_boundary_crossed == true",
+        "battery_wh >= 32.0"
+      ],
+      "effects": [
+        "day += 0"
+      ],
+      "failure_edge": "NONE",
+      "status": "unspecified",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L99",
+        "note": "Per-region travel slot cost not yet tabled in LANE-C/K; placeholder 1-slot hop tagged unspecified"
+      }
+    },
+    {
+      "verb_id": "V-TRAVERSE-Z5-TO-SCREE",
+      "from_scene": "N-A2-Z5-CAUSEWAY",
+      "to_scene": "N-A2-Z6M-RIDGE-SCREE",
+      "slot_cost": 1,
+      "wh_delta": -45.0,
+      "kg_delta": 0.0,
+      "db_peak": 40.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "act_2_boundary_crossed == true",
+        "battery_wh >= 45.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1 L40",
+        "note": "Access uninhabited Kilopower wreck ridge"
+      }
+    },
+    {
+      "verb_id": "V-SCAN-KILOPOWER-RAD",
+      "from_scene": "N-A2-Z6M-RIDGE-SCREE",
+      "to_scene": "N-A2-Z6M-RIDGE-SCREE",
+      "slot_cost": 0,
+      "wh_delta": -2.0,
+      "kg_delta": 0.0,
+      "db_peak": 12.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 2.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 5.2 T4",
+        "note": "Passive sensor check of T4 Kilopower 10 kWe wreck"
+      }
+    },
+    {
+      "verb_id": "V-RETURN-SCREE-TO-CAUSEWAY",
+      "from_scene": "N-A2-Z6M-RIDGE-SCREE",
+      "to_scene": "N-A2-Z5-CAUSEWAY",
+      "slot_cost": 1,
+      "wh_delta": -30.0,
+      "kg_delta": 0.0,
+      "db_peak": 35.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 30.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1 L40",
+        "note": "Return to Zone 5 causeway"
+      }
+    },
+    {
+      "verb_id": "V-CHECK-LEXICON-POSTURE",
+      "from_scene": "N-A2-FRONTIER-HAMLETS",
+      "to_scene": "N-A2-FRONTIER-HAMLETS",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SRX18-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3.1",
+        "note": "Check NO_SHARED_LEXICON mismatch posture"
+      }
+    },
+    {
+      "verb_id": "V-AXIOM-DEMO-COMM",
+      "from_scene": "N-A2-FRONTIER-HAMLETS",
+      "to_scene": "N-A2-FRONTIER-HAMLETS",
+      "slot_cost": 1,
+      "wh_delta": -10.0,
+      "kg_delta": 0.0,
+      "db_peak": 22.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "comm_stage <= 1",
+        "battery_wh >= 10.0"
+      ],
+      "effects": [
+        "comm_stage = 2"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 2.1 L80-85",
+        "note": "Physical axiom demo advances comm_stage from 1 to 2"
+      }
+    },
+    {
+      "verb_id": "V-TRAVEL-HAMLETS-TO-GUILD",
+      "from_scene": "N-A2-FRONTIER-HAMLETS",
+      "to_scene": "N-A2-GUILD-CITY",
+      "slot_cost": 1,
+      "wh_delta": -28.0,
+      "kg_delta": 0.0,
+      "db_peak": 34.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 28.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "unspecified",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L101",
+        "note": "Regional hop between Hamlets and Guild City"
+      }
+    },
+    {
+      "verb_id": "V-TRAVEL-HAMLETS-TO-AFTERMATH",
+      "from_scene": "N-A2-FRONTIER-HAMLETS",
+      "to_scene": "N-A2-AFTERMATH-CAMP",
+      "slot_cost": 1,
+      "wh_delta": -26.0,
+      "kg_delta": 0.0,
+      "db_peak": 32.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 26.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "unspecified",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L107",
+        "note": "Regional hop between Hamlets and Aftermath Camp"
+      }
+    },
+    {
+      "verb_id": "V-INSPECT-ARBITRAGE-LEDGER",
+      "from_scene": "N-A2-GUILD-CITY",
+      "to_scene": "N-A2-GUILD-CITY",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4.5 L552",
+        "note": "Verify <= 0.60x scrap/sellback arbitrage guard"
+      }
+    },
+    {
+      "verb_id": "V-ESCROW-RECIPE-CHARTER",
+      "from_scene": "N-A2-GUILD-CITY",
+      "to_scene": "N-A2-GUILD-CITY",
+      "slot_cost": 1,
+      "wh_delta": -15.0,
+      "kg_delta": -1.5,
+      "db_peak": 25.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 15.0"
+      ],
+      "effects": [
+        "comm_stage = 3"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-01"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4 S-01 L121",
+        "note": "Escrow recipes to Guild clerks, unlocking formal trade charter and comm_stage = 3"
+      }
+    },
+    {
+      "verb_id": "V-TRAVEL-GUILD-TO-ACADEMY",
+      "from_scene": "N-A2-GUILD-CITY",
+      "to_scene": "N-A2-ACADEMY-ENCLAVE",
+      "slot_cost": 1,
+      "wh_delta": -24.0,
+      "kg_delta": 0.0,
+      "db_peak": 28.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 24.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L103",
+        "note": "Travel from Guild City to Academy Enclave"
+      }
+    },
+    {
+      "verb_id": "V-TRAVEL-GUILD-TO-CONTESTED",
+      "from_scene": "N-A2-GUILD-CITY",
+      "to_scene": "N-A2-CONTESTED-MARCH",
+      "slot_cost": 1,
+      "wh_delta": -38.0,
+      "kg_delta": 0.0,
+      "db_peak": 42.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 38.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L105",
+        "note": "Travel from Guild City to Contested March"
+      }
+    },
+    {
+      "verb_id": "V-CHECK-CONVOY-STATUS",
+      "from_scene": "N-A2-CONTESTED-MARCH",
+      "to_scene": "N-A2-CONTESTED-MARCH",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 12.3",
+        "note": "Check finite-window convoy commitment"
+      }
+    },
+    {
+      "verb_id": "V-DELIVER-RELIEF-PACK",
+      "from_scene": "N-A2-CONTESTED-MARCH",
+      "to_scene": "N-A2-AFTERMATH-CAMP",
+      "slot_cost": 1,
+      "wh_delta": -35.0,
+      "kg_delta": -3.0,
+      "db_peak": 38.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 35.0"
+      ],
+      "effects": [
+        "unrest_idx -= 5"
+      ],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4 S-03 L140",
+        "note": "Divert wire/water/packs to relief settlements"
+      }
+    },
+    {
+      "verb_id": "V-RETURN-CONTESTED-TO-GUILD",
+      "from_scene": "N-A2-CONTESTED-MARCH",
+      "to_scene": "N-A2-GUILD-CITY",
+      "slot_cost": 1,
+      "wh_delta": -36.0,
+      "kg_delta": 0.0,
+      "db_peak": 38.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 36.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L101",
+        "note": "Return route to Guild City"
+      }
+    },
+    {
+      "verb_id": "V-CHECK-RATION-LOCKER",
+      "from_scene": "N-A2-AFTERMATH-CAMP",
+      "to_scene": "N-A2-AFTERMATH-CAMP",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L108",
+        "note": "Inspect shared firewood rationing lockers"
+      }
+    },
+    {
+      "verb_id": "V-PLANT-SEED-LOT",
+      "from_scene": "N-A2-AFTERMATH-CAMP",
+      "to_scene": "N-A2-REGIONAL-LOOP-COMPLETE",
+      "slot_cost": 1,
+      "wh_delta": -12.0,
+      "kg_delta": -1.0,
+      "db_peak": 20.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 12.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "unspecified",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4.5",
+        "note": "Seed-bank germination yield unquantified in LANE-C v7"
+      }
+    },
+    {
+      "verb_id": "V-RETURN-AFTERMATH-TO-HAMLETS",
+      "from_scene": "N-A2-AFTERMATH-CAMP",
+      "to_scene": "N-A2-FRONTIER-HAMLETS",
+      "slot_cost": 1,
+      "wh_delta": -25.0,
+      "kg_delta": 0.0,
+      "db_peak": 30.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 25.0"
+      ],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 3 L99",
+        "note": "Return route to Frontier Hamlets"
+      }
+    },
+    {
+      "verb_id": "V-CHECK-GLOSSARY-BALANCE",
+      "from_scene": "N-A2-ACADEMY-ENCLAVE",
+      "to_scene": "N-A2-ACADEMY-ENCLAVE",
+      "slot_cost": 0,
+      "wh_delta": 0.0,
+      "kg_delta": 0.0,
+      "db_peak": 0.0,
+      "reversible": true,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [],
+      "effects": [],
+      "failure_edge": "NONE",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4 S-01 L122",
+        "note": "Verify balanced teaching_balance (-40 to +40)"
+      }
+    },
+    {
+      "verb_id": "V-COMPLETE-REGIONAL-LOOP",
+      "from_scene": "N-A2-ACADEMY-ENCLAVE",
+      "to_scene": "N-A2-REGIONAL-LOOP-COMPLETE",
+      "slot_cost": 1,
+      "wh_delta": -10.0,
+      "kg_delta": 0.0,
+      "db_peak": 18.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 10.0"
+      ],
+      "effects": [],
+      "failure_edge": "N-A2-FAIL-OVERDRIVE-FAULT",
+      "status": "canonical",
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 4 & Sec 12.2",
+        "note": "Complete Act 2 regional loop verification beat"
+      }
+    },
+    {
+      "verb_id": "V-TRIGGER-OVERDRIVE-EMERGENCY",
+      "from_scene": "N-A2-ACADEMY-ENCLAVE",
+      "to_scene": "N-A2-FAIL-OVERDRIVE-FAULT",
+      "slot_cost": 1,
+      "wh_delta": -60.0,
+      "kg_delta": 0.0,
+      "db_peak": 55.0,
+      "reversible": false,
+      "input_schema_defined": true,
+      "diegetic_ux_defined": true,
+      "preconditions": [
+        "battery_wh >= 60.0"
+      ],
+      "effects": [
+        "overdrive_stress_pct = 100.0"
+      ],
+      "failure_edge": "N-A2-FAIL-OVERDRIVE-FAULT",
+      "status": "canonical",
+      "linked_dt_ids": [
+        "DT-SRX18-02"
+      ],
+      "provenance": {
+        "doc_id": "declared-absent: predecessor Drive document, retired",
+        "location": "Sec 1.2",
+        "note": "Test 100% overdrive stress mandatory cooldown fault"
+      }
+    }
+  ],
+  "economy_ticks": {
+    "slot_order": [
+      "DAWN",
+      "DAY",
+      "DUSK",
+      "NIGHT"
+    ],
+    "slot_hours": 6.0,
+    "sources_w": {
+      "tier2_act2_hub_daily_faucet_eq": 520.0,
+      "tier2_windfall_16x_faucet_eq": 832.0,
+      "t2_thermopile_fuel_cell_w": 2000.0,
+      "t3_gasifier_isru_bus_w": 6000.0,
+      "t4_kilopower_fsp_w": 10000.0,
+      "slot_solar_factor": {
+        "DAWN": 0.25,
+        "DAY": 1.0,
+        "DUSK": 0.25,
+        "NIGHT": 0.0
+      }
+    },
+    "sinks_w": {
+      "tier2_act2_hub_soft_sink_eq": 120.0,
+      "tier2_act2_hub_hard_sink_eq": 380.0,
+      "tier2_windfall_hard_sink_15x_eq": 570.0,
+      "arbitrage_sellback_ratio_cap": 0.6,
+      "edict_cooldown_ticks_min": 3
+    },
+    "claims_to_verify": [
+      {
+        "claim_id": "CLM-A2-ECON-01",
+        "source": "LANE-C v7 Sec 4.5 L536-541",
+        "description": "Tier 2 Act 2 Trade Hub steady net flow = 520 - (120 + 380) = +20 (+3.8%); windfall 1.6x/1.5x = 832 - (120 + 570) = +142.",
+        "linked_dt_ids": [
+          "DT-REQ-02"
+        ]
+      },
+      {
+        "claim_id": "CLM-A2-ARBITRAGE-01",
+        "source": "LANE-C v7 Sec 4.5 L552",
+        "description": "Zero-friction arbitrage guard caps round-trip scrap/sellback ratio at <= 0.60x (>= 40% irreversible loss).",
+        "linked_dt_ids": [
+          "DT-REQ-02"
+        ]
+      },
+      {
+        "claim_id": "CLM-A2-POWER-LADDER",
+        "source": "LANE-C v7 Sec 5.2 L608-610",
+        "description": "T2 (2.0-4.0 kW), T3 (6.0-8.0 kW), T4 (10.0-40.0 kW) bridge Act 2 power progression smoothly.",
+        "linked_dt_ids": [
+          "DT-RIP-PWR-02"
+        ]
+      }
+    ]
+  },
+  "cross_lane_checks": [
+    {
+      "check_id": "XL-S3-01",
+      "constant_name": "comm_stage_header_vs_defined_stages",
+      "lane_values": {
+        "LANE_K_v7_L77": "Four-Stage Communication Ladder (comm_stage, integer 0 to 3)",
+        "LANE_K_v7_L78_L90": "Defines 4 stages numbered 0, 1, 2, 3 (no Stage 4 defined)",
+        "LANE_K_v7_L169_E1": "comm_stage == 3"
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-01"
+      ],
+      "note": "Resolved to 0..3 (4 stages: 0, 1, 2, 3) via dormant_thread_ssot.py COMM_STAGE_RANGE matching Four-Stage heading and slice_06.",
+      "ssot_ref": "dormant_thread_ssot.py:COMM_STAGE_RANGE:77"
+    },
+    {
+      "check_id": "XL-S3-02",
+      "constant_name": "act2_regional_travel_slot_cost_and_seed_bank_yield",
+      "lane_values": {
+        "LANE_C_v7_Sec4_5": "Aggregate Tier 2 hub flow 520 faucet / 120 soft / 380 hard (+20 net), <= 0.60x sellback cap",
+        "LANE_K_v7_Sec3": "5 contrasting settlement archetypes defined qualitatively",
+        "per_route_slot_cost_and_seed_yield": "UNSPECIFIED"
+      },
+      "status": "unspecified",
+      "linked_dt_ids": [
+        "DT-SEAM-S3-02"
+      ],
+      "note": "No numeric per-route travel slot table or seed-bank germination/byproduct yield table across the 5 Act 2 settlements.",
+      "ssot_ref": "dormant_thread_ssot.py:SEED_BANK_TRAVEL_BOUNDS:223"
+    },
+    {
+      "check_id": "XL-S3-03",
+      "constant_name": "edict_cooldown_ticks_and_overdrive_bands",
+      "lane_values": {
+        "LANE_E_v6_ADD_Sec1": "edict_cooldown_ticks >= 3 (18.0 hr), emergency_ratchet_level cap 3, overdrive 0-69 / 70-99 / 100%",
+        "LANE_L_v7_ADD_Sec3": "edict_cooldown_ticks >= 3 (18.0 hr), overdrive 0-69 / 70-99 / 100%",
+        "LANE_K_v7_Sec11_3": "edict_cooldown_ticks >= 3 (18.0 hr), overdrive 0-69 / 70-99 / 100%"
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-SRX18-02"
+      ],
+      "note": "Exact parity across LANE-E v6 add, LANE-L v7 add, and LANE-K v7."
+    },
+    {
+      "check_id": "XL-S3-04",
+      "constant_name": "act2_closed_verified_outpost_relay_arrival_contracts",
+      "lane_values": {
+        "DT-ACT2-ARRIVAL-01": "Cluster D P1 timing-gated arrival state machine, 6 settlement profiles, VC-ARR-01 to VC-ARR-06",
+        "DT-ACT2-GUILD-01": "Cluster D P2 guild rank ladder 0..9, legal_status / monopoly_threat, 24-entity raid contract",
+        "DT-OUTPOST-AUTO-01": "Cluster E S116 PASS (LANE-E v8.7 Sec 31 / LANE-I v8.7 Sec 29 / LANE-L v8.7 Sec 28: T0 +0.01/d, T1 +0.05/d)",
+        "DT-RLY-TIER-01": "PASS across LANE-F v9.5 Sec 22, LANE-D v15 Sec 17.2, LANE-C v15 Sec 16.4, LANE-B v8.9 Sec 14.26.3",
+        "DT-PWR-ALT-01": "PASS across LANE-F v9.5 Sec 23, LANE-G v9.5 Sec 23, LANE-B v8.9 Sec 14.26.3",
+        "DT-BASE-CEILING-01": "Cluster E S116 PASS (MODULAR_NODE_ONLY, 4 m x 4 m CAMP-05 pads, VC-BASE-01)",
+        "DT-RLY-ENV-01": "Cluster E S116 PASS (wind envelope 12 / 18 / 22 m/s, 1.2 kg lightning rod)"
+      },
+      "status": "match",
+      "linked_dt_ids": [
+        "DT-ACT2-ARRIVAL-01",
+        "DT-ACT2-GUILD-01",
+        "DT-OUTPOST-AUTO-01",
+        "DT-RLY-TIER-01",
+        "DT-PWR-ALT-01",
+        "DT-BASE-CEILING-01",
+        "DT-RLY-ENV-01"
+      ],
+      "note": "Provenance hydrated from CHALLENGE-LOG Snapshot 127 without altering or masking open seam flags DT-SEAM-S3-01 (comm_stage) or DT-SEAM-S3-02 (seed_bank_lot_yield_kg)."
+    }
+  ]
+}

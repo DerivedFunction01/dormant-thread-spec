@@ -1,19 +1,68 @@
 {
   "form_factor": "bipedal humanoid",
+  "mass_class": "light_inspection_humanoid_33.8kg_unshielded_37.86kg_shielded",
   "dimensions": {
+    "unshielded_dry_mass_kg": 33.8,
+    "shielded_dry_mass_kg": 37.86,
+    "faraday_enclosure_mass_kg": 4.06,
+    "faraday_shielding_db_min": 85.0,
+    "faraday_aperture_mm_max": 0.4,
+    "continuous_safe_payload_kg": 8.0,
+    "burst_overload_payload_kg": 14.0,
+    "burst_overload_throttle_s": 90.0,
+    "articulated_arms": 2,
+    "act2_silhouette": "armored knight humanoid",
+    "battery_capacity_wh": 564.0,
+    "battery_start_wh": 380.0,
+    "p_avionics_nominal_w": 12.5,
+    "p_avionics_min_w": 11.0,
+    "p_avionics_max_w": 14.0,
+    "transport_wh_per_km_shielded": 30.93,
+    "transport_wh_per_km_unshielded": 27.95,
+    "max_tractive_pull_dry_basalt_n_unshielded": 238.7,
+    "max_tractive_pull_dry_basalt_n_shielded": 267.4,
     "height_m": 1.72,
-    "arms": 2,
     "degrees_of_freedom_per_arm": 6
   },
   "starting_state": {
-    "mana_status": "mana-inert at minute zero",
-    "silhouette_progression": "armored knight silhouette reachable from Act 2"
+    "zone": "ZONE_0_CRATER",
+    "act": "ACT_1",
+    "mana_state": "mana_inert",
+    "mana_compute_origin": "UNSET_ACT1",
+    "act_2_boundary_crossed": false,
+    "faraday_sealed": true,
+    "faraday_passive_cooling_derate_pct": -25.0,
+    "battery_start_wh": 380.0,
+    "local_flash_gb": 64.0,
+    "telemetry_ring_buffer_mb": 64.0,
+    "auxiliary_quadruped_allowed": true,
+    "auxiliary_quadruped_note": "Quadrupeds are strictly separate auxiliary bots or drones, never the Prime Body (ADR-002)."
   },
   "superseded_pairs": [
     {
       "superseded_term": "quadruped",
-      "scope": "Prime Body",
+      "scope": "prime_body",
       "canonical_term": "bipedal humanoid"
+    },
+    {
+      "superseded_term": "Spot-class quadruped",
+      "scope": "prime_body",
+      "canonical_term": "bipedal humanoid"
+    },
+    {
+      "superseded_term": "9.42 m/s^2",
+      "scope": "planetary_gravity",
+      "canonical_term": "9.81 m/s^2"
+    },
+    {
+      "superseded_term": "1.18 kg/m^3",
+      "scope": "sea_level_air_density",
+      "canonical_term": "1.225 kg/m^3"
+    },
+    {
+      "superseded_term": "20.43 kg",
+      "scope": "prime_body_continuous_payload",
+      "canonical_term": "8.0 kg"
     }
   ]
 }

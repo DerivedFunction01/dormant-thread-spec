@@ -1,0 +1,270 @@
+{
+  "act_phase": "ACT_2_SEEDBANK",
+  "edges": [
+    {
+      "Branch_Impact": "Bidirectional food transfer",
+      "Choice_Or_Condition": "Swap yeast/canning for smoked ferments",
+      "Edge_ID": "E-45",
+      "Irreversible_Cost": "None",
+      "Return_Ripple": "Caravan stamina boost",
+      "from": "N-SB-01",
+      "to": "N-SB-02"
+    },
+    {
+      "Branch_Impact": "Triggers invasive risk check",
+      "Choice_Or_Condition": "Inspect wetland runoff past farm terrace",
+      "Edge_ID": "E-47",
+      "Irreversible_Cost": "Possible blight damage",
+      "Return_Ripple": "Herbalist guild reaction",
+      "from": "N-SB-02",
+      "to": "N-SB-03"
+    },
+    {
+      "Branch_Impact": "Triggers seed monopoly squeeze",
+      "Choice_Or_Condition": "High wheat yield draws noble notice",
+      "Edge_ID": "E-48",
+      "Irreversible_Cost": "None",
+      "Return_Ripple": "Checkpoint confiscations",
+      "from": "N-SB-03",
+      "to": "N-SB-04"
+    },
+    {
+      "Branch_Impact": "Unlocks Capsule 14 haul",
+      "Choice_Or_Condition": "Expedition north for full 38 kg cryocase",
+      "Edge_ID": "E-50",
+      "Irreversible_Cost": "Heavy payload fatigue",
+      "Return_Ripple": "Region-wide seed buffer",
+      "from": "N-SB-04",
+      "to": "N-SB-05"
+    }
+  ],
+  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "flags": [
+    {
+      "Default_Value": "0.0",
+      "Domain": "0 to 2",
+      "Flag_Name": "bounty_tier",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "Guild recovery bounty escalation from impound or monopoly clashes.",
+      "Readers_Count": "6",
+      "Type": "int",
+      "Writers_Count": "9"
+    },
+    {
+      "Default_Value": "False",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "capsule_14_extracted",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Tracks 38.0 kg Zone 7A seed cryocase haul completion.",
+      "Readers_Count": "1",
+      "Type": "bool",
+      "Writers_Count": "1"
+    },
+    {
+      "Default_Value": "0.0",
+      "Domain": "0 to 3",
+      "Flag_Name": "comm_stage",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Deterministic 4-stage communication bootstrap ladder (zero LLM).",
+      "Readers_Count": "10",
+      "Type": "int",
+      "Writers_Count": "5"
+    },
+    {
+      "Default_Value": "UNSTARTED",
+      "Domain": "UNSTARTED / ENTRY / FORK_A / FORK_B / FAILED / RESOLVED",
+      "Flag_Name": "faction_quest_tier_scholar",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "[v24 DT-WLD-FQUEST-01, implemented-unverified] Act 2 scribal/library order and rune-guild questline spine state with unavailable-actor fallback.",
+      "Readers_Count": "2",
+      "Type": "enum",
+      "Writers_Count": "2"
+    },
+    {
+      "Default_Value": "20.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "grain_acceptance",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Cursed Zone 0 grain taboo meter; rises via blind taste test or famine.",
+      "Readers_Count": "7",
+      "Type": "int",
+      "Writers_Count": "2"
+    },
+    {
+      "Default_Value": "10.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "grief_debt",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Tracks lost lives, stripped predecessors, and failed winter aid.",
+      "Readers_Count": "7",
+      "Type": "int",
+      "Writers_Count": "13"
+    },
+    {
+      "Default_Value": "0.0",
+      "Domain": "0.0 to 1.0",
+      "Flag_Name": "invasive_risk",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Crossing 0.65 triggers native herb-terrace fungal blight.",
+      "Readers_Count": "1",
+      "Type": "float",
+      "Writers_Count": "1"
+    },
+    {
+      "Default_Value": "True",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "local_lore_preserved",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Turns FALSE if rapid Earth uplift erases folk rune and farm lore.",
+      "Readers_Count": "4",
+      "Type": "bool",
+      "Writers_Count": "5"
+    },
+    {
+      "Default_Value": "35.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "regional_hope",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Tracks settlement rebuilding progress across 120-day calendar.",
+      "Readers_Count": "10",
+      "Type": "int",
+      "Writers_Count": "11"
+    },
+    {
+      "Default_Value": "quarantined",
+      "Domain": "open_commons/guild_patent/noble_toll/quarantined",
+      "Flag_Name": "seed_monopoly_status",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "Drives bridge customs checkpoints and border smuggling ripples.",
+      "Readers_Count": "3",
+      "Type": "enum",
+      "Writers_Count": "8"
+    },
+    {
+      "Default_Value": "1.0",
+      "Domain": "0 to 3",
+      "Flag_Name": "spare_bodies_alive",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "INV-FLAG-04 (Lane K Sec 10, v5 implemented-unverified): clamped [0,3], default 1 standard / 0 hardcore; E3 overrides to 0.",
+      "Notes_Or_Conflict_Risk": "Reconciled to Lane C line 371 canonical default (1 standard / 0 hardcore; prior default 3 retired). Drops to 0 on total chassis loss or E3; triggers Act 1 beacon-eject scuttle / dock tow-back recovery (zero silent softlocks). [Cluster D slice DT-SIM-04, implemented-unverified]",
+      "Readers_Count": "6",
+      "Type": "int",
+      "Writers_Count": "3"
+    },
+    {
+      "Default_Value": "10.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "trust_score",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Cross-settlement deterministic trust delta counter.",
+      "Readers_Count": "5",
+      "Type": "int",
+      "Writers_Count": "24"
+    },
+    {
+      "Default_Value": "False",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "zone_0_quarantine_decoded",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Inverts Zone 0 from crash site to ancient damped anchor.",
+      "Readers_Count": "1",
+      "Type": "bool",
+      "Writers_Count": "3"
+    }
+  ],
+  "nodes": [
+    {
+      "Act_Phase": "ACT_2_SEEDBANK",
+      "Branch_Tag": "SEED_BANK",
+      "Entry_Condition": "comm_stage >= 1 and capsule_14_extracted == FALSE",
+      "Iteration_Note": "Seed bank must show soil pH friction (-40 to -70 percent germination without lime/ash).",
+      "Node_Type": "STORYLET",
+      "Outgoing_Edges": "E-45, E-46",
+      "Pacing_Depth": "STANDARD",
+      "Reads_Flags": "grain_acceptance, trust_score, comm_stage",
+      "Region_Zone": "REGION_FRONTIER_HAMLETS",
+      "Seed_Source": "Golden Kamuy + Dr. Stone",
+      "Summary_Beat": "Cursed Zone 0 Grain Taboo Trial: Opening the 1.4 kg starter vial reveals viable dwarf wheat and potato seed, yet conservative elders refuse silver-canister stalks until a trusted translator or skeptical baker runs a blind taste-test.",
+      "Unique_Asset_Kit": "1.4 kg insulated starter vial, stone bakehouse oven, clay fermentation crock, ash-liming bucket",
+      "Writes_Flags": "grain_acceptance, trust_score",
+      "id": "N-SB-01"
+    },
+    {
+      "Act_Phase": "ACT_2_SEEDBANK",
+      "Branch_Tag": "SEED_BANK",
+      "Entry_Condition": "N-SB-01 complete",
+      "Iteration_Note": "DEEPENED (:30 tick 2026-12-25, implemented-unverified): 3 deterministic hybrid ration cards with explicit tradeoff costs and shelf-life/aggro couplings (owner determinations). De-centered world ripple: frontier hamlets unilaterally begin trading surplus bricks to Contested March winter patrols after 12 in-game days even if the robot never returns.",
+      "Node_Type": "STORYLET",
+      "Outgoing_Edges": "E-47",
+      "Pacing_Depth": "DEEP",
+      "Reads_Flags": "grain_acceptance, local_lore_preserved",
+      "Region_Zone": "REGION_FRONTIER_HAMLETS",
+      "Seed_Source": "Golden Kamuy + Delicious in Dungeon",
+      "Summary_Beat": "Bidirectional Preservation and Culture Swap: Robot trades freeze-dried yeast and sterile canning notes for indigenous fungal salt-curing, smoked-brine racks, and mana-tolerant landrace seeds (grounded in USU-Apogee photoperiod condition: 65 to 75 days controlled vs. 100 to 135 days outdoor temperate Zone 6). Unlocks 3 concrete hybrid meal/ration cards: (1) Brine-Barley Hardtack (90-day damp shelf life, +15% cold-march stamina, 3-day curing rack batch; grain_acceptance >= 1), (2) Anaerobic Kelp-Rye Mash (+10% village winter morale, neutralizes Zone 2 grain mycotoxins, 14-day ferment, +10 m unsealed odor aggro; local_lore_preserved >= 1), and (3) Honeyed Malt Ration Brick (+25% ridge-pass burst exertion, lower hearth fuel burn, consumes scarce winter sugar; both flags >= 2).",
+      "Unique_Asset_Kit": "Smoked-brine curing rack, clay anaerobic ferment jars, dry yeast ampoule, wicker herb basket",
+      "Writes_Flags": "grain_acceptance, local_lore_preserved, regional_hope",
+      "id": "N-SB-02"
+    },
+    {
+      "Act_Phase": "ACT_2_SEEDBANK",
+      "Branch_Tag": "SEED_BANK",
+      "Entry_Condition": "N-SB-01 complete",
+      "Iteration_Note": "Shows grounded ecological risk rather than free magic farming.",
+      "Node_Type": "BRANCH",
+      "Outgoing_Edges": "E-48, E-49",
+      "Pacing_Depth": "STANDARD",
+      "Reads_Flags": "invasive_risk, regional_hope, faction_quest_tier_scholar",
+      "Region_Zone": "REGION_GUILD_CITY",
+      "Seed_Source": "Mushishi + Stationeers",
+      "Summary_Beat": "Soil Runoff & Invasive Blight Check: Uncontained Earth algae/legume wash entering wetlands pushes invasive_risk toward 0.65, threatening native herb terraces unless quarantined with charcoal ditches and ash bunds.",
+      "Unique_Asset_Kit": "Charcoal drainage trench, blighted herb terrace tray, glass runoff vial, herbalist chalk warning",
+      "Writes_Flags": "invasive_risk, grief_debt, trust_score",
+      "id": "N-SB-03"
+    },
+    {
+      "Act_Phase": "ACT_2_SEEDBANK",
+      "Branch_Tag": "SEED_BANK",
+      "Entry_Condition": "N-SB-01 complete and grain_acceptance >= 50",
+      "Iteration_Note": "DEEPENED (:30 tick, 2026-12-25): Entry charge = open agricultural exchange; Exit charge = contested seed patent and customs enforcement. Wires zone_0_quarantine_decoded (resolving 0-readers WARNING). 6-channel Ripple Ledger: rye/wheat price shifts, bridge tolls, contraband warrants, fallow-land treaties. Zero runtime LLM; photoperiod condition explicitly attached (DT-GRAD-03).",
+      "Node_Type": "BRANCH",
+      "Outgoing_Edges": "E-49, E-50",
+      "Pacing_Depth": "DEEP",
+      "Reads_Flags": "seed_monopoly_status, grain_acceptance, bounty_tier, zone_0_quarantine_decoded",
+      "Region_Zone": "REGION_GUILD_CITY",
+      "Seed_Source": "Ascendance of a Bookworm + Spice and Wolf",
+      "Summary_Beat": "Guild and Noble Seed Patent Squeeze (Act 2+): Once USU-Apogee dwarf wheat establishes yield advantage (65 to 75 days ONLY under controlled extended photoperiods; 100 to 135 days outdoor temperate field), guild factors attempt bridge-checkpoint toll monopolies, contraband seed-pouch confiscation, and requisition writs. Reading zone_0_quarantine_decoded flips policy posture from forbidden blight contraband to strategic fallow-land reserve.",
+      "Unique_Asset_Kit": "Lead seal press, confiscated burlap seed sacks, canal toll barrier, wax-bound monopoly ledger",
+      "Writes_Flags": "seed_monopoly_status, bounty_tier, regional_hope",
+      "id": "N-SB-04"
+    },
+    {
+      "Act_Phase": "ACT_2_SEEDBANK",
+      "Branch_Tag": "SEED_BANK",
+      "Entry_Condition": "act_2_boundary_crossed == TRUE and zone_0_quarantine_decoded == TRUE",
+      "Iteration_Note": "Strong physics-grounded bottleneck tying Mission Manifest to Act 2/3 survival.",
+      "Node_Type": "BOTTLENECK",
+      "Outgoing_Edges": "E-51, E-52",
+      "Pacing_Depth": "STANDARD",
+      "Reads_Flags": "spare_bodies_alive, capsule_14_extracted",
+      "Region_Zone": "ZONE_7A_APPROACH",
+      "Seed_Source": "Death Stranding + NASA MELiSSA",
+      "Summary_Beat": "Capsule 14 Cryocase Haul (38.0 kg): Extracting the full multi-tier Mars seed vault exceeds the 8.0 kg continuous payload limit, forcing wheeled-sled engineering, split-crate trips, or subagent team haulage across scree.",
+      "Unique_Asset_Kit": "38 kg multi-tier cryocase, orbital relay debris, collapsible haul sled, split-crate harness",
+      "Writes_Flags": "capsule_14_extracted, regional_hope",
+      "id": "N-SB-05"
+    }
+  ],
+  "source": "graph/storyline.json"
+}

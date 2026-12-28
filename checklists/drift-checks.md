@@ -27,3 +27,11 @@ Run in the gate. Each item names its register row in `docs/generation-and-lint.m
 - [ ] Out-of-repo pointer scan (L-24): zero normative pointers resolving outside the repo.
 - [ ] JSON printed form (L-25): every authored JSON file stands pretty-printed, and every scripted writer emits the printed form from its emit call; no single-line JSON beyond a bare empty container.
 - [ ] Prompt-literal scan (L-26): zero ticket IDs, slice names, freeze lists, or snapshot labels inside role trigger prompt strings, checked against the board and ledger vocabularies (map row D9).
+
+## DRIFT-* Class Mapping
+
+Each reconciliation drift class maps explicitly to register rows, failure codes, and active detectors:
+
+- [ ] `DRIFT-CONCURRENT-TALLY`: Maps to `L-13` (tally in prose), `L-19` (round substance telemetry), and `F11` / `F12` audit checks. Active check: generate counts directly from `ledger/defects.jsonl` via `ledger/ledger.py`, `data/slices/`, and `graph/storyline.json` rather than carrying hand-tallied prose counts across concurrent docs.
+- [ ] `DRIFT-CONST-MISMATCH`: Maps to `L-02` (restated literal), `L-03` / `L-03S` (superseded-term pairs), `L-08` (vocabulary closure), `L-23` (restated dynamic value), `D1` / `D3` (SSOT constants such as `comm_stage` `0..3` and `mana_compute_origin` `UNSET_ACT1`), and `D7` (ADR-002 bipedal humanoid Prime Body). Active check: `sim/dormant_thread_ssot.py` self-check, tightened `sim/dt_sim_validator.py` (`GM_P6_QUADRUPED_PLAYER`), and tightened `tools/gate/check.py` (`L-03S`).
+- [ ] `DRIFT-DOC-STALE-REF`: Maps to `L-01` (sentinel resolution), `L-12` (index completeness), `L-14` (addendum form), and `L-24` (out-of-repo pointer scan). Active check: repo-wide static scan verifying zero Google Drive IDs, zero Drive/Docs URLs, and zero runtime dependencies on loose Drive documents.

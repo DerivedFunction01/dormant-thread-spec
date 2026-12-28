@@ -1,0 +1,1008 @@
+{
+  "counts": {
+    "edges": 98,
+    "flags": 122,
+    "nodes": 62
+  },
+  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "nodes": [
+    {
+      "act_phase": "ACT_1",
+      "branch_tag": "SPINE",
+      "id": "N-A1-01",
+      "in_edges": [],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-01",
+        "E-02"
+      ],
+      "reads_flags": "spare_bodies_alive",
+      "region_zone": "ZONE_0_CRATER",
+      "writes_flags": "fc_chassis_wear, retro_reframe_anomaly_logged"
+    },
+    {
+      "act_phase": "ACT_1",
+      "branch_tag": "SPINE",
+      "id": "N-A1-02",
+      "in_edges": [
+        "E-01"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-03"
+      ],
+      "reads_flags": "fc_chassis_wear",
+      "region_zone": "ZONE_0_CRATER",
+      "writes_flags": "forensic_ledger_complete, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, epistemic_provenance_tag"
+    },
+    {
+      "act_phase": "ACT_1",
+      "branch_tag": "SPINE",
+      "id": "N-A1-03",
+      "in_edges": [
+        "E-02",
+        "E-03"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-04",
+        "E-05"
+      ],
+      "reads_flags": "spare_bodies_alive",
+      "region_zone": "ZONE_1_APPROACH",
+      "writes_flags": "fc_chassis_wear, z1_village_archetype, clue_contradiction_pairs_logged"
+    },
+    {
+      "act_phase": "ACT_1",
+      "branch_tag": "SPINE",
+      "id": "N-A1-04",
+      "in_edges": [
+        "E-04"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-06",
+        "E-07"
+      ],
+      "reads_flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, z1_village_archetype, deduction_gate_status",
+      "region_zone": "ZONE_2_HAMLET_RUIN",
+      "writes_flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, deduction_gate_status, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, ecological_taboo_violation_count, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged"
+    },
+    {
+      "act_phase": "ACT_1",
+      "branch_tag": "SPINE",
+      "id": "N-A1-05",
+      "in_edges": [
+        "E-05",
+        "E-06"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-08"
+      ],
+      "reads_flags": "forensic_ledger_complete",
+      "region_zone": "ZONE_2_HAMLET_RUIN",
+      "writes_flags": "rune_vm_mastery_tier, check_outcome_audit_state, act1_log_breadcrumbs_read"
+    },
+    {
+      "act_phase": "ACT_1",
+      "branch_tag": "SPINE",
+      "id": "N-A1-06",
+      "in_edges": [
+        "E-07",
+        "E-08"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-09",
+        "E-10"
+      ],
+      "reads_flags": "rune_vm_mastery_tier, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known",
+      "region_zone": "ZONE_3_SPLIT_HULL",
+      "writes_flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged"
+    },
+    {
+      "act_phase": "ACT_1",
+      "branch_tag": "SPINE",
+      "id": "N-A1-07",
+      "in_edges": [
+        "E-09"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-11"
+      ],
+      "reads_flags": "spare_bodies_alive, predecessor_threads_resolved, core_interlock_state, memory_prune_callback_state",
+      "region_zone": "ZONE_3_SPLIT_HULL",
+      "writes_flags": "predecessor_threads_resolved, spare_bodies_alive, grief_debt, mana_compute_origin, core_interlock_state, memory_prune_callback_state, act1_log_breadcrumbs_read, conservation_flaw_acknowledged, act1_log_contradictions_resolved, epistemic_provenance_tag, pruned_aux_fallback_triggered"
+    },
+    {
+      "act_phase": "ACT_1",
+      "branch_tag": "SPINE",
+      "id": "N-A1-08",
+      "in_edges": [
+        "E-10",
+        "E-11"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-12",
+        "E-13",
+        "E-14",
+        "E-15",
+        "E-16",
+        "E-17",
+        "E-74",
+        "E-75",
+        "E-76",
+        "E-77",
+        "E-78"
+      ],
+      "reads_flags": "forensic_ledger_complete, rune_vm_mastery_tier, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated",
+      "region_zone": "ZONE_4_PASS",
+      "writes_flags": "zone_0_quarantine_decoded, act_2_boundary_crossed, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, fc_posture_mode, blackout_vault_unlocked, dry_fit_verified, check_outcome_audit_state, act1_log_breadcrumbs_read, abandonment_timeline_reconstructed, relig_schism_exposure_tier, arch_stratigraphy_traces_logged"
+    },
+    {
+      "act_phase": "ACT_3_FINALE",
+      "branch_tag": "ENDING_E1",
+      "id": "N-END-E1",
+      "in_edges": [
+        "E-58"
+      ],
+      "node_type": "FINALE",
+      "out_edges": [],
+      "reads_flags": "act_2_boundary_crossed, comm_stage, teaching_balance, forensic_ledger_complete, zone_7b_damper_balanced, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, pragmatic_referent_class, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, stalemate_fallback_triggered, sidearc_aqueduct_charter_state, cast_conflict_triangle_state, first_contact_polity_first_seen, cross_lane_aftermath_ripple_tier, fquest_dialogue_token_count, pruned_aux_fallback_triggered, ending_stress_case_verified, sidearc_collision_state, retro_reframe_anomaly_logged, prior_run_signature_matched, archive_forgery_links_verified, town03_watermark_dispute_state, arch_fall_cause_verified, town02_pulp_ledger_verified, town05_seal_registry_verified, y26_hearing_credibility_penalty, town04_relay_carbon_verified, act3_faction_debt_tier, prev_loop_ending_variant, opposing_loop_pair_detected",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "pod_archive_sovereignty, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, stalemate_fallback_triggered, prev_loop_ending_variant, opposing_loop_pair_detected"
+    },
+    {
+      "act_phase": "ACT_3_FINALE",
+      "branch_tag": "ENDING_E2",
+      "id": "N-END-E2",
+      "in_edges": [
+        "E-61"
+      ],
+      "node_type": "FINALE",
+      "out_edges": [],
+      "reads_flags": "act_2_boundary_crossed, kilopower_secured, forensic_ledger_complete, zone_7b_isolation_seals_installed, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, stalemate_fallback_triggered, sidearc_scriptorium_schism_state, first_contact_polity_first_seen, cross_lane_aftermath_ripple_tier, fquest_sanction_fork_state, golden_path_blocked_count, retro_reframe_anomaly_logged, prior_run_signature_matched, archive_forgery_links_verified, town03_watermark_dispute_state, arch_fall_cause_verified, town02_pulp_ledger_verified, town05_seal_registry_verified, y26_hearing_credibility_penalty, town04_relay_carbon_verified, act3_faction_debt_tier, prev_loop_ending_variant, opposing_loop_pair_detected",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "pod_archive_sovereignty, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, stalemate_fallback_triggered, prev_loop_ending_variant, opposing_loop_pair_detected"
+    },
+    {
+      "act_phase": "ACT_3_FINALE",
+      "branch_tag": "ENDING_E3",
+      "id": "N-END-E3",
+      "in_edges": [
+        "E-64"
+      ],
+      "node_type": "FINALE",
+      "out_edges": [],
+      "reads_flags": "act_2_boundary_crossed, teaching_balance, regional_hope, grief_debt, zone_7b_power_shunt_complete, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, sidearc_scriptorium_schism_state, cast_conflict_triangle_state, cross_lane_aftermath_ripple_tier, golden_path_blocked_count, retro_reframe_anomaly_logged, prior_run_signature_matched, archive_forgery_links_verified, arch_fall_cause_verified, town02_pulp_ledger_verified, town05_seal_registry_verified, y26_hearing_credibility_penalty, town04_relay_carbon_verified, act3_faction_debt_tier, prev_loop_ending_variant, opposing_loop_pair_detected",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "spare_bodies_alive, pod_archive_sovereignty, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, prev_loop_ending_variant, opposing_loop_pair_detected"
+    },
+    {
+      "act_phase": "ACT_3_FINALE",
+      "branch_tag": "ENDING_E4",
+      "id": "N-END-E4",
+      "in_edges": [
+        "E-67"
+      ],
+      "node_type": "FINALE",
+      "out_edges": [],
+      "reads_flags": "act_2_boundary_crossed, rune_vm_mastery_tier, predecessor_threads_resolved, zone_7b_hybrid_migration_committed, mana_compute_origin, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, pragmatic_referent_class, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, sidearc_aqueduct_charter_state, act2_pacing_recovery_beats_completed, cross_lane_aftermath_ripple_tier, myth_schism_link_verified, ending_stress_case_verified, retro_reframe_anomaly_logged, prior_run_signature_matched, arch_fall_cause_verified, act3_faction_debt_tier, prev_loop_ending_variant, opposing_loop_pair_detected",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "pod_archive_sovereignty, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, prev_loop_ending_variant, opposing_loop_pair_detected"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-01",
+      "in_edges": [
+        "E-12"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-18",
+        "E-22",
+        "E-72"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_age_class, fc_health_state, fc_chassis_wear, fc_magic_training, fc_isolation_origin, memory_prune_callback_state, cast_depth_anchor_state, anchor_promotion_guard_state, init_seed_axes_reachable, pragmatic_referent_class, act1_log_breadcrumbs_read, abandonment_timeline_reconstructed, epistemic_provenance_tag, prev_loop_ending_variant",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "fc_recovery_outcome, comm_stage, trust_score, teaching_balance, fc_readiness_delay_days, fc_imprint_ratio, fc_world_fog_level, memory_prune_callback_state, check_outcome_audit_state, cast_depth_anchor_state, anchor_promotion_guard_state, init_seed_axes_reachable, pragmatic_referent_class, disambiguation_assay_steps, first_contact_polity_first_seen"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-02",
+      "in_edges": [
+        "E-13"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-19",
+        "E-23"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_social_rank, fc_chassis_wear, fc_rumor_tier, fc_isolation_origin, fc_readiness_delay_days, memory_prune_callback_state, cast_depth_anchor_state, residue_mismatch_verified, pragmatic_referent_class, disambiguation_assay_steps",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "fc_power_balance, fc_rumor_tier, trust_score, memory_prune_callback_state, check_outcome_audit_state, pragmatic_referent_class, disambiguation_assay_steps, cast_conflict_triangle_state, first_contact_polity_first_seen, fquest_dialogue_token_count"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-03",
+      "in_edges": [
+        "E-14"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-20"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_social_rank, fc_chassis_wear, fc_magic_training, fc_isolation_origin, dry_fit_verified, memory_prune_callback_state, cast_depth_anchor_state, anchor_promotion_guard_state, pragmatic_referent_class, disambiguation_assay_steps, ecological_taboo_violation_count, relig_shrine_traces_logged, relig_schism_exposure_tier, arch_stratigraphy_traces_logged",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "fc_power_balance, bounty_tier, seed_monopoly_status, fc_world_fog_level, memory_prune_callback_state, check_outcome_audit_state, pragmatic_referent_class, disambiguation_assay_steps, rumor_hop_decay_tier, archive_forgery_links_verified, town03_watermark_dispute_state, arch_fall_cause_verified, town02_pulp_ledger_verified"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-04",
+      "in_edges": [
+        "E-15"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-21",
+        "E-27",
+        "E-73"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_social_rank, fc_rumor_tier, fc_magic_training, fc_isolation_origin, fc_posture_mode, pragmatic_referent_class, disambiguation_assay_steps, abandonment_timeline_reconstructed, act1_log_contradictions_resolved, act1_red_herring_eliminated, town03_watermark_dispute_state, arch_stratigraphy_traces_logged",
+      "region_zone": "REGION_ACADEMY_ENCLAVE",
+      "writes_flags": "trust_score, seed_monopoly_status, teaching_balance, fc_readiness_delay_days, fc_imprint_ratio, fc_world_fog_level, sidearc_scriptorium_schism_state, act2_pacing_recovery_beats_completed, sidearc_clock_expiry_day, archive_forgery_links_verified, arch_fall_cause_verified, town05_seal_registry_verified, town04_relay_carbon_verified"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-05",
+      "in_edges": [
+        "E-16"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-28"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_social_rank, fc_recovery_outcome, fc_isolation_origin, fc_readiness_delay_days",
+      "region_zone": "REGION_AFTERMATH_CAMP",
+      "writes_flags": "fc_rumor_tier, trust_score, grief_debt"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "DIVERGENCE_DEAD",
+      "id": "N-FC-06",
+      "in_edges": [
+        "E-22",
+        "E-69"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-24"
+      ],
+      "reads_flags": "fc_recovery_outcome, fc_social_rank, trust_score, fc_readiness_delay_days, fc_world_fog_level, memory_prune_callback_state",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "presumed_dead_return_state, trust_score, regional_hope, fc_rumor_tier, memory_prune_callback_state"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "DIVERGENCE_DEAD",
+      "id": "N-FC-07",
+      "in_edges": [
+        "E-24"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-25",
+        "E-26"
+      ],
+      "reads_flags": "presumed_dead_return_state, fc_social_rank, bounty_tier, fc_readiness_delay_days, fc_imprint_ratio, fc_world_fog_level",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "presumed_dead_return_state, seed_monopoly_status, grief_debt"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "DIVERGENCE_DEAD",
+      "id": "N-FC-08",
+      "in_edges": [
+        "E-25"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-29"
+      ],
+      "reads_flags": "presumed_dead_return_state, fc_chassis_wear, fc_rumor_tier, fc_imprint_ratio, fc_world_fog_level, boundary_contact_mode, pod_archive_sovereignty, fc_posture_mode, pragmatic_referent_class, rumor_hop_decay_tier, first_contact_polity_first_seen",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "presumed_dead_return_state, bounty_tier, trust_score, player_window_disposition, guild_rank_id, legal_status, cross_lane_aftermath_ripple_tier"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "DIVERGENCE_SOLO",
+      "id": "N-FC-09",
+      "in_edges": [
+        "E-17"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-30"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_health_state, fc_recovery_outcome, fc_isolation_origin, fc_readiness_delay_days",
+      "region_zone": "ZONE_4_PASS",
+      "writes_flags": "solo_forensic_entry_state, forensic_ledger_complete, grief_debt"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "DIVERGENCE_SOLO",
+      "id": "N-FC-10",
+      "in_edges": [
+        "E-30",
+        "E-95"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-31",
+        "E-32"
+      ],
+      "reads_flags": "solo_forensic_entry_state, forensic_ledger_complete, fc_chassis_wear, fc_world_fog_level, fc_imprint_ratio",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "solo_forensic_entry_state, trust_score, fc_rumor_tier, grief_debt"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-11",
+      "in_edges": [
+        "E-18",
+        "E-19",
+        "E-31",
+        "E-70",
+        "E-88"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-33"
+      ],
+      "reads_flags": "trust_score, comm_stage, fc_imprint_ratio, fc_readiness_delay_days",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "comm_stage, trust_score"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-12",
+      "in_edges": [
+        "E-33"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-34"
+      ],
+      "reads_flags": "comm_stage, trust_score, memory_prune_callback_state",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "comm_stage, teaching_balance, memory_prune_callback_state"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-13",
+      "in_edges": [
+        "E-72"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-69",
+        "E-70"
+      ],
+      "reads_flags": "fc_readiness_delay_days, fc_magic_training, fc_isolation_origin, fc_imprint_ratio",
+      "region_zone": "ZONE_4_PASS",
+      "writes_flags": "fc_imprint_ratio, fc_world_fog_level, fc_rumor_tier, teaching_balance"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-14",
+      "in_edges": [
+        "E-73"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-71"
+      ],
+      "reads_flags": "fc_readiness_delay_days, fc_magic_training, fc_isolation_origin, fc_world_fog_level",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "fc_imprint_ratio, fc_world_fog_level, local_lore_preserved, trust_score"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-15",
+      "in_edges": [
+        "E-74"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-79",
+        "E-80"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_catalyst_type, fc_chassis_wear, fc_power_balance, boundary_contact_mode",
+      "region_zone": "ZONE_4_PASS",
+      "writes_flags": "fc_catalyst_type, boundary_interaction_state, fc_recovery_outcome, bounty_tier, trust_score, boundary_contact_mode"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-16",
+      "in_edges": [
+        "E-75"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-81",
+        "E-82"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_catalyst_type, fc_health_state, fc_isolation_origin, boundary_contact_mode",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "fc_catalyst_type, boundary_interaction_state, fc_recovery_outcome, trust_score, fc_readiness_delay_days, boundary_contact_mode"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-17",
+      "in_edges": [
+        "E-76"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-83",
+        "E-84"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_catalyst_type, fc_magic_training, rune_vm_mastery_tier, boundary_contact_mode",
+      "region_zone": "ZONE_3_SPLIT_HULL",
+      "writes_flags": "fc_catalyst_type, boundary_interaction_state, fc_recovery_outcome, fc_world_fog_level, fc_imprint_ratio, boundary_contact_mode"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-18",
+      "in_edges": [
+        "E-77"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-85",
+        "E-86"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_catalyst_type, fc_social_rank, fc_rumor_tier, boundary_contact_mode",
+      "region_zone": "ZONE_4_PASS",
+      "writes_flags": "fc_catalyst_type, boundary_interaction_state, fc_recovery_outcome, fc_return_state, grief_debt, boundary_contact_mode"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-19",
+      "in_edges": [
+        "E-78"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-87",
+        "E-88"
+      ],
+      "reads_flags": "act_2_boundary_crossed, fc_catalyst_type, fc_age_class, fc_chassis_wear, boundary_contact_mode",
+      "region_zone": "ZONE_1_APPROACH",
+      "writes_flags": "fc_catalyst_type, boundary_interaction_state, fc_return_state, comm_stage, fc_rumor_tier, boundary_contact_mode"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-20",
+      "in_edges": [
+        "E-86",
+        "E-87"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-89"
+      ],
+      "reads_flags": "fc_return_state, fc_social_rank, fc_readiness_delay_days, fc_world_fog_level",
+      "region_zone": "REGION_AFTERMATH_CAMP",
+      "writes_flags": "fc_return_state, trust_score, fc_rumor_tier"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-21",
+      "in_edges": [
+        "E-79"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-90",
+        "E-91"
+      ],
+      "reads_flags": "fc_return_state, boundary_interaction_state, bounty_tier, fc_social_rank",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "fc_return_state, bounty_tier, trust_score, fc_rumor_tier"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-22",
+      "in_edges": [
+        "E-81"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-92"
+      ],
+      "reads_flags": "fc_return_state, fc_readiness_delay_days, fc_world_fog_level, fc_social_rank",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "fc_return_state, trust_score, seed_monopoly_status"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-23",
+      "in_edges": [
+        "E-85"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-93",
+        "E-94"
+      ],
+      "reads_flags": "fc_return_state, boundary_interaction_state, fc_imprint_ratio, fc_isolation_origin",
+      "region_zone": "ZONE_3_SPLIT_HULL",
+      "writes_flags": "fc_return_state, local_lore_preserved, trust_score"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-24",
+      "in_edges": [
+        "E-80"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-95",
+        "E-96"
+      ],
+      "reads_flags": "fc_return_state, fc_health_state, fc_recovery_outcome, forensic_ledger_complete, boundary_contact_mode",
+      "region_zone": "ZONE_4_PASS",
+      "writes_flags": "fc_return_state, forensic_ledger_complete, fc_rumor_tier, grief_debt"
+    },
+    {
+      "act_phase": "ACT_2_FC",
+      "branch_tag": "FIRST_CONTACT",
+      "id": "N-FC-25",
+      "in_edges": [
+        "E-83"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-97",
+        "E-98"
+      ],
+      "reads_flags": "fc_return_state, fc_social_rank, bounty_tier, fc_world_fog_level, boundary_contact_mode",
+      "region_zone": "REGION_CONTESTED_MARCH",
+      "writes_flags": "fc_return_state, bounty_tier, trust_score, regional_hope"
+    },
+    {
+      "act_phase": "ACT_2_TRAVEL",
+      "branch_tag": "MULTI_REGION",
+      "id": "N-MR-01",
+      "in_edges": [
+        "E-23",
+        "E-34",
+        "E-82",
+        "E-96"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-35",
+        "E-36"
+      ],
+      "reads_flags": "comm_stage, regional_hope, grain_acceptance, fc_readiness_delay_days, fc_world_fog_level, fc_imprint_ratio",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "regional_hope, teaching_balance"
+    },
+    {
+      "act_phase": "ACT_2_TRAVEL",
+      "branch_tag": "MULTI_REGION",
+      "id": "N-MR-02",
+      "in_edges": [
+        "E-20",
+        "E-26",
+        "E-29",
+        "E-36",
+        "E-71",
+        "E-90",
+        "E-92"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-37",
+        "E-38"
+      ],
+      "reads_flags": "comm_stage, bounty_tier, seed_monopoly_status, fc_world_fog_level, fc_imprint_ratio",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "trust_score, seed_monopoly_status"
+    },
+    {
+      "act_phase": "ACT_2_TRAVEL",
+      "branch_tag": "MULTI_REGION",
+      "id": "N-MR-03",
+      "in_edges": [
+        "E-21",
+        "E-37",
+        "E-84"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-39",
+        "E-40",
+        "E-68"
+      ],
+      "reads_flags": "comm_stage, teaching_balance, rune_vm_mastery_tier",
+      "region_zone": "REGION_ACADEMY_ENCLAVE",
+      "writes_flags": "teaching_balance, rune_vm_mastery_tier, local_lore_preserved"
+    },
+    {
+      "act_phase": "ACT_2_TRAVEL",
+      "branch_tag": "MULTI_REGION",
+      "id": "N-MR-04",
+      "in_edges": [
+        "E-97"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-41",
+        "E-42"
+      ],
+      "reads_flags": "regional_hope, grief_debt, teaching_balance",
+      "region_zone": "REGION_CONTESTED_MARCH",
+      "writes_flags": "grief_debt, regional_hope, bounty_tier"
+    },
+    {
+      "act_phase": "ACT_2_TRAVEL",
+      "branch_tag": "MULTI_REGION",
+      "id": "N-MR-05",
+      "in_edges": [
+        "E-28",
+        "E-32",
+        "E-41",
+        "E-89",
+        "E-93"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-43",
+        "E-44"
+      ],
+      "reads_flags": "grief_debt, regional_hope, grain_acceptance",
+      "region_zone": "REGION_AFTERMATH_CAMP",
+      "writes_flags": "grief_debt, regional_hope, trust_score, buffer_stock_state"
+    },
+    {
+      "act_phase": "ACT_2_RIPPLE",
+      "branch_tag": "RETURN_RIPPLE",
+      "id": "N-RR-01",
+      "in_edges": [
+        "E-46"
+      ],
+      "node_type": "RETURN_RIPPLE",
+      "out_edges": [
+        "E-53"
+      ],
+      "reads_flags": "grain_acceptance, fc_recovery_outcome, regional_hope",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "regional_hope, trust_score"
+    },
+    {
+      "act_phase": "ACT_2_RIPPLE",
+      "branch_tag": "RETURN_RIPPLE",
+      "id": "N-RR-02",
+      "in_edges": [
+        "E-49",
+        "E-91",
+        "E-98"
+      ],
+      "node_type": "RETURN_RIPPLE",
+      "out_edges": [
+        "E-54"
+      ],
+      "reads_flags": "bounty_tier, seed_monopoly_status, fc_rumor_tier, faction_quest_tier_civil",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "bounty_tier, seed_monopoly_status"
+    },
+    {
+      "act_phase": "ACT_2_RIPPLE",
+      "branch_tag": "RETURN_RIPPLE",
+      "id": "N-RR-03",
+      "in_edges": [
+        "E-44"
+      ],
+      "node_type": "RETURN_RIPPLE",
+      "out_edges": [
+        "E-55"
+      ],
+      "reads_flags": "regional_hope, grief_debt, grain_acceptance, buffer_stock_state",
+      "region_zone": "REGION_AFTERMATH_CAMP",
+      "writes_flags": "regional_hope, grief_debt"
+    },
+    {
+      "act_phase": "ACT_2_BRANCH",
+      "branch_tag": "S-01_ACCORD",
+      "id": "N-S1-01",
+      "in_edges": [
+        "E-38",
+        "E-53"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-56"
+      ],
+      "reads_flags": "comm_stage, trust_score, local_lore_preserved, cast_depth_anchor_state, town02_pulp_ledger_verified",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "comm_stage, trust_score, seed_monopoly_status, cast_depth_anchor_state, faction_quest_tier_civil, cast_conflict_triangle_state, compression_fatigue_flag, ecological_taboo_violation_count, town04_relay_carbon_verified"
+    },
+    {
+      "act_phase": "ACT_2_BRANCH",
+      "branch_tag": "S-01_ACCORD",
+      "id": "N-S1-02",
+      "in_edges": [
+        "E-39",
+        "E-56"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-57"
+      ],
+      "reads_flags": "teaching_balance, local_lore_preserved, forensic_ledger_complete, council_resolution_state, fc_posture_mode, blackout_vault_unlocked, player_window_disposition, guild_rank_id, legal_status, faction_quest_tier_civil, faction_quest_tier_scholar, myth_subsystem_mappings_verified",
+      "region_zone": "REGION_ACADEMY_ENCLAVE",
+      "writes_flags": "teaching_balance, local_lore_preserved, trust_score, council_resolution_state, blackout_party_mode, sidearc_aqueduct_charter_state"
+    },
+    {
+      "act_phase": "ACT_3_BRANCH",
+      "branch_tag": "S-01_ACCORD",
+      "id": "N-S1-03",
+      "in_edges": [
+        "E-51",
+        "E-57"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-58"
+      ],
+      "reads_flags": "comm_stage, teaching_balance, forensic_ledger_complete",
+      "region_zone": "ZONE_7A_APPROACH",
+      "writes_flags": "zone_7b_damper_balanced"
+    },
+    {
+      "act_phase": "ACT_2_BRANCH",
+      "branch_tag": "S-02_SURVEYOR",
+      "id": "N-S2-01",
+      "in_edges": [
+        "E-52",
+        "E-54",
+        "E-94"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-59"
+      ],
+      "reads_flags": "forensic_ledger_complete, fc_chassis_wear",
+      "region_zone": "ZONE_6M_RIDGE_SCREE",
+      "writes_flags": "kilopower_secured, forensic_ledger_complete"
+    },
+    {
+      "act_phase": "ACT_2_BRANCH",
+      "branch_tag": "S-02_SURVEYOR",
+      "id": "N-S2-02",
+      "in_edges": [
+        "E-59"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-60"
+      ],
+      "reads_flags": "forensic_ledger_complete, kilopower_secured, fc_posture_mode, z1_village_archetype, blackout_vault_unlocked, blackout_party_mode, player_window_disposition, legal_status",
+      "region_zone": "ZONE_6M_RIDGE_SCREE",
+      "writes_flags": "forensic_ledger_complete, zone_0_quarantine_decoded, blackout_vault_unlocked"
+    },
+    {
+      "act_phase": "ACT_3_BRANCH",
+      "branch_tag": "S-02_SURVEYOR",
+      "id": "N-S2-03",
+      "in_edges": [
+        "E-60"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-61"
+      ],
+      "reads_flags": "kilopower_secured, forensic_ledger_complete, spare_bodies_alive, conservation_flaw_acknowledged, ecological_taboo_violation_count",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "zone_7b_isolation_seals_installed, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, check_outcome_audit_state, rumor_hop_decay_tier, act2_pacing_recovery_beats_completed, fquest_dialogue_token_count, fquest_sanction_fork_state, sidearc_collision_state"
+    },
+    {
+      "act_phase": "ACT_2_BRANCH",
+      "branch_tag": "S-03_RELIEF",
+      "id": "N-S3-01",
+      "in_edges": [
+        "E-43",
+        "E-55"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-62"
+      ],
+      "reads_flags": "teaching_balance, regional_hope, grief_debt, relay_hold_vs_push, fc_posture_mode, blackout_vault_unlocked, blackout_party_mode, player_window_disposition, guild_rank_id, legal_status, relay_chain_gap_fallback, cast_depth_anchor_state, rumor_hop_decay_tier, first_contact_polity_first_seen, fquest_dialogue_token_count, relig_shrine_traces_logged, relig_schism_exposure_tier, sidearc_clock_expiry_day, town02_pulp_ledger_verified, town05_seal_registry_verified, town04_relay_carbon_verified",
+      "region_zone": "REGION_AFTERMATH_CAMP",
+      "writes_flags": "regional_hope, grief_debt, trust_score, relay_hold_vs_push, cast_depth_anchor_state, faction_quest_tier_civil, sidearc_aqueduct_charter_state, cast_conflict_triangle_state, act2_pacing_recovery_beats_completed, compression_fatigue_flag, fquest_sanction_fork_state, myth_schism_link_verified, sidearc_collision_state, y26_hearing_credibility_penalty, act3_faction_debt_tier"
+    },
+    {
+      "act_phase": "ACT_2_BRANCH",
+      "branch_tag": "S-03_RELIEF",
+      "id": "N-S3-02",
+      "in_edges": [
+        "E-42",
+        "E-62"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-63"
+      ],
+      "reads_flags": "teaching_balance, regional_hope, grief_debt, relay_hold_vs_push, fc_posture_mode, blackout_vault_unlocked, blackout_party_mode, player_window_disposition, guild_rank_id, legal_status",
+      "region_zone": "REGION_CONTESTED_MARCH",
+      "writes_flags": "teaching_balance, grief_debt, bounty_tier, rest_before_return"
+    },
+    {
+      "act_phase": "ACT_3_BRANCH",
+      "branch_tag": "S-03_RELIEF",
+      "id": "N-S3-03",
+      "in_edges": [
+        "E-63"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-64"
+      ],
+      "reads_flags": "regional_hope, grief_debt, spare_bodies_alive, rest_before_return",
+      "region_zone": "ZONE_7A_APPROACH",
+      "writes_flags": "spare_bodies_alive, pod_archive_sovereignty, zone_7b_power_shunt_complete"
+    },
+    {
+      "act_phase": "ACT_2_BRANCH",
+      "branch_tag": "S-04_CARTOGRAPHER",
+      "id": "N-S4-01",
+      "in_edges": [
+        "E-68"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-65"
+      ],
+      "reads_flags": "rune_vm_mastery_tier, predecessor_threads_resolved, mana_compute_origin, memory_prune_callback_state, epistemic_provenance_tag, pruned_aux_fallback_triggered",
+      "region_zone": "ZONE_3_SPLIT_HULL",
+      "writes_flags": "rune_vm_mastery_tier, predecessor_threads_resolved, memory_prune_callback_state, faction_quest_tier_scholar"
+    },
+    {
+      "act_phase": "ACT_2_BRANCH",
+      "branch_tag": "S-04_CARTOGRAPHER",
+      "id": "N-S4-02",
+      "in_edges": [
+        "E-40",
+        "E-65"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-66"
+      ],
+      "reads_flags": "rune_vm_mastery_tier, comm_stage, local_lore_preserved, mana_compute_origin, blackout_vault_unlocked, blackout_party_mode, myth_subsystem_mappings_verified, conservation_flaw_acknowledged",
+      "region_zone": "REGION_ACADEMY_ENCLAVE",
+      "writes_flags": "rune_vm_mastery_tier, zone_0_quarantine_decoded, faction_quest_tier_scholar, myth_subsystem_mappings_verified, conservation_flaw_acknowledged, sidearc_scriptorium_schism_state"
+    },
+    {
+      "act_phase": "ACT_3_BRANCH",
+      "branch_tag": "S-04_CARTOGRAPHER",
+      "id": "N-S4-03",
+      "in_edges": [
+        "E-66"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-67"
+      ],
+      "reads_flags": "rune_vm_mastery_tier, predecessor_threads_resolved, mana_compute_origin, z7b_entry_delay_days, z7b_rear_guard_role_lock, cast_conflict_triangle_state, act2_pacing_recovery_beats_completed, compression_fatigue_flag, fquest_sanction_fork_state, myth_schism_link_verified, sidearc_collision_state, sidearc_clock_expiry_day",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "zone_7b_hybrid_migration_committed, pod_archive_sovereignty, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, check_outcome_audit_state, cross_lane_aftermath_ripple_tier, ending_stress_case_verified, golden_path_blocked_count"
+    },
+    {
+      "act_phase": "ACT_2_SEEDBANK",
+      "branch_tag": "SEED_BANK",
+      "id": "N-SB-01",
+      "in_edges": [
+        "E-35"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-45",
+        "E-46"
+      ],
+      "reads_flags": "grain_acceptance, trust_score, comm_stage",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "grain_acceptance, trust_score"
+    },
+    {
+      "act_phase": "ACT_2_SEEDBANK",
+      "branch_tag": "SEED_BANK",
+      "id": "N-SB-02",
+      "in_edges": [
+        "E-45"
+      ],
+      "node_type": "STORYLET",
+      "out_edges": [
+        "E-47"
+      ],
+      "reads_flags": "grain_acceptance, local_lore_preserved",
+      "region_zone": "REGION_FRONTIER_HAMLETS",
+      "writes_flags": "grain_acceptance, local_lore_preserved, regional_hope"
+    },
+    {
+      "act_phase": "ACT_2_SEEDBANK",
+      "branch_tag": "SEED_BANK",
+      "id": "N-SB-03",
+      "in_edges": [
+        "E-47"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-48"
+      ],
+      "reads_flags": "invasive_risk, regional_hope, faction_quest_tier_scholar",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "invasive_risk, grief_debt, trust_score"
+    },
+    {
+      "act_phase": "ACT_2_SEEDBANK",
+      "branch_tag": "SEED_BANK",
+      "id": "N-SB-04",
+      "in_edges": [
+        "E-27",
+        "E-48"
+      ],
+      "node_type": "BRANCH",
+      "out_edges": [
+        "E-49",
+        "E-50"
+      ],
+      "reads_flags": "seed_monopoly_status, grain_acceptance, bounty_tier, zone_0_quarantine_decoded",
+      "region_zone": "REGION_GUILD_CITY",
+      "writes_flags": "seed_monopoly_status, bounty_tier, regional_hope"
+    },
+    {
+      "act_phase": "ACT_2_SEEDBANK",
+      "branch_tag": "SEED_BANK",
+      "id": "N-SB-05",
+      "in_edges": [
+        "E-50"
+      ],
+      "node_type": "BOTTLENECK",
+      "out_edges": [
+        "E-51",
+        "E-52"
+      ],
+      "reads_flags": "spare_bodies_alive, capsule_14_extracted",
+      "region_zone": "ZONE_7A_APPROACH",
+      "writes_flags": "capsule_14_extracted, regional_hope"
+    }
+  ],
+  "source": "graph/storyline.json"
+}

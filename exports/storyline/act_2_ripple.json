@@ -1,0 +1,168 @@
+{
+  "act_phase": "ACT_2_RIPPLE",
+  "edges": [],
+  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "flags": [
+    {
+      "Default_Value": "0.0",
+      "Domain": "0 to 2",
+      "Flag_Name": "bounty_tier",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "Guild recovery bounty escalation from impound or monopoly clashes.",
+      "Readers_Count": "6",
+      "Type": "int",
+      "Writers_Count": "9"
+    },
+    {
+      "Default_Value": "crisis",
+      "Domain": "crisis|minimum_floor|buffered|stand_down_safe",
+      "Flag_Name": "buffer_stock_state",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Mutex fallback: default crisis on missing save key; never skip directly from crisis to stand_down_safe.",
+      "Notes_Or_Conflict_Risk": "DT-DISC-H02 (Cluster D v9, implemented-unverified): post-crisis buffer-stock continuation state for Zone 6M and winter hamlet relief nodes; anchor schemas/relief_contracts.schema.json.",
+      "Readers_Count": "1",
+      "Type": "enum",
+      "Writers_Count": "1"
+    },
+    {
+      "Default_Value": "UNSTARTED",
+      "Domain": "UNSTARTED / ENTRY / FORK_A / FORK_B / FAILED / RESOLVED",
+      "Flag_Name": "faction_quest_tier_civil",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "[v24 DT-WLD-FQUEST-01, implemented-unverified] Act 2 civil guild and religious order questline spine state with unavailable-actor fallback.",
+      "Readers_Count": "2",
+      "Type": "enum",
+      "Writers_Count": "2"
+    },
+    {
+      "Default_Value": "unset",
+      "Domain": "unset/none_needed/robot_saved_clean/robot_saved_invasive/abandoned_or_failed",
+      "Flag_Name": "fc_recovery_outcome",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "First Contact Axis 4; feeds translator and grudge ripples.",
+      "Readers_Count": "5",
+      "Type": "enum",
+      "Writers_Count": "5"
+    },
+    {
+      "Default_Value": "1.0",
+      "Domain": "0 to 3",
+      "Flag_Name": "fc_rumor_tier",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "First Contact Axis 5; tracks Zone 0 ghost vs iron hound vs blight rumors.",
+      "Readers_Count": "5",
+      "Type": "int",
+      "Writers_Count": "9"
+    },
+    {
+      "Default_Value": "20.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "grain_acceptance",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Cursed Zone 0 grain taboo meter; rises via blind taste test or famine.",
+      "Readers_Count": "7",
+      "Type": "int",
+      "Writers_Count": "2"
+    },
+    {
+      "Default_Value": "10.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "grief_debt",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Tracks lost lives, stripped predecessors, and failed winter aid.",
+      "Readers_Count": "7",
+      "Type": "int",
+      "Writers_Count": "13"
+    },
+    {
+      "Default_Value": "35.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "regional_hope",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Tracks settlement rebuilding progress across 120-day calendar.",
+      "Readers_Count": "10",
+      "Type": "int",
+      "Writers_Count": "11"
+    },
+    {
+      "Default_Value": "quarantined",
+      "Domain": "open_commons/guild_patent/noble_toll/quarantined",
+      "Flag_Name": "seed_monopoly_status",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "Drives bridge customs checkpoints and border smuggling ripples.",
+      "Readers_Count": "3",
+      "Type": "enum",
+      "Writers_Count": "8"
+    },
+    {
+      "Default_Value": "10.0",
+      "Domain": "0 to 100",
+      "Flag_Name": "trust_score",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "Cross-settlement deterministic trust delta counter.",
+      "Readers_Count": "5",
+      "Type": "int",
+      "Writers_Count": "24"
+    }
+  ],
+  "nodes": [
+    {
+      "Act_Phase": "ACT_2_RIPPLE",
+      "Branch_Tag": "RETURN_RIPPLE",
+      "Entry_Condition": "N-FC-01 complete and grain_acceptance >= 45",
+      "Iteration_Note": "Reflects passage of time clearly without static town resets.",
+      "Node_Type": "RETURN_RIPPLE",
+      "Outgoing_Edges": "E-53",
+      "Pacing_Depth": "STANDARD",
+      "Reads_Flags": "grain_acceptance, fc_recovery_outcome, regional_hope",
+      "Region_Zone": "REGION_FRONTIER_HAMLETS",
+      "Seed_Source": "Frieren + Mushoku Tensei",
+      "Summary_Beat": "Return Ripple (15+ Days / Season Shift): Sprouted dwarf wheat pushes green rows across previously barren terraces, the saved apprentice now teaches younger children chalk triangles, and boundary chimes ring welcome instead of warning.",
+      "Unique_Asset_Kit": "Terraced green wheat shoots, chalked teaching stone, festive ribboned chimes, repaired well winch",
+      "Writes_Flags": "regional_hope, trust_score",
+      "id": "N-RR-01"
+    },
+    {
+      "Act_Phase": "ACT_2_RIPPLE",
+      "Branch_Tag": "RETURN_RIPPLE",
+      "Entry_Condition": "N-FC-03 complete or N-SB-04 complete",
+      "Iteration_Note": "DEEPENED (:30 tick, 2026-12-25): Entry charge = careless salvage exposure; Exit charge = registered compliance, broker entanglement, or active evasion. 6-channel Ripple Ledger tags: BONDED_SALVAGE_PERMIT, CANAL_BROKER_DEBT, ACTIVE_REQUISITION_NOTICE. Play-test: non-violent Assay Bond clears checkpoints without combat; refusing both bond and broker escalates guild gate inspection delays (+20 min wait). Non-intersecting strata respected (no forced tavern confrontation); zero runtime LLM, Act 2+ only.",
+      "Node_Type": "RETURN_RIPPLE",
+      "Outgoing_Edges": "E-54",
+      "Pacing_Depth": "DEEP",
+      "Reads_Flags": "bounty_tier, seed_monopoly_status, fc_rumor_tier, faction_quest_tier_civil",
+      "Region_Zone": "REGION_GUILD_CITY",
+      "Seed_Source": "Papers, Please + Spice and Wolf",
+      "Summary_Beat": "Return Ripple (Guild City Black-Market & Bounty Shift): Flashing unshielded Mars Viton seals, titanium fasteners, or Li-ion cells triggers deterministic bounty_tier escalation behind canal arches alongside posted noble requisition bills. Exact triggers: bounty_tier 0 to 1 when unshielded salvage count >=2 in public market OR fc_rumor_tier >=2 inside city gates; bounty_tier 1 to 2 when confiscated item trace links to Zone 6M restricted zone OR unpaid tariff >40 coin for >=5 days. Non-violent resolution exits: (a) Assay Bond Permit (pay 60 coin escrow + surrender 1 sealed sample to Magistrate Clerk, resets bounty_tier 1 to 0 cleanly), (b) Night Canal Broker Swap (trade 1 unmarked copper coil for forged transit wax seal, shifts bounty_tier 2 to 1 with +10% black-market markup and smuggler leverage), or (c) Evade via canal sluice maintenance grate (<=38 dB acoustic limit).",
+      "Unique_Asset_Kit": "Wax-stamped requisition board, canal arch dead-drop brick, confiscated brass assay scale, forged transit seal, sluice iron grate",
+      "Writes_Flags": "bounty_tier, seed_monopoly_status",
+      "id": "N-RR-02"
+    },
+    {
+      "Act_Phase": "ACT_2_RIPPLE",
+      "Branch_Tag": "RETURN_RIPPLE",
+      "Entry_Condition": "N-MR-05 complete",
+      "Iteration_Note": "Makes Act 2/3 moral trade-offs visibly legible on return.; DT-DISC-H02 (Cluster D v9, implemented-unverified): reads buffer_stock_state on winter recovery return.",
+      "Node_Type": "RETURN_RIPPLE",
+      "Outgoing_Edges": "E-55",
+      "Pacing_Depth": "STANDARD",
+      "Reads_Flags": "regional_hope, grief_debt, grain_acceptance, buffer_stock_state",
+      "Region_Zone": "REGION_AFTERMATH_CAMP",
+      "Seed_Source": "Frostpunk + This War of Mine",
+      "Summary_Beat": "Return Ripple (Winter Recovery vs. Grudge): If food/copper relief arrived before frost, canvas lean-tos become timber roofs with simmering grain pots; if abandoned, soot-stained names crowd the tally board and villagers turn their backs.",
+      "Unique_Asset_Kit": "Fresh timber roof beams, communal iron stewpot, crowded tally wall, stacked firewood locker",
+      "Writes_Flags": "regional_hope, grief_debt",
+      "id": "N-RR-03"
+    }
+  ],
+  "source": "graph/storyline.json"
+}

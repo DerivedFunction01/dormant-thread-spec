@@ -4,26 +4,205 @@
   "axes": [
     {
       "axis_id": "catalyst",
-      "form": "free_reference",
-      "admission_basis": "Named as an enum of the first contact class in the specimen paragraph of docs/expansion.md. Its value list is not present in any local loose evidence source, so the axis is registered in free_reference form at founding; the founding dimension challenge must re-derive the enum values from Lane L and convert this axis to vocabulary form through the dimension admission criteria in docs/schema-evolution.md."
+      "form": "vocabulary",
+      "values": [
+        "BOTCHED_RAID_HEIST",
+        "WEATHER_WRECK_STRANDED",
+        "FRACTURED_EXPEDITION",
+        "DELIBERATE_EXILE_DUMP",
+        "MUTUAL_TRESPASS",
+        "ROUTINE_CROSSING",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Enumerated at the founding dimension challenge from Lane L (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md), where the axis stands as fc_catalyst_type with its values stated; converted from free_reference to vocabulary form through the dimension admission criteria in docs/schema-evolution.md. Recurrence stands in the first-contact nodes of graph/storyline.json."
     },
     {
       "axis_id": "return_state",
-      "form": "free_reference",
-      "admission_basis": "Named as an enum of the first contact class in the specimen paragraph of docs/expansion.md (return-state). Its value list is not present in any local loose evidence source, so the axis is registered in free_reference form at founding; the founding dimension challenge must re-derive the enum values from Lane L and convert this axis to vocabulary form through the dimension admission criteria in docs/schema-evolution.md."
+      "form": "vocabulary",
+      "values": [
+        "PRESUMED_DEAD_RETURN",
+        "TOO_LATE_SOLO",
+        "UNNOTICED_NEVER_MISSED",
+        "FUGITIVE_OR_DESERTER",
+        "CONVENIENTLY_REPLACED",
+        "REFUSES_TO_RETURN_EXILE",
+        "PARTIAL_TESTIMONY_DYING",
+        "PRESUMED_CAPTURED_RANSOM",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Enumerated at the founding dimension challenge from Lane L (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md), where the axis stands as fc_return_state with its values stated; converted from free_reference to vocabulary form through the dimension admission criteria in docs/schema-evolution.md. Recurrence stands in the first-contact nodes of graph/storyline.json."
     },
     {
       "axis_id": "boundary_mode",
+      "form": "vocabulary",
+      "values": [
+        "DIRECT",
+        "PASSIVE",
+        "RUMOR_ONLY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Enumerated at the founding dimension challenge from Lane L (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md), where the axis stands as boundary_contact_mode with its values stated; converted from free_reference to vocabulary form through the dimension admission criteria in docs/schema-evolution.md. Recurrence stands in the first-contact nodes of graph/storyline.json."
+    },
+    {
+      "axis_id": "fc_age_class",
       "form": "free_reference",
-      "admission_basis": "Named as an enum of the first contact class in the specimen paragraph of docs/expansion.md (boundary-mode). Its value list is not present in any local loose evidence source, so the axis is registered in free_reference form at founding; the founding dimension challenge must re-derive the enum values from Lane L and convert this axis to vocabulary form through the dimension admission criteria in docs/schema-evolution.md."
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) and adopted at the founding dimension challenge: independent variation as a named input axis, cross-instance presence in the first-contact nodes of graph/storyline.json, and pricing consequence through the readiness formulas Lane L states. Lane L states no value list for this axis, so it stands in free_reference form."
+    },
+    {
+      "axis_id": "fc_social_rank",
+      "form": "free_reference",
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) and adopted at the founding dimension challenge: independent variation as a named input axis, cross-instance presence in the first-contact nodes of graph/storyline.json, and pricing consequence through the readiness formulas Lane L states. Lane L states no value list for this axis, so it stands in free_reference form."
+    },
+    {
+      "axis_id": "fc_health_state",
+      "form": "free_reference",
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) and adopted at the founding dimension challenge: independent variation as a named input axis, cross-instance presence in the first-contact nodes of graph/storyline.json, and pricing consequence through the readiness formulas Lane L states. Lane L states no value list for this axis, so it stands in free_reference form."
+    },
+    {
+      "axis_id": "fc_recovery_outcome",
+      "form": "free_reference",
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) and adopted at the founding dimension challenge: independent variation as a named input axis, cross-instance presence in the first-contact nodes of graph/storyline.json, and pricing consequence through the readiness formulas Lane L states. Lane L states no value list for this axis, so it stands in free_reference form."
+    },
+    {
+      "axis_id": "fc_rumor_tier",
+      "form": "range",
+      "range": {
+        "min": 0,
+        "max": 3,
+        "unit": "tier"
+      },
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) with its range stated inline (0..3), and adopted at the founding dimension challenge on the same basis as the vector's other axes."
+    },
+    {
+      "axis_id": "fc_power_balance",
+      "form": "free_reference",
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) and adopted at the founding dimension challenge: independent variation as a named input axis, cross-instance presence in the first-contact nodes of graph/storyline.json, and pricing consequence through the readiness formulas Lane L states. Lane L states no value list for this axis, so it stands in free_reference form."
+    },
+    {
+      "axis_id": "fc_chassis_wear",
+      "form": "free_reference",
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) and adopted at the founding dimension challenge: independent variation as a named input axis, cross-instance presence in the first-contact nodes of graph/storyline.json, and pricing consequence through the readiness formulas Lane L states. Lane L states no value list for this axis, so it stands in free_reference form."
+    },
+    {
+      "axis_id": "fc_magic_training",
+      "form": "free_reference",
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) and adopted at the founding dimension challenge: independent variation as a named input axis, cross-instance presence in the first-contact nodes of graph/storyline.json, and pricing consequence through the readiness formulas Lane L states. Lane L states no value list for this axis, so it stands in free_reference form."
+    },
+    {
+      "axis_id": "fc_isolation_origin",
+      "form": "free_reference",
+      "admission_basis": "Declared in Lane L's 9-axis first-contact input vector (docs/lanes/LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE.md, section 6) and adopted at the founding dimension challenge: independent variation as a named input axis, cross-instance presence in the first-contact nodes of graph/storyline.json, and pricing consequence through the readiness formulas Lane L states. Lane L states no value list for this axis, so it stands in free_reference form."
+    },
+    {
+      "axis_id": "fc_posture_mode",
+      "form": "vocabulary",
+      "values": [
+        "RETURN_MAIN_BASE",
+        "STAGE_NEARBY_FOB",
+        "EMBED_TOWN_GATE"
+      ],
+      "admission_basis": "Adopted at the founding dimension challenge as a candidate beyond Lane L's vector: supplied by seed row SEED-GAP-AUDIT-6-STRUCTURAL-EXTRACTION (non-verbal first contact posture enumeration), enumerated in Lane L section 20 (dormant_thread.fc_posture.v1), and referenced by graph nodes N-FC-04 and N-FC-08; recurrence across three independent places, independent variation, and pricing consequence through the posture schema's leak rates."
     }
   ],
   "challenge": {
     "last_round": 0,
-    "challenger": "founding dimension challenge (pending; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
-    "records": []
+    "challenger": "founding dimension challenge (begin-programme coordinator's challenge lane; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
+    "records": [
+      {
+        "round": 0,
+        "candidate_axis": "fc_age_class",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_social_rank",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_health_state",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_recovery_outcome",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_rumor_tier",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_power_balance",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_chassis_wear",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_magic_training",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_isolation_origin",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_posture_mode",
+        "outcome": "axis_adopted"
+      },
+      {
+        "round": 0,
+        "candidate_axis": "comm_stage",
+        "outcome": "axis_refused",
+        "reason": "Refused as a first_contact axis under docs/schema-evolution.md dimension criterion 1 and the single-owner rule: comm_stage is one ordered progression ladder every contact traverses in sequence (Lane L L88 escalation tiers keyed on comm_stage <= 1, L129 lexicon_entry_state UNKNOWN -> PROVISIONAL -> CONFIRMED), not a dimension instances vary on independently, and it is a global flag owned by the communication system and read across non-first-contact classes, so it does not belong to this class's register. Recorded as a refused candidate, not omitted."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "fc_readiness_delay_days / fc_imprint_ratio / fc_world_fog_level (derived trio, one candidate entry)",
+        "outcome": "axis_refused",
+        "reason": "Refused under dimension criterion 1 and the key criterion 'not derivable': all three are computed by the L46-L48 formulas from the nine adopted axes, so they are derived fields / generated views on those axes, not independent axes."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "polity_grammar",
+        "outcome": "axis_refused",
+        "reason": "Refused under dimension criterion 2 (cross-instance presence): it appears in one Lane L section only, no first_contact seed row (SEED-GAP-AUDIT-6-STRUCTURAL-EXTRACTION, SEED-GAP-AUDIT-7-STRUCTURAL-EXTRACTION, SEED-GAP-AUDIT-18, SEED-GAP-AUDIT-21, SEED-GAP-AUDIT-24) varies on it, and no graph/storyline.json first-contact node references it; it is a property of the polity interacted with, not of the contact instance."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "shared_hardship_trust",
+        "outcome": "axis_refused",
+        "reason": "Refused as derivable annotation: the L71 value is a running sum of the listed action deltas, computed from events rather than an independently varying input, so it fails dimension criterion 1 / the not-derivable key criterion; single Lane L section, no seed or graph-node variation on it as an input."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "knowledge_tier (T0..T3 leak tier)",
+        "outcome": "axis_refused",
+        "reason": "Refused under dimension criterion 2 for this class: both occurrences are inside Lane L's posture/caretaker machinery (sections 20 and 28), no first_contact seed row varies on it and no graph/storyline.json first-contact node references a knowledge-tier field; if it is admitted anywhere it belongs with the adopted fc_posture_mode schema (dormant_thread.fc_posture.v1, L110), not as a separate first_contact axis in this founding pass."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "non_intersecting_strata",
+        "outcome": "axis_refused",
+        "reason": "Refused under dimension criterion 1: it is a standing structural principle of the corpus (contacts stay separated and ripple indirectly), true of every first-contact instance alike; instances do not take differing values on it, so it is a constraint on the class, not an axis of it."
+      },
+      {
+        "round": 0,
+        "candidate_axis": "settlement analogue axes as a group (size_tier, founding_reason, water_source, defense_form, economic_base, buildings, external_relation)",
+        "outcome": "axis_refused",
+        "reason": "Refused as transfers: each describes how a settlement varies, and no first-contact instance (graph/storyline.json N-FC-01..N-FC-25) or first_contact seed row varies on any of them; they are named individually in analogue_axes_without_counterpart. Adopting any of them would fail dimension criteria 2 and 3 for this class."
+      }
+    ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Founding dimension challenge derives the full enumeration: the 9-axis profile vector declared in Lane L and the catalyst, return-state, and boundary-mode enum values, none of whose axis names beyond the three enums or value lists stand in the local loose evidence (docs/expansion.md, specimen paragraph)."
+    "rederivation_trigger": "Derived at the founding dimension challenge from Lane L, the class's instances, and its seed rows (the record stands in the challenge block). Re-derive thereafter on the cadence declared for this class in loop config (dimension_challenge_cadences), and on any addition to the class."
   }
 }

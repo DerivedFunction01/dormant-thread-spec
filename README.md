@@ -19,4 +19,3 @@ This repo is the local home of the dormant loop: its contracts, canonical data, 
 - `graph/`: the repo graph (generated) and the storyline graph validator. The storyline graph itself is seeded at conversion from the predecessor corpus.
 - `tests/`: the gate tests and the planted fixtures the founding gate's rehearsal names.
 - `docs/lanes/`, `exports/`, and `archive/` stand as declared empty homes; each directory's `OWNERSHIP.md` states what lands there, from what source, and under which contract.
-- `GEMINI-RESUME.md` and `gemini/tasks-descriptions.json`: the Gemini-side resume handoff, with the corrected task descriptions for the schedule roles declared in `roles/schedule-roles.md`, ready to apply to the Drive tasks payload when the owner reactivates the loop.

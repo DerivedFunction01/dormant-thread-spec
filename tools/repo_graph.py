@@ -29,7 +29,6 @@ OWNER_BY_TOP_DIR = {
     "sim": "Systems",
     "loop": "Manager",
     "checklists": "Verifier",
-    "gemini": "Manager",
     "tests": "Verifier",
     "roles": "Manager",
     "skills": "Manager",

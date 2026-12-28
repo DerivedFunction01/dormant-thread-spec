@@ -1,18 +1,431 @@
 {
-"$id": "dormant-thread/sim-slice-schema-v1.json",
-"$schema": "https://json-schema.org/draft/2020-12/schema",
-"additionalProperties": false,
-"description": "Strict declarative contract separating canonical Drive spec data from the disposable pre-code validator harness. Every constant, flag, scene, and transition carries provenance; missing or conflicting values must be explicitly tagged rather than guessed.",
-"properties": {"cross_lane_checks": {"items": {"properties": {"check_id": {"type": "string"}, "constant_name": {"type": "string"}, "lane_values": {"type": "object"}, "linked_dt_ids": {"items": {"type": "string"}, "type": "array"}, "note": {"type": "string"}, "status": {"enum": ["match", "conflicting", "unspecified"], "type": "string"}}, "required": ["check_id", "constant_name", "lane_values", "status", "linked_dt_ids"], "type": "object"}, "type": "array"}, "economy_ticks": {"properties": {"claims_to_verify": {"items": {"type": "object"}, "type": "array"}, "sinks_w": {"type": "object"}, "slot_hours": {"exclusiveMinimum": 0, "type": "number"}, "slot_order": {"items": {"type": "string"}, "type": "array"}, "sources_w": {"type": "object"}}, "required": ["slot_order", "slot_hours", "sources_w", "sinks_w", "claims_to_verify"], "type": "object"}, "meta": {"properties": {"act_scope": {"type": "string"}, "deadline_doc_id": {"type": "string"}, "pre_code_only": {"const": true, "type": "boolean"}, "schema_version": {"type": "string"}, "slice_id": {"type": "string"}, "slice_title": {"type": "string"}, "source_manifest": {"items": {"properties": {"drive_id": {"type": "string"}, "label": {"type": "string"}, "role": {"type": "string"}}, "required": ["label", "drive_id", "role"], "type": "object"}, "minItems": 1, "type": "array"}, "target_exit_node": {"type": "string"}}, "required": ["slice_id", "slice_title", "act_scope", "schema_version", "deadline_doc_id", "source_manifest", "target_exit_node"], "type": "object"}, "scenes_and_nodes": {"additionalProperties": {"properties": {"act": {"maximum": 3, "minimum": 1, "type": "integer"}, "entry_guards": {"items": {"type": "string"}, "type": "array"}, "exits": {"items": {"type": "string"}, "type": "array"}, "is_terminal": {"type": "boolean"}, "provenance": {"properties": {"doc_id": {"type": "string"}, "location": {"type": "string"}, "note": {"type": "string"}}, "required": ["doc_id", "location", "note"], "type": "object"}, "reversible_verbs": {"items": {"type": "string"}, "type": "array"}, "sapients_allowed": {"type": "boolean"}, "state_verbs": {"items": {"type": "string"}, "type": "array"}, "summary": {"type": "string"}, "zone_id": {"type": "string"}}, "required": ["zone_id", "act", "sapients_allowed", "is_terminal", "reversible_verbs", "state_verbs", "exits", "provenance"], "type": "object"}, "minProperties": 1, "type": "object"}, "variables": {"additionalProperties": {"properties": {"category": {"enum": ["progress_stat", "resource_pool", "origin_flag", "env_state", "system_contract"], "type": "string"}, "domain": {"type": ["string", "array", "object", "null"]}, "initial_value": {}, "linked_dt_ids": {"items": {"type": "string"}, "type": "array"}, "provenance": {"properties": {"doc_id": {"type": "string"}, "location": {"type": "string"}, "note": {"type": "string"}}, "required": ["doc_id", "location", "note"], "type": "object"}, "region": {"enum": ["R1_scene_and_node", "R2_calendar_and_env", "R3_power_and_body", "R4_narrative_flags", "R5_threat_and_acoustics"], "type": "string"}, "status": {"enum": ["canonical", "unspecified", "conflicting"], "type": "string"}, "type": {"enum": ["bool", "int", "float", "enum", "string"], "type": "string"}}, "required": ["region", "type", "category", "initial_value", "status", "provenance"], "type": "object"}, "minProperties": 1, "type": "object"}, "verbs_and_transitions": {"items": {"properties": {"db_peak": {"type": ["number", "string"]}, "diegetic_ux_defined": {"type": "boolean"}, "effects": {"items": {"type": "string"}, "type": "array"}, "failure_edge": {"type": "string"}, "from_scene": {"type": "string"}, "input_schema_defined": {"type": "boolean"}, "kg_delta": {"type": "number"}, "linked_dt_ids": {"items": {"type": "string"}, "type": "array"}, "preconditions": {"items": {"type": "string"}, "type": "array"}, "provenance": {"properties": {"doc_id": {"type": "string"}, "location": {"type": "string"}, "note": {"type": "string"}}, "required": ["doc_id", "location", "note"], "type": "object"}, "reversible": {"type": "boolean"}, "slot_cost": {"minimum": 0, "type": "integer"}, "status": {"enum": ["canonical", "unspecified", "conflicting"], "type": "string"}, "to_scene": {"type": "string"}, "verb_id": {"type": "string"}, "wh_delta": {"type": "number"}}, "required": ["verb_id", "from_scene", "to_scene", "slot_cost", "wh_delta", "kg_delta", "db_peak", "reversible", "preconditions", "effects", "failure_edge", "status", "provenance"], "type": "object"}, "minItems": 1, "type": "array"}},
-"required": [
-"meta",
-"variables",
-"scenes_and_nodes",
-"verbs_and_transitions",
-"economy_ticks",
-"cross_lane_checks"
-],
-"retrieved_at": {"user_local": "2026-12-27T19:23:52.903-05:00", "user_timezone": "America/New_York", "utc": "2026-12-28T00:23:52.903Z"},
-"title": "Dormant Thread Pre-Code Simulated Playthrough Slice Schema v1",
-"type": "object"
+ "$id": "dormant-thread/sim-slice-schema-v1.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Strict declarative contract separating canonical Drive spec data from the disposable pre-code validator harness. Every constant, flag, scene, and transition carries provenance; missing or conflicting values must be explicitly tagged rather than guessed.",
+ "properties": {
+  "cross_lane_checks": {
+   "items": {
+    "properties": {
+     "check_id": {
+      "type": "string"
+     },
+     "constant_name": {
+      "type": "string"
+     },
+     "lane_values": {
+      "type": "object"
+     },
+     "linked_dt_ids": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "note": {
+      "type": "string"
+     },
+     "status": {
+      "enum": [
+       "match",
+       "conflicting",
+       "unspecified"
+      ],
+      "type": "string"
+     }
+    },
+    "required": [
+     "check_id",
+     "constant_name",
+     "lane_values",
+     "status",
+     "linked_dt_ids"
+    ],
+    "type": "object"
+   },
+   "type": "array"
+  },
+  "economy_ticks": {
+   "properties": {
+    "claims_to_verify": {
+     "items": {
+      "type": "object"
+     },
+     "type": "array"
+    },
+    "sinks_w": {
+     "type": "object"
+    },
+    "slot_hours": {
+     "exclusiveMinimum": 0,
+     "type": "number"
+    },
+    "slot_order": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "sources_w": {
+     "type": "object"
+    }
+   },
+   "required": [
+    "slot_order",
+    "slot_hours",
+    "sources_w",
+    "sinks_w",
+    "claims_to_verify"
+   ],
+   "type": "object"
+  },
+  "meta": {
+   "properties": {
+    "act_scope": {
+     "type": "string"
+    },
+    "deadline_ref": {
+     "type": "string"
+    },
+    "pre_code_only": {
+     "const": true,
+     "type": "boolean"
+    },
+    "schema_version": {
+     "type": "string"
+    },
+    "slice_id": {
+     "type": "string"
+    },
+    "slice_title": {
+     "type": "string"
+    },
+    "source_manifest": {
+     "items": {
+      "properties": {
+       "source_ref": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "label",
+       "source_ref",
+       "role"
+      ],
+      "type": "object"
+     },
+     "minItems": 1,
+     "type": "array"
+    },
+    "target_exit_node": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "slice_id",
+    "slice_title",
+    "act_scope",
+    "schema_version",
+    "deadline_ref",
+    "source_manifest",
+    "target_exit_node"
+   ],
+   "type": "object"
+  },
+  "scenes_and_nodes": {
+   "additionalProperties": {
+    "properties": {
+     "act": {
+      "maximum": 3,
+      "minimum": 1,
+      "type": "integer"
+     },
+     "entry_guards": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "exits": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "is_terminal": {
+      "type": "boolean"
+     },
+     "provenance": {
+      "properties": {
+       "source_ref": {
+        "type": "string"
+       },
+       "location": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_ref",
+       "location",
+       "note"
+      ],
+      "type": "object"
+     },
+     "reversible_verbs": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "sapients_allowed": {
+      "type": "boolean"
+     },
+     "state_verbs": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "summary": {
+      "type": "string"
+     },
+     "zone_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "zone_id",
+     "act",
+     "sapients_allowed",
+     "is_terminal",
+     "reversible_verbs",
+     "state_verbs",
+     "exits",
+     "provenance"
+    ],
+    "type": "object"
+   },
+   "minProperties": 1,
+   "type": "object"
+  },
+  "variables": {
+   "additionalProperties": {
+    "properties": {
+     "category": {
+      "enum": [
+       "progress_stat",
+       "resource_pool",
+       "origin_flag",
+       "env_state",
+       "system_contract"
+      ],
+      "type": "string"
+     },
+     "domain": {
+      "type": [
+       "string",
+       "array",
+       "object",
+       "null"
+      ]
+     },
+     "initial_value": {},
+     "linked_dt_ids": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "provenance": {
+      "properties": {
+       "source_ref": {
+        "type": "string"
+       },
+       "location": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_ref",
+       "location",
+       "note"
+      ],
+      "type": "object"
+     },
+     "region": {
+      "enum": [
+       "R1_scene_and_node",
+       "R2_calendar_and_env",
+       "R3_power_and_body",
+       "R4_narrative_flags",
+       "R5_threat_and_acoustics"
+      ],
+      "type": "string"
+     },
+     "status": {
+      "enum": [
+       "canonical",
+       "unspecified",
+       "conflicting"
+      ],
+      "type": "string"
+     },
+     "type": {
+      "enum": [
+       "bool",
+       "int",
+       "float",
+       "enum",
+       "string"
+      ],
+      "type": "string"
+     }
+    },
+    "required": [
+     "region",
+     "type",
+     "category",
+     "initial_value",
+     "status",
+     "provenance"
+    ],
+    "type": "object"
+   },
+   "minProperties": 1,
+   "type": "object"
+  },
+  "verbs_and_transitions": {
+   "items": {
+    "properties": {
+     "db_peak": {
+      "type": [
+       "number",
+       "string"
+      ]
+     },
+     "diegetic_ux_defined": {
+      "type": "boolean"
+     },
+     "effects": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "failure_edge": {
+      "type": "string"
+     },
+     "from_scene": {
+      "type": "string"
+     },
+     "input_schema_defined": {
+      "type": "boolean"
+     },
+     "kg_delta": {
+      "type": "number"
+     },
+     "linked_dt_ids": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "preconditions": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "provenance": {
+      "properties": {
+       "source_ref": {
+        "type": "string"
+       },
+       "location": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_ref",
+       "location",
+       "note"
+      ],
+      "type": "object"
+     },
+     "reversible": {
+      "type": "boolean"
+     },
+     "slot_cost": {
+      "minimum": 0,
+      "type": "integer"
+     },
+     "status": {
+      "enum": [
+       "canonical",
+       "unspecified",
+       "conflicting"
+      ],
+      "type": "string"
+     },
+     "to_scene": {
+      "type": "string"
+     },
+     "verb_id": {
+      "type": "string"
+     },
+     "wh_delta": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "verb_id",
+     "from_scene",
+     "to_scene",
+     "slot_cost",
+     "wh_delta",
+     "kg_delta",
+     "db_peak",
+     "reversible",
+     "preconditions",
+     "effects",
+     "failure_edge",
+     "status",
+     "provenance"
+    ],
+    "type": "object"
+   },
+   "minItems": 1,
+   "type": "array"
+  }
+ },
+ "required": [
+  "meta",
+  "variables",
+  "scenes_and_nodes",
+  "verbs_and_transitions",
+  "economy_ticks",
+  "cross_lane_checks"
+ ],
+ "retrieved_at": {
+  "user_local": "2026-12-27T19:23:52.903-05:00",
+  "user_timezone": "America/New_York",
+  "utc": "2026-12-28T00:23:52.903Z"
+ },
+ "title": "Dormant Thread Pre-Code Simulated Playthrough Slice Schema v1",
+ "type": "object"
 }

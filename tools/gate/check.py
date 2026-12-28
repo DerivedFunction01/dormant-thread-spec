@@ -319,7 +319,7 @@ def check_l24(root: Path, findings: list) -> None:
         candidate = root / rel
         if candidate.exists():
             scope_files.append(candidate)
-    for base in ["gemini", "docs", "checklists"]:
+    for base in ["docs", "checklists"]:
         directory = root / base
         if directory.exists():
             scope_files.extend(p for p in iter_files(directory, TEXT_SUFFIXES) or [])

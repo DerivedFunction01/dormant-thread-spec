@@ -1,24 +1,1158 @@
 {
-"cross_lane_checks": [
-{"check_id": "XL-01", "constant_name": "spare_bodies_alive_default", "lane_values": {"Flag_Ledger_Row6": 3, "LANE_C_v4_L371_hardcore": 0, "LANE_C_v4_L371_standard": 1}, "linked_dt_ids": ["DT-SIM-04"], "note": "RESOLVED: spare_bodies_alive locked to 1 standard / 0 hardcore per LANE-C-v4 L371 (supersedes legacy Flag_Ledger Row 6 default of 3).", "status": "aligned"},
-{"check_id": "XL-02", "constant_name": "pod_night_power_balance_w", "lane_values": {"LANE_A_v5_L260_pod_idle_w": 180.0, "LANE_C_v4_L399_mmrtg_w": 110.0, "LANE_C_v4_L416_cold_heater_w": 18.0}, "linked_dt_ids": ["DT-SIM-02"], "note": "Night net power = -70 W (mild) or -88 W (below 0 C), contradicting zero-Wh Pod recharge proof", "status": "conflicting"},
-{"check_id": "XL-03", "constant_name": "pod_storage_capacity", "lane_values": {"CANONICAL_L55_physical": "8 TB NVMe RAID", "CANONICAL_L55_quota": "10 GB active working-set quota", "LANE_C_v4_L372": "10 GB pod archive"}, "linked_dt_ids": ["DT-REQ-01"], "note": "Already tracked under DT-REQ-01 (Lane C summarizes 10 GB without noting 8 TB physical)", "status": "conflicting"},
-{"check_id": "XL-04", "constant_name": "prime_body_dry_mass_kg", "lane_values": {"CANONICAL_L39_unshielded": 33.8, "CANONICAL_L40_shielded": 37.86, "LANE_J_v4_L39_shielded": 37.86}, "linked_dt_ids": [], "note": "Synced across CANONICAL, LANE-A v5, LANE-C v4, LANE-J v4", "status": "match"}
-],
-"economy_ticks": {"claims_to_verify": [{"claim_id": "CLM-C-NO-SOFTLOCK", "description": "Claims resting 16.6 min (unshielded) or 18.2 min (shielded) at pod guarantees 30.4/33.3 Wh sortie recharge from 110 W MMRTG alone, assuming 0 W Pod idle draw.", "linked_dt_ids": ["DT-SIM-02"], "source": "LANE-C-v4 L399-401"}], "sinks_w": {"cold_heater_below_0c_w": 18.0, "pod_idle_w": 180.0, "robot_avionics_range_w": [11.0, 14.0], "robot_avionics_w": 12.5}, "slot_hours": 6.0, "slot_order": ["DAWN", "DAY", "DUSK", "NIGHT"], "sources_w": {"damaged_solar_peak_w": 400.0, "damaged_solar_peak_w_note": "WLD-PARITY-P1-02: CANONICAL-CONSTANTS-AND-ZONE-LOCK L53 locks 400.0 W peak (partial 2.5 m^2 wing, repairs up to 1,600 W). LANE-A (380.0 W) is the outlier flagged for reconciliation.", "mmrtg_continuous_w": 110.0, "slot_solar_factor": {"DAWN": 0.25, "DAY": 1.0, "DUSK": 0.25, "NIGHT": 0.0}}, "transport_recalibration": {"avionics_basis_w": 12.5, "legacy_wh_per_km_shielded": 33.3, "legacy_wh_per_km_unshielded": 30.4, "recalibration_required": true, "ssot_ref": "dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_shielded:89", "transport_wh_per_km_shielded": 30.93, "transport_wh_per_km_unshielded": 27.95}},
-"meta": {"act_scope": "ACT_1 (strict zero-sapient invariant)", "deadline_doc_id": "1Ov3ueeuLc4c9hasOQu2FBPL8JdP2Dcgt2tfsZXu4Lfk", "pre_code_only": true, "reconciliation_note": "2026-12-27 SSOT Remediation Pass (with WLD-PARITY-P1-02 correction): bound constants to dormant_thread_ssot.py (1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J); kept damaged_solar_peak_w at canonical 400.0 W (CANONICAL L53; LANE-A 380 W noted as outlier); guarded V-WAIT-NIGHT against negative battery_wh with day/slot rollover; fixed V-EMERGENCY-ABORT-SCUTTLE zero-energy loop to restore 120.0 Wh floor; declared all 10 missing precondition/effect variables; corrected P_avionics 22.0 W -> 12.5 W; flagged transport Wh/km recalibration (30.93 shielded / 27.95 unshielded at 12.5 W); added battery_wh guards on V-MASH-LOCKBOX and V-INSPECT-SEED-VIAL.", "schema_version": "1.1.0", "slice_id": "SLICE_01_ACT1_OPENING", "slice_title": "Act 1 Opening Loop (Zone 0 Crater Minute 0 through Zone 1 Rim Exit)", "source_manifest": [{"drive_id": "1ELOWGQcKNATq7os04b8zBEhkZmKdEaG-cPWdgQSgT64", "label": "CANONICAL-CONSTANTS-AND-ZONE-LOCK", "role": "Authoritative physics and mass constants"}, {"drive_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "label": "Storyline Node Graph and Flag Ledger", "role": "Nodes, edges, and Flag_Ledger defaults"}, {"drive_id": "1VJWhuugPCCXVdD69-t9e7aHeRcXbVKYhbcORJHYlN4c", "label": "LANE-A v5", "role": "Hardware, Pod idle draw, solar wing, storage"}, {"drive_id": "1kS8SpnPVjgbprnp8y9uZHfPlCcPp69cE3eazD76aVYM", "label": "LANE-B merged v8.13 (r15 live, 86,526 B)", "role": "Rune VM, state/flag/save-load/UX contract owner"}, {"drive_id": "16G9AxMOcbDR1FMaOuMhGr_Wjmqq1I1vn2LSFLbBDC3E", "label": "LANE-C v4", "role": "Economy budgets, MMRTG, soft-lock proofs, spare_bodies_alive"}, {"drive_id": "1ZfnBEMuTvpq4SoVvt1THmTeQGbQhBiLohTDvQxyAFmI", "label": "LANE-D v5", "role": "Mobility energy equations and payload caps"}, {"drive_id": "1MAEciSNWqpQRUSnFk_fBm7uU41gGyvG9IAwhOGsPcYg", "label": "LANE-G merged v9.9 (r15 live, 51,606 B)", "role": "Flora, Zone 0 barrenness, ambient flux"}, {"drive_id": "17L0GR3nY_3ae7Hu8qGosk0WJbJQLFtjiRvMHLQmAW9Y", "label": "LANE-H merged v8 (r12 live, 57,551 B)", "role": "Act 1 crafting and assay"}, {"drive_id": "18ytZ9dTVnHYbIOCWooNhbnY2BHfLpGMJKa__-g2L7kQ", "label": "LANE-J v4", "role": "Acoustic stealth, combat, detection"}, {"drive_id": "1NCOIaihGd1wjQ9ELodPvDy0T4dYMdcrQPv3OfrPFM_Q", "label": "LANE-K v26 (r15 live, 84,263 B)", "role": "Act 1 to 3 narrative branches and endings"}, {"drive_id": "1vxM7nZlVjMUNZTg5EykVg9WjVcKFKubHygFp8nP8Rww", "label": "LANE-L merged v8 (r15 live, 18,577 B)", "role": "Starter 1.4 kg seed lockbox and Act-gating"}, {"drive_id": "1JqPtwwkiOQvnhnq-Uu3GrX9ju9DwYcbiPAzDohFFucg", "label": "LANE-M v5", "role": "Mission manifest and Pod hardware"}], "ssot_refs": {"drive_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "module": "dormant_thread_ssot.py", "sha256": "3579db4780c9f599b993034b8a6bec4043b5be33d8bfc7b8555b83ed9facc2af", "symbols": {"battery_capacity_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:77", "battery_start_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_start_wh:78", "camp_registry": "dormant_thread_ssot.py:CAMP_REGISTRY:153", "damaged_solar_peak_w": "dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:81", "mana_compute_origin_enum": "dormant_thread_ssot.py:ManaComputeOrigin:65", "mmrtg_continuous_w": "dormant_thread_ssot.py:PowerThermalSpec.mmrtg_continuous_w:85", "p_avionics_nominal_w": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:82", "pod_idle_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_idle_w:86", "pod_night_cold_net_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:88", "pod_night_mild_net_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_mild_net_w:87", "starter_seed_lockbox": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:165", "transport_wh_per_km_shielded": "dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_shielded:91", "transport_wh_per_km_unshielded": "dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_unshielded:92", "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:90"}}, "target_exit_node": "N-A1-03"},
-"retrieved_at": {"user_local": "2026-12-27T19:24:45.072-05:00", "user_timezone": "America/New_York", "utc": "2026-12-28T00:24:45.072Z"},
-"scenes_and_nodes": {"N-A1-01": {"act": 1, "entry_guards": ["day >= 0"], "exits": ["N-A1-02", "N-A1-03", "N-A1-FAIL-BATTERY"], "is_terminal": false, "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Node_Graph Row 2", "note": "BOTTLENECK / DEEP"}, "reversible_verbs": ["V-INSPECT-POD-MANIFEST", "V-PAUSE-IDLE"], "sapients_allowed": false, "state_verbs": ["V-INSPECT-SEED-VIAL", "V-PATCH-POWER-BUS", "V-WAIT-NIGHT", "V-EXIT-CRATER-RIM", "V-MASH-LOCKBOX"], "storylet_header": {"entry_state": "day == 0 AND time_slot == DAWN AND act_2_boundary_crossed == false", "exit_state": "manifest_reviewed == true OR seed_vial_logged == true OR current_node == N-A1-03", "flag_delta": "init Day 0 telemetry; zero sapients allowed", "prose_mode": "bible_and_sample_scenes", "storylet_id": "STL-A1-WAKE-01", "voice_owner": "INTERNAL_RIG_VOICE"}, "summary": "Human-shaped two-arm prime body (33.8 kg unshielded / 37.86 kg shielded, 8.0 kg continuous / 14.0 kg burst payload) wakes beneath 9.81 m/s^2 gravity inside a rain-slick landing crater beside the damaged Datacenter Pod.", "zone_id": "ZONE_0_CRATER"}, "N-A1-02": {"act": 1, "entry_guards": ["seed_vial_logged == true"], "exits": ["N-A1-03", "N-A1-FAIL-BATTERY"], "is_terminal": false, "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Node_Graph Row 3", "note": "STORYLET / STANDARD"}, "reversible_verbs": ["V-INSPECT-POD-MANIFEST"], "sapients_allowed": false, "state_verbs": ["V-CARRY-SEED-NOTES-EXIT", "V-WAIT-NIGHT"], "storylet_header": {"entry_state": "seed_vial_logged == true AND act_2_boundary_crossed == false", "exit_state": "current_node == N-A1-03", "flag_delta": "log rainwater/dust/vial assay; preserve 1.4 kg starter vial integrity", "prose_mode": "bible_and_sample_scenes", "storylet_id": "STL-A1-ASSAY-02", "voice_owner": "INTERNAL_RIG_VOICE"}, "summary": "Empirical assay on rainwater, wind dust, and dormant 1.4 kg starter seed vial in cold-storage lockbox.", "zone_id": "ZONE_0_CRATER"}, "N-A1-03": {"act": 1, "entry_guards": ["battery_wh > 0"], "exits": [], "is_terminal": true, "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Node_Graph Row 4", "note": "Target exit boundary for Slice 1 (Act 1 Opening)"}, "reversible_verbs": [], "sapients_allowed": false, "state_verbs": [], "summary": "Slice 1 exit target: temperate scrubland past Zone 0 rim with intact stone boundary markers and territorial non-sapient fauna.", "zone_id": "ZONE_1_APPROACH"}, "N-A1-FAIL-BATTERY": {"act": 1, "entry_guards": ["battery_wh <= 0"], "exits": [], "is_terminal": false, "provenance": {"doc_id": "1sbVFenIT3AIvzxrC4J2tTh4T0Sfyd4OE2n6_wh6aszE", "location": "DT-SIM-04", "note": "No canonical Act 1 zero-battery / total-wreck recovery transition exists in active specs"}, "reversible_verbs": [], "sapients_allowed": false, "state_verbs": [], "summary": "Synthetic zero-battery failure state reached when battery_wh drops to 0.0 Wh prior to Act 1 Zone 1 exit.", "zone_id": "ZONE_0_CRATER"}},
-"variables": {"acoustic_db": {"category": "env_state", "domain": {"max": 120.0, "min": 0.0}, "initial_value": 0.0, "linked_dt_ids": ["DT-SIM-07"], "provenance": {"doc_id": "1P9lNBz_tIFMLbBWUDIXsosnifNNz-vWS", "location": "Section 0", "note": "dB SPL at 1 m reference baseline"}, "region": "R5_threat_and_acoustics", "status": "canonical", "type": "float"}, "act_2_boundary_crossed": {"category": "progress_stat", "domain": [false, true], "initial_value": false, "linked_dt_ids": [], "provenance": {"doc_id": "1NCOIaihGd1wjQ9ELodPvDy0T4dYMdcrQPv3OfrPFM_Q", "location": "Section 0", "note": "Act 1 strictly enforces act_2_boundary_crossed == false and zero sapient contact"}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "ambient_c": {"category": "env_state", "domain": {"max": 31.0, "min": -4.0}, "initial_value": 8.0, "linked_dt_ids": ["DT-SIM-01"], "provenance": {"doc_id": "1zbLBywnmOAxeNVj0pi-uEdw7X7vIjWYd", "location": "L370", "note": "Locked Day 0 Minute-0 ambient temperature 8.0 C inside canonical [-4.0, 31.0] C band."}, "region": "R2_calendar_and_env", "status": "canonical", "type": "float"}, "ambient_mana_mf_m3": {"category": "env_state", "domain": {"max": 420.0, "min": 0.0}, "initial_value": 0.4, "linked_dt_ids": [], "provenance": {"doc_id": "1WexAQLzSByTqfM7sbmIVjwguqbupIZDk", "location": "Section 0.1", "note": "Zone 0 trace background flux 0.4 MF/m^3"}, "region": "R5_threat_and_acoustics", "status": "canonical", "type": "float"}, "battery_cap_wh": {"category": "resource_pool", "domain": {"max": 564.0, "min": 0.0}, "initial_value": 564.0, "linked_dt_ids": [], "provenance": {"doc_id": "1zbLBywnmOAxeNVj0pi-uEdw7X7vIjWYd", "location": "L369", "note": "Spot-class 564 Wh pack (496 Wh usable at 0 C)"}, "region": "R3_power_and_body", "status": "canonical", "type": "float"}, "battery_soc_pct": {"category": "resource_pool", "domain": {"max": 100.0, "min": 0.0}, "initial_value": 67.38, "linked_dt_ids": ["DT-SIM-01", "DT-SIM-02"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:77", "note": "Derived battery state-of-charge percentage (battery_wh / 564.0 * 100.0)."}, "region": "R3_power_and_body", "status": "canonical", "type": "float"}, "battery_wh": {"category": "resource_pool", "domain": {"max": 564.0, "min": 0.0}, "initial_value": 380.0, "linked_dt_ids": ["DT-SIM-01"], "provenance": {"doc_id": "1zbLBywnmOAxeNVj0pi-uEdw7X7vIjWYd", "location": "L369", "note": "Locked Day 0 post-EDL starting charge 380.0 Wh of 564.0 Wh pack (above 120.0 Wh Tier-4 reserve floor)."}, "region": "R3_power_and_body", "status": "canonical", "type": "float"}, "carry_kg": {"category": "resource_pool", "domain": {"max": 14.0, "min": 0.0}, "initial_value": 0.0, "linked_dt_ids": [], "provenance": {"doc_id": "1ELOWGQcKNATq7os04b8zBEhkZmKdEaG-cPWdgQSgT64", "location": "L41-42", "note": "8.0 kg continuous safe payload, 14.0 kg short-burst overload cap"}, "region": "R3_power_and_body", "status": "canonical", "type": "float"}, "confirm_night_drain": {"category": "system_contract", "domain": [false, true], "initial_value": false, "linked_dt_ids": ["DT-SIM-02"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:86", "note": "Explicit player confirmation guard before committing V-WAIT-NIGHT."}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "current_node": {"category": "progress_stat", "domain": ["N-A1-01", "N-A1-02", "N-A1-03", "N-A1-FAIL-BATTERY"], "initial_value": "N-A1-01", "linked_dt_ids": [], "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Node_Graph Row 2", "note": "Opening Act 1 spawn node in ZONE_0_CRATER"}, "region": "R1_scene_and_node", "status": "canonical", "type": "enum"}, "day": {"category": "env_state", "domain": {"min": 0}, "initial_value": 0, "linked_dt_ids": [], "provenance": {"doc_id": "12jrlgE13PgMpS8CHaTOQm_Jw4P7qfCSQ", "location": "L264", "note": "Start (Zone 0, Day 0) damaged boot"}, "region": "R2_calendar_and_env", "status": "canonical", "type": "int"}, "emergency_beacon_active": {"category": "progress_stat", "domain": [false, true], "initial_value": false, "linked_dt_ids": ["DT-SIM-02"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:88", "note": "Effect flag activated by V-EMERGENCY-ABORT-SCUTTLE recovery."}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "faraday_integrity": {"category": "resource_pool", "domain": {"max": 1.0, "min": 0.0}, "initial_value": 0.92, "linked_dt_ids": ["DT-SIM-01"], "provenance": {"doc_id": "1ELOWGQcKNATq7os04b8zBEhkZmKdEaG-cPWdgQSgT64", "location": "L40, L75", "note": "Locked Day 0 post-EDL Faraday integrity 0.92 (>85 dB HF rated core intact with minor outer scuff)."}, "region": "R3_power_and_body", "status": "canonical", "type": "float"}, "fc_chassis_wear": {"category": "resource_pool", "domain": {"max": 1.0, "min": 0.0}, "initial_value": 0.14, "linked_dt_ids": ["DT-SIM-01"], "provenance": {"doc_id": "12jrlgE13PgMpS8CHaTOQm_Jw4P7qfCSQ", "location": "L37", "note": "Locked Day 0 humanoid chassis wear fraction 0.14 (post-landing shoulder and knee seal stress)."}, "region": "R3_power_and_body", "status": "canonical", "type": "float"}, "first_sensory_cue": {"category": "env_state", "domain": null, "initial_value": "A heavy wet-iron thud under 9.81 m/s^2 gravity, cold rain ticking off a dented ceramic chest plate, and a low 0.4 MF/m^3 hum rising through two stiff palms beside the frost-rimmed lockbox.", "linked_dt_ids": ["DT-SIM-01"], "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Node_Graph Row 2", "note": "RESOLVED (bible_and_sample_scenes): sensory routine-plus-break wake cue paired with LANE-K Sec 38 Day 0 Wake-Up scene."}, "region": "R5_threat_and_acoustics", "status": "canonical", "type": "string"}, "lockbox_mash_guard_triggered": {"category": "system_contract", "domain": [false, true], "initial_value": false, "linked_dt_ids": ["DT-SIM-06"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:163", "note": "Effect flag set by V-MASH-LOCKBOX detent guard."}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "mana_compute_origin": {"category": "origin_flag", "domain": ["UNSET_ACT1", "PLAYER_FULL", "PLAYER_PARTIAL", "PREDECESSOR_SEEDED"], "initial_value": "UNSET_ACT1", "linked_dt_ids": ["DT-DISC-SILICON-04"], "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Flag_Ledger (missing row)", "note": "RESOLVED (DT-DISC-SILICON-04 / LANE-K Sec 37.1): starts UNSET_ACT1 in Act 1, resolves to PLAYER_FULL, PLAYER_PARTIAL, or PREDECESSOR_SEEDED upon Act 2+ discovery."}, "region": "R4_narrative_flags", "status": "canonical", "type": "enum"}, "manifest_reviewed": {"category": "progress_stat", "domain": [false, true], "initial_value": false, "linked_dt_ids": ["DT-SIM-03"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:163", "note": "Effect flag set by V-INSPECT-POD-MANIFEST."}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "menu_paused": {"category": "system_contract", "domain": [false, true], "initial_value": false, "linked_dt_ids": ["DT-SIM-06"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:80", "note": "Runtime pause-menu state flag used by V-PAUSE-IDLE."}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "pause_state": {"category": "system_contract", "domain": [false, true], "initial_value": false, "linked_dt_ids": ["DT-SIM-06"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:80", "note": "Effect flag set by V-PAUSE-IDLE when menu_paused == true."}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "pioneer_origin": {"category": "origin_flag", "domain": ["PLAYER_FULL", "PLAYER_PARTIAL", "PREDECESSOR_SEEDED"], "initial_value": "PLAYER_FULL", "linked_dt_ids": [], "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Flag_Ledger", "note": "Three origin branches swept by origin-matrix bot policy"}, "region": "R4_narrative_flags", "status": "canonical", "type": "enum"}, "power_bus_patched": {"category": "progress_stat", "domain": [false, true], "initial_value": false, "linked_dt_ids": ["DT-SIM-02"], "provenance": {"doc_id": "12jrlgE13PgMpS8CHaTOQm_Jw4P7qfCSQ", "location": "L264", "note": "Requires external power bus patch in Act 1 Beat 2"}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "recovery_state": {"category": "progress_stat", "domain": ["NOMINAL", "POD_EMERGENCY_RECOVERY", "ABORT_SCUTTLE"], "initial_value": "NOMINAL", "linked_dt_ids": ["DT-SIM-02"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:EndingId.ABORT_SCUTTLE:61", "note": "Tracks nominal vs Pod emergency recovery / abort scuttle state."}, "region": "R4_narrative_flags", "status": "canonical", "type": "enum"}, "relay_distance_m": {"category": "env_state", "domain": {"max": 5000.0, "min": 0.0}, "initial_value": 0.0, "linked_dt_ids": ["DT-SIM-02"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:ZoneId.ZONE_0_CRATER:33", "note": "Distance in meters from nearest active Pod relay anchor."}, "region": "R2_calendar_and_env", "status": "canonical", "type": "float"}, "save_load_contract_locked": {"category": "system_contract", "domain": [false, true], "initial_value": true, "linked_dt_ids": ["DT-SIM-05"], "provenance": {"doc_id": "1kpn8Ul1PSn6RFIa-gFcFHhR1GJ0uyVUZ", "location": "Cluster B gap", "note": "RESOLVED: deterministic autosave snapshot before irreversible Act 1-to-2 and Zone 7B transitions (PRE_COMMIT_AUTOSAVE_ROLLBACK parity)."}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "seed_vial_logged": {"category": "progress_stat", "domain": [false, true], "initial_value": false, "linked_dt_ids": [], "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Edges E-01, E-03", "note": "Set when inspecting starter 1.4 kg seed vial canister"}, "region": "R4_narrative_flags", "status": "canonical", "type": "bool"}, "solar_irradiance_wm2": {"category": "env_state", "domain": {"max": 900.0, "min": 0.0}, "initial_value": 185.0, "linked_dt_ids": ["DT-SIM-01"], "provenance": {"doc_id": "1ELOWGQcKNATq7os04b8zBEhkZmKdEaG-cPWdgQSgT64", "location": "L52-53", "note": "Locked DAWN spawn irradiance 185.0 W/m^2 (~0.25 of clear-day nominal 600-900 W/m^2 band)."}, "region": "R2_calendar_and_env", "status": "canonical", "type": "float"}, "spare_bodies_alive": {"category": "resource_pool", "domain": {"max": 3, "min": 0}, "initial_value": 1, "linked_dt_ids": ["DT-SIM-04"], "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Flag_Ledger Row 6 vs LANE-C-v4 L371", "note": "RESOLVED: 1 standard / 0 hardcore per LANE-C-v4 L371 (supersedes legacy Flag_Ledger Row 6 default of 3)."}, "region": "R3_power_and_body", "status": "canonical", "type": "int"}, "time_slot": {"category": "env_state", "domain": ["DAWN", "DAY", "DUSK", "NIGHT"], "initial_value": "DAWN", "linked_dt_ids": ["DT-SIM-01"], "provenance": {"doc_id": "12jrlgE13PgMpS8CHaTOQm_Jw4P7qfCSQ", "location": "L264", "note": "Locked Day 0 Minute-0 spawn at DAWN (cold post-EDL light, first solar recovery window)."}, "region": "R2_calendar_and_env", "status": "canonical", "type": "enum"}, "two_arm_free": {"category": "resource_pool", "domain": [false, true], "initial_value": true, "linked_dt_ids": ["DT-SIM-03"], "provenance": {"doc_id": "1oVljlJdlh_jqPnPOuiY05Yy9WnjTWd8J", "location": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:163", "note": "Locked humanoid two-arm free-manipulator flag for splice/latch verbs."}, "region": "R3_power_and_body", "status": "canonical", "type": "bool"}},
-"verbs_and_transitions": [
-{"db_peak": 0.0, "diegetic_ux_defined": true, "effects": ["manifest_reviewed = true"], "failure_edge": "NONE", "from_scene": "N-A1-01", "input_schema_defined": true, "kg_delta": 0.0, "linked_dt_ids": ["DT-SIM-03", "DT-SIM-07"], "preconditions": [], "provenance": {"doc_id": "1NCOIaihGd1wjQ9ELodPvDy0T4dYMdcrQPv3OfrPFM_Q", "location": "LANE-K Section: PROP-STORY-01", "note": "PROP-STORY-01 resolved: chassis visor readout shows 8.0 kg continuous / 14.0 kg burst warnings."}, "reversible": true, "slot_cost": 0, "status": "canonical", "to_scene": "N-A1-01", "verb_id": "V-INSPECT-POD-MANIFEST", "wh_delta": 0.0},
-{"db_peak": 0.0, "diegetic_ux_defined": true, "effects": ["pause_state = true"], "failure_edge": "NONE", "from_scene": "N-A1-01", "input_schema_defined": true, "kg_delta": 0.0, "linked_dt_ids": ["DT-SIM-06"], "preconditions": ["menu_paused == true"], "provenance": {"doc_id": "1NCOIaihGd1wjQ9ELodPvDy0T4dYMdcrQPv3OfrPFM_Q", "location": "LANE-K Section: PROP-STORY-01", "note": "PROP-STORY-01 resolved: real-time pause suppresses 12.5 W nominal avionics drain (range 11.0 to 14.0 W, ref dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:80) strictly during menu pause; active in-world waiting uses V-WAIT-NIGHT."}, "reversible": true, "slot_cost": 0, "status": "canonical", "to_scene": "N-A1-01", "verb_id": "V-PAUSE-IDLE", "wh_delta": 0.0},
-{"db_peak": 42.0, "diegetic_ux_defined": true, "effects": ["lockbox_mash_guard_triggered = true"], "failure_edge": "N-A1-FAIL-BATTERY", "from_scene": "N-A1-01", "input_schema_defined": true, "kg_delta": 0.0, "linked_dt_ids": ["DT-SIM-06"], "preconditions": ["seed_vial_logged == false", "battery_wh >= 2.0"], "provenance": {"doc_id": "1NCOIaihGd1wjQ9ELodPvDy0T4dYMdcrQPv3OfrPFM_Q", "location": "LANE-K Section: PROP-STORY-01", "note": "PROP-STORY-01 resolved: non-destructive 3-tap detent guard prevents crushing the 1.4 kg starter seed vial; returns tactile clack."}, "reversible": true, "slot_cost": 0, "status": "canonical", "to_scene": "N-A1-01", "verb_id": "V-MASH-LOCKBOX", "wh_delta": -2.0},
-{"db_peak": 35.0, "diegetic_ux_defined": true, "effects": ["seed_vial_logged = true"], "failure_edge": "N-A1-FAIL-BATTERY", "from_scene": "N-A1-01", "input_schema_defined": true, "kg_delta": 1.4, "linked_dt_ids": ["DT-SIM-03"], "preconditions": ["carry_kg <= 8.0", "battery_wh >= 12.0"], "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Edges E-01; LANE-L v6 L38", "note": "Starter 1.4 kg seed vial canister inspection (12 Wh conservative proxy from Dock Cold Scrub baseline) UX locked: Two-arm cold-latch twist on the 20.0 kg lockbox lid; visor displays 1.4 kg inner vial seal, 12 Wh Dock Cold Scrub proxy cost, and frost-condensation alert before commit."}, "reversible": false, "slot_cost": 1, "status": "canonical", "to_scene": "N-A1-02", "verb_id": "V-INSPECT-SEED-VIAL", "wh_delta": -12.0},
-{"db_peak": 58.0, "diegetic_ux_defined": true, "effects": ["power_bus_patched = true"], "failure_edge": "N-A1-FAIL-BATTERY", "from_scene": "N-A1-01", "input_schema_defined": true, "kg_delta": 0.0, "linked_dt_ids": ["DT-SIM-02", "DT-SIM-03"], "preconditions": ["power_bus_patched == false", "battery_wh >= 25.0", "two_arm_free == true"], "provenance": {"doc_id": "1NCOIaihGd1wjQ9ELodPvDy0T4dYMdcrQPv3OfrPFM_Q", "location": "LANE-K Section: PROP-STORY-01", "note": "PROP-STORY-01 resolved: 2-arm splice harness from Pod service bay."}, "reversible": false, "slot_cost": 1, "status": "canonical", "to_scene": "N-A1-01", "verb_id": "V-PATCH-POWER-BUS", "wh_delta": -25.0},
-{"battery_clamp_bounds_wh": [0.0, 564.0], "db_peak": 12.0, "diegetic_ux_defined": true, "effects": ["battery_wh = clamp(battery_wh - 528.0, 0.0, 564.0)", "day += 1", "time_slot = DAWN", "confirm_night_drain = false", "if battery_wh == 0.0 then current_node = N-A1-FAIL-BATTERY else current_node = N-A1-01"], "failure_edge": "N-A1-FAIL-BATTERY", "failure_edge_condition": "post_wait_battery_wh == 0.0", "from_scene": "N-A1-01", "input_schema_defined": true, "kg_delta": 0.0, "linked_dt_ids": ["DT-SIM-02", "DT-SIM-04"], "preconditions": ["confirm_night_drain == true", "battery_wh >= 0.0", "battery_wh <= 564.0"], "provenance": {"doc_id": "1NCOIaihGd1wjQ9ELodPvDy0T4dYMdcrQPv3OfrPFM_Q", "location": "LANE-K Section: PROP-STORY-01", "note": "SYS-VER-P2-02 clarification: 6 hr NIGHT slot net -88.0 W (-528.0 Wh) clamped strictly to [0.0, 564.0] Wh (dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:96); advances day += 1 and rolls time_slot to DAWN instead of unconditionally pinning NIGHT. Post-wait battery_wh == 0.0 deterministically routes via failure_edge = N-A1-FAIL-BATTERY; post-wait battery_wh > 0.0 stays at N-A1-01."}, "reversible": false, "slot_cost": 1, "status": "canonical", "to_scene": "N-A1-01", "verb_id": "V-WAIT-NIGHT", "wh_delta": -528.0},
-{"db_peak": 58.0, "diegetic_ux_defined": true, "effects": ["current_node = N-A1-03"], "failure_edge": "N-A1-FAIL-BATTERY", "from_scene": "N-A1-01", "input_schema_defined": true, "kg_delta": 0.0, "linked_dt_ids": ["DT-SIM-03", "DT-PROG-03"], "preconditions": ["carry_kg <= 8.0", "battery_wh >= 33.3"], "provenance": {"doc_id": "1ELOWGQcKNATq7os04b8zBEhkZmKdEaG-cPWdgQSgT64", "location": "L64; Node_Graph Edge E-02", "note": "1.0 km shielded flat-basalt baseline recalibration pending: 30.93 Wh/km shielded (27.95 Wh/km unshielded) at 12.5 W nominal avionics (dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_shielded:89); legacy 33.3 Wh/km transition retained temporarily until dt_sim_validator baseline migrates."}, "reversible": false, "slot_cost": 1, "status": "canonical", "to_scene": "N-A1-03", "verb_id": "V-EXIT-CRATER-RIM", "wh_delta": -33.3},
-{"db_peak": 58.0, "diegetic_ux_defined": true, "effects": ["current_node = N-A1-03"], "failure_edge": "N-A1-FAIL-BATTERY", "from_scene": "N-A1-02", "input_schema_defined": true, "kg_delta": 0.0, "linked_dt_ids": ["DT-SIM-03", "DT-PROG-03"], "preconditions": ["seed_vial_logged == true", "carry_kg <= 8.0", "battery_wh >= 33.3"], "provenance": {"doc_id": "1nwPSU9Iuw2usGmQrjoN2DDM8fHFKQO6sBiu8Bj44jEA", "location": "Edge E-03", "note": "Carry logged 1.4 kg starter seed vial notes past rim into Zone 1. Transport recalibration flag active: 30.93 Wh/km shielded / 27.95 Wh/km unshielded at 12.5 W nominal avionics (dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_unshielded:90)."}, "reversible": false, "slot_cost": 1, "status": "canonical", "to_scene": "N-A1-03", "verb_id": "V-CARRY-SEED-NOTES-EXIT", "wh_delta": -33.3},
-{"db_peak": 65.0, "diegetic_ux_defined": true, "effects": ["battery_wh = 120.0", "battery_soc_pct = 21.28", "emergency_beacon_active = true", "recovery_state = POD_EMERGENCY_RECOVERY", "current_node = N-A1-01"], "energy_source": "POD_EMERGENCY_RECOVERY_DOCK_RECHARGE", "failure_edge": "NONE", "field_energy_inversion": false, "from_scene": "N-A1-FAIL-BATTERY", "input_schema_defined": true, "kg_delta": 0.0, "linked_dt_ids": ["DT-SIM-02"], "preconditions": ["battery_soc_pct <= 5.0", "relay_distance_m > 50.0"], "provenance": {"doc_id": "1NCOIaihGd1wjQ9ELodPvDy0T4dYMdcrQPv3OfrPFM_Q", "location": "LANE-K Section: PROP-STORY-01", "note": "SYS-VER-P2-01 clarification: wh_delta = +120.0 is a Pod emergency recovery dock recharge at N-A1-01 (not a zero-cost field energy inversion). Restores the valid safe recovery floor (120.0 Wh, dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:98) and clears the zero-energy infinite loop back into N-A1-FAIL-BATTERY."}, "reversible": false, "slot_cost": 0, "status": "canonical", "to_scene": "N-A1-01", "verb_id": "V-EMERGENCY-ABORT-SCUTTLE", "wh_delta": 120.0}
-]
+ "cross_lane_checks": [
+  {
+   "check_id": "XL-01",
+   "constant_name": "spare_bodies_alive_default",
+   "lane_values": {
+    "Flag_Ledger_Row6": 3,
+    "LANE_C_v4_L371_hardcore": 0,
+    "LANE_C_v4_L371_standard": 1
+   },
+   "linked_dt_ids": [
+    "DT-SIM-04"
+   ],
+   "note": "RESOLVED: spare_bodies_alive locked to 1 standard / 0 hardcore per LANE-C-v4 L371 (supersedes legacy Flag_Ledger Row 6 default of 3).",
+   "status": "aligned"
+  },
+  {
+   "check_id": "XL-02",
+   "constant_name": "pod_night_power_balance_w",
+   "lane_values": {
+    "LANE_A_v5_L260_pod_idle_w": 180.0,
+    "LANE_C_v4_L399_mmrtg_w": 110.0,
+    "LANE_C_v4_L416_cold_heater_w": 18.0
+   },
+   "linked_dt_ids": [
+    "DT-SIM-02"
+   ],
+   "note": "Night net power = -70 W (mild) or -88 W (below 0 C), contradicting zero-Wh Pod recharge proof",
+   "status": "conflicting"
+  },
+  {
+   "check_id": "XL-03",
+   "constant_name": "pod_storage_capacity",
+   "lane_values": {
+    "CANONICAL_L55_physical": "8 TB NVMe RAID",
+    "CANONICAL_L55_quota": "10 GB active working-set quota",
+    "LANE_C_v4_L372": "10 GB pod archive"
+   },
+   "linked_dt_ids": [
+    "DT-REQ-01"
+   ],
+   "note": "Already tracked under DT-REQ-01 (Lane C summarizes 10 GB without noting 8 TB physical)",
+   "status": "conflicting"
+  },
+  {
+   "check_id": "XL-04",
+   "constant_name": "prime_body_dry_mass_kg",
+   "lane_values": {
+    "CANONICAL_L39_unshielded": 33.8,
+    "CANONICAL_L40_shielded": 37.86,
+    "LANE_J_v4_L39_shielded": 37.86
+   },
+   "linked_dt_ids": [],
+   "note": "Synced across CANONICAL, LANE-A v5, LANE-C v4, LANE-J v4",
+   "status": "match"
+  }
+ ],
+ "economy_ticks": {
+  "claims_to_verify": [
+   {
+    "claim_id": "CLM-C-NO-SOFTLOCK",
+    "description": "Claims resting 16.6 min (unshielded) or 18.2 min (shielded) at pod guarantees 30.4/33.3 Wh sortie recharge from 110 W MMRTG alone, assuming 0 W Pod idle draw.",
+    "linked_dt_ids": [
+     "DT-SIM-02"
+    ],
+    "source": "LANE-C-v4 L399-401"
+   }
+  ],
+  "sinks_w": {
+   "cold_heater_below_0c_w": 18.0,
+   "pod_idle_w": 180.0,
+   "robot_avionics_range_w": [
+    11.0,
+    14.0
+   ],
+   "robot_avionics_w": 12.5
+  },
+  "slot_hours": 6.0,
+  "slot_order": [
+   "DAWN",
+   "DAY",
+   "DUSK",
+   "NIGHT"
+  ],
+  "sources_w": {
+   "damaged_solar_peak_w": 400.0,
+   "damaged_solar_peak_w_note": "WLD-PARITY-P1-02: CANONICAL-CONSTANTS-AND-ZONE-LOCK L53 locks 400.0 W peak (partial 2.5 m^2 wing, repairs up to 1,600 W). LANE-A (380.0 W) is the outlier flagged for reconciliation.",
+   "mmrtg_continuous_w": 110.0,
+   "slot_solar_factor": {
+    "DAWN": 0.25,
+    "DAY": 1.0,
+    "DUSK": 0.25,
+    "NIGHT": 0.0
+   }
+  },
+  "transport_recalibration": {
+   "avionics_basis_w": 12.5,
+   "legacy_wh_per_km_shielded": 33.3,
+   "legacy_wh_per_km_unshielded": 30.4,
+   "recalibration_required": true,
+   "ssot_ref": "dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_shielded:89",
+   "transport_wh_per_km_shielded": 30.93,
+   "transport_wh_per_km_unshielded": 27.95
+  }
+ },
+ "meta": {
+  "act_scope": "ACT_1 (strict zero-sapient invariant)",
+  "pre_code_only": true,
+  "reconciliation_note": "2026-12-27 SSOT Remediation Pass (with WLD-PARITY-P1-02 correction): bound constants to dormant_thread_ssot.py; kept damaged_solar_peak_w at canonical 400.0 W (CANONICAL L53; LANE-A 380 W noted as outlier); guarded V-WAIT-NIGHT against negative battery_wh with day/slot rollover; fixed V-EMERGENCY-ABORT-SCUTTLE zero-energy loop to restore 120.0 Wh floor; declared all 10 missing precondition/effect variables; corrected P_avionics 22.0 W -> 12.5 W; flagged transport Wh/km recalibration (30.93 shielded / 27.95 unshielded at 12.5 W); added battery_wh guards on V-MASH-LOCKBOX and V-INSPECT-SEED-VIAL.",
+  "schema_version": "1.1.0",
+  "slice_id": "SLICE_01_ACT1_OPENING",
+  "slice_title": "Act 1 Opening Loop (Zone 0 Crater Minute 0 through Zone 1 Rim Exit)",
+  "source_manifest": [
+   {
+    "label": "CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+    "role": "Authoritative physics and mass constants",
+    "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK"
+   },
+   {
+    "label": "Storyline Node Graph and Flag Ledger",
+    "role": "Nodes, edges, and Flag_Ledger defaults",
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger"
+   },
+   {
+    "label": "LANE-A v5",
+    "role": "Hardware, Pod idle draw, solar wing, storage",
+    "source_ref": "predecessor corpus: LANE-A v5"
+   },
+   {
+    "label": "LANE-B merged v8.13 (r15 live, 86,526 B)",
+    "role": "Rune VM, state/flag/save-load/UX contract owner",
+    "source_ref": "predecessor corpus: LANE-B merged v8.13 (r15 live, 86,526 B)"
+   },
+   {
+    "label": "LANE-C v4",
+    "role": "Economy budgets, MMRTG, soft-lock proofs, spare_bodies_alive",
+    "source_ref": "predecessor corpus: LANE-C v4"
+   },
+   {
+    "label": "LANE-D v5",
+    "role": "Mobility energy equations and payload caps",
+    "source_ref": "predecessor corpus: LANE-D v5"
+   },
+   {
+    "label": "LANE-G merged v9.9 (r15 live, 51,606 B)",
+    "role": "Flora, Zone 0 barrenness, ambient flux",
+    "source_ref": "predecessor corpus: LANE-G merged v9.9 (r15 live, 51,606 B)"
+   },
+   {
+    "label": "LANE-H merged v8 (r12 live, 57,551 B)",
+    "role": "Act 1 crafting and assay",
+    "source_ref": "predecessor corpus: LANE-H merged v8 (r12 live, 57,551 B)"
+   },
+   {
+    "label": "LANE-J v4",
+    "role": "Acoustic stealth, combat, detection",
+    "source_ref": "predecessor corpus: LANE-J v4"
+   },
+   {
+    "label": "LANE-K v26 (r15 live, 84,263 B)",
+    "role": "Act 1 to 3 narrative branches and endings",
+    "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)"
+   },
+   {
+    "label": "LANE-L merged v8 (r15 live, 18,577 B)",
+    "role": "Starter 1.4 kg seed lockbox and Act-gating",
+    "source_ref": "predecessor corpus: LANE-L merged v8 (r15 live, 18,577 B)"
+   },
+   {
+    "label": "LANE-M v5",
+    "role": "Mission manifest and Pod hardware",
+    "source_ref": "predecessor corpus: LANE-M v5"
+   }
+  ],
+  "ssot_refs": {
+   "module": "dormant_thread_ssot.py",
+   "sha256": "3579db4780c9f599b993034b8a6bec4043b5be33d8bfc7b8555b83ed9facc2af",
+   "symbols": {
+    "battery_capacity_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:77",
+    "battery_start_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_start_wh:78",
+    "camp_registry": "dormant_thread_ssot.py:CAMP_REGISTRY:153",
+    "damaged_solar_peak_w": "dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:81",
+    "mana_compute_origin_enum": "dormant_thread_ssot.py:ManaComputeOrigin:65",
+    "mmrtg_continuous_w": "dormant_thread_ssot.py:PowerThermalSpec.mmrtg_continuous_w:85",
+    "p_avionics_nominal_w": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:82",
+    "pod_idle_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_idle_w:86",
+    "pod_night_cold_net_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:88",
+    "pod_night_mild_net_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_mild_net_w:87",
+    "starter_seed_lockbox": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:165",
+    "transport_wh_per_km_shielded": "dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_shielded:91",
+    "transport_wh_per_km_unshielded": "dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_unshielded:92",
+    "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:90"
+   },
+   "source_ref": "assets/constants.json"
+  },
+  "target_exit_node": "N-A1-03",
+  "deadline_ref": "declared-absent: the deadline record lands in loop/config.json at the founding act"
+ },
+ "retrieved_at": {
+  "user_local": "2026-12-27T19:24:45.072-05:00",
+  "user_timezone": "America/New_York",
+  "utc": "2026-12-28T00:24:45.072Z"
+ },
+ "scenes_and_nodes": {
+  "N-A1-01": {
+   "act": 1,
+   "entry_guards": [
+    "day >= 0"
+   ],
+   "exits": [
+    "N-A1-02",
+    "N-A1-03",
+    "N-A1-FAIL-BATTERY"
+   ],
+   "is_terminal": false,
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Node_Graph Row 2",
+    "note": "BOTTLENECK / DEEP"
+   },
+   "reversible_verbs": [
+    "V-INSPECT-POD-MANIFEST",
+    "V-PAUSE-IDLE"
+   ],
+   "sapients_allowed": false,
+   "state_verbs": [
+    "V-INSPECT-SEED-VIAL",
+    "V-PATCH-POWER-BUS",
+    "V-WAIT-NIGHT",
+    "V-EXIT-CRATER-RIM",
+    "V-MASH-LOCKBOX"
+   ],
+   "storylet_header": {
+    "entry_state": "day == 0 AND time_slot == DAWN AND act_2_boundary_crossed == false",
+    "exit_state": "manifest_reviewed == true OR seed_vial_logged == true OR current_node == N-A1-03",
+    "flag_delta": "init Day 0 telemetry; zero sapients allowed",
+    "prose_mode": "bible_and_sample_scenes",
+    "storylet_id": "STL-A1-WAKE-01",
+    "voice_owner": "INTERNAL_RIG_VOICE"
+   },
+   "summary": "Human-shaped two-arm prime body (33.8 kg unshielded / 37.86 kg shielded, 8.0 kg continuous / 14.0 kg burst payload) wakes beneath 9.81 m/s^2 gravity inside a rain-slick landing crater beside the damaged Datacenter Pod.",
+   "zone_id": "ZONE_0_CRATER"
+  },
+  "N-A1-02": {
+   "act": 1,
+   "entry_guards": [
+    "seed_vial_logged == true"
+   ],
+   "exits": [
+    "N-A1-03",
+    "N-A1-FAIL-BATTERY"
+   ],
+   "is_terminal": false,
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Node_Graph Row 3",
+    "note": "STORYLET / STANDARD"
+   },
+   "reversible_verbs": [
+    "V-INSPECT-POD-MANIFEST"
+   ],
+   "sapients_allowed": false,
+   "state_verbs": [
+    "V-CARRY-SEED-NOTES-EXIT",
+    "V-WAIT-NIGHT"
+   ],
+   "storylet_header": {
+    "entry_state": "seed_vial_logged == true AND act_2_boundary_crossed == false",
+    "exit_state": "current_node == N-A1-03",
+    "flag_delta": "log rainwater/dust/vial assay; preserve 1.4 kg starter vial integrity",
+    "prose_mode": "bible_and_sample_scenes",
+    "storylet_id": "STL-A1-ASSAY-02",
+    "voice_owner": "INTERNAL_RIG_VOICE"
+   },
+   "summary": "Empirical assay on rainwater, wind dust, and dormant 1.4 kg starter seed vial in cold-storage lockbox.",
+   "zone_id": "ZONE_0_CRATER"
+  },
+  "N-A1-03": {
+   "act": 1,
+   "entry_guards": [
+    "battery_wh > 0"
+   ],
+   "exits": [],
+   "is_terminal": true,
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Node_Graph Row 4",
+    "note": "Target exit boundary for Slice 1 (Act 1 Opening)"
+   },
+   "reversible_verbs": [],
+   "sapients_allowed": false,
+   "state_verbs": [],
+   "summary": "Slice 1 exit target: temperate scrubland past Zone 0 rim with intact stone boundary markers and territorial non-sapient fauna.",
+   "zone_id": "ZONE_1_APPROACH"
+  },
+  "N-A1-FAIL-BATTERY": {
+   "act": 1,
+   "entry_guards": [
+    "battery_wh <= 0"
+   ],
+   "exits": [],
+   "is_terminal": false,
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "DT-SIM-04",
+    "note": "No canonical Act 1 zero-battery / total-wreck recovery transition exists in active specs"
+   },
+   "reversible_verbs": [],
+   "sapients_allowed": false,
+   "state_verbs": [],
+   "summary": "Synthetic zero-battery failure state reached when battery_wh drops to 0.0 Wh prior to Act 1 Zone 1 exit.",
+   "zone_id": "ZONE_0_CRATER"
+  }
+ },
+ "variables": {
+  "acoustic_db": {
+   "category": "env_state",
+   "domain": {
+    "max": 120.0,
+    "min": 0.0
+   },
+   "initial_value": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-07"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "Section 0",
+    "note": "dB SPL at 1 m reference baseline"
+   },
+   "region": "R5_threat_and_acoustics",
+   "status": "canonical",
+   "type": "float"
+  },
+  "act_2_boundary_crossed": {
+   "category": "progress_stat",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [],
+   "provenance": {
+    "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)",
+    "location": "Section 0",
+    "note": "Act 1 strictly enforces act_2_boundary_crossed == false and zero sapient contact"
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "ambient_c": {
+   "category": "env_state",
+   "domain": {
+    "max": 31.0,
+    "min": -4.0
+   },
+   "initial_value": 8.0,
+   "linked_dt_ids": [
+    "DT-SIM-01"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "L370",
+    "note": "Locked Day 0 Minute-0 ambient temperature 8.0 C inside canonical [-4.0, 31.0] C band."
+   },
+   "region": "R2_calendar_and_env",
+   "status": "canonical",
+   "type": "float"
+  },
+  "ambient_mana_mf_m3": {
+   "category": "env_state",
+   "domain": {
+    "max": 420.0,
+    "min": 0.0
+   },
+   "initial_value": 0.4,
+   "linked_dt_ids": [],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "Section 0.1",
+    "note": "Zone 0 trace background flux 0.4 MF/m^3"
+   },
+   "region": "R5_threat_and_acoustics",
+   "status": "canonical",
+   "type": "float"
+  },
+  "battery_cap_wh": {
+   "category": "resource_pool",
+   "domain": {
+    "max": 564.0,
+    "min": 0.0
+   },
+   "initial_value": 564.0,
+   "linked_dt_ids": [],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "L369",
+    "note": "Spot-class 564 Wh pack (496 Wh usable at 0 C)"
+   },
+   "region": "R3_power_and_body",
+   "status": "canonical",
+   "type": "float"
+  },
+  "battery_soc_pct": {
+   "category": "resource_pool",
+   "domain": {
+    "max": 100.0,
+    "min": 0.0
+   },
+   "initial_value": 67.38,
+   "linked_dt_ids": [
+    "DT-SIM-01",
+    "DT-SIM-02"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:77",
+    "note": "Derived battery state-of-charge percentage (battery_wh / 564.0 * 100.0)."
+   },
+   "region": "R3_power_and_body",
+   "status": "canonical",
+   "type": "float"
+  },
+  "battery_wh": {
+   "category": "resource_pool",
+   "domain": {
+    "max": 564.0,
+    "min": 0.0
+   },
+   "initial_value": 380.0,
+   "linked_dt_ids": [
+    "DT-SIM-01"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "L369",
+    "note": "Locked Day 0 post-EDL starting charge 380.0 Wh of 564.0 Wh pack (above 120.0 Wh Tier-4 reserve floor)."
+   },
+   "region": "R3_power_and_body",
+   "status": "canonical",
+   "type": "float"
+  },
+  "carry_kg": {
+   "category": "resource_pool",
+   "domain": {
+    "max": 14.0,
+    "min": 0.0
+   },
+   "initial_value": 0.0,
+   "linked_dt_ids": [],
+   "provenance": {
+    "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+    "location": "L41-42",
+    "note": "8.0 kg continuous safe payload, 14.0 kg short-burst overload cap"
+   },
+   "region": "R3_power_and_body",
+   "status": "canonical",
+   "type": "float"
+  },
+  "confirm_night_drain": {
+   "category": "system_contract",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [
+    "DT-SIM-02"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:86",
+    "note": "Explicit player confirmation guard before committing V-WAIT-NIGHT."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "current_node": {
+   "category": "progress_stat",
+   "domain": [
+    "N-A1-01",
+    "N-A1-02",
+    "N-A1-03",
+    "N-A1-FAIL-BATTERY"
+   ],
+   "initial_value": "N-A1-01",
+   "linked_dt_ids": [],
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Node_Graph Row 2",
+    "note": "Opening Act 1 spawn node in ZONE_0_CRATER"
+   },
+   "region": "R1_scene_and_node",
+   "status": "canonical",
+   "type": "enum"
+  },
+  "day": {
+   "category": "env_state",
+   "domain": {
+    "min": 0
+   },
+   "initial_value": 0,
+   "linked_dt_ids": [],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "L264",
+    "note": "Start (Zone 0, Day 0) damaged boot"
+   },
+   "region": "R2_calendar_and_env",
+   "status": "canonical",
+   "type": "int"
+  },
+  "emergency_beacon_active": {
+   "category": "progress_stat",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [
+    "DT-SIM-02"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:88",
+    "note": "Effect flag activated by V-EMERGENCY-ABORT-SCUTTLE recovery."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "faraday_integrity": {
+   "category": "resource_pool",
+   "domain": {
+    "max": 1.0,
+    "min": 0.0
+   },
+   "initial_value": 0.92,
+   "linked_dt_ids": [
+    "DT-SIM-01"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+    "location": "L40, L75",
+    "note": "Locked Day 0 post-EDL Faraday integrity 0.92 (>85 dB HF rated core intact with minor outer scuff)."
+   },
+   "region": "R3_power_and_body",
+   "status": "canonical",
+   "type": "float"
+  },
+  "fc_chassis_wear": {
+   "category": "resource_pool",
+   "domain": {
+    "max": 1.0,
+    "min": 0.0
+   },
+   "initial_value": 0.14,
+   "linked_dt_ids": [
+    "DT-SIM-01"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "L37",
+    "note": "Locked Day 0 humanoid chassis wear fraction 0.14 (post-landing shoulder and knee seal stress)."
+   },
+   "region": "R3_power_and_body",
+   "status": "canonical",
+   "type": "float"
+  },
+  "first_sensory_cue": {
+   "category": "env_state",
+   "domain": null,
+   "initial_value": "A heavy wet-iron thud under 9.81 m/s^2 gravity, cold rain ticking off a dented ceramic chest plate, and a low 0.4 MF/m^3 hum rising through two stiff palms beside the frost-rimmed lockbox.",
+   "linked_dt_ids": [
+    "DT-SIM-01"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Node_Graph Row 2",
+    "note": "RESOLVED (bible_and_sample_scenes): sensory routine-plus-break wake cue paired with LANE-K Sec 38 Day 0 Wake-Up scene."
+   },
+   "region": "R5_threat_and_acoustics",
+   "status": "canonical",
+   "type": "string"
+  },
+  "lockbox_mash_guard_triggered": {
+   "category": "system_contract",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [
+    "DT-SIM-06"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:163",
+    "note": "Effect flag set by V-MASH-LOCKBOX detent guard."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "mana_compute_origin": {
+   "category": "origin_flag",
+   "domain": [
+    "UNSET_ACT1",
+    "PLAYER_FULL",
+    "PLAYER_PARTIAL",
+    "PREDECESSOR_SEEDED"
+   ],
+   "initial_value": "UNSET_ACT1",
+   "linked_dt_ids": [
+    "DT-DISC-SILICON-04"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Flag_Ledger (missing row)",
+    "note": "RESOLVED (DT-DISC-SILICON-04 / LANE-K Sec 37.1): starts UNSET_ACT1 in Act 1, resolves to PLAYER_FULL, PLAYER_PARTIAL, or PREDECESSOR_SEEDED upon Act 2+ discovery."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "enum"
+  },
+  "manifest_reviewed": {
+   "category": "progress_stat",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [
+    "DT-SIM-03"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:163",
+    "note": "Effect flag set by V-INSPECT-POD-MANIFEST."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "menu_paused": {
+   "category": "system_contract",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [
+    "DT-SIM-06"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:80",
+    "note": "Runtime pause-menu state flag used by V-PAUSE-IDLE."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "pause_state": {
+   "category": "system_contract",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [
+    "DT-SIM-06"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:80",
+    "note": "Effect flag set by V-PAUSE-IDLE when menu_paused == true."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "pioneer_origin": {
+   "category": "origin_flag",
+   "domain": [
+    "PLAYER_FULL",
+    "PLAYER_PARTIAL",
+    "PREDECESSOR_SEEDED"
+   ],
+   "initial_value": "PLAYER_FULL",
+   "linked_dt_ids": [],
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Flag_Ledger",
+    "note": "Three origin branches swept by origin-matrix bot policy"
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "enum"
+  },
+  "power_bus_patched": {
+   "category": "progress_stat",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [
+    "DT-SIM-02"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "L264",
+    "note": "Requires external power bus patch in Act 1 Beat 2"
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "recovery_state": {
+   "category": "progress_stat",
+   "domain": [
+    "NOMINAL",
+    "POD_EMERGENCY_RECOVERY",
+    "ABORT_SCUTTLE"
+   ],
+   "initial_value": "NOMINAL",
+   "linked_dt_ids": [
+    "DT-SIM-02"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:EndingId.ABORT_SCUTTLE:61",
+    "note": "Tracks nominal vs Pod emergency recovery / abort scuttle state."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "enum"
+  },
+  "relay_distance_m": {
+   "category": "env_state",
+   "domain": {
+    "max": 5000.0,
+    "min": 0.0
+   },
+   "initial_value": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-02"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:ZoneId.ZONE_0_CRATER:33",
+    "note": "Distance in meters from nearest active Pod relay anchor."
+   },
+   "region": "R2_calendar_and_env",
+   "status": "canonical",
+   "type": "float"
+  },
+  "save_load_contract_locked": {
+   "category": "system_contract",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": true,
+   "linked_dt_ids": [
+    "DT-SIM-05"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "Cluster B gap",
+    "note": "RESOLVED: deterministic autosave snapshot before irreversible Act 1-to-2 and Zone 7B transitions (PRE_COMMIT_AUTOSAVE_ROLLBACK parity)."
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "seed_vial_logged": {
+   "category": "progress_stat",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": false,
+   "linked_dt_ids": [],
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Edges E-01, E-03",
+    "note": "Set when inspecting starter 1.4 kg seed vial canister"
+   },
+   "region": "R4_narrative_flags",
+   "status": "canonical",
+   "type": "bool"
+  },
+  "solar_irradiance_wm2": {
+   "category": "env_state",
+   "domain": {
+    "max": 900.0,
+    "min": 0.0
+   },
+   "initial_value": 185.0,
+   "linked_dt_ids": [
+    "DT-SIM-01"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+    "location": "L52-53",
+    "note": "Locked DAWN spawn irradiance 185.0 W/m^2 (~0.25 of clear-day nominal 600-900 W/m^2 band)."
+   },
+   "region": "R2_calendar_and_env",
+   "status": "canonical",
+   "type": "float"
+  },
+  "spare_bodies_alive": {
+   "category": "resource_pool",
+   "domain": {
+    "max": 3,
+    "min": 0
+   },
+   "initial_value": 1,
+   "linked_dt_ids": [
+    "DT-SIM-04"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Flag_Ledger Row 6 vs LANE-C-v4 L371",
+    "note": "RESOLVED: 1 standard / 0 hardcore per LANE-C-v4 L371 (supersedes legacy Flag_Ledger Row 6 default of 3)."
+   },
+   "region": "R3_power_and_body",
+   "status": "canonical",
+   "type": "int"
+  },
+  "time_slot": {
+   "category": "env_state",
+   "domain": [
+    "DAWN",
+    "DAY",
+    "DUSK",
+    "NIGHT"
+   ],
+   "initial_value": "DAWN",
+   "linked_dt_ids": [
+    "DT-SIM-01"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "L264",
+    "note": "Locked Day 0 Minute-0 spawn at DAWN (cold post-EDL light, first solar recovery window)."
+   },
+   "region": "R2_calendar_and_env",
+   "status": "canonical",
+   "type": "enum"
+  },
+  "two_arm_free": {
+   "category": "resource_pool",
+   "domain": [
+    false,
+    true
+   ],
+   "initial_value": true,
+   "linked_dt_ids": [
+    "DT-SIM-03"
+   ],
+   "provenance": {
+    "source_ref": "predecessor doc, Drive-retired",
+    "location": "dormant_thread_ssot.py:STARTER_SEED_LOCKBOX:163",
+    "note": "Locked humanoid two-arm free-manipulator flag for splice/latch verbs."
+   },
+   "region": "R3_power_and_body",
+   "status": "canonical",
+   "type": "bool"
+  }
+ },
+ "verbs_and_transitions": [
+  {
+   "db_peak": 0.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "manifest_reviewed = true"
+   ],
+   "failure_edge": "NONE",
+   "from_scene": "N-A1-01",
+   "input_schema_defined": true,
+   "kg_delta": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-03",
+    "DT-SIM-07"
+   ],
+   "preconditions": [],
+   "provenance": {
+    "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)",
+    "location": "LANE-K Section: PROP-STORY-01",
+    "note": "PROP-STORY-01 resolved: chassis visor readout shows 8.0 kg continuous / 14.0 kg burst warnings."
+   },
+   "reversible": true,
+   "slot_cost": 0,
+   "status": "canonical",
+   "to_scene": "N-A1-01",
+   "verb_id": "V-INSPECT-POD-MANIFEST",
+   "wh_delta": 0.0
+  },
+  {
+   "db_peak": 0.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "pause_state = true"
+   ],
+   "failure_edge": "NONE",
+   "from_scene": "N-A1-01",
+   "input_schema_defined": true,
+   "kg_delta": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-06"
+   ],
+   "preconditions": [
+    "menu_paused == true"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)",
+    "location": "LANE-K Section: PROP-STORY-01",
+    "note": "PROP-STORY-01 resolved: real-time pause suppresses 12.5 W nominal avionics drain (range 11.0 to 14.0 W, ref dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:80) strictly during menu pause; active in-world waiting uses V-WAIT-NIGHT."
+   },
+   "reversible": true,
+   "slot_cost": 0,
+   "status": "canonical",
+   "to_scene": "N-A1-01",
+   "verb_id": "V-PAUSE-IDLE",
+   "wh_delta": 0.0
+  },
+  {
+   "db_peak": 42.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "lockbox_mash_guard_triggered = true"
+   ],
+   "failure_edge": "N-A1-FAIL-BATTERY",
+   "from_scene": "N-A1-01",
+   "input_schema_defined": true,
+   "kg_delta": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-06"
+   ],
+   "preconditions": [
+    "seed_vial_logged == false",
+    "battery_wh >= 2.0"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)",
+    "location": "LANE-K Section: PROP-STORY-01",
+    "note": "PROP-STORY-01 resolved: non-destructive 3-tap detent guard prevents crushing the 1.4 kg starter seed vial; returns tactile clack."
+   },
+   "reversible": true,
+   "slot_cost": 0,
+   "status": "canonical",
+   "to_scene": "N-A1-01",
+   "verb_id": "V-MASH-LOCKBOX",
+   "wh_delta": -2.0
+  },
+  {
+   "db_peak": 35.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "seed_vial_logged = true"
+   ],
+   "failure_edge": "N-A1-FAIL-BATTERY",
+   "from_scene": "N-A1-01",
+   "input_schema_defined": true,
+   "kg_delta": 1.4,
+   "linked_dt_ids": [
+    "DT-SIM-03"
+   ],
+   "preconditions": [
+    "carry_kg <= 8.0",
+    "battery_wh >= 12.0"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Edges E-01; LANE-L v6 L38",
+    "note": "Starter 1.4 kg seed vial canister inspection (12 Wh conservative proxy from Dock Cold Scrub baseline) UX locked: Two-arm cold-latch twist on the 20.0 kg lockbox lid; visor displays 1.4 kg inner vial seal, 12 Wh Dock Cold Scrub proxy cost, and frost-condensation alert before commit."
+   },
+   "reversible": false,
+   "slot_cost": 1,
+   "status": "canonical",
+   "to_scene": "N-A1-02",
+   "verb_id": "V-INSPECT-SEED-VIAL",
+   "wh_delta": -12.0
+  },
+  {
+   "db_peak": 58.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "power_bus_patched = true"
+   ],
+   "failure_edge": "N-A1-FAIL-BATTERY",
+   "from_scene": "N-A1-01",
+   "input_schema_defined": true,
+   "kg_delta": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-02",
+    "DT-SIM-03"
+   ],
+   "preconditions": [
+    "power_bus_patched == false",
+    "battery_wh >= 25.0",
+    "two_arm_free == true"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)",
+    "location": "LANE-K Section: PROP-STORY-01",
+    "note": "PROP-STORY-01 resolved: 2-arm splice harness from Pod service bay."
+   },
+   "reversible": false,
+   "slot_cost": 1,
+   "status": "canonical",
+   "to_scene": "N-A1-01",
+   "verb_id": "V-PATCH-POWER-BUS",
+   "wh_delta": -25.0
+  },
+  {
+   "battery_clamp_bounds_wh": [
+    0.0,
+    564.0
+   ],
+   "db_peak": 12.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "battery_wh = clamp(battery_wh - 528.0, 0.0, 564.0)",
+    "day += 1",
+    "time_slot = DAWN",
+    "confirm_night_drain = false",
+    "if battery_wh == 0.0 then current_node = N-A1-FAIL-BATTERY else current_node = N-A1-01"
+   ],
+   "failure_edge": "N-A1-FAIL-BATTERY",
+   "failure_edge_condition": "post_wait_battery_wh == 0.0",
+   "from_scene": "N-A1-01",
+   "input_schema_defined": true,
+   "kg_delta": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-02",
+    "DT-SIM-04"
+   ],
+   "preconditions": [
+    "confirm_night_drain == true",
+    "battery_wh >= 0.0",
+    "battery_wh <= 564.0"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)",
+    "location": "LANE-K Section: PROP-STORY-01",
+    "note": "SYS-VER-P2-02 clarification: 6 hr NIGHT slot net -88.0 W (-528.0 Wh) clamped strictly to [0.0, 564.0] Wh (dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:96); advances day += 1 and rolls time_slot to DAWN instead of unconditionally pinning NIGHT. Post-wait battery_wh == 0.0 deterministically routes via failure_edge = N-A1-FAIL-BATTERY; post-wait battery_wh > 0.0 stays at N-A1-01."
+   },
+   "reversible": false,
+   "slot_cost": 1,
+   "status": "canonical",
+   "to_scene": "N-A1-01",
+   "verb_id": "V-WAIT-NIGHT",
+   "wh_delta": -528.0
+  },
+  {
+   "db_peak": 58.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "current_node = N-A1-03"
+   ],
+   "failure_edge": "N-A1-FAIL-BATTERY",
+   "from_scene": "N-A1-01",
+   "input_schema_defined": true,
+   "kg_delta": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-03",
+    "DT-PROG-03"
+   ],
+   "preconditions": [
+    "carry_kg <= 8.0",
+    "battery_wh >= 33.3"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+    "location": "L64; Node_Graph Edge E-02",
+    "note": "1.0 km shielded flat-basalt baseline recalibration pending: 30.93 Wh/km shielded (27.95 Wh/km unshielded) at 12.5 W nominal avionics (dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_shielded:89); legacy 33.3 Wh/km transition retained temporarily until dt_sim_validator baseline migrates."
+   },
+   "reversible": false,
+   "slot_cost": 1,
+   "status": "canonical",
+   "to_scene": "N-A1-03",
+   "verb_id": "V-EXIT-CRATER-RIM",
+   "wh_delta": -33.3
+  },
+  {
+   "db_peak": 58.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "current_node = N-A1-03"
+   ],
+   "failure_edge": "N-A1-FAIL-BATTERY",
+   "from_scene": "N-A1-02",
+   "input_schema_defined": true,
+   "kg_delta": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-03",
+    "DT-PROG-03"
+   ],
+   "preconditions": [
+    "seed_vial_logged == true",
+    "carry_kg <= 8.0",
+    "battery_wh >= 33.3"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger",
+    "location": "Edge E-03",
+    "note": "Carry logged 1.4 kg starter seed vial notes past rim into Zone 1. Transport recalibration flag active: 30.93 Wh/km shielded / 27.95 Wh/km unshielded at 12.5 W nominal avionics (dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_unshielded:90)."
+   },
+   "reversible": false,
+   "slot_cost": 1,
+   "status": "canonical",
+   "to_scene": "N-A1-03",
+   "verb_id": "V-CARRY-SEED-NOTES-EXIT",
+   "wh_delta": -33.3
+  },
+  {
+   "db_peak": 65.0,
+   "diegetic_ux_defined": true,
+   "effects": [
+    "battery_wh = 120.0",
+    "battery_soc_pct = 21.28",
+    "emergency_beacon_active = true",
+    "recovery_state = POD_EMERGENCY_RECOVERY",
+    "current_node = N-A1-01"
+   ],
+   "energy_source": "POD_EMERGENCY_RECOVERY_DOCK_RECHARGE",
+   "failure_edge": "NONE",
+   "field_energy_inversion": false,
+   "from_scene": "N-A1-FAIL-BATTERY",
+   "input_schema_defined": true,
+   "kg_delta": 0.0,
+   "linked_dt_ids": [
+    "DT-SIM-02"
+   ],
+   "preconditions": [
+    "battery_soc_pct <= 5.0",
+    "relay_distance_m > 50.0"
+   ],
+   "provenance": {
+    "source_ref": "predecessor corpus: LANE-K v26 (r15 live, 84,263 B)",
+    "location": "LANE-K Section: PROP-STORY-01",
+    "note": "SYS-VER-P2-01 clarification: wh_delta = +120.0 is a Pod emergency recovery dock recharge at N-A1-01 (not a zero-cost field energy inversion). Restores the valid safe recovery floor (120.0 Wh, dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:98) and clears the zero-energy infinite loop back into N-A1-FAIL-BATTERY."
+   },
+   "reversible": false,
+   "slot_cost": 0,
+   "status": "canonical",
+   "to_scene": "N-A1-01",
+   "verb_id": "V-EMERGENCY-ABORT-SCUTTLE",
+   "wh_delta": 120.0
+  }
+ ]
 }

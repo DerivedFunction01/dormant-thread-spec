@@ -56,7 +56,7 @@
       },
       "source_ref": "assets/constants.json"
     },
-    "reconciliation_note": "2026-12-27 Pass 2 SSOT remediation: bound constants to dormant_thread_ssot.py v1.1.0 (declared-absent: predecessor Drive document, retired); added battery_wh >= abs(wh_delta) preconditions on 7 unguarded Wh-consuming verbs.",
+    "reconciliation_note": "2026-12-27 Pass 2 SSOT remediation: bound constants to dormant_thread_ssot.py v1.1.0 (declared-absent: predecessor Drive document, retired); added battery_wh >= abs(wh_delta) preconditions on 7 unguarded Wh-consuming verbs. 2026-12-28 builder_slices-20261228-1711: added dramatized_emotional_peaks (PEAK-PRUNE-RECOG-01, PEAK-Z7B-REARGUARD-01, PEAK-QUIET-R1..R3, PEAK-BMK13-PRIOR-RUN-01) in bible_and_sample_scenes prose mode (INTAKE-15-12).",
     "deadline_ref": "archive/DORMANT-THREAD-DEADLINE-2026-12-28.md"
   },
   "variables": {
@@ -859,5 +859,78 @@
       ],
       "note": "Aligned across Lane C v8 and Lane D v8."
     }
-  ]
+  ],
+  "dramatized_emotional_peaks": {
+    "ticket_id": "INTAKE-15-12",
+    "prose_mode": "bible_and_sample_scenes",
+    "zero_runtime_llm": true,
+    "beats": [
+      {
+        "storylet_id": "PEAK-PRUNE-RECOG-01",
+        "title": "Memory Pruning Recognition (Missing Anchor Slot)",
+        "act_gate": "ACT_1_OR_LATER",
+        "entry_state": "battery_wh <= 120.0 AND recovery_state != NOMINAL",
+        "exit_state": "prune_recognition_seen == true",
+        "flag_delta": "set prune_recognition_seen = true",
+        "voice_owner": "INTERNAL_RIG_VOICE",
+        "prose_mode": "bible_and_sample_scenes",
+        "dramatized_scene": "The voltage warning drops one tone lower and holds there. To keep the ankle servos warm enough for the climb back to the rim, the rig flushes the oldest acoustic clip out of the ring buffer. Nothing sparks. Nothing alarms. A timestamp column simply goes gray \u2014 04:12:08, three seconds of wind over wet basalt and the sound of a rivet settling \u2014 replaced by four kilobytes of clean margin. The rig checks the empty index twice, as if a second read might bring back why it mattered."
+      },
+      {
+        "storylet_id": "PEAK-Z7B-REARGUARD-01",
+        "title": "Zone 7B Rear-Guard Loss (No-Link Sacrifice)",
+        "act_gate": "ACT_3_ONLY (act_2_boundary_crossed == true AND link_tier == NONE)",
+        "entry_state": "act_2_boundary_crossed == true AND zone_id == ZONE_7B AND rear_guard_committed == true",
+        "exit_state": "rear_guard_loss_recorded == true",
+        "flag_delta": "set rear_guard_loss_recorded = true; preserve irreversible SHARED_BOND severance flag",
+        "voice_owner": "COMPANION_AND_RIG_SILENCE",
+        "prose_mode": "bible_and_sample_scenes",
+        "dramatized_scene": "At eighty watts from the geothermal tap there is no bandwidth left for a goodbye, only a hand braced against the slipping bulkhead latch until the counterweight pin drops home. The hatch seals with a flat iron clack that travels straight up the rig's forearm. On the far side, the beacon pulse blinks twice \u2014 steady, unhurried \u2014 then drops off the local bus because the wire never reached this far anyway. No rollback restores the voice that was never cached."
+      },
+      {
+        "storylet_id": "PEAK-QUIET-R1",
+        "title": "Quiet Beat R1: Dawn Trickle After Cold Brownout",
+        "act_gate": "ACT_1_OR_LATER",
+        "entry_state": "recovery_state == BROWNOUT_RECOVERY AND time_slot == DAWN",
+        "exit_state": "quiet_beat_r1_seen == true",
+        "flag_delta": "set quiet_beat_r1_seen = true",
+        "voice_owner": "INTERNAL_RIG_VOICE",
+        "prose_mode": "bible_and_sample_scenes",
+        "dramatized_scene": "First light grazes the torn solar wing at an angle barely wide enough to wake the charge relay. A frost needle slides off the basalt lip and ticks against the chassis plate. For four full minutes the only metric moving upward is milliwatts, slow as breathing in cold air."
+      },
+      {
+        "storylet_id": "PEAK-QUIET-R2",
+        "title": "Quiet Beat R2: Winch Tension Release at the Rim",
+        "act_gate": "ACT_1_OR_LATER",
+        "entry_state": "winch_recovery_complete == true",
+        "exit_state": "quiet_beat_r2_seen == true",
+        "flag_delta": "set quiet_beat_r2_seen = true",
+        "voice_owner": "INTERNAL_RIG_VOICE",
+        "prose_mode": "bible_and_sample_scenes",
+        "dramatized_scene": "When the last coil of braided line goes slack, the winch drum groans once and settles against the rock lip. Dust hangs motionless in the shaft of morning light. Both arms stay braced on the ledge longer than balance requires."
+      },
+      {
+        "storylet_id": "PEAK-QUIET-R3",
+        "title": "Quiet Beat R3: Pod Hatch Seal and Coolant Silence",
+        "act_gate": "ACT_1_OR_LATER",
+        "entry_state": "current_node == N-S5-RECOVERED-POD",
+        "exit_state": "quiet_beat_r3_seen == true",
+        "flag_delta": "set quiet_beat_r3_seen = true",
+        "voice_owner": "INTERNAL_RIG_VOICE",
+        "prose_mode": "bible_and_sample_scenes",
+        "dramatized_scene": "The dock clamps seat with a dull pneumatic sigh. Inside the Pod, the coolant loop ticks at the same steady interval it kept before the sortie went bad. Nothing in the room asks for a decision until the charge indicator clears amber."
+      },
+      {
+        "storylet_id": "PEAK-BMK13-PRIOR-RUN-01",
+        "title": "DT-BMK-13 Prior-Run Reveal (Bulkhead Tally Scratch)",
+        "act_gate": "ACT_1_OR_LATER (zero-sapient physical clue only)",
+        "entry_state": "current_node == N-S5-RECOVERED-POD OR recovery_corridor_inspected == true",
+        "exit_state": "prior_run_reveal_seen == true",
+        "flag_delta": "set prior_run_reveal_seen = true",
+        "voice_owner": "INTERNAL_RIG_VOICE",
+        "prose_mode": "bible_and_sample_scenes",
+        "dramatized_scene": "Beneath the oxidized scuff mark where the winch hook rides home, three parallel notches are scored into the anodized bulkhead \u2014 spaced at the exact sweep of a two-arm prime manipulator bracing against a dead-battery slide. The maintenance log insists this chassis is the first recovery pass. The burr along the aluminum edge is too dark to be from today."
+      }
+    ]
+  }
 }

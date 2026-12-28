@@ -17,7 +17,6 @@
     "remainder": [
       "fixture remainder item"
     ],
-    "remainder_as_of_pin": null,
     "remainder_staleness_date": null,
     "seed_id": "SEED-FIXTURE-ALPHA",
     "source": {
@@ -46,7 +45,6 @@
     "remainder": [
       "fixture remainder item"
     ],
-    "remainder_as_of_pin": null,
     "remainder_staleness_date": null,
     "seed_id": "SEED-FIXTURE-BETA",
     "source": {

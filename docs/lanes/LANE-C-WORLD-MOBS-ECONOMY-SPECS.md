@@ -1243,3 +1243,14 @@ Note on static floor: dynamic masking removes moving-object corruption so masked
 * Hard reserve guard: DRIFT_FALLBACK may fire a 10 s LiDAR scan pulse (-2.0 Wh) only while SOC > 25% (120.0 Wh hard reserve strictly protected across all Zones 0 to 4).
 * Downstream ticket coupling: PROP-PERC-02 (64 MB sortie ring buffer eviction) inherits the 64-byte vio_slam_drift_state_v1 record (230.4 KB/hr at 1 Hz inside the 24,576 KB P1 lane).
 End of Section 24.
+
+## Canonical Cross-Lane Numeric Parity & Watchdog Rail Lock (INTAKE-13-1, INTAKE-ADVSYS-10)
+
+1. **Typed Watchdog Power-Rail Disambiguation (`INTAKE-ADVSYS-10`, zero 11x budget conflation):**
+   - `WD_RAIL_POD_BARE_SLEEP`: Zone 0 outpost/Pod bare-sleep watchdog keep-alive rail, `<= 18.0 W` continuous (`432.0 Wh/day`, fits inside conservative `19.66 W` 35-yr NASA MMRTG floor with `+1.66 W` margin; heater OFF).
+   - `WD_RAIL_BODY_MCU`: Prime Body humanoid rad-hard MCU supervisor watchdog rail, `<= 1.5 W` continuous (`36.0 Wh/day`; combined with `3.0–6.0 W` shielded COTS ARM/Linux module = `4.5–7.5 W` total ceiling).
+   - **Rule:** Prose and telemetry tables MUST use the typed IDs (`WD_RAIL_POD_BARE_SLEEP` vs `WD_RAIL_BODY_MCU`); unqualified `watchdog` is forbidden for power-budget arithmetic.
+2. **Single Canonical Pod Active Working-Set Quota (`INTAKE-13-1`, zero 2.0x double-allocation):**
+   - Shared verbatim across `LANE-A`, `LANE-C`, `LANE-H` Sec 8.2, and `LANE-M` Sec 25.1 (`PROP-PERC-03`): `PINNED_OS_FW_SCHEMA = 1,024 MB`, `PINNED_ACTIVE_ZONE_STATE = 2,048 MB`, `QUARANTINE_MANA_RELAY = 1,024 MB`, `LRU_RECENT_LOGS_INDEX = 2,048 MB`, `DISTILL_SCRATCH_BUFFER = 2,048 MB`, `STAGED_MODEL_SHARD_LIB = 2,048 MB` (exact additive sum = `10,240 MB` / `10.0 GB` binary MiB; cold overflow spills strictly to `8 TB` NVMe RAID).
+3. **Tier A vs Tier B Compile Energy & Latency Ratio (`INTAKE-13-1`):**
+   - Fast LoRA-only consolidation (`Tier A`) vs full Pod distillation (`Tier B`) stays strictly inside the `11.99x` to `15.00x` ratio band (Pod `180 W` idle / `650 W` peak DC, `470 W` marginal compute headroom; Day 0 throttled cap `380 W` DC / `200 W` marginal compute).

@@ -52,6 +52,10 @@ Recompute: the owed set is the ledger. Tally at this act: 163 rows (closed 5, im
 | horizon_read | not stated: derived with the sizing fields under BEGIN-04 |
 | starvation_bound | 4 (loop config anti_starvation_bound) |
 | weights | idle_draw_weight rises_with_time_inactive; the dispatch precedence list stands in loop config's dispatch block and is not restated here |
+| layer_declarations | each role's layer (generation/execution or review/coordination, under the supervision rules' layer test) stands in loop config's roles block; the design record's Act 7 producer listing is the roster classification and does not restate the dispatch layers |
+| review_share | recomputed from the role roster's layer and cadence declarations: 36.4 percent before the balance re-pricing, 17.6 percent after it, against the cap declared in loop config's balance block (0.2); the re-pricing reduced the Manager cadence to hourly and the Verifier cadence to every two hours, the Manager yielding least because its wakes open and close rounds as chair, the Verifier's round-close verification standing covered at the lower cadence by the per-round falsification quota |
+| exception_sampling_lane | verifier, declared in loop config's balance block; the falsification quota and closed-item sampling of checklists/round-checks.md are its standing work |
+| playthrough_span | declared on the playthrough role's row in loop config: the storyline graph and all slices per wake |
 
 **Verdict: incomplete.** The dispatch declaration that stands is recorded; the three sizing fields are charged to BEGIN-04 rather than invented.
 

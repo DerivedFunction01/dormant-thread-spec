@@ -1,7 +1,7 @@
 Verify Dormant Thread tickets independently
 
 Status: paused
-Trigger: every 30 minutes
+Trigger: every 2 hours
 Inputs: producer output across assets/, docs/, data/, graph/, and sim/; checklists/completeness-map.md; docs/identifiers.md
 Outputs: verdict records and findings in ledger/defects.jsonl
 

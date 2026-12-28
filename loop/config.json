@@ -42,26 +42,39 @@
   "operating_cost_measure": "wakes_per_hour_and_tokens_per_round",
   "roles": {
     "manager": {
-      "cadence": "every_30m_at_00_30"
+      "cadence": "every_1h_at_00",
+      "layer": "review_coordination"
     },
     "narrative": {
-      "cadence": "every_30m_at_15_45"
+      "cadence": "every_30m_at_15_45",
+      "layer": "generation_execution"
     },
     "systems": {
-      "cadence": "every_30m_at_05_35"
+      "cadence": "every_30m_at_05_35",
+      "layer": "generation_execution"
     },
     "world_merger": {
-      "cadence": "every_30m_at_05_35"
+      "cadence": "every_30m_at_05_35",
+      "layer": "generation_execution"
     },
     "verifier": {
-      "cadence": "every_30m_at_25_55"
+      "cadence": "every_2h_at_25",
+      "layer": "review_coordination"
     },
     "playthrough": {
-      "cadence": "every_2h_at_02"
+      "cadence": "every_2h_at_02",
+      "layer": "generation_execution",
+      "span": "storyline_graph_and_all_slices_per_wake"
     },
     "sim_harness": {
-      "cadence": "every_2h_at_32"
+      "cadence": "every_2h_at_32",
+      "layer": "generation_execution"
     }
+  },
+  "balance": {
+    "exception_sampling_lane": "verifier",
+    "review_share_basis": "declared wakes per hour, recomputed from the roles cadence and layer declarations",
+    "review_share_cap": 0.2
   },
   "seed_draw": {
     "unextracted_bound": 2

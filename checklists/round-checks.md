@@ -22,7 +22,7 @@ Items named by the completeness map that run per round, by role. Each item state
 ## Verifier, per round
 
 - [ ] Verifier independence check: the verifier of each pass is not its producer, and the round's role assignments match the separation record (F5). Evidence: assignment record per pass.
-- [ ] Coverage grid audit: empty cells with no candidate and no draw event are aged; cells aging past the declared bound become findings (F8). Evidence: grid audit output.
+- [ ] Coverage measure: until the coverage grids are built out (they stand at zero cells; the one populated grid's cells are unverified content cells), the round's coverage reads on the derived yield-figure vector (per-pass and per-draw yield figures, the depth gate, grid movement, and the gain curve over rounds), with expansion read by calculated derivation and research by independent grading. Once cells stand built out, the grid audit applies: empty cells with no candidate and no draw event are aged; cells aging past the declared bound become findings (F8). Evidence: the yield-figure vector for the round, or grid audit output once built out.
 - [ ] Falsification quota: the declared number of previously closed items re-probed this round, with outcomes recorded (applies to every judgment-class row and to closed-item sampling generally).
 
 ## Founding and per-amendment

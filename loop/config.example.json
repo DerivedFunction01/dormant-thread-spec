@@ -23,26 +23,39 @@
   "operating_cost_measure": null,
   "roles": {
     "manager": {
-      "cadence": null
+      "cadence": null,
+      "layer": null
     },
     "narrative": {
-      "cadence": null
+      "cadence": null,
+      "layer": null
     },
     "playthrough": {
-      "cadence": null
+      "cadence": null,
+      "layer": null,
+      "span": null
     },
     "sim_harness": {
-      "cadence": null
+      "cadence": null,
+      "layer": null
     },
     "systems": {
-      "cadence": null
+      "cadence": null,
+      "layer": null
     },
     "verifier": {
-      "cadence": null
+      "cadence": null,
+      "layer": null
     },
     "world_merger": {
-      "cadence": null
+      "cadence": null,
+      "layer": null
     }
+  },
+  "balance": {
+    "exception_sampling_lane": null,
+    "review_share_basis": null,
+    "review_share_cap": null
   },
   "seed_draw": {
     "unextracted_bound": null

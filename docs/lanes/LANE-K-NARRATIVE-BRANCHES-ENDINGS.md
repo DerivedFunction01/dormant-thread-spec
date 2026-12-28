@@ -1558,6 +1558,9 @@ Reconstruction Trigger and Counterfactual Divergence:
 
 ### 29.2 DT-WLD-FQUEST-01 (P2, Narrative): Act 2 Faction, Religious Order, Scribal Order, and Rune-Guild Questline Spines
 
+> **[CANONICAL SUPERSESSION NOTE - INTAKE-15-10]**: Superseded as a standalone spine list by Section 38.3 / Section 37.7 (`PROP-QUEST-01`). Legacy institutional subtitles below map 1-to-1 to the single canonical 4-spine set: Spine 1 -> `QST-FCT-TALLY` (`NPC_BRAMWELL_HOLT`), Spine 2 -> `QST-FCT-KILN` (`NPC_TOMA_REED`), Spine 3 -> `QST-FCT-ARCHIVE` (`NPC_LYREN_ORLOV`), Spine 4 -> `QST-FCT-WARDEN` (`NPC_DARIK_VANCE`). Zero competing faction-spine sets remain active.
+
+
 
 Model Reference: Skyrim modular faction and guild questline spines adapted to Dormant Thread deterministic state flags and zero runtime LLM. Covers four core Act 2 institutional arcs with explicit entry gate, 3 to 5 beats, conflict fork, failure state, and unavailable-actor fallback.
 
@@ -1812,6 +1815,9 @@ Status: implemented-unverified (queued for :25/:55 Independent Verifier ed3eeba3
 
 
 ## 32.1 DT-WLD-FQUEST-01-P2: Dialogue Tokens, ANCHOR Bindings, and Schism Sanctions (P2, Iterative Pass 2)
+
+> **[CANONICAL SUPERSESSION NOTE - INTAKE-15-10]**: Extends legacy labels solely as historical subtitles for the single canonical 4-spine set in Section 38.3 / Section 37.7 (`PROP-QUEST-01`: `QST-FCT-TALLY`, `QST-FCT-KILN`, `QST-FCT-ARCHIVE`, `QST-FCT-WARDEN`).
+
 
 
 Extends DT-WLD-FQUEST-01 (LANE-K v24 Sec 29.2) with deterministic dialogue tokens, named cast bindings (DT-WLD-CAST-01 ANCHOR-00..05), unavailable-actor surrogate fallbacks, and DT-WLD-RELIG-01 sanction couplings.

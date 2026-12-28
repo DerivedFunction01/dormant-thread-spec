@@ -86,13 +86,13 @@
   {
     "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
     "anchor": {
-      "item": "declared-absent: predecessor Drive doc, retired",
+      "item": "PROP-CHK-08-RETIRED-TO-ADR-002",
       "module": "SKILL.md"
     },
     "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-08 and declared-absent: predecessor Drive doc, retired",
     "kind": "declare",
-    "sentinel": "**Queueing stability and explicit out-of-scope pruning.**",
-    "summary": "Dormant Thread declared-absent: predecessor Drive doc, retired covering the three locked 2026-12-26 rulings, non-lethal bypass coverage, and SLAM/RSI/hybrid-skill loop integration",
+    "sentinel": "RETIRED: see canonical_home (decisions/ADR-002, assets/constants.json)",
+    "summary": "RETIRED (UNBLOCK-INST-05): PROP-CHK-08 locked 2026-12-26 rulings declaration re-homed to decisions/ADR-002 and assets/constants.json.",
     "value": {
       "asymmetric_combat_and_non_lethal_bypass": {
         "enforced": true,
@@ -165,7 +165,14 @@
       ],
       "status": "implemented-unverified",
       "ticket_id": "PROP-CHK-08"
-    }
+    },
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-05",
+    "retired_reason": "Mis-anchored against queueing-stability sentinel; substance consists of content rulings canonically homed in decisions/ADR-002 and assets/constants.json. Retired from active spec_governance_and_hygiene instance grading without altering entry [0] (addenda-merge-ceiling).",
+    "canonical_home": [
+      "decisions/ADR-002",
+      "assets/constants.json"
+    ]
   },
   {
     "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",

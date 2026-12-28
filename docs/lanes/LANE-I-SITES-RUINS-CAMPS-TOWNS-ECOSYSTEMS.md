@@ -758,7 +758,7 @@ Tier 3: Sealed Sump Cistern and Copper-Flashed Slate Canopy
 - Failure Trigger: Sump overflow at winter_ice_idx >= 80 without ice-plug clearing trips passive siphon fallback within 2 ticks; organic decay temporarily steps to Tier 2 rate (x0.35) until cleared.
 12.2 TOWN-01..07 Annual Municipal Maintenance Budgets (CT/BM/SC)
 Reconciled against Section 11.1 repair BOMs and Section 11.2 decay regimes. All values expressed in canonical SC/BM/CT (1 SC = 12 BM = 144 CT).
-- TOWN-01 (Zone 0/1 Entry Hamlet; low decay baseline):
+- TOWN-01 (River-Barge Market Hamlet, canonical Zone 5 Lower River Bend, 42 m, WEIR_GUILD sphere; Act 2+ only; low decay baseline):
   - Annual Revenue Pool: 18 SC 0 BM 0 CT.
   - Routine Structural Upkeep: 6 SC 4 BM 0 CT.
   - Winter/Storm Reserve: 3 SC 6 BM 0 CT.
@@ -766,21 +766,21 @@ Reconciled against Section 11.1 repair BOMs and Section 11.2 decay regimes. All 
   - Net Annual Surplus: 6 SC 0 BM 0 CT.
   - Section 11.1 Reconciliation: Sufficient for baseline pier upkeep; no active R02/V05 deficit.
   - Failure Trigger: Unfunded for 2 consecutive winters drops culvert efficiency to Tier 1.
-- TOWN-02 (Zone 2/3 Border Market; houses R02 980 kg/pier structure):
+- TOWN-02 (Terraced Guild City, canonical Zone 5/6 Border Terrace, 118 m, WEIR_GUILD seat; Act 2+ only; houses R02 980 kg/pier structure):
   - Annual Revenue Pool: 32 SC 0 BM 0 CT (includes +10% trade surcharge hook per LANE-B Sec 19).
   - Routine Structural Upkeep: 11 SC 8 BM 0 CT.
   - R02 Section 11.1 Shore/Repair BOM Allocation: 3 SC 4 BM 0 CT annual shore reserve; full repair event requires 8 SC 6 BM 0 CT (covered by 10 SC 0 BM storm/repair reserve).
   - Drainage/Roofing Refit Allocation: 4 SC 6 BM 0 CT.
   - Net Annual Surplus: 5 SC 10 BM 0 CT (falls to 1 SC 4 BM 0 CT in a year with one full R02 repair event).
   - Failure Trigger: Two unbudgeted R02 repairs inside 12 months force emergency shoring levy (+2 BM/cart toll).
-- TOWN-03 (Archive/Foundry Town; houses V05 1,140 kg/pier structure):
+- TOWN-03 (Academy Archive Enclave, canonical Zone 6 Isolated Limestone Plateau, 310 m, COLLEGIATE_ARCHIVE seat; houses V05 1,140 kg/pier structure):
   - Annual Revenue Pool: 44 SC 0 BM 0 CT.
   - Routine Structural Upkeep: 16 SC 2 BM 0 CT.
   - V05 Section 11.1 Shore/Repair BOM Allocation: 4 SC 8 BM 0 CT annual shore reserve; full repair event requires 11 SC 4 BM 0 CT (covered by 12 SC 0 BM reserve).
   - Drainage/Roofing Refit Allocation: 6 SC 8 BM 0 CT (acid-vapor flashing maintenance).
   - Net Annual Surplus: 9 SC 2 BM 0 CT (falls to 2 SC 6 BM 0 CT after one full V05 repair event).
   - Failure Trigger: Pier load exceeding 1,140 kg/pier baseline by more than 60 kg (crossing 1,200 kg/pier ceiling) forces immediate archive vault unloading.
-- TOWN-04 (Diplomatic/Tariff Hub; LANE-B Sec 19 Triangle T1 anchor):
+- TOWN-04 (Timber, Quarry & Caravan Relay Village, canonical Zone 6 NW Rim, 240 m, REGION_FRONTIER_HAMLETS / OUTER_FREEHOLDS; LANE-B Sec 19 Triangle T1 anchor):
   - Annual Revenue Pool: 56 SC 0 BM 0 CT at baseline (+5% relieved tariff) or 64 SC 4 BM 0 CT at elevated (+20% un-relieved tariff).
   - Routine Structural Upkeep: 20 SC 0 BM 0 CT.
   - Winter/Storm Reserve: 14 SC 0 BM 0 CT.
@@ -788,7 +788,7 @@ Reconciled against Section 11.1 repair BOMs and Section 11.2 decay regimes. All 
   - Net Annual Surplus: 13 SC 8 BM 0 CT at +5% tariff (22 SC 0 BM 0 CT at +20% tariff).
   - Section 11.1 Reconciliation: Fully solvent even under Triangle T1 relief; maintains 1.50 SC/hr convoy fee floor to ring-fence bridge pier maintenance grants.
   - Failure Trigger: Relapse penalty (+12.5% per LANE-B Sec 20) stalls downstream grant transfer to TOWN-05 for 30 days.
-- TOWN-05 (Zone 5 Bridge Pier and Tollgate; LM-Z5-TOLL_GATE):
+- TOWN-05 (Canyon-River Bridge & Tollgate Crossing, canonical Zone 5 Canyon River Crossing, 76 m; alias LM-Z5-TOLL_GATE):
   - Annual Revenue Pool: 38 SC 6 BM 0 CT (tollgate receipts plus TOWN-04 grant).
   - Routine Structural Upkeep: 14 SC 10 BM 0 CT.
   - Winter/Storm Surge Reserve: 13 SC 8 BM 0 CT (highest reserve ratio at 35.5% due to ice/melt exposure).
@@ -796,14 +796,14 @@ Reconciled against Section 11.1 repair BOMs and Section 11.2 decay regimes. All 
   - Net Annual Surplus: 5 SC 0 BM 0 CT.
   - Section 11.1 Reconciliation: Covers annual shoring equivalent to two R02 shores (6 SC 8 BM) plus abutment repointing.
   - Failure Trigger: See Section 12.3 storm-surge overload thresholds.
-- TOWN-06 (Highland Relay Outpost; wind/lightning exposure):
+- TOWN-06 (Thermal Basin Apothecary & Grove Village, canonical Zone 5/6 Sheltered South Basin, 165 m, neutral ground; ridge rim wind/lightning exposure):
   - Annual Revenue Pool: 24 SC 0 BM 0 CT.
   - Routine Structural Upkeep: 9 SC 4 BM 0 CT.
   - Winter/Storm Reserve: 7 SC 8 BM 0 CT.
   - Drainage/Roofing Refit Allocation: 3 SC 6 BM 0 CT.
   - Net Annual Surplus: 3 SC 6 BM 0 CT.
   - Failure Trigger: dry_lightning_idx >= 70 fire event consumes 4 SC 2 BM of reserve per incident.
-- TOWN-07 (Downstream Acid-Basin Crossing; Zone 4/5 edge):
+- TOWN-07 (Seasonal Eastern Margin Caravan Depot, canonical Zone 5/6 Eastern Semi-Arid Margin, 92 m, Caravan Factor charter; seasonal acid-ford track):
   - Annual Revenue Pool: 29 SC 4 BM 0 CT.
   - Routine Structural Upkeep: 12 SC 6 BM 0 CT (accelerated pH 3.8 to 4.4 corrosion).
   - Winter/Storm Reserve: 9 SC 4 BM 0 CT.

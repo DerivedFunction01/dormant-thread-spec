@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Sole reader and writer for ledger/defects.jsonl.
 
-Subcommands: append, transition, list, tally, status.
+Subcommands: append, transition, list, tally, propose, integrate, status, ready.
 STATUS.md generation stamps the configuration fingerprint, computed as the
 SHA-256 of the input defects.jsonl bytes.
+The ready subcommand is read-only: it selects a role's next work in the
+loop config's dispatch precedence and never writes to the ledger.
 """
 from __future__ import annotations
 
@@ -145,6 +147,132 @@ def integrate_rows(master_path: Path, worker_rows: list[dict[str, Any]]) -> dict
         added += 1
     return {"added": added, "skipped_duplicates": skipped, "new_max_seq": max_seq}
 
+# Finding classes in the governance dispatch class, per docs/loop-definition.md
+# section (d): dimension challenges, completeness-map upkeep, sync landings and
+# their propagation acts, and regeneration checks are governance-class acts.
+# The register's classes carrying that work are governance and
+# governance_by_copy, plus unchallenged_dimension, whose cure act is the
+# dimension challenge over the dimension registers.
+GOVERNANCE_CLASSES = {"governance", "governance_by_copy", "unchallenged_dimension"}
+
+# Workable register states per role. Producer roles select open bounded work
+# (the task bodies' "open or reopened bounded ticket"; the register carries
+# the states todo and open). The verifier selects implemented_unverified
+# tickets only (tasks/verifier/TASK.md Step 2).
+PRODUCER_WORKABLE_STATES = {"todo", "open"}
+VERIFIER_WORKABLE_STATES = {"implemented_unverified"}
+
+
+def row_state(row: dict[str, Any]) -> str:
+    return str(row.get("state") or row.get("status") or "unknown")
+
+
+def ready_rows(
+    rows: list[dict[str, Any]], owner: str, config: dict[str, Any]
+) -> dict[str, Any]:
+    """Select a role's next work in the loop config's dispatch precedence.
+
+    Read-only: rows are returned, never transitioned. The precedence is read
+    from the config's dispatch declaration, in its stated order:
+    bounded_ready (the role's own routed workable rows), revisit_due (the
+    role's reopened rows), governance (governance-class rows, capped at the
+    config's reserved capacity), then the direction tiers discovery_cadence
+    and idle_draw, which name the precedence's next lawful act instead of
+    returning nothing when no row tier selects.
+    """
+    role_keys = sorted((config.get("roles") or {}).keys())
+    if owner not in role_keys:
+        raise SystemExit(
+            f"ready: owner {owner!r} is not a role key in the loop config "
+            f"(roles: {', '.join(role_keys)})"
+        )
+    dispatch = config.get("dispatch") or {}
+    precedence = dispatch.get("precedence") or []
+    workable = (
+        VERIFIER_WORKABLE_STATES if owner == "verifier" else PRODUCER_WORKABLE_STATES
+    )
+
+    def routed(row: dict[str, Any]) -> bool:
+        return row.get("owner") == owner
+
+    for tier in precedence:
+        if tier == "bounded_ready":
+            items = [
+                row
+                for row in rows
+                if routed(row) and row_state(row) in workable
+            ]
+            if items:
+                return {"owner": owner, "tier": tier, "items": items}
+        elif tier == "revisit_due":
+            items = [
+                row
+                for row in rows
+                if routed(row) and row_state(row) == "reopened"
+            ]
+            if items:
+                return {"owner": owner, "tier": tier, "items": items}
+        elif tier == "governance":
+            capacity = dispatch.get("governance_reserved_capacity")
+            items = [
+                row
+                for row in rows
+                if row_state(row) in PRODUCER_WORKABLE_STATES
+                and row.get("finding_class") in GOVERNANCE_CLASSES
+                and (row.get("owner") is None or routed(row))
+            ]
+            if isinstance(capacity, int):
+                items = items[:capacity]
+            if items:
+                return {"owner": owner, "tier": tier, "items": items}
+        elif tier == "discovery_cadence":
+            direction = {
+                "act": "discovery_cadence",
+                "cadence": config.get("discovery_cadence"),
+                "seed_draw_unextracted_bound": (config.get("seed_draw") or {}).get(
+                    "unextracted_bound"
+                ),
+                "direction": (
+                    "Run a discovery pass under docs/expansion.md: draw or "
+                    "refuse seeds under the seed draw policy, and originate "
+                    "candidate items through the ledger tool's propose verb "
+                    "for single-integrator integration."
+                ),
+            }
+            return {"owner": owner, "tier": tier, "items": [direction]}
+        elif tier == "idle_draw":
+            pool = [
+                row
+                for row in rows
+                if row_state(row) in PRODUCER_WORKABLE_STATES
+                and row.get("owner") is None
+            ]
+            direction = {
+                "act": "idle_draw",
+                "weight": dispatch.get("idle_draw_weight"),
+                "pool": "unrouted workable rows in the register",
+                "pool_count": len(pool),
+                "direction": (
+                    "Draw from the parked and augmentation pools by the "
+                    "inactivity weight (docs/lifecycle.md, Selection and "
+                    "the idle draw): dispatch never idles while those "
+                    "pools are non-empty."
+                ),
+            }
+            return {"owner": owner, "tier": tier, "items": [direction]}
+    raise SystemExit(
+        "ready: the loop config's dispatch precedence names no tier this "
+        "tool can select from"
+    )
+
+
+def load_config(path: Path) -> dict[str, Any]:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"ready: loop config unreadable at {path}: {exc}") from exc
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Ledger tool")
     parser.add_argument("--ledger", type=Path, default=DEFAULT_LEDGER)
@@ -169,6 +297,14 @@ def main(argv: list[str] | None = None) -> int:
 
     status_parser = sub.add_parser("status")
     status_parser.add_argument("--output", type=Path, default=DEFAULT_STATUS)
+    ready_parser = sub.add_parser("ready", help="Print a role's next work in the loop config's dispatch precedence (read-only)")
+    ready_parser.add_argument("--owner", required=True, help="Loop config role key")
+    ready_parser.add_argument(
+        "--config",
+        type=Path,
+        default=None,
+        help="Loop config path (default: loop/config.json beside the ledger's repo root)",
+    )
     args = parser.parse_args(argv)
 
     if args.command == "append":
@@ -210,6 +346,13 @@ def main(argv: list[str] | None = None) -> int:
         fp = fingerprint(args.ledger)
         args.output.write_text(render_status(rows, fp), encoding="utf-8")
         print(f"Wrote {args.output} fingerprint={fp}")
+        return 0
+    if args.command == "ready":
+        config_path = args.config or (
+            args.ledger.resolve().parent.parent / "loop" / "config.json"
+        )
+        config = load_config(config_path)
+        print(json.dumps(ready_rows(rows, args.owner, config), indent=2, sort_keys=True))
         return 0
     return 2
 

@@ -5,43 +5,43 @@
       "folder": "manager",
       "description": "Manage Dormant Thread dispatch board",
       "status": "paused",
-      "sha256": "5800129b11bb121ff9303cccc8663eb23776bdf0c2dec2211a2ef3a6032ed3bd"
+      "sha256": "47cbb054b03e3f8c0d69565658635d8e8cd26b92da1411c460c94e4d226afe0a"
     },
     {
       "folder": "narrative",
       "description": "Execute Dormant Thread narrative tickets",
       "status": "paused",
-      "sha256": "0fc19e26bf7bd559002c9671ffe2cc280b01dec4208c151581da838e13ca3778"
+      "sha256": "da5b315125c103096dc6c4d423aefbe41a60a8f485855161a5754b525d029831"
     },
     {
       "folder": "playthrough",
       "description": "Run Dormant Thread simulated playthrough",
       "status": "paused",
-      "sha256": "3d174a646323691e7e711e090e3737ba4a25f28172882f840391878686af22c3"
+      "sha256": "6e47a83678aadcc3fa4b29f54d11db1b165cd32a74e5cd1eecd34a3c10c2368d"
     },
     {
       "folder": "sim-harness",
       "description": "Evolve Dormant Thread sim harness",
       "status": "paused",
-      "sha256": "dfadfc901e20ae7cc9dd284e966575e940d7c9c7cfe49c74e71adcadcb1f6c6d"
+      "sha256": "5bbc66235d116835d6d71947058e6f40a9cd28779258e5c1e9ee6c78327137a9"
     },
     {
       "folder": "systems",
       "description": "Execute Dormant Thread systems tickets",
       "status": "paused",
-      "sha256": "a49bc905d804704a05e961c6b18fe84a4c8a92ab81921fee4f1f9cd41ae8175c"
+      "sha256": "973403224378801770e26a2b54a55f404b54f5f11adf49f34072fb6e3b2d8e93"
     },
     {
       "folder": "verifier",
       "description": "Verify Dormant Thread tickets independently",
       "status": "paused",
-      "sha256": "719ae68915a3ac9239213fba26d21f2e8305c686c12018390c2517700589e816"
+      "sha256": "0abc85ddea1d8177b40ee4e3b6bfb7b9a3891085102a730e6002682765a38f51"
     },
     {
       "folder": "world-merger",
       "description": "Merge addenda and world tickets",
       "status": "paused",
-      "sha256": "24ae095600f60668d0ddaa5290ed21c8151e524cde78290d8814dfd765f73149"
+      "sha256": "370b019db155f483241044cdbabc0e68eaed3d43641dc9ffb19535c5fc31b6e8"
     }
   ]
 }

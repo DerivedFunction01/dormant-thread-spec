@@ -8,7 +8,7 @@ The form difference is recorded in the build notes for the coordinator
 delta record.
 
 Implemented mechanically: L-08, L-09, L-10, L-11, L-14, L-22, L-23, L-24,
-L-25, L-27, L-29, L-30, L-31, plus two named mechanical subsets, L-03S (superseded-term subset) and
+L-25, L-27, L-29, L-30, L-31, L-32, plus two named mechanical subsets, L-03S (superseded-term subset) and
 L-16S (unchallenged-dimension subset). Every other register row is
 reported as declared-not-implemented with its register ID, never skipped
 silently.
@@ -624,6 +624,26 @@ def check_l31(root: Path, findings: list) -> None:
             findings.append(finding("L-31", "drift", register_path, root, f"selection key \"{key}\" is populated on {populated} of {len(rows)} rows (share {share:.3f}), under the declared minimum {min_share}"))
 
 
+def check_l32(root: Path, findings: list) -> None:
+    # Manufactured waits: a pause or awaiting-owner state an agent attaches
+    # to builder work or to a ticket, with no owner instruction behind it.
+    # The checker's face (tools/gate/check_no_pause_enums.py) states its
+    # governed operative surfaces and its scope distinctions: the
+    # founding-gate pause direction is a schedule pause under the owner's
+    # class and is never a conviction, and directives quoted in evidence
+    # prose are not operative states. An unloadable checker fails closed.
+    from importlib.util import module_from_spec, spec_from_file_location
+    mod_path = Path(__file__).resolve().parent / "check_no_pause_enums.py"
+    spec = spec_from_file_location("check_no_pause_enums", mod_path)
+    if spec is None or spec.loader is None:
+        findings.append(finding("L-32", "manufactured_pause_enum", mod_path, root, "check_no_pause_enums.py failed to load; fails closed"))
+        return
+    mod = module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    for item in mod.scan_registers(root):
+        findings.append(item)
+
+
 def run_gate(root: Path) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
@@ -642,6 +662,7 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l29(root, findings)
     check_l30(root, findings)
     check_l31(root, findings)
+    check_l32(root, findings)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,

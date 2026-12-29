@@ -2226,5 +2226,32 @@
     ],
     "draw_events": [],
     "provenance_class": "external"
+  },
+  {
+    "seed_id": "SEED-MUSHOKU-TENSEI-CORE",
+    "source": {
+      "kind": "book",
+      "title": "Mushoku Tensei: Jobless Reincarnation (headless light-novel progression and civic-world benchmark)",
+      "locator": "docs/instances/pillar_breadth_audit.json"
+    },
+    "supplies": [
+      "lived-in character progression and flawed protagonist stakes: long-arc personal growth driven by irreversible mistakes, regret, and social debt rather than stat inflation; transfer limit: requires authored dialogue beats and relationship state consequences, not abstract power tiers",
+      "grounded civic world texture and autonomous off-screen lives: towns, guilds, families, and travelers change independently of the protagonist with real travel friction, currency limits, and seasonal obligations; transfer limit: requires populated settlement, trade-route, and NPC backstory registers"
+    ],
+    "extracted": [],
+    "remainder": [
+      "dialogue samples contrasting private motive vs stated position for core companions and town leads",
+      "long-arc flaw/regret payoff ledger tying irreversible Act 1/2 losses to Act 3 relationship endings",
+      "autonomous off-screen NPC relocation/debt updates and inter-town travel friction rules"
+    ],
+    "classes": [
+      "personas",
+      "npc_backstory",
+      "settlements",
+      "worlds",
+      "storyline_spine"
+    ],
+    "draw_events": [],
+    "provenance_class": "external"
   }
 ]

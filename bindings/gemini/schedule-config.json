@@ -7,12 +7,11 @@
       "schedule_id": "58f8a922-fee7-4c88-965f-cde0d3b4e9f8",
       "payload_role": "manager",
       "cadence": {
-        "interval": "30m",
+        "interval": "1h",
         "minute_marks": [
-          0,
-          30
+          0
         ],
-        "summary": "Every 30 minutes around :00 and :30"
+        "summary": "Every hour around :00"
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/manager/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.manager.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
@@ -95,12 +94,11 @@
       "schedule_id": "ed3eeba3-c60c-45fd-af48-01087e7df016",
       "payload_role": "verifier",
       "cadence": {
-        "interval": "30m",
+        "interval": "2h",
         "minute_marks": [
-          25,
-          55
+          25
         ],
-        "summary": "Every 30 minutes around :25 and :55"
+        "summary": "Every 2 hours around :25"
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/verifier/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.verifier.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",

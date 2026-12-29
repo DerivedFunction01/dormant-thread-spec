@@ -69,3 +69,19 @@ Skills the repo's loop needs that the starter's skill set does not already carry
 - Inputs: `checklists/completeness-map.md`, the checklists and gate checks it names, and the failure and drift rows recorded in the ledger.
 - Outputs: one verdict per completeness-map row, recorded as founding-gate checklist evidence; unmapped classes recorded as blocking any completeness claim over the set, never as blocking the work itself.
 - Owner role: Verifier.
+
+## Narrative & creative architecture skills (role-bound, INTAKE-12-11)
+
+Role-bound design and review skills already present under `skills/design/` and `skills/review/`, explicitly wired here so producer and verifier roles load them consistently during narrative work:
+
+### narrative_architecture
+
+- Physical location: `skills/design/narrative_architecture/` (`SKILL.md`, `skill.yaml`).
+- Purpose: structural spine, causal beat chains, clue-redundancy graphs, two-layer split (`spec` vs `bible_and_sample_scenes`), storylet headers, voice differentiation, and exclusive ending predicates.
+- Role binding: **Mandatory load for `narrative` / `builder_narrative_lanes` producers** before authoring or revising `LANE-E`, `LANE-I`, `LANE-K`, or `LANE-L` story/world/dialogue content; co-loaded by **`verifier`** during creative audits.
+
+### creative_narrative_critic
+
+- Physical location: `skills/review/creative_narrative_critic/` (`SKILL.md`, `checklist.md`, `skill.yaml`).
+- Purpose: independent clean-context creative grading form auditing every rule declared in `narrative_architecture`.
+- Role binding: **Mandatory load for `verifier`** on independent review of narrative, dialogue, lore, and ending tickets (producer != verifier separation).

@@ -1202,7 +1202,7 @@ C. Outer Frontier Hamlets (REGION_FRONTIER_HAMLETS, OUTER_FREEHOLDS Seat, TOWN-0
 D. Contested Border March (REGION_CONTESTED_MARCH, RED_FORD_MARCH)
 * Primary law basis: Martial requisition decree and emergency bridge-toll law.
 * Key contraband: Unregistered signal flares, forged toll-pass exemptions, unescorted iron scrap destined for rival guilds, active RF jamming beacons.
-* Trial forum and presiding officers: Drumhead Garrison Desk at the Red-Ford checkpoint. Zero 3-day appeal window while emergency raid status holds; immediate bribe/toll commutation option (2x posted fee) or confiscation of excess cargo.
+* Trial forum and presiding officers: Drumhead Garrison Desk at the Red-Ford checkpoint, presided by Captain-Steward Harik Vane (NPC_RF_CAPTAIN_VANE, Banner-Vow garrison commander and author of BOOK-07 Spear-Tax Dispatches) with Toll-Quartermaster Sora Keel (NPC_RF_QUARTERMASTER_SORA, salt-brick tender & boundary-tag clerk). Zero 3-day appeal window while emergency raid status holds; immediate bribe/toll commutation option (2x posted fee) or confiscation of excess cargo.
 * Signature sanction: Cargo seizure, forced +20% tariff surcharge tag (syncs to LANE-B Sec 17 DT-PROG-04-P3), and detention delay (1 to 2 days lost travel).
 E. Aftermath Camp (REGION_AFTERMATH_CAMP)
 * Primary law basis: Salvage-first crisis truce (exempt from TRAINEE_CARD gate per Sec 25.2 Fork D).
@@ -1395,30 +1395,38 @@ All entries below use canonical 15 LANE-E NPC_* IDs (zero deprecated Conflict Tr
 PROP-FACTION-02: Six Two-Party Conflict, Secret, and Betrayal Scene Cards (P1, implemented-unverified)
 1. CARD-TENSION-01: NPC_BRAMWELL_HOLT vs. NPC_MAREN_TALLOW (Missing Brass Lock Weight)
 * storylet_id: STL-TENSION-01
+* home_site_id: NPC_BRAMWELL_HOLT=TOWN-02/KIT-02 (Forge & Foundry Terrace); NPC_MAREN_TALLOW=TOWN-06/KIT-01 (Apothecary Well)
+* visiting_scene_site_id: TOWN-04/KIT-04 (Bridge Town Ridge-Way Inn ledger table, quarterly ration & lock-weight audit)
 * entry_state: flag.act_2_boundary_crossed == true AND flag.town04_cc_logged == true
 * exit_state: flag.tension_01_resolved == true
 * flag_delta: choice_support_bramwell -> trust_bramwell +12, trust_maren -15; choice_support_maren -> trust_maren +12, trust_bramwell -15
 * voice_owner: NPC_BRAMWELL_HOLT
 * prose_mode: bible_and_sample_scenes
-* Sample exchange: "Bramwell taps the oiled ledger shut before Maren can turn the page. 'You dragged a carbon sheet through three districts without asking what a shortfall does to winter rations.' Maren does not blink. 'I dragged it because empty sacks weigh less than lies, Bramwell, and somebody has to tell the lock-hands why their bread got thin.'"
+* Sample exchange: "Bramwell taps the oiled foundry ledger shut across the Ridge-Way Inn table before Maren can turn the page. 'You carried a carbon sheet down from the Apothecary Well without asking what a shortfall does to winter rations.' Maren does not blink. 'I carried it because empty grain sacks weigh less than lies, Bramwell, and somebody has to tell the lock-hands why their bread got thin.'"
 2. CARD-TENSION-02: NPC_TOMA_REED vs. NPC_SERA_VENN (Slag Heat Allocation)
 * storylet_id: STL-TENSION-02
+* home_site_id: NPC_TOMA_REED=TOWN-04/KIT-01 (Frontier Hamlet Scrap-Sorting Yard); NPC_SERA_VENN=TOWN-04/KIT-01 (Frontier Hamlet Timber Wall & Trailhead)
+* visiting_scene_site_id: TOWN-02/KIT-02 (lower slag-foundry terrace; Toma on apprentice courier dispatch, Sera escorting ridge timber shipment)
 * entry_state: flag.act_2_boundary_crossed == true AND town02_access == true
 * exit_state: flag.tension_02_resolved == true
 * flag_delta: choice_armored_kiln -> trust_toma +12, trust_sera -12; choice_outer_hearth -> trust_sera +14, trust_toma -14
 * voice_owner: NPC_SERA_VENN
 * prose_mode: bible_and_sample_scenes
-* Sample exchange: "Sera sets a blistered ceramic mug beside Toma's tongs. 'Your kiln burns enough dry peat to keep twelve roofs warm through frost.' Toma stares into the coals. 'And if the foundry cools twice in one month, the lining cracks and nobody gets a single hinge or ploughshare next spring.'"
+* Sample exchange: "Sera sets a blistered ceramic mug beside Toma's courier satchel at the lower foundry terrace. 'That dry-peat voucher you signed for the yard burns enough fuel to keep twelve outer roofs warm through frost.' Toma grips the dispatch strap tight. 'If I carry back a halved peat order, the foundry drops twice in one month, the lining cracks, and nobody in the hamlets gets a single hinge or ploughshare next spring.'"
 3. CARD-TENSION-03: NPC_DARIK_VANCE vs. NPC_JAREK_THORNE (Night Convoy Manifest)
 * storylet_id: STL-TENSION-03
+* home_site_id: NPC_DARIK_VANCE=TOWN-02/KIT-02 (Gate Watch Barracks); NPC_JAREK_THORNE=TOWN-05/KIT-05 (Old Sluice Precision Bench)
+* visiting_scene_site_id: TOWN-03/KIT-03 (Archive outer hoist checkpoint; Darik commanding quarterly plateau escort, Jarek delivering ground quartz blanks)
 * entry_state: flag.act_2_boundary_crossed == true AND town03_access == true
 * exit_state: flag.tension_03_resolved == true
 * flag_delta: choice_quarantine -> trust_darik +10, trust_jarek -16; choice_escort -> trust_jarek +14, trust_darik -12
 * voice_owner: NPC_DARIK_VANCE
 * prose_mode: bible_and_sample_scenes
-* Sample exchange: "Darik holds the cracked flare tin up against the gate lantern. 'Two missing axles and no signature.' Jarek laughs once, dry as gravel. 'Try asking a washout creek for a signature next time a wheel drops into the mud.'"
+* Sample exchange: "Darik holds the cracked flare tin up against the Archive hoist lantern beside Jarek's padded lens crate. 'Two missing quartz blank seals and no countersignature from the barracks.' Jarek sets his brass caliper down with a dry laugh. 'My precision bench at Old Sluice does not forge signatures in the dark: ask the washout below the causeway why the escort lantern arrived an hour late.'"
 4. CARD-TENSION-04: NPC_LYREN_ORLOV vs. NPC_VESNA_MARIS (Unredacted Wafer Folio)
 * storylet_id: STL-TENSION-04
+* home_site_id: NPC_LYREN_ORLOV=TOWN-03/KIT-03 (Academy Archive Enclave); NPC_VESNA_MARIS=TOWN-02/KIT-02 (Civic Council Hall)
+* visiting_scene_site_id: TOWN-02/KIT-02 (Guild City Notary Wing, joint seal review)
 * entry_state: flag.act_2_boundary_crossed == true AND mana_compute_origin != UNSET_ACT1
 * exit_state: flag.tension_04_resolved == true
 * flag_delta: choice_seal_wax -> trust_lyren +15, trust_vesna -10; choice_publish_folio -> trust_vesna +15, trust_lyren -12
@@ -1427,6 +1435,8 @@ PROP-FACTION-02: Six Two-Party Conflict, Secret, and Betrayal Scene Cards (P1, i
 * Sample exchange: "Lyren hovers the wax stamp above the linen wrap. 'Half the valley thinks the spillway listens when they pray. Hand them raw drift-tables tomorrow and they will tear the masonry down looking for treasure.' Vesna pulls the folio an inch toward her elbow. 'Or they will stop throwing copper coins into a flooded pit and mend the gate instead.'"
 5. CARD-TENSION-05: NPC_CORIN_HALE vs. NPC_PELL_ASHBROOK (Quiet Harbor Secret)
 * storylet_id: STL-TENSION-05
+* home_site_id: NPC_CORIN_HALE=TOWN-04/KIT-01 (Frontier Hamlet Oral-History Hearth); NPC_PELL_ASHBROOK=TOWN-03/KIT-03 (Academy Archive Enclave)
+* visiting_scene_site_id: TOWN-04/KIT-01 (Frontier Hamlet Seed Shed, autumn brine-collar inspection)
 * entry_state: flag.act_2_boundary_crossed == true AND flag.prm03_setup == true
 * exit_state: flag.tension_05_resolved == true
 * flag_delta: choice_keep_silence -> trust_corin +10, trust_pell -10; choice_disclose_salt -> trust_pell +12, trust_corin -14
@@ -1435,6 +1445,8 @@ PROP-FACTION-02: Six Two-Party Conflict, Secret, and Betrayal Scene Cards (P1, i
 * Sample exchange: "Pell wipes salt crust from the gasket ring with the hem of his sleeve. 'You knew the brine crept past the collar last autumn.' Corin watches the water slap the piling. 'Saying it aloud wouldn't have bought us a single rubber washer.'"
 6. CARD-TENSION-06: NPC_KAELEN_DROSS vs. NPC_ILYA_PRENT (Betrayed Survey Cache)
 * storylet_id: STL-TENSION-06
+* home_site_id: NPC_KAELEN_DROSS=TOWN-03/KIT-03 (Academy Archive Enclave); NPC_ILYA_PRENT=TOWN-02/KIT-02 (Pulp-Vat & Notary Court)
+* visiting_scene_site_id: TOWN-02/KIT-02 (Patent Court / Notary annex, disputed survey docket)
 * entry_state: flag.act_2_boundary_crossed == true AND flag.prm01_setup == true
 * exit_state: flag.tension_06_resolved == true
 * flag_delta: choice_cover_dross -> trust_kaelen +12, trust_ilya -18; choice_report_prent -> trust_ilya +16, trust_kaelen -20
@@ -1514,3 +1526,25 @@ Status: implemented-unverified (producer_session_id: builder_narrative_lanes-202
 * Check 4 (Memory-Pruning Stakes): Every persona carries a non-empty memory_pruning_stake linked to the 64,000 MB flash / 65,536 KB ring-buffer cap (EP-SLOT-04) and a 3-tier surrogate_id fallback so loss or pruning cannot soft-lock progression.
 * Retired-Alias Exclusion: All 6 RETIRED_NPC_NAMES ("Harren", "Tamsin", "Ivar", "Doren", "Nera", bare "Bram") remain forbidden as Conflict Triangle or persona aliases across prose, headers, and tables.
 * Failure Disposition: String-only name presence is insufficient; failing any of Checks 1 to 4 or re-introducing a retired alias fails PROP-CHK-05 parity and blocks independent verifier closure.
+
+36.7 Cross-Lane Polity, Order & Sect Seam Registry and RED_FORD_MARCH Named Adjuncts (INTAKE-ADVWORLD-8)
+Status: implemented-unverified (producer_session_id: builder_narrative_lanes-20261229-1405). Zero deletions; closes the faction/polity seam between LANE-E and LANE-L (DT-WLD-GEO-01, DT-WLD-RELIG-01, PROP-LORE-02, PROP-LORE-03) and binds RED_FORD_MARCH to named personas while keeping the 15 CORE/OPT primary cast (Sec 10) and 4 Regional Resident Adjuncts (Sec 36.3) untouched.
+
+Canonical Polity, Order & Sect Mapping (LANE-E <-> LANE-L):
+* WEIR_GUILD (TOWN-02, TOWN-01 barge reach) <-> Order of the Still Weir (orthodox civic faith, Weir-Deacons; BOOK-01, BOOK-02). Internal schism: Dry-Weir Schism (younger pump-masters led by reformist pressure around Nadia Ferns and foundry circles questioning sacred-covenant tithes after Y-26 silting failures).
+* COLLEGIATE_ARCHIVE (TOWN-03, Collegiate Archive of Oren-Keld; quest-order alias Reed Archive Circle) <-> Choir of the Unbroken Glass (monastic-scholarly order; BOOK-03, BOOK-04). Internal heresy: Open-Lens Heresy (dissident junior clerks copying restricted remediation notes against Senior Keeper orthodoxy and Taboo of the Scorched Margin).
+* OUTER_FREEHOLDS (TOWN-04, TOWN-05, TOWN-06) <-> Hearth-Keepers of the Ash Ridge (syncretic border-hamlet lineage led locally by Elder Corin Hale and Maren Tallow; BOOK-05, BOOK-06).
+* RED_FORD_MARCH (Contested Border March beyond REGION_CONTESTED_MARCH; eastern margin resupply via TOWN-07) <-> Red-Ford Banner-Vow (martial-penitential border order enforcing iron boundary tags, salt-brick tolls, and 2 d mounted / 4 d unmounted warrants; BOOK-07). External pressure: Salt-Crown Litany (western rival neighbor creed asserting royal salt-tithe monopolies over precursor wrecks; zero direct resident seat inside Three-Weir Marches).
+* Outlaw Fringe (cross-border contraband network, WM_OUTLAW_SCORCH) <-> Quiet-Ridge Sect (fringe heresy distributing BOOK-08 Tract of the Unsealed Sun through TOWN-06 false-bottom apothecary racks despite acute ionizing radiation hazard at ZONE_6M_RIDGE_SCREE).
+
+RED_FORD_MARCH Named External Polity Adjuncts (role_tier: EXTERNAL_POLITY_ADJUNCT):
+* NPC_RF_CAPTAIN_VANE (Captain-Steward Harik Vane, RED_FORD_MARCH, Banner-Vow garrison commander, author of BOOK-07 Spear-Tax Dispatches of the Red-Ford Watch, age 49): Presides over the Red-Ford Drumhead Garrison Desk (Sec 17.2.D) and signs iron salt-ring dispatch plates.
+  - autonomous_offscreen_goal: Tightens salt-causeway inspection intervals (+1 warrant slot queued per 3 unvisited cycles while spring_melt_idx >= 70) to prove eastern wall readiness against Salt-Crown Litany probes.
+  - core_contradiction: Publicly denounces TOWN-02 mint corruption and TOWN-03 paper treaties while quietly relying on dry-season TOWN-07 caravan credit to pay his own garrison.
+  - memory_pruning_stake: Linked to EP-SLOT-04 ring-buffer cap; surrogate fallback -> NPC_RF_QUARTERMASTER_SORA -> senior Banner-Vow duty sergeant so border crossings never soft-lock.
+* NPC_RF_QUARTERMASTER_SORA (Toll-Quartermaster Sora Keel, RED_FORD_MARCH, salt-brick tender & boundary-tag clerk, age 37): Manages the 1 salt brick = 4 BM (48 CT) border tender, logs iron boundary-tag serials, and coordinates dry-season eastern-margin resupply handoffs with TOWN-07 Caravan Factor Doran Kest (NPC_CARAVAN_FACTOR_TOWN07).
+  - autonomous_offscreen_goal: Adjusts posted salt-brick exchange stock every 3 cycles as dry/wet season shifts, triggering arbitrage spreads synced to LANE-L DT-WLD-GEO-01-P2.
+  - core_contradiction: Enforces Banner-Vow anti-smuggling confiscation rules by day while trading off-book iron flare parts for medicine destined for her garrison's winter infirmary.
+  - memory_pruning_stake: Linked to EP-SLOT-04 ring-buffer cap; surrogate fallback -> NPC_CARAVAN_FACTOR_TOWN07 (seasonal escrow) -> NPC_RF_CAPTAIN_VANE.
+
+Roster Count Note: 15 canonical CORE/OPT primary personas (Sec 10) + 4 Regional Resident Adjuncts (Sec 36.3) + 2 External Polity Adjuncts (RED_FORD_MARCH, Sec 36.7) = 21 named entries; zero conflict with Sec 10 KIT-01..05 15-persona primary count and zero retired Conflict Triangle aliases.

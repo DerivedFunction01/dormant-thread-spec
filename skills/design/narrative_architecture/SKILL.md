@@ -2,6 +2,8 @@
 
 ## Purpose and when to use
 
+- Role binding (`INTAKE-12-11`): registered in `skills/SKILLS-REGISTER.md` as mandatory load for `narrative` / `builder_narrative_lanes` producers when drafting or revising `LANE-E`/`LANE-I`/`LANE-K`/`LANE-L`, and co-loaded by `verifier` alongside `skills/review/creative_narrative_critic/SKILL.md`.
+
 - Use when designing, revising, or auditing a story's or interactive world's structural spine: causal beat chains, value shifts, scene necessity, clue-redundancy graphs, setup-to-payoff ledgers, environmental storytelling layers, unreliable historical records, non-binary state and return branches, voice and subtext discipline, irreversible stakes, ending exclusivity, and epilogue weight.
 - Deliverable is a structural audit or beat-level architecture blueprint covering every scene, transition, clue path, setup-to-payoff link, environmental site, lore record, state branch, and terminal outcome, each marked pass, defect, or open with concrete structural proof.
 - Route adjacent acts to sibling skills: independent clean-context creative grading belongs to creative_narrative_critic, which carries the audit form for this skill's rules; step-by-step stateful walkthrough testing across branches and actor states belongs to deterministic_scenario_walkthrough; resource pools, costs, limits, and dominant-strategy balancing belong to systemic_balance_and_limits; cross-lane numeric and quota reconciliation and draft-residue hygiene belong to spec_governance_and_hygiene; distilling transferable mechanisms from external reference works belongs to structural_reference_extraction; progression gating, verb-teaching arcs, tier structure, and pacing relief belong to progression_design.

@@ -213,7 +213,7 @@ Regional logistics between living settlements in Act 2+ rely on mandatory relay 
 * Index Dynamics:
    * Baseline drift: Increases by +0.02 per macro_world_tick day of continuous caravan throughput.
    * Supply decay: When corvee_strain_index exceeds 0.70, fodder reserves decline by 15 percent per week and draft animal turnover drops by half.
-   * Commutation Valve: Post-towns relieve strain by commuting physical labor into coin or dry grain levies, shifting physical transit burdens onto merchant convoys.
+   * Commutation Valve: Post-towns relieve strain by commuting physical labor into CT/BM/SC coinage or dry grain levies, shifting physical transit burdens onto merchant convoys.
 5.3 Non-Verbal Warning Ladder, Value-Threshold Cycle Tolls, and 6-Axis NPC Temperament (DT-DISC-J05)
 At frontier checkpoints and bridgeheads, interactions are conducted without shared language:
 
@@ -285,18 +285,18 @@ SITE_Z6M_BERM_DITCH
 Scavengers and low-tier entities prioritize apparent ornamental volume over intrinsic functional utility:
 
 
-[Decoy: 1.8 kg Brass/Gilt]  Perceived Value: HIGH (240 Coins)  --> Selected by Tier 0/1 Thief
-[Core:  0.2 kg Pt Contact]  Perceived Value: NIL  (10 Coins)   --> Ignored by Tier 0/1 Thief
+[Decoy: 1.8 kg Brass/Gilt]  Perceived Value: HIGH (240 CT = 1 SC 8 BM)  --> Selected by Tier 0/1 Thief
+[Core:  0.2 kg Pt Contact]  Perceived Value: NIL  (10 CT < 1 BM)         --> Ignored by Tier 0/1 Thief
 
-* Pre-Collapse Relay Archive:
-   * Ornate Decoy: 1.8 kg cast-brass filigree housing with polished glass lenses. Perceived value: 240 common coins. Actual utility: zero.
-   * Plain Original: 0.2 kg unpolished platinum-iridium electrical contact breaker strip. Perceived value: 10 common coins. Actual utility: critical electrical conductor.
+* Pre-Collapse Relay Archive (canonical coinage: 12 CT = 1 BM, 12 BM = 1 SC = 144 CT):
+   * Ornate Decoy: 1.8 kg cast-brass filigree housing with polished glass lenses. Perceived value: 240 CT (1 SC 8 BM). Actual utility: zero.
+   * Plain Original: 0.2 kg unpolished platinum-iridium electrical contact breaker strip. Perceived value: 10 CT (0.83 BM). Actual utility: critical electrical conductor.
 * Seedbank Vault Annex:
-   * Ornate Decoy: 3.4 kg lacquered cedar chest with carved iconography and brass corner brackets. Perceived value: 180 common coins. Contents: dried chaff.
-   * Plain Original: 0.3 kg hermetic stainless-steel vacuum tube containing viable drought-resistant legume embryo seeds. Perceived value: 5 common coins.
+   * Ornate Decoy: 3.4 kg lacquered cedar chest with carved iconography and brass corner brackets. Perceived value: 180 CT (1 SC 3 BM). Contents: dried chaff.
+   * Plain Original: 0.3 kg hermetic stainless-steel vacuum tube containing viable drought-resistant legume embryo seeds. Perceived value: 5 CT (0.42 BM).
 * Outpost Shrine Lockbox:
-   * Ornate Decoy: 1.2 kg lead-crystal votive urn filled with colored silicate sand. Perceived value: 120 common coins.
-   * Plain Original: 0.4 kg high-density sintered tungsten ballast block. Perceived value: 2 common coins. Actual utility: heavy radiation counterweight.
+   * Ornate Decoy: 1.2 kg lead-crystal votive urn filled with colored silicate sand. Perceived value: 120 CT (10 BM).
+   * Plain Original: 0.4 kg high-density sintered tungsten ballast block. Perceived value: 2 CT (0.17 BM). Actual utility: heavy radiation counterweight.
 * NPC Heuristic: Tier 0 and Tier 1 thieves select items maximizing perceived_value subject to individual carrying capacity limits, reliably leaving behind high-utility plain technical artifacts.
 7.2 Section 10: Post-Town Relay Strain and Commutation Valve Sites (DT-DISC-O01)
 * Hub Charter Seat: The central municipal authority responsible for assigning labor quotas and issuing regional trade scrip.
@@ -614,6 +614,7 @@ Phase
    * Differentiator for careful inspection (feeds DT-WLD-KNOW-01-P2 forensic proofs): Unlike genuine Layer 1 (Y-140 to Y-124) masonry, Phase E surfaces still show bright crystalline fracture faces under silt crusts, un-fossilized cellulose fibers in protected beam cores, and crisp water-level tide rings that cross cut-stone seams evenly.
 10.3 Pass 3 Next-Pass Scope Proposal (next_pass_scope)
 DT-WLD-ARCH-01-P3 (P1, iterative Pass 3): Specify structural collapse triggers and deterministic repair/shoring bills of materials (timber, lime mortar, wrought cramps, worker-hours) for TOWN-02 R02/R04, TOWN-03 V05 dome vault, and RUIN-07 C03 sand-filter bay, plus tie Zone 2 fungal-rot and Zone 4 acid-rain curves directly to salvage degradation timers on outdoor player caches.
+* Cross-Lane Parity Lock (INTAKE-ADVWORLD-2 / INTAKE-ADVWORLD-4): LANE-I Sec 9.2/10.1 and LANE-L DT-WLD-CHRON-01 (P1/P2/P3), DT-WLD-KNOW-01, PROP-LORE-02, and PROP-LORE-03 now enforce the single canonical Phase A-E schedule (Phase A: Y-35 to Y-24, Phase B: Y-24 to Y-14, Phase C: Y-14 to Y-9, Phase D: Y-9 to Y-3, Phase E: Y-3 to Y-0.5) and exact RUIN-01..09 / CAMP-01..07 identities (CAMP-05 dynamic player-buildable FOB; CAMP-07 Act 2+ ONLY living caravan stop).
 End of DT-WLD-ARCH-01-P2.
 
 
@@ -665,7 +666,7 @@ C. RUIN-07 (Buried Cistern-Keep, Zone 3 Late, Act 1 Zero Sapients): C03 Sand-Fil
   - Mortar / wedges: 8 split-slate leveling shims + 10 kg bagged dry clay/lime pack.
   - Hardware: 6 salvaged wrought cramps or iron tie-bars (3.6 kg total).
   - Labor: 6 player-hours (reduced to 4.5 hr if assisted by an auxiliary quadruped haul-bot, obeying 2026-12-26 Locked Owner Ruling that player body is HUMANOID and quadrupeds are auxiliary drones only).
-  - Salvage equivalent cost: zero coin required in Act 1 (all timber/slate/iron gatherable inside Zone 2/3 ruins).
+  - Salvage equivalent cost: zero CT/BM/SC coinage required in Act 1 (all timber/slate/iron gatherable inside Zone 2/3 ruins).
 - Full Repair / Permanent Clear BOM (Unblocks 1,100 kg/pier safe load, 100 kg/pier headroom):
   - Timber: 6 cross-braced vault bents (0.24 m^3).
   - Mortar / stone: 90 kg hydraulic lime mortar + 12 dressed slate crown patches.
@@ -809,7 +810,7 @@ Reconciled against Section 11.1 repair BOMs and Section 11.2 decay regimes. All 
   - Winter/Storm Reserve: 9 SC 4 BM 0 CT.
   - Drainage/Roofing Refit Allocation: 5 SC 0 BM 0 CT (heavy copper-flashing replacement).
   - Net Annual Surplus: 2 SC 6 BM 0 CT.
-  - Section 11.1 Reconciliation: Thin margin mirrors RUIN-07 C03 (1,180 kg/pier) field salvage pressure; zero-coin Act 1 salvage remains viable for C03 stabilization inside Zone 4.
+  - Section 11.1 Reconciliation: Thin margin mirrors RUIN-07 C03 (1,180 kg/pier) field salvage pressure; zero-CT Act 1 salvage remains viable for C03 stabilization inside Zone 4.
   - Failure Trigger: Delayed copper flashing replacement (1.2 kg = 1 SC per bay) doubles annual metal upkeep from 12 SC 6 BM to 25 SC 0 BM.
 12.3 Zone 5 Bridge Pier TOWN-05 (LM-Z5-TOLL_GATE) Winter Storm-Surge Overload Tests
 Governing Ceiling: DT-BASE-CEILING-01 = 1,200 kg/pier maximum design load.
@@ -846,7 +847,7 @@ Test Case D: Dry Lightning Storm + Thermal Shock (dry_lightning_idx >= 70, winte
 - All municipal budgets (TOWN-01..07) and TOWN-05 tollgate closures (LM-Z5-TOLL_GATE) are Zone 5/Act 2 gated (act_2_boundary_crossed == true).
 12.5 Next Pass Scope (DT-WLD-ARCH-01-P5)
 - Cross-check TOWN-05 scour repair events against LANE-G Sec 29 seasonal cycle frequency to verify 5-year municipal reserve solvency.
-- Map RUIN-07 C03 field salvage timber/iron extraction points to specific Zone 4 node coordinates for Act 1 zero-coin reachability.
+- Map RUIN-07 C03 field salvage timber/iron extraction points to specific Zone 4 node coordinates for Act 1 zero-CT reachability.
 - Verify CAMP-05 Tier 3 cistern overflow rates under simultaneous spring_melt_idx >= 85 and Zone 4 acid-rain storm ticks.
 End of DT-WLD-ARCH-01-P4.
 13. PROP-LORE-01: Environmental Storytelling Vignettes Across RUIN-01..09 and CAMP-01..07 (P1, Bounded, World/Merger)
@@ -1317,3 +1318,12 @@ Status: implemented-unverified (companion synthesis to 17-HISTORICAL-FANTASY-TOW
 * TOWN-07 Vignette (Seasonal Eastern Margin Caravan Depot, Day-61 Unsealing):
    * Red alkali dust blows sideways across baked adobe arches where iron camelid bells hang motionless against leather hooks. For ninety days nobody but Bram Kest and the wind moved inside the wall; now the outer yard smells abruptly of crushed lime plaster, dry salt bricks, and hot harness leather as the first caravan string circles the courtyard cistern. Men lean in tight around the reflective-lined stone collar while Doran Kest lifts the rawhide-lashed token clear of the padlock and counts water turns aloud before a single beast lowers its muzzle. On the shaded west vault face, fresh white flakes drift down from two mismatched layers of mud plaster, exposing a narrow flat knife-gouge that couldn't have been made this morning. Nobody raises their voice across the sunlit square, yet three senior drovers glance silently from the cistern rim toward the dusty road running back from the acid ford.
 End of Section 35 (Historical and Fantasy-Physics Settlement DNA).
+
+## Canon Parity Attestation (INTAKE-13-4, implemented-unverified)
+Cross-lane parity verified between `LANE-I` and `LANE-L` (producer session `builder_narrative_lanes-20261229-1415`):
+- **Phase A-E Timeline:** Single gapless canonical schedule across `LANE-I` Sec 9.2/10.1 and `LANE-L` `DT-WLD-CHRON-01` P1/P2/P3, `PROP-LORE-02`, and `PROP-LORE-03` (`A: Y-35..Y-24`, `B: Y-24..Y-14`, `C: Y-14..Y-9`, `D: Y-9..Y-3`, `E: Y-3..Y-0.5`).
+- **RUIN / CAMP Identities:** Distinct canonical roles locked for `RUIN-01..09` and `CAMP-01..07` (`CAMP-05` dynamic player FOB; `CAMP-07` Act 2+ living stop).
+- **Author Disambiguation:** `Hearth-Singer Nera Veld` (`BOOK-06`, `LANE-L`) is explicitly distinct from retired Conflict Triangle alias `"Nera"` (`NPC_MAREN_TALLOW`).
+- **Settlement Preservation:** All 7 living towns (`TOWN-01..07`) retained with zero erasure or collapse into ruin sites.
+- **Canonical Coinage Lock:** `CT` (Copper Tally), `BM` (Brass Mark = 12 CT), `SC` (Silver Charter = 12 BM = 144 CT; 1.2 kg clean copper = 1 SC); all generic coin prices converted in Sec 7.1 (`INTAKE-16-4`).
+- **Canonical Archive Lock:** `Collegiate Archive of Oren-Keld` (`COLLEGIATE_ARCHIVE`) is the sole archive name; `Reed Archive Circle` is strictly its Act 2 quest-order alias.

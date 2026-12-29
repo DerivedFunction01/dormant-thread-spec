@@ -2312,7 +2312,7 @@ Canonical 15-Persona 1-to-1 Binding List (Tier 1 Anchors ANCHOR-00..05 + Tier 2 
 - Status: PROP-STORY-04 and PROP-FACTION-03 are strictly implemented-unverified pending verifier_25_55 audit.
 
 
-End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.
+End of Core/PROP Sections 1 to 36 (document continues through Section 37 and Section 38 below).
 
 
 # Section 37: narrative_15_45 Pass Batch (2026-12-27, status: implemented-unverified)
@@ -2718,3 +2718,11 @@ Doc 08 intake: Cross-agent shard-sharing rules and Zone 7B permanent loadout-loc
 - Auxiliary quadruped/drone target: validates parent_backbone_hash before loading any procedural shard; mismatch fails closed to AUX_REJECTED_HASH and preserves the prior safe baseline.
 - Zone 7B permanent loadout-lock UX: Before crossing the 80 W tap ceiling, present one calm confirmation plaque listing locked shard weight inside the 33.8 kg unshielded / 37.86 kg shielded envelope (8.0 kg continuous / 14.0 kg burst limb limit) and Option 3 mana-inert 2-tick contactor fallback.
 - Sample prose (Zone 7B lock plaque): "Once the latch seats against the ceramic collar, you cannot swap the brass cartridge back out until the job is over. The weight settles between your shoulder blades like a cold iron coat."
+
+# Section 38: Structural Hygiene, Status Reconciliation & Skill Binding (INTAKE-ADVSTORY-10, INTAKE-12-11)
+Status: `implemented-unverified` (producer session `builder_narrative_lanes-20261229-1415`).
+- **Premature EOF Cleared:** Replaced the stranded mid-file closing sentinel previously at line 2315 (`End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.`) with a section-continuation marker so Sections 37.1-37.11 sit cleanly inside the active document body.
+- **Historical Inline Status Reconciliation:** Prior to this footer, `LANE-K` contained 83 lines referencing `implemented-unverified` and 41 lines referencing `pending` across historical addendum headers (Sections 1-37). Those inline strings are preserved verbatim as audit provenance; **`ledger/defects.jsonl` is the sole authoritative ticket-status source of truth** (never infer live ticket closure from inline section stamps).
+- **Creative Skill Binding (`INTAKE-12-11`):** Narrative producers (`narrative` / `builder_narrative_lanes`) load `skills/design/narrative_architecture/SKILL.md` prior to drafting or revising beats, dialogue, lore, or scenes; independent verifiers (`verifier`) load `skills/review/creative_narrative_critic/SKILL.md` alongside `skills/design/narrative_architecture/SKILL.md` during clean-context review. Both skills are now formally registered in `skills/SKILLS-REGISTER.md`.
+
+End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.

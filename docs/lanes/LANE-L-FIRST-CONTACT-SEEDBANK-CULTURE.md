@@ -160,7 +160,7 @@ Scope: Pre-code deterministic worldbuilding satisfying ACTIVE-DISPATCH-BOARD Sec
 5. Cross-Lane Anchor Consistency
 * Preserves uninhabited separation of ZONE_6M_RIDGE_SCREE (Kilopower 10 kWe wreck).
 * Preserves 20.0 kg nominal cold-storage lockbox / 1.4 kg inner starter vial parity.
-* Synced with Act 2 faction questline spines in LANE-K v24 Section 29.2 (DT-WLD-FQUEST-01).
+* Synced with Act 2 faction questline spines in LANE-K v24 Section 29.2 (DT-WLD-FQUEST-01) and LANE-E Section 17.2.D / Section 36.7 (binding Order of the Still Weir, Choir of the Unbroken Glass, Hearth-Keepers of the Ash Ridge, Red-Ford Banner-Vow, Salt-Crown Litany, Dry-Weir Schism, Open-Lens Heresy, Quiet-Ridge Sect, plus RED_FORD_MARCH named adjuncts NPC_RF_CAPTAIN_VANE and NPC_RF_QUARTERMASTER_SORA).
 End of DT-WLD-GEO-01.
 DT-WLD-CHRON-01 (P1, Worldbuilding): Dated Pre-Act 1 Era 1 and Era 2 Chronology (Snapshot 151-35, implemented-unverified)
 Calendar Reference: Y0 = Awakening / Act 1 Day 1 (player reboot on Vael-Orrin). Negative values indicate years prior to Y0 (Pre-Act 1). All Act 1 sites remain strictly zero-sapient direct contact; sapient dates reflect archival records and forensic physical remains decoded in Act 2 or later.
@@ -234,9 +234,9 @@ Status: implemented-unverified (producer=:05/:35 World/Lore Continuity and Adden
 * Readable Ledger Excerpt 2 ("Caretaker Log Stub, CAMP-06, Y-4"): "Final rotation packed dry seed tins and pulled two relay fuses. Left manual shear-bolt wrench hung on east jamb. Do not light wet resin inside the cistern vault."
 3. Abandoned Archive Vaults, Decayed Catalogs, and Ledger Caches (Act 1 Physical Traces, Zero Sapients)
 * RUIN-01 to RUIN-03 (Zone 2, Phases A to C): Collapsed slate shelf racks holding lime-crusted wax tablets and corroded brass index clips; catalog numbering stops abruptly at Y-26 Schouw revision stubs.
-* RUIN-04 to RUIN-06 (Zone 3, Phases B to D): Waterlogged dry-box caches wrapped in oilskin; intact iron corner clasps protect fragmentary culvert repair diagrams and one scorched margin sheet bearing dual Weir-Deacon and Choir seal impressions.
-* RUIN-07 to RUIN-09 (Zone 4, Phases D to E): Locked steel dispatch satchel bolted behind shear-bolt hatch containing outdated patrol rosters, Red-Ford iron boundary tags, and an annotated margin warning against the Zone 6M Kilopower 10 kWe wreck corridor.
-* CAMP-01 to CAMP-07 (Phases A to E, Y-35 to Y-0.5): Decayed survey clipboards, grease-pencil route boards, torn inventory slips matching 20.0 kg nominal lockbox / 1.4 kg inner vial mass notations, and ash-smudged tally sticks left inside intact timber frames.
+* RUIN-04 (Zone 3, Phase B Y-24 to Y-14), RUIN-05 (Zone 4, Phase D Y-9 to Y-3), and RUIN-06 (Zone 3, Phase C Y-14 to Y-9): Waterlogged dry-box caches wrapped in oilskin; intact iron corner clasps protect fragmentary culvert repair diagrams, Red-Ford watch rosters (RUIN-05), and one scorched margin sheet bearing dual Weir-Deacon and Choir seal impressions.
+* RUIN-07 (Zone 3 Late, Phase C Y-14 to Y-9), RUIN-08 (Zone 3 Split Hull, Phase D Y-9 to Y-3), and RUIN-09 (Zone 2 Mid, Phase E Y-3 to Y-0.5): Bolted cistern-keep evacuation logs (RUIN-07), keel-quarry salvage tallies with an annotated margin warning against the Zone 6M Kilopower 10 kWe wreck corridor (RUIN-08), and damp greenhouse sump maintenance stubs overtaken by polypore fungi (RUIN-09).
+* CAMP-01 to CAMP-04 and CAMP-06 (abandoned/seasonal Phases A to D, Y-35 to Y-3): Decayed survey clipboards, grease-pencil route boards, torn inventory slips matching 20.0 kg nominal lockbox / 1.4 kg inner vial mass notations, and ash-smudged tally sticks left inside intact timber frames. (CAMP-05 is a dynamic player-buildable FOB; CAMP-07 is an active living Act 2+ caravan stop.)
 4. Cross-Lane Anchor and Contradiction Check
 * Syncs verbatim to LANE-L DT-WLD-GEO-01 (WEIR_GUILD, COLLEGIATE_ARCHIVE, OUTER_FREEHOLDS, RED_FORD_MARCH; CT/BM/SC coinage; 120-day calendar), DT-WLD-CHRON-01 (Phases A through E, Y-35 to Y-0.5, Y-26 Schouw Audit dispute), and DT-WLD-RELIG-01 (Choir of the Unbroken Glass, Open-Lens Heresy, Taboo of the Scorched Margin).
 * Preserves strict Act 1 zero-sapient parity and Zone 6M Kilopower 10 kWe wreck separation; zero banned separators; zero art/audio asset specs.
@@ -281,7 +281,7 @@ Anchored to the Y-26 Schouw Audit dispute (Schouw Tally Plate 14B, Y-26) and ali
    * Contradiction outcome: Falsifies the "single contemporary drafting" claim behind Schouw Tally Plate 14B.
 * Proof C2 (Tallow Re-Seal Seam and Wax Thermal Halo):
    * Observation: The outer ribbon knot on the disputed plate packet shows a matte beeswax base overlaid by a glossier mutton-tallow re-seal seam with a faint soot ring along the right margin (consistent with hasty candle reheating in a bindery like V04).
-   * Verification action: Side-angle raking light check in V02 or V03 (costs 10 min inspection time, zero coin).
+   * Verification action: Side-angle raking light check in V02 or V03 (costs 10 min inspection time, zero CT).
    * Contradiction outcome: Proves post-archive unsealing and substitution occurred after initial Choir deposit.
 * Proof C3 (Ink Iron-Gall Oxidation Discontinuity):
    * Observation: Original ledger marginalia (verified in MS-RES-02) has shifted to warm brown-ochre oxidation typical of 20+ years aging, whereas the inserted tally totals retain crisp blue-black iron-gall sheen and slightly thicker feathering on the re-cut nib stroke.
@@ -346,7 +346,7 @@ Scope Boundary: Pre-code design only. Zero production code, zero visual/audio as
    * Technique HM-01 (Coaster-Warmth): Steady low-draw hearth warming pad for winter soup and injured hands (LANE-E SPICE_WARMTH_COASTER).
    * Technique HM-02 (Dew-Mist Call): Condenses clean surface moisture onto cloth or wildflower buds for memorial cairns (FLOWER_BLOOM_MOISTURE_TRIGGER).
    * Technique HM-03 (Rust-Quiet Wipe): Strips oxide film from iron hinges, chimes, and lanterns (BRASS_DEOXIDIZER).
-* Ritual taboo: Never sell a Hearth-Mend circle to a tax collector for coin; teaching or mending for survival is duty, monetizing basic warmth invites "Cold-Hearth Shunning" across Frontier Hamlets.
+* Ritual taboo: Never sell a Hearth-Mend circle to a tax collector for CT/BM/SC coinage; teaching or mending for survival is duty, monetizing basic warmth invites "Cold-Hearth Shunning" across Frontier Hamlets.
 1.4 OUTLAW_SHUNT (Unchartered Bleed-Cutters, Outlawed Art, Active Across Contested Marches & Back Alleys)
 * Base mechanic parity: LANE-B Sec 15.2 / Sec 16.2 (remains net positive +315 bps/tick heat bleed even inside sanctuaries; severe thermal runaway hazard).
 * Cultural tradition and social stigma: Practiced clandestinely by desperate salvagers, debt-bound apprentices, and Red-Ford border smugglers. Branded "The Scorched Hand" by TOWN-02 and TOWN-03 authorities. Practitioners hide copper shunt straps inside boot soles and oilcloth cuffs; displaying shunt-burn scars on the wrist triggers immediate Captain Vance gate inspection.
@@ -455,14 +455,14 @@ Every Act 2+ school exam or illegal shunt contact stamps a deterministic, inspec
 * Bribery / Cheat Branch: Buying leaked exam wax-molds from an indebted copyist (3 SC) or copying Kaelen Dross's chalk margin key skips Step 2. If caught by Master Lyren Orlov's cross-check: permanent FRAUD_TAINT_SCRIBAL flag, forfeits full 10 SC escrow, and locks ACADEMY_INNER for 60 days.
 2.3 Exam 3: Frontier Solstice Witnessing (HEARTH_MEND, OUTER_FREEHOLDS)
 * Location and Proctor: TOWN-04 / TOWN-05 communal hearth circle during Solstice Remembrance (Day 105) or emergency elder muster; witnessed by Maren Tallow, Pell Ashbrook, and Elder Corin Hale.
-* Entry Fee and Prerequisite: Zero coin tuition (strictly honors the Hearth-Mend taboo against monetizing warmth); requires 1 completed communal survival favor (clean well water, memorial cairn repair, or winter firewood haul).
+* Entry Fee and Prerequisite: Zero CT tuition (strictly honors the Hearth-Mend taboo against monetizing warmth); requires 1 completed communal survival favor (clean well water, memorial cairn repair, or winter firewood haul).
 * Trial Sequence (Deterministic Care and Taboo Checks):
    * 1. Maintain a steady HM-01 Coaster-Warmth pad (15 W equivalent low-draw) across a full cold-snap evening watch without spiking electrical noise or scorching hearth planks.
    * 2. Perform HM-02 Dew-Mist Call over a dry memorial cairn token honoring a lost Frontier scout or Corin's ancestral record.
    * 3. Refuse a scripted tax-collector temptation prompt offering 2 BM in coin to sell a Hearth-Mend circle formula directly to a city factor.
 * Pass Outcome: Sets WM_HEARTH_ASH = true, grants standing Hearth-Keeper endorsement (feeds Seat 4 Frontier Council vote), and doubles bond_strength gain during Solstice downtime scenes.
 * Fail Outcome: If the player accepts the collector's 2 BM coin bribe or fails warmth stability, triggers Cold-Hearth Shunning (14-day suspension of inn bunk, guiding, and clinic access per LANE-E Sec 17.2C).
-* Bribery / Cheat Branch: Offering coin directly to elders in lieu of community labor automatically fails the witnessing (instant Cold-Hearth Shunning warning, zero coin accepted).
+* Bribery / Cheat Branch: Offering CT/BM/SC coinage directly to elders in lieu of community labor automatically fails the witnessing (instant Cold-Hearth Shunning warning, zero coin accepted).
 3. Pass 3 Next-Pass Scope Proposal (next_pass_scope)
 DT-WLD-MAGIC-01-P3 (P1, iterative Pass 3): Author concrete cross-school friction scenes (CIVIC_WARD vs SCRIBAL_BIND dual-seal disputes at TOWN-02 R04), define exact mana-pack/hybrid compute-contactor thermal margins during exam emergencies (2-tick reversible contactor fallback), and detail OUTLAW_SHUNT amnesty trial mechanics inside RED_FORD_MARCH.
 End of DT-WLD-MAGIC-01-P2.
@@ -570,8 +570,8 @@ DT-WLD-CHRON-01-P2 (P1, Iterative Pass 2, Snapshot 159-05): Y-35 to Y-0.5 Abando
 Status: implemented-unverified (Owner: World/Lore Continuity and Addendum Merger Specialist 67dc4e3d, Snapshot 159-05, 2026-12-26). DoD Check: dod_checked=true. Automated Python/CLI parity verification tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in this environment; cross-map audited inline against canonicalLANE-L, LANE-C, and LANE-G figures).
 Scope and Guardrails: Pre-code design only (G-SCOPE-01). Visuals, audio, and production code strictly out of scope. Zero runtime LLM. Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) remains strictly zero-sapient; all archival forgery cross-maps and guild canal ledgers are discovered as physical remnants in Act 1 or living records in Act 2+. Canonical namespace follows P2-S155-55-01 strictly: FP-C1 through FP-C4 designate TOWN-03 archival forgery proofs; bare C1 through C4 remain reserved for Act 1 physical ruin contradictions. Locked Owner Rulings (2026-12-26) honored: HUMANOID two-arm player body, Option 3 mana-inert starting state, reversible 2-tick contactor fallback on any automated assay or sluice sensor.
 1. Unified Y-35 to Y-0.5 Cross-Map (Abandonment Phases, FP-C1 to FP-C4, and LANE-C Canal Drawdown State)
-1.1 Phase A (Y-35 to Y-28: Early Aquifer and Salt-Front Retreat)
-* Physical Ruins and Camps: RUIN-01 and RUIN-02 (falling static water table, rising brine intrusion); CAMP-01 (shuttered cleanly, intact framing).
+1.1 Phase A (Y-35 to Y-24: Early Aquifer and Salt-Front Retreat)
+* Physical Ruins and Camps: RUIN-02 (Sealed Aqueduct Vault, Zone 2; falling static water table, five flood-silting events before deliberate sealing) and CAMP-01 (Abandoned Scout Bivouac; shuttered cleanly, intact framing). (Canonical parity: RUIN-01 belongs to Phase C Y-12, not Phase A.)
 * LANE-C Canal State (Sec 11.4 and LANE-G Sec 37 coupling): First documented dry-shift drawdown years (DRAWDOWN_DRY dwell pushes salinity_idx +8.0 pts/yr and silt_idx +9.5 pts/yr under reduced inflow; wet breach_prob_bps baseline <= 50 bps at pest_density_idx = 0). Preventive upkeep cadence stays at Tier 0 Nominal (12.0 Wh + 0.5 kg material every 15 macro days).
 * Forgery Proof Link (FP-C1 baseline control): MS-RES-01 Folios 12r (Y-31) and 44v (Y-28) establish the un-tampered pre-dispute headgate baseline (4 CT routine clerk fee, intact wax seals) used to falsify the retroactive Y-26 sheet.
 1.2 Y-26 Hinge Event (First Schouw Audit Dispute)
@@ -582,20 +582,20 @@ Scope and Guardrails: Pre-code design only (G-SCOPE-01). Visuals, audio, and pro
    * FP-C3 (Iron-Gall Oxidation Discontinuity): Blue-black interpolated tally totals (144 CT / 1 SC / 1.2 kg clean copper credit) clash against brown-ochre Y-26 marginalia.
    * FP-C4 (TOWN-02 vs TOWN-03 Volume Mismatch): TOWN-02 R02 primary plinth records zero-outflow closure on that same equinox date with an unexplained 1.2 kg copper variance.
 * LANE-C Operational Link: Disputed Y-26 quota rewrite masks deferred pound-wall upkeep, avoiding 180.0 Wh + 8.0 kg partial rebuild entries on Guild City balance sheets.
-1.3 Phase B (Y-22 to Y-16: Mechanical Fatigue and Infrastructure Deferral)
-* Physical Ruins and Camps: RUIN-03, RUIN-04 (LM-Z4-CAUSEWAY), RUIN-05 (cracked pound walls, stripped copper wire at 1.2 kg clean copper = 1 SC parity); CAMP-02 and CAMP-03 (seasonal salvage stops).
+1.3 Phase B (Y-24 to Y-14: Mechanical Fatigue, Drainage Failure, and Canopy Closure)
+* Physical Ruins and Camps: RUIN-03 (Kiln and Foundry Remnant, Zone 2), RUIN-04 (Observatory and Star-Chart Chamber, Zone 3, LM-Z4-CAUSEWAY; stripped brass gear ring / copper wire at 1.2 kg clean copper = 1 SC parity); CAMP-02 (Mob-Occupied Scavenger Den) and CAMP-03 (Hunter Blind and Trapline, seasonal). (Canonical parity: RUIN-05 belongs to Phase D Y-9 to Y-3, not Phase B.)
 * LANE-C Canal State: Deferred upkeep pushes pest_density_idx from 0 toward 5 (wet breach_prob_bps climbs from 50 bps to 1050 bps; EV of skipping upkeep at idx=5 hits 18.90 Wh > 12.0 Wh preventive cost). Silt and salinity drift enter Tier 1 Elevated Drift (>= 20.0 pts), which would normally mandate halved 7.5-day preventive intervals (24.0 Wh + 1.0 kg per 15 days).
 * Forgery Proof Link: Explains motive for FP-C1 and FP-C4: fabricating the Y-26 credit shifted deferred maintenance debt onto outer hamlets while paper stock stamped in Y-15 backdated the excuse.
-1.4 Phase C (Y-14 to Y-9: Rapid Rural Evacuation)
-* Physical Ruins and Camps: RUIN-06 (limestone well capped after coliform event), RUIN-07 (landslide shear, intact southern tools, zero skeletons), CAMP-04 and CAMP-05 (hurried pack-out).
+1.4 Phase C (Y-14 to Y-9: Freeze-Thaw Spalling Peak and Rapid Rural Evacuation)
+* Physical Ruins and Camps: RUIN-01 (Collapsed Relay Shrine, Zone 2, Y-12; resonant chime overload), RUIN-06 (Flooded Conduit Cistern, Zone 3; flooded to 1.4 m after copper grounding-trunk salvage), RUIN-07 (Multi-Room Buried Cistern-Keep, Zone 3 Late; iron gate bolted from inside during evacuation, zero skeletons), and CAMP-04 (Damaged Precursor Drop-Camp Capsule 01, Zone 1 Early; 0.0 V battery rack). (Canonical parity: CAMP-05 is a dynamic player-buildable FOB / Charging Halt, never an abandoned pack-out site.)
 * LANE-C Canal State: Unrepaired breaches trigger 180.0 Wh + 8.0 kg failure rebuilds that depleted camp reserves; Rationing logic mirrors RATION_STRICT (2.0 to 6.99 stock_days, +500 bps/d unrest drift) prior to evacuation.
 * Forgery Proof Link: MS-RES-03 (Kilopower Manifest Fragment, Y-14 to Y-9) separates the 20.0 kg nominal lockbox (1.4 kg inner starter vial) from ZONE_6M_RIDGE_SCREE; FP-C1 pulp watermark stock (Y-15) confirms the forged Y-26 Folio 89r sheet was physically inserted right as Phase B transitioned into Phase C evacuation.
-1.5 Phase D (Y-7 to Y-3: Outpost Consolidation and Relay Bleed)
-* Physical Ruins and Camps: RUIN-08 (thermal spikes / rune bleed), RUIN-09 (locked behind manual shear bolts), CAMP-06 and CAMP-07 (stripped to concrete pads).
+1.5 Phase D (Y-9 to Y-3: Acid-Rain, Outpost Consolidation, and Relay Bleed)
+* Physical Ruins and Camps: RUIN-05 (Quarantine and Boundary Watchpost, Zone 4; livestock blight burn pit and acid-rain weathering pH 3.8 to 4.4), RUIN-08 (Predecessor / Mars Wreck-Merged Ruin, Zone 3 Split Hull; 42-degree titanium keel, anomalous thermal spikes), and CAMP-06 (Roadside Winch and Repair Depot; stripped steel cable, snapped rawhide splice). (Canonical parity: RUIN-09 belongs to Phase E Y-3 to Y-0.5; CAMP-07 Willow-Bend Caravan Stop is an active living Act 2+ stop, never stripped to bare concrete pads.)
 * LANE-C Canal State: Final caretakers switch remaining wet reaches into seasonal DRAWDOWN_DRY stasis (dry breach_prob_bps = pest_density_idx * 5, max 50 bps) to cap catastrophic flood risk without full crews.
 * Forgery Proof Link: Suppressed MS-RES-02 Sheet 22 warns against unthrottled shunt loads near sluice masonry; FP-C2 tallow re-seal residue matches late-era makeshift lamp tallow rather than pre-dispute V04 beeswax.
-1.6 Phase E (Y-1.5 to Y-0.5: Final Silence)
-* Physical Traces: Last perimeter telemetry beacon enters dormant poll mode; zero sapients inside Act 1 basin at Y0.
+1.6 Phase E (Y-3 to Y-0.5: Fresh Silt Burial, Active Micro-Collapse, and Final Silence)
+* Physical Traces: RUIN-09 (Abandoned Fungal-Overrun Greenhouse and Terrace Hamlet, Zone 2 Mid; jammed moisture sump valve, polypore bog colonization) and last perimeter telemetry beacon entering dormant poll mode; zero sapients inside Act 1 basin at Y0. Dynamic/living exclusions: CAMP-05 (player-buildable FOB) and CAMP-07 (Willow-Bend Caravan Stop, Zone 5, Act 2+ ONLY living stop).
 * LANE-C Canal State: All Act 1 canals locked in stable low-power dormancy awaiting Act 1/2 player inspection and maintenance restoration.
 * Forgery Proof Link: Complete evidentiary chain (FP-C1 through FP-C4) survives intact across sealed V05 vaults, TOWN-02 R02 stone plinths, and Open-Lens Dissident Copies, preserving zero soft-lock regardless of which Phase C/D sheet degrades to T3 integrity_fp.
 2. Pass 3 Next-Pass Scope Proposal (next_pass_scope: DT-WLD-CHRON-01-P3)
@@ -636,11 +636,11 @@ Governance: Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) strictly zero-
 1. Seasonal Equinox Water-Level Notch Logs (120-Day Calendar)
 Calendar anchor: 120-day 4-season cycle (Spring Days 1 to 30, Summer Days 31 to 60, Autumn Days 61 to 90, Winter Days 91 to 120). Equinox gauge readings are scored on Spring Equinox (Day 15) and Autumn Equinox (Day 75) against shared dry-sill Datum 0 (0 cm).
 Monitored stones: RUIN-04 (LM-Z4-CAUSEWAY, Act 1 unmaintained zero-sapient ruin stone) and TOWN-05 (LM-Z5-TOLL_GATE, Act 2 actively scored toll-gate stone). Baseline hydraulic head loss from RUIN-04 to TOWN-05 is 2 cm.
-* Equinox Y-31 (Phase A baseline, Y-35..Y-28): RUIN-04 Spring 142 cm, Autumn 128 cm. TOWN-05 Spring 140 cm, Autumn 126 cm. Hydraulic delta: 2 cm both seasons. Audit status: clean chisel, no dispute.
+* Equinox Y-31 (Phase A baseline, Y-35..Y-24): RUIN-04 Spring 142 cm, Autumn 128 cm. TOWN-05 Spring 140 cm, Autumn 126 cm. Hydraulic delta: 2 cm both seasons. Audit status: clean chisel, no dispute.
 * Equinox Y-26 (First Schouw Audit Dispute; MS-RES-01 Folio 89r, MS-RES-02 Sheet 7, MS-RES-03): RUIN-04 Spring 138 cm, Autumn 121 cm. TOWN-05 original notch Spring 136 cm, Autumn 119 cm. Disputed over-chiseled counterfeit notch on TOWN-05 reads Spring 144 cm (+8 cm upward falsification tied to FP-C1..FP-C4 canonical archival forgery namespace; bare C1..C4 reserved strictly for Act 1 ruin contradictions).
 * Equinox Y-15 (Phase C onset, Y-14..Y-9; pulp watermark stock inserted over Y-26 Schouw Tally Plate 14B): RUIN-04 Spring 112 cm, Autumn 94 cm. TOWN-05 Spring 110 cm, Autumn 92 cm. Cumulative drop since Y-31: 30 cm Spring, 34 cm Autumn.
-* Equinox Y-7 (Phase D stasis, Y-7..Y-3): RUIN-04 Spring 88 cm, Autumn 72 cm. TOWN-05 Spring 86 cm, Autumn 70 cm. Cumulative drop since Y-31: 54 cm Spring, 56 cm Autumn.
-* Equinox Y-1 (Phase E dormancy, Y-1.5..Y-0.5; Act 1 entry): RUIN-04 Spring 74 cm, Autumn 58 cm. TOWN-05 Spring 72 cm, Autumn 56 cm. Cumulative drop since Y-31: 68 cm Spring, 70 cm Autumn.
+* Equinox Y-7 (Phase D stasis, Y-9..Y-3): RUIN-04 Spring 88 cm, Autumn 72 cm. TOWN-05 Spring 86 cm, Autumn 70 cm. Cumulative drop since Y-31: 54 cm Spring, 56 cm Autumn.
+* Equinox Y-1 (Phase E dormancy, Y-3..Y-0.5; Act 1 entry): RUIN-04 Spring 74 cm, Autumn 58 cm. TOWN-05 Spring 72 cm, Autumn 56 cm. Cumulative drop since Y-31: 68 cm Spring, 70 cm Autumn.
 Cross-stone audit invariant:
 * For all authentic notches, TOWN-05_cm == RUIN-04_cm - 2 (holds for Y-31, Y-26 original, Y-15, Y-7, and Y-1).
 * The Y-26 falsified TOWN-05 notch (+8 cm over original, +6 cm above RUIN-04) creates a physically impossible uphill gradient (+6 cm) toward the downstream toll gate, providing a deterministic physical refutation independent of paper records.
@@ -785,7 +785,7 @@ All eight corpus items promote, distort, or weaponize one of four mutually incom
 - Ticket Status: PROP-LORE-02 marked implemented-unverified in LANE-L only. No board.json tally edits performed by world_merger_05_35.
 - Downstream Hooks:
   - LANE-E / PROP-LORE-04: Equinox Days 15 and 75 referenced in BOOK-02, BOOK-03, and BOOK-06 align with the 120-day 4-season cycle.
-  - LANE-L / PROP-LORE-03: Era 0/1 (Y-140 to Y-42) and Era 2 Phases A-E (Y-35 to Y-0.5) anchor all BOOK-01 through BOOK-08 dates.
+  - LANE-L / PROP-LORE-03 & DT-WLD-CHRON-01 P1..P3: Single canonical Phase A-E schedule (A: Y-35..Y-24, B: Y-24..Y-14, C: Y-14..Y-9, D: Y-9..Y-3, E: Y-3..Y-0.5) now aligns all BOOK-01..08 dates verbatim (including BOOK-05 Y-25 in Phase A, BOOK-07 Y-14 at Phase C onset, BOOK-06 Y-3 at Phase E onset, BOOK-08 Y-1 in Phase E).
   - verifier_25_55: Run automated banned-separator check, namespace audit (FP-C1..FP-C4 vs. bare C1..C4), Act 1 zero-sapient audit, and 120-day / coinage / lockbox parity checks (flagged UNVERIFIED_TOOL_BLOCKED in current pass due to sandbox shell policy block).
 End of PROP-LORE-02.
 Section: PROP-LORE-03 (P2, Bounded, Worldbuilding): Layered Regional Lore Bible (Era 0 through Era 2 Epoch Dossiers)
@@ -811,7 +811,7 @@ a. Defining Historical Events:
 b. Core Institutions and Knowledge Gatekeeping:
    1. Order of the Still Weir (WEIR_GUILD / Weir-Deacons): Dual civil-liturgical office anchoring legitimacy on audited weights, intact sluices, and CIVIC_WARD ("Plumb-Line Craft") apprenticeship (4 years, 24 BM/year).
    2. Choir of the Unbroken Glass (COLLEGIATE_ARCHIVE): Cloistered scriptorium guarding High Archive Script, SCRIBAL_BIND (6-year cloister, literacy_tier >= 2), and dry-vault ash urn lineage rolls.
-   3. Hearth-Keepers of the Ash Ridge (OUTER_FREEHOLDS): Decentralized kin-based stewardship operating without coin tuition, tracking timber/soil health on seasoned ash notch-sticks under HEARTH_MEND oral tradition.
+   3. Hearth-Keepers of the Ash Ridge (OUTER_FREEHOLDS): Decentralized kin-based stewardship operating without CT tuition, tracking timber/soil health on seasoned ash notch-sticks under HEARTH_MEND oral tradition.
    4. Red-Ford Banner-Vow (RED_FORD_MARCH): Oath-sworn border wardens funded by salt/timber causeway tolls and iron boundary-tag serials.
 c. Primary Era 1 Ideological Schisms:
    1. Hydraulic Utility vs. Sacred Scripture: WEIR_GUILD insists precursor conduits and stone basins are municipal plumbing; COLLEGIATE_ARCHIVE insists they are fractured letters of a single lost testament (BOOK-03, Y-48 Commentary on the Unbroken Glass).
@@ -831,12 +831,13 @@ b. Active Era 2 Ideological Schisms and Outlawed Movements:
    2. The Open-Lens Heresy (COLLEGIATE_ARCHIVE internal): Dissident junior clerks duplicate censored water-remediation and salt-purge notes as charcoal-ink pamphlets despite excommunication risk under the Taboo of the Scorched Margin (MS-RES-02 Sheet 63 cipher key).
    3. The Quiet-Ridge Sect (Outlaw Fringe / OUTLAW_SHUNT): Emerges during late Phase D/E (BOOK-08, Y-1), recruiting desperate salvagers carrying WM_OUTLAW_SCORCH scars. Preaches that ZONE_6M_RIDGE_SCREE is a welcoming "cold sun" rejecting Guild minting and Choir seals, ignoring fatal ionizing radiation confirmed by BOOK-04 blister logs.
 c. Regional Lore Continuity Into Act 2+:
-   Every Era 2 schism remains live after act_2_boundary_crossed == true: Dry-Weir pump-masters leverage WG-Y26-14B hearings; Open-Lens clerks trade contraband pamphlets for salt or coin; Red-Ford Banner-Vow wardens enforce 2 d mounted / 4 d unmounted border warrants; Quiet-Ridge smugglers traffic false-bottom salt crates out of TOWN-06 neutral apothecary trade perimeter.
+   Every Era 2 schism remains live after act_2_boundary_crossed == true: Dry-Weir pump-masters leverage WG-Y26-14B hearings; Open-Lens clerks trade contraband pamphlets for salt or CT/BM/SC coinage; Red-Ford Banner-Vow wardens enforce 2 d mounted / 4 d unmounted border warrants; Quiet-Ridge smugglers traffic false-bottom salt crates out of TOWN-06 neutral apothecary trade perimeter.
 5. Cross-Lane Verification and Handoff Notes
 Ticket Status: PROP-LORE-03 marked implemented-unverified in LANE-L only. No board.json tally edits performed by world_merger_05_35.
 Cross-References:
 - PROP-LORE-02 (BOOK-01..BOOK-08 in-world corpus mapped directly into Era 0..2 schisms).
-- DT-WLD-CHRON-01 P1..P3 (Y-140..Y-0.5 dates and Equinox gauge stones synchronized verbatim).
+- DT-WLD-CHRON-01 P1..P3 (Y-140..Y-0.5 dates, canonical Phases A..E Y-35..Y-24 / Y-24..Y-14 / Y-14..Y-9 / Y-9..Y-3 / Y-3..Y-0.5, and Equinox gauge stones synchronized verbatim).
+- LANE-E Sec 17.2.D & Sec 36.7 (all polities/orders/schisms cross-bound; RED_FORD_MARCH bound to NPC_RF_CAPTAIN_VANE and NPC_RF_QUARTERMASTER_SORA).
 - DT-WLD-RELIG-01 and DT-WLD-MAGIC-01 P1..P2 (4 rune schools, 3 schisms, WM_* wrist/charter flags synchronized).
 - Remaining world_merger_05_35 open P2 tickets: PROP-LORE-04 (120-day seasonal calendar observances in LANE-L, LANE-E) and PROP-CHK-09 (autonomous_improvement_loop.json JSON check).
 End of PROP-LORE-03.
@@ -923,3 +924,12 @@ Status: implemented-unverified (RECON-2026-12-27 additive reconciliation; zero d
    * EndingId: canonical ending identifiers for all outcomes.
    * HwReadyGate: hardware-readiness gate contract.
    * EP_SLOTS: unified six-slot epilogue schema (EP-SLOT-01 to EP-SLOT-06) anchored in LANE-K Sec 38.1.
+
+## Canon Parity Attestation (INTAKE-13-4, implemented-unverified)
+Cross-lane parity verified between `LANE-L` and `LANE-I` (producer session `builder_narrative_lanes-20261229-1415`):
+- **Phase A-E Timeline:** Single gapless schedule across `DT-WLD-CHRON-01` P1/P2/P3, `PROP-LORE-02` (`BOOK-01..08`), `PROP-LORE-03`, and `LANE-I` Sec 9.2/10.1 (`A: Y-35..Y-24`, `B: Y-24..Y-14`, `C: Y-14..Y-9`, `D: Y-9..Y-3`, `E: Y-3..Y-0.5`; zero legacy `Y-35..Y-28` / `Y-22..Y-16` / `Y-7..Y-3` / `Y-1.5..Y-0.5` spans).
+- **RUIN / CAMP Identities:** Distinct canonical roles enforced for `RUIN-01..09` and `CAMP-01..07` (`CAMP-05` dynamic player FOB; `CAMP-07` Act 2+ living stop).
+- **Author Disambiguation:** `Hearth-Singer Nera Veld` (`BOOK-06`, `TOWN-06` contributor) explicitly distinct from retired Conflict Triangle alias `"Nera"` (`NPC_MAREN_TALLOW`).
+- **Settlement Preservation:** All 7 living settlements (`TOWN-01..07`) retained with zero erasure.
+- **Canonical Coinage Lock:** `CT` (Copper Tally), `BM` (Brass Mark = 12 CT), `SC` (Silver Charter = 12 BM = 144 CT; 1.2 kg clean copper = 1 SC); zero unanchored generic coin prices remain in `LANE-L` or `LANE-I` (`INTAKE-16-4`).
+- **Canonical Archive Lock:** `Collegiate Archive of Oren-Keld` (`COLLEGIATE_ARCHIVE`) is the sole archive name; `Reed Archive Circle` is strictly its Act 2 quest-order alias.

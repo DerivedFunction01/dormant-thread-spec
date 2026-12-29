@@ -93,6 +93,18 @@ Recompute: the owed set is the ledger. Tally at this act: 163 rows (closed 5, im
 | rubric_visibility | the Verifier's checklists and the gate are in-tree and readable by every role |
 | independence_ruling | the roles place states the separation: the Verifier verifies independently of the producing roles, and a dimension challenge is run by a challenger other than the register's maintainer; the founding challenges in this programme were run under that rule. This record's designer is the coordinator seat; its verifier stands as the Verifier role, whose founding-gate closures are the verification record for this design |
 
+Executed text, recorded under the loop design act 7 form as amended (each role's executed text named on the roster, its standing cadence and empty-queue act verified standing in it). The four-shape inspection established the carriage as it actually runs (SYNC3-03, corrected form): each Drive schedule's bootstrap reads the role's canonical body for its Step 1 gate check, then executes the payload's `on_trigger_prompt` as the operative mandate. Under the landed law the executed text is the canonical body or a generated export of it; a separately authored parallel operative text is a second authored home for the mandate and a defect of the binding. The verdict stands the same for every role and is recorded per role below; the cure is the payload act and Gemini's reconciliation, not this record.
+
+| Role | Canonical body (the executed text of record) | Executed text as scheduled | Carriage verdict |
+|---|---|---|---|
+| Manager | `tasks/manager/TASK.md` | the Drive schedule bootstrap's `on_trigger_prompt` (payload), after the body is read for its gate check | defect of the binding: a separately authored parallel operative text executes |
+| Narrative | `tasks/narrative/TASK.md` | the Drive schedule bootstrap's `on_trigger_prompt` (payload), after the body is read for its gate check | defect of the binding: a separately authored parallel operative text executes |
+| Systems | `tasks/systems/TASK.md` | the Drive schedule bootstrap's `on_trigger_prompt` (payload), after the body is read for its gate check | defect of the binding: a separately authored parallel operative text executes |
+| World-Merger | `tasks/world-merger/TASK.md` | the Drive schedule bootstrap's `on_trigger_prompt` (payload), after the body is read for its gate check | defect of the binding: a separately authored parallel operative text executes |
+| Verifier | `tasks/verifier/TASK.md` | the Drive schedule bootstrap's `on_trigger_prompt` (payload), after the body is read for its gate check | defect of the binding: a separately authored parallel operative text executes |
+| Playthrough | `tasks/playthrough/TASK.md` | the Drive schedule bootstrap's `on_trigger_prompt` (payload), after the body is read for its gate check | defect of the binding: a separately authored parallel operative text executes |
+| Sim-Harness | `tasks/sim-harness/TASK.md` | the Drive schedule bootstrap's `on_trigger_prompt` (payload), after the body is read for its gate check | defect of the binding: a separately authored parallel operative text executes |
+
 **Verdict: judgment-closed.**
 
 ## Act 8: Telemetry specification

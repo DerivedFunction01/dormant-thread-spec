@@ -8,7 +8,7 @@ The form difference is recorded in the build notes for the coordinator
 delta record.
 
 Implemented mechanically: L-08, L-09, L-10, L-11, L-14, L-22, L-23, L-24,
-L-25, L-27, L-29, plus two named mechanical subsets, L-03S (superseded-term subset) and
+L-25, L-27, L-29, L-30, L-31, plus two named mechanical subsets, L-03S (superseded-term subset) and
 L-16S (unchallenged-dimension subset). Every other register row is
 reported as declared-not-implemented with its register ID, never skipped
 silently.
@@ -515,6 +515,115 @@ def check_l29(root: Path, findings: list) -> None:
                         findings.append(finding("L-29", "unresolvable_reference", path, root, f"verb \"{match.group(1)}\" is mandated for {tool_rel} at line {lineno}, whose source defines no such verb"))
 
 
+def check_l30(root: Path, findings: list) -> None:
+    # Value parity: the value-ward leg of reference resolution, ported
+    # from the starter's reference-resolution scanner (48b5420) into this
+    # repo's Python gate form, beside the verb-parity leg L-29. A target
+    # declares value-parity surfaces in the same data file
+    # (tools/gate/data/reference-resolution.json): the files or roots
+    # naming dispatch filter values, a pattern whose first capture group
+    # is a named value, the register file, and the register field the
+    # values select by. A named value matching no row of the register
+    # under the declared field is convicted at its site; an unreadable
+    # or unparseable declared register fails closed. With no data file
+    # the leg stands idle, as in the starter form; an unparseable data
+    # file stands convicted under L-29's fail-closed finding.
+    data_path = root / "tools" / "gate" / "data" / "reference-resolution.json"
+    if not data_path.exists():
+        return
+    data = load_json(data_path)
+    if not isinstance(data, dict):
+        return
+    for parity in data.get("value_parity", []):
+        register_rel = parity.get("register", "")
+        register_path = root / register_rel
+        try:
+            register_text = register_path.read_text(encoding="utf-8")
+        except OSError:
+            findings.append(finding("L-30", "unresolvable_reference", register_path, root, "declared value-parity register could not be read; the leg fails closed"))
+            continue
+        field = parity.get("field", "")
+        try:
+            stripped = register_text.strip()
+            if stripped.startswith("["):
+                rows = json.loads(stripped)
+            else:
+                rows = [json.loads(line) for line in stripped.splitlines() if line.strip()]
+        except Exception:
+            findings.append(finding("L-30", "unresolvable_reference", register_path, root, "declared value-parity register does not parse as JSON rows; the leg fails closed"))
+            continue
+        populated: set[str] = set()
+        for row in rows:
+            if isinstance(row, dict):
+                value = row.get(field)
+                if value is not None and value != "":
+                    populated.add(str(value))
+        value_re = re.compile(parity["pattern"])
+        surface_files: list[Path] = [root / rel for rel in parity.get("files", [])]
+        for rel_root in parity.get("roots", []):
+            surface_files.extend(iter_files(root / rel_root, {".md", ".json", ".txt"}) or [])
+        for path in sorted(set(surface_files)):
+            try:
+                text = path.read_text(encoding="utf-8", errors="ignore")
+            except OSError:
+                continue
+            seen: set[str] = set()
+            for lineno, line in enumerate(text.splitlines(), start=1):
+                for match in value_re.finditer(line):
+                    value = match.group(1)
+                    if value in seen:
+                        continue
+                    seen.add(value)
+                    if value not in populated:
+                        findings.append(finding("L-30", "unresolvable_reference", path, root, f"value \"{value}\" is named on the dispatch surface at line {lineno} and matches no row of {register_rel} under field \"{field}\""))
+
+
+def check_l31(root: Path, findings: list) -> None:
+    # Register population: ported from the starter's gate catalog
+    # scanner register-population (48b5420) into this repo's Python gate
+    # form. A target declares registers in
+    # tools/gate/data/register-population.json: the register file, the
+    # selection key, and the minimum populated share (default full
+    # population). A declared key populated under its declared share of
+    # the register's rows is convicted on the register; an unreadable
+    # declared register or an unparseable data file fails closed. With
+    # no data file the leg stands idle, as in the catalog form.
+    data_path = root / "tools" / "gate" / "data" / "register-population.json"
+    if not data_path.exists():
+        return
+    data = load_json(data_path)
+    if not isinstance(data, dict):
+        findings.append(finding("L-31", "drift", data_path, root, "register-population data file does not parse; the leg fails closed"))
+        return
+    for reg in data.get("registers", []):
+        register_rel = reg.get("file", "")
+        register_path = root / register_rel
+        try:
+            register_text = register_path.read_text(encoding="utf-8")
+        except OSError:
+            findings.append(finding("L-31", "drift", register_path, root, "declared register could not be read; the leg fails closed"))
+            continue
+        try:
+            stripped = register_text.strip()
+            if stripped.startswith("["):
+                rows = json.loads(stripped)
+            else:
+                rows = [json.loads(line) for line in stripped.splitlines() if line.strip()]
+        except Exception:
+            findings.append(finding("L-31", "drift", register_path, root, "declared register does not parse as JSON rows; the leg fails closed"))
+            continue
+        key = reg.get("key", "")
+        populated = sum(
+            1
+            for row in rows
+            if isinstance(row, dict) and row.get(key) is not None and row.get(key) != ""
+        )
+        min_share = reg.get("min_share", 1)
+        share = populated / len(rows) if rows else 0
+        if share < min_share:
+            findings.append(finding("L-31", "drift", register_path, root, f"selection key \"{key}\" is populated on {populated} of {len(rows)} rows (share {share:.3f}), under the declared minimum {min_share}"))
+
+
 def run_gate(root: Path) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
@@ -531,6 +640,8 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l16s(root, findings)
     check_l27(root, findings)
     check_l29(root, findings)
+    check_l30(root, findings)
+    check_l31(root, findings)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,

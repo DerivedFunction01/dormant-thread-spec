@@ -150,10 +150,17 @@ def integrate_rows(master_path: Path, worker_rows: list[dict[str, Any]]) -> dict
 # Finding classes in the governance dispatch class, per docs/loop-definition.md
 # section (d): dimension challenges, completeness-map upkeep, sync landings and
 # their propagation acts, and regeneration checks are governance-class acts.
-# The register's classes carrying that work are governance and
-# governance_by_copy, plus unchallenged_dimension, whose cure act is the
-# dimension challenge over the dimension registers.
-GOVERNANCE_CLASSES = {"governance", "governance_by_copy", "unchallenged_dimension"}
+# The register's classes carrying that work are governance_by_copy and
+# unchallenged_dimension, whose cure act is the dimension challenge over the
+# dimension registers. The tier name governance itself is a dispatch_source
+# value (enums/vocabularies.json), not a finding_class: it names no register
+# row under that field and stands outside this set. The gate's value-parity
+# leg (L-30) checks every member named here against the register's rows under
+# finding_class; one member per line is the form that leg reads.
+GOVERNANCE_CLASSES = {
+    "governance_by_copy",
+    "unchallenged_dimension",
+}
 
 # Workable register states per role. Producer roles select open bounded work
 # (the task bodies' "open or reopened bounded ticket"; the register carries
@@ -161,6 +168,18 @@ GOVERNANCE_CLASSES = {"governance", "governance_by_copy", "unchallenged_dimensio
 # tickets only (tasks/verifier/TASK.md Step 2).
 PRODUCER_WORKABLE_STATES = {"todo", "open"}
 VERIFIER_WORKABLE_STATES = {"implemented_unverified"}
+
+# Selection keys. The register's owner field is a selection key: the ready
+# verb's routed tiers select rows by it. Its population duty stands declared
+# here, on the register's face: owner is populated on 42 of the register's
+# 199 rows, the share standing at the wiring recompute, not a target.
+# Selection over an unpopulated row is not exclusion: the ready precedence
+# reaches unpopulated rows through the governance tier, which admits
+# owner-unset rows of its classes, and through the idle_draw tier, whose
+# pool is the unrouted workable rows, as ready_rows states. The gate's
+# register-population leg (L-31) convicts the register when the populated
+# share falls under the minimum declared in
+# tools/gate/data/register-population.json.
 
 
 def row_state(row: dict[str, Any]) -> str:

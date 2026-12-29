@@ -1,0 +1,9 @@
+{
+  "registers": [
+    {
+      "file": "ledger/defects.jsonl",
+      "key": "owner",
+      "min_share": 0.211
+    }
+  ]
+}

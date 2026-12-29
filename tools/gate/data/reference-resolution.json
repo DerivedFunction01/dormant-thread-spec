@@ -1,4 +1,14 @@
 {
+  "value_parity": [
+    {
+      "field": "finding_class",
+      "files": [
+        "ledger/ledger.py"
+      ],
+      "pattern": "^\\s+\"(\\w+)\",$",
+      "register": "ledger/defects.jsonl"
+    }
+  ],
   "verb_surfaces": [
     {
       "files": [

@@ -3266,5 +3266,225 @@
       "from": "N-FC-25",
       "to": "N-RR-02"
     }
-  ]
+  ],
+  "narrative_quality_metrics": {
+    "schema_version": "1.0.0",
+    "source_ticket": "INTAKE-11-7",
+    "evaluation_basis": "structural_dimensions_not_ticket_volume",
+    "dimensions": [
+      "tension_curves_by_act",
+      "irreversible_loss_per_act",
+      "decompression_beats",
+      "foreshadowing_to_payoff_closure"
+    ],
+    "tension_curves_by_act": [
+      {
+        "act": "ACT_1",
+        "anchor_nodes": [
+          "N-A1-01",
+          "N-A1-02",
+          "N-A1-03",
+          "N-A1-04",
+          "N-A1-05",
+          "N-A1-06",
+          "N-A1-07",
+          "N-A1-08"
+        ],
+        "arc_shape": "low_solitude_to_pass_bottleneck",
+        "tension_band_0_to_10": {
+          "entry": 2,
+          "mid_peak": 6,
+          "exit_peak": 8
+        }
+      },
+      {
+        "act": "ACT_2_FC",
+        "anchor_nodes": [
+          "N-FC-01",
+          "N-FC-02",
+          "N-FC-03",
+          "N-FC-04",
+          "N-FC-05",
+          "N-FC-09",
+          "N-FC-10",
+          "N-FC-11",
+          "N-FC-12"
+        ],
+        "arc_shape": "acute_contact_spike_then_ladder_stabilization",
+        "tension_band_0_to_10": {
+          "entry": 7,
+          "mid_peak": 9,
+          "exit_peak": 5
+        }
+      },
+      {
+        "act": "ACT_2_BRANCH",
+        "anchor_nodes": [
+          "N-S1-01",
+          "N-S1-02",
+          "N-S2-01",
+          "N-S2-02",
+          "N-S3-01",
+          "N-S3-02",
+          "N-S4-01",
+          "N-S4-02"
+        ],
+        "arc_shape": "escalating_competing_tradeoffs",
+        "tension_band_0_to_10": {
+          "entry": 5,
+          "mid_peak": 7,
+          "exit_peak": 8
+        }
+      },
+      {
+        "act": "ACT_2_TRAVEL_AND_RIPPLE",
+        "anchor_nodes": [
+          "N-MR-01",
+          "N-MR-02",
+          "N-MR-03",
+          "N-MR-04",
+          "N-MR-05",
+          "N-RR-01",
+          "N-RR-02",
+          "N-RR-03"
+        ],
+        "arc_shape": "breathing_valley_punctuated_by_ripple_consequence",
+        "tension_band_0_to_10": {
+          "entry": 3,
+          "mid_peak": 6,
+          "exit_peak": 4
+        }
+      },
+      {
+        "act": "ACT_2_SEEDBANK",
+        "anchor_nodes": [
+          "N-SB-01",
+          "N-SB-02",
+          "N-SB-03",
+          "N-SB-04",
+          "N-SB-05"
+        ],
+        "arc_shape": "cultural_taboo_to_haul_bottleneck",
+        "tension_band_0_to_10": {
+          "entry": 4,
+          "mid_peak": 7,
+          "exit_peak": 8
+        }
+      },
+      {
+        "act": "ACT_3_BRANCH_AND_FINALE",
+        "anchor_nodes": [
+          "N-S1-03",
+          "N-S2-03",
+          "N-S3-03",
+          "N-S4-03",
+          "N-END-E1",
+          "N-END-E2",
+          "N-END-E3",
+          "N-END-E4"
+        ],
+        "arc_shape": "sustained_convergence_to_terminal_resolution",
+        "tension_band_0_to_10": {
+          "entry": 8,
+          "mid_peak": 9,
+          "exit_peak": 10
+        }
+      }
+    ],
+    "irreversible_loss_per_act": [
+      {
+        "act": "ACT_1",
+        "nodes": [
+          "N-A1-06",
+          "N-A1-07"
+        ],
+        "loss_type": "precursor_hardware_and_dormancy_wear",
+        "description": "Split hull and downed predecessor auxiliary losses lock out intact baseline recovery."
+      },
+      {
+        "act": "ACT_2",
+        "nodes": [
+          "N-FC-08",
+          "N-FC-09",
+          "N-FC-10",
+          "N-S3-02"
+        ],
+        "loss_type": "branch_foreclosure_and_reputation_or_life_loss",
+        "description": "Extreme divergence paths (too-late forensic recovery, impostor trial, fork-bomb backlash) permanently close alternate contact states."
+      },
+      {
+        "act": "ACT_3",
+        "nodes": [
+          "N-S3-03",
+          "N-END-E1",
+          "N-END-E2",
+          "N-END-E3",
+          "N-END-E4"
+        ],
+        "loss_type": "sacrificial_infrastructure_and_terminal_commitment",
+        "description": "Sacrificial logistics shunts and Gate R20 ending selection commit the world state irreversibly."
+      }
+    ],
+    "decompression_beats": [
+      {
+        "act": "ACT_1",
+        "nodes": [
+          "N-A1-02",
+          "N-A1-03"
+        ],
+        "beat_role": "quiet_empirical_assay_and_horizon_reveal"
+      },
+      {
+        "act": "ACT_2",
+        "nodes": [
+          "N-MR-01",
+          "N-MR-02",
+          "N-MR-03",
+          "N-RR-01",
+          "N-SB-02"
+        ],
+        "beat_role": "seasonal_settlement_rhythm_and_cultural_swap"
+      },
+      {
+        "act": "ACT_3",
+        "nodes": [
+          "N-END-E1",
+          "N-END-E4"
+        ],
+        "beat_role": "post_convergence_stabilization_register"
+      }
+    ],
+    "foreshadowing_to_payoff_closure": [
+      {
+        "setup_node": "N-A1-04",
+        "payoff_node": "N-SB-01",
+        "thread": "hearth_and_grain_taboo_evidence"
+      },
+      {
+        "setup_node": "N-A1-06",
+        "payoff_node": "N-S3-01",
+        "thread": "split_hull_copper_salvage_pressure"
+      },
+      {
+        "setup_node": "N-A1-07",
+        "payoff_node": "N-S4-01",
+        "thread": "predecessor_thread_diagnostics"
+      },
+      {
+        "setup_node": "N-A1-08",
+        "payoff_node": "N-END-E2",
+        "thread": "containment_barrier_and_beacon_precedent"
+      },
+      {
+        "setup_node": "N-FC-11",
+        "payoff_node": "N-FC-12",
+        "thread": "shared_physical_axioms_to_iconic_tokens"
+      },
+      {
+        "setup_node": "N-S2-02",
+        "payoff_node": "N-END-E1",
+        "thread": "cascade_timeline_to_harmonized_accord"
+      }
+    ]
+  }
 }

@@ -2014,6 +2014,51 @@ def check_research_block(md_path: str) -> Dict[str, Any]:
     }
 
 
+def check_exit_reachability_dir(slices_dir: str, spare_bodies: int = 1, seed: int = 42, override_start_wh: Optional[float] = None) -> Dict[str, Any]:
+    """Standing per-slice exit-reachability round gate (T2-SLICE-01 / GOV-A12)."""
+    if not os.path.isdir(slices_dir):
+        return {
+            "check": "exit_reachability_dir",
+            "slices_dir": slices_dir,
+            "spare_bodies_alive": spare_bodies,
+            "status": "FAIL",
+            "error": f"slices directory not found: {slices_dir}",
+            "total_slices": 0,
+            "reachable_count": 0,
+            "unreachable_slices": [],
+            "slices": [],
+        }
+    slice_files = sorted(f for f in os.listdir(slices_dir) if f.endswith(".json"))
+    results: List[Dict[str, Any]] = []
+    unreachable: List[str] = []
+    for fname in slice_files:
+        fpath = os.path.join(slices_dir, fname)
+        with open(fpath, "r", encoding="utf-8") as fs:
+            sdata = json.load(fs)
+        _, hsg_bots = run_hsg_and_bots(sdata, spare_bodies=spare_bodies, seed=seed, override_start_wh=override_start_wh)
+        er = bool(hsg_bots["hsg"]["exit_reachable"])
+        if not er:
+            unreachable.append(fname)
+        results.append({
+            "slice_file": fname,
+            "slice_id": sdata.get("meta", {}).get("slice_id", fname),
+            "exit_reachable": er,
+            "states_explored": hsg_bots["hsg"]["states_explored"],
+            "dead_end_nodes": hsg_bots["hsg"]["dead_end_nodes"],
+        })
+    ok = len(slice_files) > 0 and len(unreachable) == 0
+    return {
+        "check": "exit_reachability_dir",
+        "slices_dir": slices_dir,
+        "spare_bodies_alive": spare_bodies,
+        "status": "PASS" if ok else "FAIL",
+        "total_slices": len(slice_files),
+        "reachable_count": len(slice_files) - len(unreachable),
+        "unreachable_slices": unreachable,
+        "slices": results,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Dormant Thread Pre-Code Spec-Validation Harness v3")
     parser.add_argument("slice_json", nargs="?", default=None, help="Path to declarative slice JSON file")
@@ -2024,6 +2069,7 @@ def main() -> None:
     parser.add_argument("--plateau-check", default=None, help="Path to prior round ledger JSONL for plateau detection")
     parser.add_argument("--plateau-rounds", type=int, default=3, help="Number of consecutive rounds for plateau check (default 3)")
     parser.add_argument("--check-research-block", default=None, help="Path to Markdown run report to verify generic research-ideas section")
+    parser.add_argument("--check-exit-reachability-dir", default=None, help="Directory of slice JSON files to run standing per-slice exit-reachability gate (T2-SLICE-01)")
     parser.add_argument("--live-lanes-json", help="Optional live lanes manifest JSON")
     parser.add_argument("--report-md", help="Optional Markdown report output path")
     parser.add_argument("--report-json", help="Optional JSON report output path")
@@ -2039,7 +2085,7 @@ def main() -> None:
     parser.add_argument("--ascii-mode", default="both", choices=["zone", "site", "both"], help="ASCII map view mode")
     args = parser.parse_args()
 
-    if (args.gm_kit_check or args.regression_set or args.plateau_check or args.check_research_block) and not args.slice_json:
+    if (args.gm_kit_check or args.regression_set or args.plateau_check or args.check_research_block or args.check_exit_reachability_dir) and not args.slice_json:
         standalone_out: Dict[str, Any] = {}
         exit_rc = 0
         live_manifest_sa = None
@@ -2069,6 +2115,11 @@ def main() -> None:
             rb_res = check_research_block(args.check_research_block)
             standalone_out["research_block"] = rb_res
             if rb_res["status"] != "PASS":
+                exit_rc = 1
+        if args.check_exit_reachability_dir:
+            er_res = check_exit_reachability_dir(args.check_exit_reachability_dir, spare_bodies=args.spare_bodies, seed=args.seed, override_start_wh=args.start_wh)
+            standalone_out["exit_reachability_dir"] = er_res
+            if er_res["status"] != "PASS":
                 exit_rc = 1
         # Preserve exact single-key output shape for standalone --gm-kit-check compatibility
         if len(standalone_out) == 1:

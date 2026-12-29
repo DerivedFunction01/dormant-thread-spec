@@ -97,3 +97,18 @@ def test_constants_accessor_matches_file():
     assert accessor.zone_ids() == data["zone_ids"]
     assert accessor.power_thermal_spec() == data["power_thermal_spec"]
     assert accessor.ep_slots() == data["ep_slots"]
+
+
+def test_per_slice_exit_reachability_gate():
+    import subprocess
+    res = subprocess.run(
+        [sys.executable, str(ROOT / "sim" / "dt_sim_validator.py"), "--check-exit-reachability-dir", str(ROOT / "data" / "slices")],
+        capture_output=True,
+        text=True,
+        cwd=str(ROOT),
+    )
+    assert res.returncode == 0, res.stderr or res.stdout
+    payload = json.loads(res.stdout)
+    assert payload["status"] == "PASS"
+    assert payload["total_slices"] >= 6
+    assert payload["unreachable_slices"] == []

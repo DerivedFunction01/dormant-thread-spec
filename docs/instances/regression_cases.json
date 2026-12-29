@@ -210,5 +210,7 @@
     "utc": "2026-12-28T00:24:10.223Z"
   },
   "schema_version": "1.2.0",
-  "updated_at": "2026-12-27T16:10:00-05:00"
+  "updated_at": "2026-12-27T16:10:00-05:00",
+  "custodian": "verifier",
+  "custodian_note": "Named per BEGIN-01; correction-register constitution is in tests/regression_constitution.md and frozen calibration set is in tests/verifier_calibration_set.json. Pending independent verifier sign-off."
 }

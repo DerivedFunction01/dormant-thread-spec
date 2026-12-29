@@ -18,6 +18,7 @@ Items named by the completeness map that run per round, by role. Each item state
 - [ ] Round substance: decision delta summed across the round's items; a zero-delta round is flagged, not closed clean (F4).
 - [ ] Blocked aging: every blocked item carries its cited basis and age; blocked items past the declared bound are escalated in the round record (F6).
 - [ ] Operating cost computed for the round against the measure declared in loop config (F9).
+- [ ] Per-slice exit reachability gate (T2-SLICE-01 / GOV-A12): run `python3 sim/dt_sim_validator.py --check-exit-reachability-dir data/slices` and confirm `status == PASS` across every slice JSON (0 unreachable slices). Evidence: command JSON output.
 
 ## Verifier, per round
 

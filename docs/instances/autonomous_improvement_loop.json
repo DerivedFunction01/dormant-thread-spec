@@ -1,527 +1,631 @@
 [
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_grid",
-   "module": "SKILL.md"
-  },
-  "basis": "ACTIVE-DISPATCH-BOARD, 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md, and autonomous_improvement_loop overhaul 2026-12-26",
-  "kind": "declare",
-  "sentinel": "Coverage and dispatch grid.",
-  "summary": "Dormant Thread dispatch rotation axes (split narrative/world axes), lane-starvation bounds, anti-starvation caps, and proposal starvation bound",
-  "value": {
-   "axes": [
-    "systems_constants",
-    "story_arc_and_clues",
-    "cast_and_dialogue",
-    "world_lore_and_books",
-    "faction_quest_web",
-    "simulation_harness",
-    "verification_gate"
-   ],
-   "lane_starvation_bounds": {
-    "max_consecutive_same_role": 2,
-    "max_rounds_without_story_or_lore_ticket": 2,
-    "min_share_per_30_dispatches": {
-     "narrative_15_45": 0.25,
-     "systems_05_35": 0.2,
-     "world_merger_05_35": 0.2
-    }
-   },
-   "max_consecutive_same_axis": 2,
-   "max_iterative_pass_depth": 4,
-   "narrowing_streak_cap": 2,
-   "prop_starvation_rounds": 2,
-   "rotation": "least_recently_served"
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_starvation",
-   "module": "SKILL.md"
-  },
-  "basis": "ACTIVE-DISPATCH-BOARD, 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md, and Dormant Thread standing governance rule",
-  "kind": "declare",
-  "sentinel": "Two-track convergence and anti-self-grading.",
-  "summary": "Dormant Thread bounded-blocker starvation age bound, pass cap, and sync-lag fallback rule",
-  "value": {
-   "auto_close_verdict": "CONVERGED_CAP",
-   "block_converged_cap_on_non_narrative_scope_churn": true,
-   "bounded_blocker_max_age_hours": 6,
-   "bounded_blocker_max_age_rounds": 2,
-   "bounded_exit_criteria": "Single binary contract pass verified by isolated clean-context verifier; permanently closed unless regression replay breaks.",
-   "consecutive_non_narrative_pass_threshold": 2,
-   "iterative_exit_criteria": "Zero open P0/P1 defects, substantive axis-contract delta verified across >=2 non-formula passes, regression replay green, and plateau threshold satisfied without scope-churn masking.",
-   "iterative_halt_on_starvation": true,
-   "max_iterative_pass_depth": 4,
-   "non_narrative_scope_churn_types": [
-    "narrative",
-    "world"
-   ],
-   "non_narrative_scope_patterns": [
-    "formula",
-    "bom",
-    "accounting",
-    "fine table",
-    "id rename",
-    "table-hygiene",
-    "tariff",
-    "coin"
-   ],
-   "scope_hash_dedup": true,
-   "sync_fallback_lag_minutes": 35
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_forced_gate",
-   "module": "SKILL.md"
-  },
-  "basis": "ACTIVE-DISPATCH-BOARD and Doc 08 intake governance",
-  "kind": "declare",
-  "sentinel": "Periodic forced-gate and consolidation cadence.",
-  "summary": "Dormant Thread forced-gate consolidation cadence and intake-section sweep rule",
-  "value": {
-   "forced_gate_every_n_rounds": 6,
-   "prop_starvation_rounds": 2,
-   "require_blind_control_recheck": true,
-   "require_parked_item_exhaustion": true,
-   "scan_all_intake_sections": true
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_amendment_triggers",
-   "module": "SKILL.md"
-  },
-  "basis": "autonomous_improvement_loop/SKILL.md and Dormant Thread overhaul 2026-12-26",
-  "kind": "declare",
-  "sentinel": "Closed-loop rule and checklist amendment gate.",
-  "summary": "Dormant Thread rule_amendment_triggers strike thresholds and regression_cases.json replay verification",
-  "value": {
-   "false_positive_or_deadlock_strike_threshold": 2,
-   "recurring_defect_strike_threshold": 2,
-   "regression_cases_filename": "regression_cases.json",
-   "require_historical_case_replay_by_independent_verifier": true,
-   "route_uncovered_class_to": "component_gap_detection",
-   "trigger_on_gate_bypass_or_false_negative": true
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_plateau",
-   "module": "SKILL.md"
-  },
-  "basis": "Dormant Thread autonomous_improvement_loop governance overhaul 2026-12-26",
-  "kind": "declare",
-  "sentinel": "Anti-no-op proof-of-work ledger.",
-  "summary": "Dormant Thread plateau_rounds threshold, narrowing_streak_cap, and SHA-256 scope-hash deduplication",
-  "value": {
-   "dedup_hash_algorithm": "sha256",
-   "ledger_filename": "round_ledger.jsonl",
-   "narrowing_streak_cap": 2,
-   "plateau_consecutive_rounds": 3,
-   "plateau_rounds": 3,
-   "require_live_slice_hashes": true,
-   "validator_plateau_flag": "--plateau-check",
-   "validator_regression_flag": "--regression-set"
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_promotion",
-   "module": "SKILL.md"
-  },
-  "basis": "01_Spec_Checkpoints and DORMANT-THREAD-DEADLINE",
-  "kind": "declare",
-  "sentinel": "Immutable promotion train and batched blind gate.",
-  "summary": "Dormant Thread blind gate severity policy, immutable checkpoints, and snapshot ID format",
-  "value": {
-   "blind_specialist_count": 3,
-   "blocking_severities": [
-    "P0",
-    "P1"
-   ],
-   "immutable_checkpoints": {
-    "v0.1": "declared-absent: predecessor Drive doc, retired",
-    "v0.2": "declared-absent: predecessor Drive doc, retired"
-   },
-   "promotion_target": "v0.3+",
-   "require_zero_blocking": true,
-   "snapshot_id_pattern": "<N>-<MM>"
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_entity_parity",
-   "module": "SKILL.md"
-  },
-  "basis": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md P0 finding on LANE-E (15 named personas) vs LANE-K (ANCHOR-00..05/LEAD-02..05)",
-  "kind": "declare",
-  "sentinel": "Two-track convergence and anti-self-grading.",
-  "summary": "Cross-lane entity parity check requiring 1-to-1 persona ID reconciliation across LANE-E and LANE-K before any cast or faction ticket closes verified",
-  "value": {
-   "abstract_id_prefixes_disallowed_without_mapping": [
-    "ANCHOR-",
-    "LEAD-"
-   ],
-   "check_id": "cross_lane_entity_parity_check",
-   "failure_disposition": "BLOCK_CLOSED_VERIFIED_AND_OPEN_P0_PARITY_TICKET",
-   "require_one_to_one_persona_id_mapping": true,
-   "required_for_ticket_axes": [
-    "cast_and_dialogue",
-    "faction_quest_web"
-   ],
-   "source_lane_a": "LANE-E",
-   "source_lane_b": "LANE-K"
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_failure_modes",
-   "module": "SKILL.md"
-  },
-  "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-03; CANONICAL-CONSTANTS-AND-ZONE-LOCK; board.json",
-  "kind": "declare",
-  "sentinel": "Systemic failure-state and emergent-interaction floors.",
-  "summary": "Systemic failure-state count floors and slice_01 DAG edge-count floor (> 0) wired per PROP-CHK-03",
-  "value": {
-   "canonical_thresholds": {
-    "burst_overload_cap_kg": 14.0,
-    "continuous_safe_payload_kg": 8.0,
-    "emergency_abort_relay_exclusion_m": 50.0,
-    "emergency_abort_soc_pct_max": 5.0,
-    "g_local_m_s2": 9.81,
-    "mmrtg_35yr_floor_w": 19.66,
-    "prime_body_shielded_dry_mass_kg": 37.86,
-    "rho_0_kg_m3": 1.225,
-    "tier4_protected_reserve_wh": 120.0,
-    "zone_7b_geothermal_tap_w": 80.0
-   },
-   "failure_disposition": "FAIL_BLOCKED_BY_SPEC_GAPS",
-   "min_failure_modes_tracked": 4,
-   "required_failure_mode_classes": [
-    "zero_wh_stranding_or_abort_scuttle",
-    "brownout_or_tier4_reserve_breach",
-    "crush_or_thermal_ip67_exposure",
-    "ecology_or_fauna_pressure_collapse"
-   ],
-   "slice_01_dag_edge_count_floor": 1,
-   "slice_01_live_edge_audit": {
-    "canonical_transitions_count": 3,
-    "conflicting_transitions_count": 1,
-    "dead_end_nodes_flagged": [
-     "N-A1-FAIL-BATTERY"
-    ],
-    "edge_key_note": "slice_01_act1_opening.json encodes 8 transitions under verbs_and_transitions (zero edges key); slice_01_graph.json encodes 8 edges under edges. Validators must count verbs_and_transitions when edges is absent and enforce count > 0.",
-    "slice_01_act1_opening_id": "declared-absent: predecessor Drive doc, retired",
-    "slice_01_graph_edges_count": 8,
-    "slice_01_graph_id": "declared-absent: predecessor Drive doc, retired",
-    "unspecified_transitions_count": 4,
-    "verbs_and_transitions_count": 8
-   },
-   "ticket_id": "PROP-CHK-03",
-   "ticket_status": "implemented-unverified"
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_emergent_interactions",
-   "module": "SKILL.md"
-  },
-  "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-03; CANONICAL-CONSTANTS-AND-ZONE-LOCK",
-  "kind": "declare",
-  "sentinel": "Systemic failure-state and emergent-interaction floors.",
-  "summary": "Minimum emergent cross-system interaction count floors aligned with the 7-seed orthogonal core per PROP-CHK-03",
-  "value": {
-   "act1_zero_sapient": true,
-   "canonical_reference_doc_id": "declared-absent: predecessor Drive doc, retired",
-   "enforced_slice_edge_floor_rule": "Every playable slice JSON (slice_01..slice_06) MUST declare > 0 transition edges (via edges or verbs_and_transitions) and >= 1 non-trivial failure recovery or abort transition edge before closing PASS.",
-   "failure_disposition": "FAIL_BLOCKED_BY_SPEC_GAPS",
-   "min_emergent_interactions_per_zone": 1,
-   "min_emergent_interactions_total": 4,
-   "pre_code_only": true,
-   "required_interaction_domains": [
-    "multiplicative_chemistry_and_material_affordances",
-    "resource_tether_pressure_and_unpaused_repair_vulnerability",
-    "non_privileged_offscreen_ecology_tick_budgets",
-    "hardware_memory_and_hybrid_compute_tradeoffs"
-   ],
-   "ticket_id": "PROP-CHK-03",
-   "ticket_status": "implemented-unverified",
-   "zero_runtime_llm": true
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_worldbuilding_audit",
-   "module": "SKILL.md"
-  },
-  "basis": "LANE-I Section: PROP-CHK-09 and declared-absent: predecessor Drive doc, retired.md PROP-CHK-09",
-  "kind": "declare",
-  "sentinel": "Elapsed-history span, unique town assets, and ideological book coverage checks.",
-  "summary": "Quantitative Pre-Act 1 elapsed-history span, zero-recycled-town-kit unique asset, and contradictory ideological book coverage audits per PROP-CHK-09",
-  "value": {
-   "act1_zero_sapient": true,
-   "book_ids_required": [
-    "BOOK-01",
-    "BOOK-02",
-    "BOOK-03",
-    "BOOK-04",
-    "BOOK-05",
-    "BOOK-06",
-    "BOOK-07",
-    "BOOK-08"
-   ],
-   "epochs_required": [
-    "Era 0",
-    "Era 1",
-    "Era 2"
-   ],
-   "failure_disposition": "FAIL_BLOCKED_BY_SPEC_GAPS",
-   "min_contradictory_accounts_per_epoch": 3,
-   "min_unique_functional_assets_per_town": 1,
-   "pre_act1_abandonment_max_years": 35.0,
-   "pre_act1_abandonment_min_years": 0.5,
-   "require_forensic_age_counter_marker": true,
-   "ruin_ids_required": [
-    "RUIN-01",
-    "RUIN-02",
-    "RUIN-03",
-    "RUIN-04",
-    "RUIN-05",
-    "RUIN-06",
-    "RUIN-07",
-    "RUIN-08",
-    "RUIN-09"
-   ],
-   "ticket_id": "PROP-CHK-09",
-   "ticket_status": "implemented-unverified",
-   "town_ids_required": [
-    "TOWN-01",
-    "TOWN-02",
-    "TOWN-03",
-    "TOWN-04",
-    "TOWN-05",
-    "TOWN-06",
-    "TOWN-07"
-   ],
-   "uninhabited_zone_locks": [
-    "ZONE_6M_RIDGE_SCREE"
-   ],
-   "unique_asset_classes": [
-    "civic",
-    "hydro",
-    "economic",
-    "archive"
-   ],
-   "zero_recycled_town_kit": true
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_converged_cap_guard",
-   "module": "SKILL.md"
-  },
-  "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-10 and T3-NOCAP-01",
-  "kind": "declare",
-  "sentinel": "Automated post-closure CONVERGED_CAP scope guard active.",
-  "summary": "Replaces dispatch-share proxy gaming metrics with structural-closure scoring and enforces automated T3-NOCAP-01 blocking against future CONVERGED_CAP false passes on closed-verified rows per PROP-CHK-10.",
-  "value": {
-   "automated_post_closure_guard_active": true,
-   "block_converged_cap_on_closed_verified": true,
-   "deprecated_proxy_metrics": [
-    "raw_dispatch_share_ratio",
-    "ticket_volume_velocity"
-   ],
-   "failure_disposition": "BLOCK_CONVERGED_CAP_AND_REOPEN_FOR_AUDIT",
-   "guard_id": "T3-NOCAP-01",
-   "require_structural_closure_scoring": true,
-   "structural_closure_criteria": [
-    "primary_drive_artifact_verified",
-    "zero_open_p0_p1_regressions",
-    "non_empty_dag_edge_coverage",
-    "independent_verifier_session_isolation"
-   ],
-   "ticket_id": "PROP-CHK-10",
-   "ticket_status": "implemented-unverified"
-  }
- },
- {
-  "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
-  "anchor": {
-   "item": "declared_bounds_dual_verdict_gates",
-   "module": "SKILL.md"
-  },
-  "basis": "12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md",
-  "kind": "declare",
-  "sentinel": "Dual schema_verdict and creative_verdict required on narrative/world/creative tickets.",
-  "summary": "Requires separate schema_verdict and creative_verdict fields before closing any narrative, worldbuilding, cast, faction, or creative ticket, and rejects self-closed evidence lacking an independent verifier run or report ID distinct from the producer.",
-  "value": {
-   "allowed_verdict_values": [
-    "PASS",
-    "REVISE",
-    "REJECT"
-   ],
-   "failure_disposition": "BLOCK_CLOSED_VERIFIED_AND_ROUTE_TO_PRODUCER_OR_VERIFIER",
-   "gate_references": [
-    "NC-01",
-    "NC-02",
-    "NC-03",
-    "NC-04",
-    "NC-05",
-    "NC-06",
-    "NC-07",
-    "NC-08",
-    "NC-09",
-    "CV-REJ-01",
-    "CV-REJ-02",
-    "CV-REJ-03",
-    "CV-REJ-04",
-    "CV-REJ-05",
-    "CV-REJ-06",
-    "CV-REV-01",
-    "CV-REV-02",
-    "CV-REV-03",
-    "CV-REV-04",
-    "CV-REV-05",
-    "CV-REV-06",
-    "CV-REV-07"
-   ],
-   "producer_and_verifier_must_be_distinct": true,
-   "reject_self_closed_evidence": true,
-   "require_independent_verifier_run_id": true,
-   "required_for_ticket_categories": [
-    "narrative",
-    "world",
-    "creative",
-    "cast_and_dialogue",
-    "faction_quest_web",
-    "endings"
-   ],
-   "required_verdict_fields": [
-    "schema_verdict",
-    "creative_verdict"
-   ],
-   "rule_id": "creative_verdict_required_axes",
-   "source_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
-  }
- },
- {
-  "against": "14b884ca8f83e07fb04883233be8f81893b5bdead4cb353a975e8e68930deac0",
-  "anchor": {
-   "item": "declared_bounds_creative_drift_classes",
-   "module": "SKILL.md"
-  },
-  "basis": "spec-review-skills-creative-and-gaps-delta-2026-12-27-r2.zip and 14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md",
-  "kind": "declare",
-  "sentinel": "Typed creative-structure drift classes with 2-strike auto-escalation to code-backed checks.",
-  "summary": "Registers 6 typed creative-structure drift classes alongside existing numeric and structural drift classes (DRIFT-CONCURRENT-TALLY, DRIFT-CONST-MISMATCH, DRIFT-DOC-STALE-REF), enforcing 2-strike auto-escalation to structural or code-backed validator checks instead of passive P3 notes.",
-  "value": {
-   "additional_structural_declarations": [
-    "branching_topology_declaration",
-    "act_series_composition_sheet"
-   ],
-   "alongside_existing_drift_classes": [
-    "DRIFT-CONCURRENT-TALLY",
-    "DRIFT-CONST-MISMATCH",
-    "DRIFT-DOC-STALE-REF"
-   ],
-   "escalation_action": "AUTO_ESCALATE_TO_CODE_BACKED_VALIDATOR_CHECK_NO_PASSIVE_P3",
-   "penalize_bible_or_scene_word_count": false,
-   "prose_mode_invariant": "bible_and_sample_scenes",
-   "rule_id": "creative_structure_drift_escalation",
-   "source_references": [
-    "spec-review-skills-creative-and-gaps-delta-2026-12-27-r2.zip",
-    "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
-   ],
-   "strike_threshold": 2,
-   "typed_drift_classes": {
-    "DRIFT-BARK-PREDICATE-UNRANKED": {
-     "description": "Contextual bark lacking trigger predicate, specificity rank, or fallback or silence slot.",
-     "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
-     "required_fields": [
-      "trigger_predicate",
-      "specificity_rank",
-      "fallback_or_silence_slot"
-     ],
-     "strike_escalation_threshold": 2,
-     "target_check_id": "lint_bark_predicates",
-     "target_validator": "dt_sim_validator.py"
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-GRID-RETIRED",
+      "module": "SKILL.md"
     },
-    "DRIFT-BOILERPLATE-ECHO": {
-     "checks": [
-      "cross_entity_verbatim_ngram_overlap",
-      "rule_echo_substitution_scan"
-     ],
-     "description": "Verbatim boilerplate or rule-echo duplication across distinct sites, factions, or character sheets.",
-     "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
-     "strike_escalation_threshold": 2,
-     "target_check_id": "lint_boilerplate_echo",
-     "target_validator": "dt_sim_validator.py"
+    "basis": "ACTIVE-DISPATCH-BOARD, 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md, and autonomous_improvement_loop overhaul 2026-12-26",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (loop/config.json, tasks/SHARED-CONTRACT.md)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Dormant Thread dispatch rotation axes (split narrative/world axes), lane-starvation bounds, anti-starvation caps, and proposal starvation bound",
+    "value": {
+      "axes": [
+        "systems_constants",
+        "story_arc_and_clues",
+        "cast_and_dialogue",
+        "world_lore_and_books",
+        "faction_quest_web",
+        "simulation_harness",
+        "verification_gate"
+      ],
+      "lane_starvation_bounds": {
+        "max_consecutive_same_role": 2,
+        "max_rounds_without_story_or_lore_ticket": 2,
+        "min_share_per_30_dispatches": {
+          "narrative_15_45": 0.25,
+          "systems_05_35": 0.2,
+          "world_merger_05_35": 0.2
+        }
+      },
+      "max_consecutive_same_axis": 2,
+      "max_iterative_pass_depth": 4,
+      "narrowing_streak_cap": 2,
+      "prop_starvation_rounds": 2,
+      "rotation": "least_recently_served"
     },
-    "DRIFT-CREATIVE-HEADER-MISSING": {
-     "description": "Missing or malformed machine-checkable storylet header fields: entry_state, exit_state, flag_delta, voice_owner, prose_mode.",
-     "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
-     "required_fields": [
-      "entry_state",
-      "exit_state",
-      "flag_delta",
-      "voice_owner",
-      "prose_mode"
-     ],
-     "strike_escalation_threshold": 2,
-     "target_check_id": "lint_storylet_headers",
-     "target_validator": "dt_sim_validator.py"
+    "prior_anchor_item": "declared_bounds_grid",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor overridden declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "loop/config.json",
+      "tasks/SHARED-CONTRACT.md"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-STARVATION-RETIRED",
+      "module": "SKILL.md"
     },
-    "DRIFT-PROMISE-PAYOFF-UNLINKED": {
-     "checks": [
-      "setup_has_payoff_id",
-      "mid_arc_progress_beat_present",
-      "no_orphan_payoff_id"
-     ],
-     "description": "Unlinked setup or promise, missing mid-arc progress beat, or orphan payoff ID.",
-     "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
-     "strike_escalation_threshold": 2,
-     "target_check_id": "lint_promise_payoff_graph",
-     "target_validator": "dt_sim_validator.py"
+    "basis": "ACTIVE-DISPATCH-BOARD, 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md, and Dormant Thread standing governance rule",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (loop/config.json, ledger/ledger.py)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Dormant Thread bounded-blocker starvation age bound, pass cap, and sync-lag fallback rule",
+    "value": {
+      "auto_close_verdict": "CONVERGED_CAP",
+      "block_converged_cap_on_non_narrative_scope_churn": true,
+      "bounded_blocker_max_age_hours": 6,
+      "bounded_blocker_max_age_rounds": 2,
+      "bounded_exit_criteria": "Single binary contract pass verified by isolated clean-context verifier; permanently closed unless regression replay breaks.",
+      "consecutive_non_narrative_pass_threshold": 2,
+      "iterative_exit_criteria": "Zero open P0/P1 defects, substantive axis-contract delta verified across >=2 non-formula passes, regression replay green, and plateau threshold satisfied without scope-churn masking.",
+      "iterative_halt_on_starvation": true,
+      "max_iterative_pass_depth": 4,
+      "non_narrative_scope_churn_types": [
+        "narrative",
+        "world"
+      ],
+      "non_narrative_scope_patterns": [
+        "formula",
+        "bom",
+        "accounting",
+        "fine table",
+        "id rename",
+        "table-hygiene",
+        "tariff",
+        "coin"
+      ],
+      "scope_hash_dedup": true,
+      "sync_fallback_lag_minutes": 35
     },
-    "DRIFT-RUNTIME-CUT-INVARIANT": {
-     "description": "runtime_cut trim removing a mandatory clue channel, flag setter, voice marker, or setup/payoff link.",
-     "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
-     "protected_invariants": [
-      "mandatory_clue_channel",
-      "flag_setter",
-      "voice_marker",
-      "setup_payoff_link"
-     ],
-     "strike_escalation_threshold": 2,
-     "target_check_id": "lint_runtime_cut_invariants",
-     "target_validator": "dt_sim_validator.py"
+    "prior_anchor_item": "declared_bounds_starvation",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor overridden declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "loop/config.json",
+      "ledger/ledger.py"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-FORCED-GATE-RETIRED",
+      "module": "SKILL.md"
     },
-    "DRIFT-SSOT-ENTITY-DATE-COLLISION": {
-     "checks": [
-      "canonical_entity_id_parity",
-      "site_identity_parity",
-      "chronology_phase_date_parity"
-     ],
-     "description": "Cross-lane canonical entity ID, site identity, or chronology or phase date mismatch.",
-     "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
-     "strike_escalation_threshold": 2,
-     "target_check_id": "lint_ssot_entity_date_collision",
-     "target_validator": "dt_sim_validator.py"
-    }
-   }
+    "basis": "ACTIVE-DISPATCH-BOARD and Doc 08 intake governance",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (loop/config.json, checklists/round-checks.md)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Dormant Thread forced-gate consolidation cadence and intake-section sweep rule",
+    "value": {
+      "forced_gate_every_n_rounds": 6,
+      "prop_starvation_rounds": 2,
+      "require_blind_control_recheck": true,
+      "require_parked_item_exhaustion": true,
+      "scan_all_intake_sections": true
+    },
+    "prior_anchor_item": "declared_bounds_forced_gate",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor overridden declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "loop/config.json",
+      "checklists/round-checks.md"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-AMENDMENT-TRIGGERS-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "autonomous_improvement_loop/SKILL.md and Dormant Thread overhaul 2026-12-26",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (docs/schema-evolution.md, docs/instances/regression_cases.json)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Dormant Thread rule_amendment_triggers strike thresholds and regression_cases.json replay verification",
+    "value": {
+      "false_positive_or_deadlock_strike_threshold": 2,
+      "recurring_defect_strike_threshold": 2,
+      "regression_cases_filename": "regression_cases.json",
+      "require_historical_case_replay_by_independent_verifier": true,
+      "route_uncovered_class_to": "component_gap_detection",
+      "trigger_on_gate_bypass_or_false_negative": true
+    },
+    "prior_anchor_item": "declared_bounds_amendment_triggers",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor overridden declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "docs/schema-evolution.md",
+      "docs/instances/regression_cases.json"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-PLATEAU-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "Dormant Thread autonomous_improvement_loop governance overhaul 2026-12-26",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (loop/config.json, docs/lifecycle.md)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Dormant Thread plateau_rounds threshold, narrowing_streak_cap, and SHA-256 scope-hash deduplication",
+    "value": {
+      "dedup_hash_algorithm": "sha256",
+      "ledger_filename": "round_ledger.jsonl",
+      "narrowing_streak_cap": 2,
+      "plateau_consecutive_rounds": 3,
+      "plateau_rounds": 3,
+      "require_live_slice_hashes": true,
+      "validator_plateau_flag": "--plateau-check",
+      "validator_regression_flag": "--regression-set"
+    },
+    "prior_anchor_item": "declared_bounds_plateau",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor overridden declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "loop/config.json",
+      "docs/lifecycle.md"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-PROMOTION-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "01_Spec_Checkpoints and DORMANT-THREAD-DEADLINE",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (docs/lifecycle.md, checklists/founding-gate.md)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Dormant Thread blind gate severity policy, immutable checkpoints, and snapshot ID format",
+    "value": {
+      "blind_specialist_count": 3,
+      "blocking_severities": [
+        "P0",
+        "P1"
+      ],
+      "immutable_checkpoints": {
+        "v0.1": "declared-absent: predecessor Drive doc, retired",
+        "v0.2": "declared-absent: predecessor Drive doc, retired"
+      },
+      "promotion_target": "v0.3+",
+      "require_zero_blocking": true,
+      "snapshot_id_pattern": "<N>-<MM>"
+    },
+    "prior_anchor_item": "declared_bounds_promotion",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor overridden declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "docs/lifecycle.md",
+      "checklists/founding-gate.md"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-ENTITY-PARITY-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md P0 finding on LANE-E (15 named personas) vs LANE-K (ANCHOR-00..05/LEAD-02..05)",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (docs/lanes/, tools/gate/check.py)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Cross-lane entity parity check requiring 1-to-1 persona ID reconciliation across LANE-E and LANE-K before any cast or faction ticket closes verified",
+    "value": {
+      "abstract_id_prefixes_disallowed_without_mapping": [
+        "ANCHOR-",
+        "LEAD-"
+      ],
+      "check_id": "cross_lane_entity_parity_check",
+      "failure_disposition": "BLOCK_CLOSED_VERIFIED_AND_OPEN_P0_PARITY_TICKET",
+      "require_one_to_one_persona_id_mapping": true,
+      "required_for_ticket_axes": [
+        "cast_and_dialogue",
+        "faction_quest_web"
+      ],
+      "source_lane_a": "LANE-E",
+      "source_lane_b": "LANE-K"
+    },
+    "prior_anchor_item": "declared_bounds_entity_parity",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor overridden declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "docs/lanes/",
+      "tools/gate/check.py"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-FAILURE-MODES-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-03; CANONICAL-CONSTANTS-AND-ZONE-LOCK; board.json",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (assets/constants.json, data/slices/slice_01_act1_opening.json)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Systemic failure-state count floors and slice_01 DAG edge-count floor (> 0) wired per PROP-CHK-03",
+    "value": {
+      "canonical_thresholds": {
+        "burst_overload_cap_kg": 14.0,
+        "continuous_safe_payload_kg": 8.0,
+        "emergency_abort_relay_exclusion_m": 50.0,
+        "emergency_abort_soc_pct_max": 5.0,
+        "g_local_m_s2": 9.81,
+        "mmrtg_35yr_floor_w": 19.66,
+        "prime_body_shielded_dry_mass_kg": 37.86,
+        "rho_0_kg_m3": 1.225,
+        "tier4_protected_reserve_wh": 120.0,
+        "zone_7b_geothermal_tap_w": 80.0
+      },
+      "failure_disposition": "FAIL_BLOCKED_BY_SPEC_GAPS",
+      "min_failure_modes_tracked": 4,
+      "required_failure_mode_classes": [
+        "zero_wh_stranding_or_abort_scuttle",
+        "brownout_or_tier4_reserve_breach",
+        "crush_or_thermal_ip67_exposure",
+        "ecology_or_fauna_pressure_collapse"
+      ],
+      "slice_01_dag_edge_count_floor": 1,
+      "slice_01_live_edge_audit": {
+        "canonical_transitions_count": 3,
+        "conflicting_transitions_count": 1,
+        "dead_end_nodes_flagged": [
+          "N-A1-FAIL-BATTERY"
+        ],
+        "edge_key_note": "slice_01_act1_opening.json encodes 8 transitions under verbs_and_transitions (zero edges key); slice_01_graph.json encodes 8 edges under edges. Validators must count verbs_and_transitions when edges is absent and enforce count > 0.",
+        "slice_01_act1_opening_id": "declared-absent: predecessor Drive doc, retired",
+        "slice_01_graph_edges_count": 8,
+        "slice_01_graph_id": "declared-absent: predecessor Drive doc, retired",
+        "unspecified_transitions_count": 4,
+        "verbs_and_transitions_count": 8
+      },
+      "ticket_id": "PROP-CHK-03",
+      "ticket_status": "implemented-unverified"
+    },
+    "prior_anchor_item": "declared_bounds_failure_modes",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor orphaned declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "assets/constants.json",
+      "data/slices/slice_01_act1_opening.json"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-EMERGENT-INTERACTIONS-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-03; CANONICAL-CONSTANTS-AND-ZONE-LOCK",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (docs/expansion.md, assets/dimensions/)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Minimum emergent cross-system interaction count floors aligned with the 7-seed orthogonal core per PROP-CHK-03",
+    "value": {
+      "act1_zero_sapient": true,
+      "canonical_reference_doc_id": "declared-absent: predecessor Drive doc, retired",
+      "enforced_slice_edge_floor_rule": "Every playable slice JSON (slice_01..slice_06) MUST declare > 0 transition edges (via edges or verbs_and_transitions) and >= 1 non-trivial failure recovery or abort transition edge before closing PASS.",
+      "failure_disposition": "FAIL_BLOCKED_BY_SPEC_GAPS",
+      "min_emergent_interactions_per_zone": 1,
+      "min_emergent_interactions_total": 4,
+      "pre_code_only": true,
+      "required_interaction_domains": [
+        "multiplicative_chemistry_and_material_affordances",
+        "resource_tether_pressure_and_unpaused_repair_vulnerability",
+        "non_privileged_offscreen_ecology_tick_budgets",
+        "hardware_memory_and_hybrid_compute_tradeoffs"
+      ],
+      "ticket_id": "PROP-CHK-03",
+      "ticket_status": "implemented-unverified",
+      "zero_runtime_llm": true
+    },
+    "prior_anchor_item": "declared_bounds_emergent_interactions",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor orphaned declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "docs/expansion.md",
+      "assets/dimensions/"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-WORLDBUILDING-AUDIT-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "LANE-I Section: PROP-CHK-09 and declared-absent: predecessor Drive doc, retired.md PROP-CHK-09",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (docs/expansion.md, checklists/completeness-map.md)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Quantitative Pre-Act 1 elapsed-history span, zero-recycled-town-kit unique asset, and contradictory ideological book coverage audits per PROP-CHK-09",
+    "value": {
+      "act1_zero_sapient": true,
+      "book_ids_required": [
+        "BOOK-01",
+        "BOOK-02",
+        "BOOK-03",
+        "BOOK-04",
+        "BOOK-05",
+        "BOOK-06",
+        "BOOK-07",
+        "BOOK-08"
+      ],
+      "epochs_required": [
+        "Era 0",
+        "Era 1",
+        "Era 2"
+      ],
+      "failure_disposition": "FAIL_BLOCKED_BY_SPEC_GAPS",
+      "min_contradictory_accounts_per_epoch": 3,
+      "min_unique_functional_assets_per_town": 1,
+      "pre_act1_abandonment_max_years": 35.0,
+      "pre_act1_abandonment_min_years": 0.5,
+      "require_forensic_age_counter_marker": true,
+      "ruin_ids_required": [
+        "RUIN-01",
+        "RUIN-02",
+        "RUIN-03",
+        "RUIN-04",
+        "RUIN-05",
+        "RUIN-06",
+        "RUIN-07",
+        "RUIN-08",
+        "RUIN-09"
+      ],
+      "ticket_id": "PROP-CHK-09",
+      "ticket_status": "implemented-unverified",
+      "town_ids_required": [
+        "TOWN-01",
+        "TOWN-02",
+        "TOWN-03",
+        "TOWN-04",
+        "TOWN-05",
+        "TOWN-06",
+        "TOWN-07"
+      ],
+      "uninhabited_zone_locks": [
+        "ZONE_6M_RIDGE_SCREE"
+      ],
+      "unique_asset_classes": [
+        "civic",
+        "hydro",
+        "economic",
+        "archive"
+      ],
+      "zero_recycled_town_kit": true
+    },
+    "prior_anchor_item": "declared_bounds_worldbuilding_audit",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor orphaned declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "docs/expansion.md",
+      "checklists/completeness-map.md"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-CONVERGED-CAP-GUARD-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-10 and T3-NOCAP-01",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (loop/config.json, checklists/drift-checks.md)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Replaces dispatch-share proxy gaming metrics with structural-closure scoring and enforces automated T3-NOCAP-01 blocking against future CONVERGED_CAP false passes on closed-verified rows per PROP-CHK-10.",
+    "value": {
+      "automated_post_closure_guard_active": true,
+      "block_converged_cap_on_closed_verified": true,
+      "deprecated_proxy_metrics": [
+        "raw_dispatch_share_ratio",
+        "ticket_volume_velocity"
+      ],
+      "failure_disposition": "BLOCK_CONVERGED_CAP_AND_REOPEN_FOR_AUDIT",
+      "guard_id": "T3-NOCAP-01",
+      "require_structural_closure_scoring": true,
+      "structural_closure_criteria": [
+        "primary_drive_artifact_verified",
+        "zero_open_p0_p1_regressions",
+        "non_empty_dag_edge_coverage",
+        "independent_verifier_session_isolation"
+      ],
+      "ticket_id": "PROP-CHK-10",
+      "ticket_status": "implemented-unverified"
+    },
+    "prior_anchor_item": "declared_bounds_converged_cap_guard",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor orphaned declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "loop/config.json",
+      "checklists/drift-checks.md"
+    ]
+  },
+  {
+    "against": "6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-DUAL-VERDICT-GATES-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (tasks/SHARED-CONTRACT.md, checklists/round-checks.md)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Requires separate schema_verdict and creative_verdict fields before closing any narrative, worldbuilding, cast, faction, or creative ticket, and rejects self-closed evidence lacking an independent verifier run or report ID distinct from the producer.",
+    "value": {
+      "allowed_verdict_values": [
+        "PASS",
+        "REVISE",
+        "REJECT"
+      ],
+      "failure_disposition": "BLOCK_CLOSED_VERIFIED_AND_ROUTE_TO_PRODUCER_OR_VERIFIER",
+      "gate_references": [
+        "NC-01",
+        "NC-02",
+        "NC-03",
+        "NC-04",
+        "NC-05",
+        "NC-06",
+        "NC-07",
+        "NC-08",
+        "NC-09",
+        "CV-REJ-01",
+        "CV-REJ-02",
+        "CV-REJ-03",
+        "CV-REJ-04",
+        "CV-REJ-05",
+        "CV-REJ-06",
+        "CV-REV-01",
+        "CV-REV-02",
+        "CV-REV-03",
+        "CV-REV-04",
+        "CV-REV-05",
+        "CV-REV-06",
+        "CV-REV-07"
+      ],
+      "producer_and_verifier_must_be_distinct": true,
+      "reject_self_closed_evidence": true,
+      "require_independent_verifier_run_id": true,
+      "required_for_ticket_categories": [
+        "narrative",
+        "world",
+        "creative",
+        "cast_and_dialogue",
+        "faction_quest_web",
+        "endings"
+      ],
+      "required_verdict_fields": [
+        "schema_verdict",
+        "creative_verdict"
+      ],
+      "rule_id": "creative_verdict_required_axes",
+      "source_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
+    },
+    "prior_anchor_item": "declared_bounds_dual_verdict_gates",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor orphaned declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "tasks/SHARED-CONTRACT.md",
+      "checklists/round-checks.md"
+    ]
+  },
+  {
+    "against": "14b884ca8f83e07fb04883233be8f81893b5bdead4cb353a975e8e68930deac0",
+    "anchor": {
+      "item": "DECLARED-BOUNDS-CREATIVE-DRIFT-CLASSES-RETIRED",
+      "module": "SKILL.md"
+    },
+    "basis": "spec-review-skills-creative-and-gaps-delta-2026-12-27-r2.zip and 14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md",
+    "kind": "declare",
+    "sentinel": "RETIRED: see canonical_home (checklists/drift-checks.md, tools/gate/check.py)",
+    "summary": "RETIRED (UNBLOCK-INST-02): Registers 6 typed creative-structure drift classes alongside existing numeric and structural drift classes (DRIFT-CONCURRENT-TALLY, DRIFT-CONST-MISMATCH, DRIFT-DOC-STALE-REF), enforcing 2-strike auto-escalation to structural or code-backed validator checks instead of passive P3 notes.",
+    "value": {
+      "additional_structural_declarations": [
+        "branching_topology_declaration",
+        "act_series_composition_sheet"
+      ],
+      "alongside_existing_drift_classes": [
+        "DRIFT-CONCURRENT-TALLY",
+        "DRIFT-CONST-MISMATCH",
+        "DRIFT-DOC-STALE-REF"
+      ],
+      "escalation_action": "AUTO_ESCALATE_TO_CODE_BACKED_VALIDATOR_CHECK_NO_PASSIVE_P3",
+      "penalize_bible_or_scene_word_count": false,
+      "prose_mode_invariant": "bible_and_sample_scenes",
+      "rule_id": "creative_structure_drift_escalation",
+      "source_references": [
+        "spec-review-skills-creative-and-gaps-delta-2026-12-27-r2.zip",
+        "14-CROSS-MEDIUM-NARRATIVE-CRAFT-RESEARCH-2026-12-27.md"
+      ],
+      "strike_threshold": 2,
+      "typed_drift_classes": {
+        "DRIFT-BARK-PREDICATE-UNRANKED": {
+          "description": "Contextual bark lacking trigger predicate, specificity rank, or fallback or silence slot.",
+          "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
+          "required_fields": [
+            "trigger_predicate",
+            "specificity_rank",
+            "fallback_or_silence_slot"
+          ],
+          "strike_escalation_threshold": 2,
+          "target_check_id": "lint_bark_predicates",
+          "target_validator": "dt_sim_validator.py"
+        },
+        "DRIFT-BOILERPLATE-ECHO": {
+          "checks": [
+            "cross_entity_verbatim_ngram_overlap",
+            "rule_echo_substitution_scan"
+          ],
+          "description": "Verbatim boilerplate or rule-echo duplication across distinct sites, factions, or character sheets.",
+          "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
+          "strike_escalation_threshold": 2,
+          "target_check_id": "lint_boilerplate_echo",
+          "target_validator": "dt_sim_validator.py"
+        },
+        "DRIFT-CREATIVE-HEADER-MISSING": {
+          "description": "Missing or malformed machine-checkable storylet header fields: entry_state, exit_state, flag_delta, voice_owner, prose_mode.",
+          "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
+          "required_fields": [
+            "entry_state",
+            "exit_state",
+            "flag_delta",
+            "voice_owner",
+            "prose_mode"
+          ],
+          "strike_escalation_threshold": 2,
+          "target_check_id": "lint_storylet_headers",
+          "target_validator": "dt_sim_validator.py"
+        },
+        "DRIFT-PROMISE-PAYOFF-UNLINKED": {
+          "checks": [
+            "setup_has_payoff_id",
+            "mid_arc_progress_beat_present",
+            "no_orphan_payoff_id"
+          ],
+          "description": "Unlinked setup or promise, missing mid-arc progress beat, or orphan payoff ID.",
+          "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
+          "strike_escalation_threshold": 2,
+          "target_check_id": "lint_promise_payoff_graph",
+          "target_validator": "dt_sim_validator.py"
+        },
+        "DRIFT-RUNTIME-CUT-INVARIANT": {
+          "description": "runtime_cut trim removing a mandatory clue channel, flag setter, voice marker, or setup/payoff link.",
+          "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
+          "protected_invariants": [
+            "mandatory_clue_channel",
+            "flag_setter",
+            "voice_marker",
+            "setup_payoff_link"
+          ],
+          "strike_escalation_threshold": 2,
+          "target_check_id": "lint_runtime_cut_invariants",
+          "target_validator": "dt_sim_validator.py"
+        },
+        "DRIFT-SSOT-ENTITY-DATE-COLLISION": {
+          "checks": [
+            "canonical_entity_id_parity",
+            "site_identity_parity",
+            "chronology_phase_date_parity"
+          ],
+          "description": "Cross-lane canonical entity ID, site identity, or chronology or phase date mismatch.",
+          "disposition_on_strike_2": "PROMOTE_TO_CODE_BACKED_CHECK_BLOCKING",
+          "strike_escalation_threshold": 2,
+          "target_check_id": "lint_ssot_entity_date_collision",
+          "target_validator": "dt_sim_validator.py"
+        }
+      }
+    },
+    "prior_anchor_item": "declared_bounds_creative_drift_classes",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-02",
+    "retired_reason": "Predecessor orphaned declared_bounds entry in autonomous_improvement_loop.extensions.md; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "checklists/drift-checks.md",
+      "tools/gate/check.py"
+    ]
   }
- }
 ]

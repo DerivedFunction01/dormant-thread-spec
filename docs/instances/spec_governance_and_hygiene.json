@@ -19,7 +19,7 @@
   {
     "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
     "anchor": {
-      "item": "declared-absent: predecessor Drive doc, retired",
+      "item": "snapshot-id-format-and-deadline-doc",
       "module": "SKILL.md"
     },
     "basis": "DORMANT-THREAD-DEADLINE and Manager schedule 58f8a922",
@@ -31,7 +31,9 @@
       "example": "153-00",
       "format": "<N>-<MM>",
       "timezone": "America/New_York"
-    }
+    },
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "repaired_by_ticket": "UNBLOCK-INST-06"
   },
   {
     "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
@@ -64,7 +66,7 @@
   {
     "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
     "anchor": {
-      "item": "declared-absent: predecessor Drive doc, retired",
+      "item": "round-ledger-regression-parity-gates",
       "module": "SKILL.md"
     },
     "basis": "declared-absent: predecessor Drive doc, retired.md and declared-absent: predecessor Drive doc, retired wiring pass 2026-12-26",
@@ -81,7 +83,9 @@
       "regression_cases_file": "regression_cases.json",
       "require_live_file_bindings_in_regression_cases": true,
       "round_ledger_file": "round_ledger.jsonl"
-    }
+    },
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "repaired_by_ticket": "UNBLOCK-INST-06"
   },
   {
     "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
@@ -177,7 +181,7 @@
   {
     "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
     "anchor": {
-      "item": "declared-absent: predecessor Drive doc, retired",
+      "item": "canon-parity-and-eof-hygiene-checks",
       "module": "SKILL.md"
     },
     "basis": "declared-absent: predecessor Drive doc, retired.md",
@@ -215,6 +219,8 @@
       ],
       "require_single_source_of_truth_per_domain": true,
       "source_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
-    }
+    },
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "repaired_by_ticket": "UNBLOCK-INST-06"
   }
 ]

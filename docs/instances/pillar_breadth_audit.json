@@ -2,13 +2,13 @@
   {
     "against": "2c6221487e55155eaff4c45dfe4ad59db1e1b358f184c41a4ea60c3eea84b281",
     "anchor": {
-      "item": "declared-absent: predecessor Drive doc, retired",
+      "item": "FOUR-GAME-PRE-CODE-DESIGN-BAR-RETIRED",
       "module": "SKILL.md"
     },
     "basis": "ACTIVE-DISPATCH-BOARD Section 8, declared-absent: predecessor Drive doc, retired.md, and Manager schedule 58f8a922",
     "kind": "augment-item",
-    "sentinel": "**Seed expectations externally before reading module indexes.**",
-    "summary": "Four-Game Pre-Code Design Bar (Skyrim, Breath of the Wild, Subnautica, Genshin Impact) plus optional Skyrim-scale side-arcs",
+    "sentinel": "RETIRED: see canonical_home (docs/expansion.md, loop/config.json)",
+    "summary": "RETIRED (UNBLOCK-INST-04): Four-Game Pre-Code Design Bar (Skyrim, Breath of the Wild, Subnautica, Genshin Impact) plus optional Skyrim-scale side-arcs",
     "value": {
       "botw_bar": "Zone traversal/verticality/hazard gates; systemic elemental/chemistry matrix; landmark/ruin/shrine/camp density and pacing; weather/seasonal mechanical shifts (DT-WLD-CYCLE-01); camp tactical loops (DT-DISC-L02); environmental storytelling",
       "exclusions": [
@@ -19,12 +19,20 @@
       "genshin_bar": "Archon-vs-World-Quest decoupling where major regional mysteries remain playable independent of the main extraction line; archaeological multi-era lore layering across ruins and readable archives; unreliable or biased regional narrators requiring cross-source corroboration; distinct regional cast voices and faction ideologies linked by a shared historical catastrophe (cross-checked via declared-absent: predecessor Drive doc, retired)",
       "skyrim_bar": "Competing religious factions/orders/schisms and abandoned shrines (DT-WLD-RELIG-01); libraries/archives/in-world books and decayed caches (DT-WLD-KNOW-01); cultural magic schools/guilds/ritual sites (DT-WLD-MAGIC-01); regional law/crime/bounty grammar (DT-WLD-LAW-01); distinct hold/city/building typologies and 3-layer stratigraphy across TOWN-01..07, RUIN-01..09, CAMP-01..07 (DT-WLD-ARCH-01); faction questlines (DT-WLD-FQUEST-01); named cast schedules/voice (DT-WLD-CAST-01); major optional non-main-quest arcs (DT-WLD-SIDEARC-01)",
       "subnautica_bar": "Act 1 zero-sapient escalating depth/range/power/hazard gates; outpost/FOB and tow/transport ladders; layered PDA/log/black-box abandonment trail (DT-WLD-CHRON-01, DT-NAR-LOGS-01); biome trophic signatures (DT-DISC-E04); tier-gated resource/recipe progression (DT-PROG-04); clear Act 3 closure/extraction arc"
-    }
+    },
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-04",
+    "retired_reason": "Predecessor overridden pillar_breadth_audit entry; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "docs/expansion.md",
+      "loop/config.json"
+    ]
   },
   {
     "against": "a8ad9d3039aef8206df7937119bb572bcbda701c6683b2fd59f4e831e3660ce6",
     "anchor": {
-      "item": "declared-absent: predecessor Drive doc, retired",
+      "item": "immutable-checkpoints-and-promotion-target",
       "module": "SKILL.md"
     },
     "basis": "01_Spec_Checkpoints and 05_Kanban_Board/ board.json",
@@ -41,18 +49,20 @@
       "kanban_zip_id": "declared-absent: predecessor Drive doc, retired",
       "promotion_target": "v0.3+",
       "story_gap_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
-    }
+    },
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "repaired_by_ticket": "UNBLOCK-INST-06"
   },
   {
     "against": "a8ad9d3039aef8206df7937119bb572bcbda701c6683b2fd59f4e831e3660ce6",
     "anchor": {
-      "item": "declared-absent: predecessor Drive doc, retired",
+      "item": "PROP-CHK-02-SEVEN-SEED-CORE-RETIRED",
       "module": "SKILL.md"
     },
     "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-02",
     "kind": "declare",
-    "sentinel": "7-seed orthogonal core active + RETIRED_OR_DOWNGRADED ledger populated.",
-    "summary": "Enforces 7-seed orthogonal design core and explicit RETIRED_OR_DOWNGRADED ledger per PROP-CHK-02 (eliminating silent seed collapse).",
+    "sentinel": "RETIRED: see canonical_home (assets/constants.json, docs/expansion.md)",
+    "summary": "RETIRED (UNBLOCK-INST-04): Enforces 7-seed orthogonal design core and explicit RETIRED_OR_DOWNGRADED ledger per PROP-CHK-02 (eliminating silent seed collapse).",
     "value": {
       "RETIRED_OR_DOWNGRADED": [
         {
@@ -102,18 +112,26 @@
       "legacy_compat_note": "Existing item declared-absent: predecessor Drive doc, retired preserved verbatim for RC-GENSHIN-BAR-LIVE regression continuity.",
       "ticket_id": "PROP-CHK-02",
       "ticket_status": "implemented-unverified"
-    }
+    },
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-04",
+    "retired_reason": "Predecessor orphaned pillar_breadth_audit entry; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "assets/constants.json",
+      "docs/expansion.md"
+    ]
   },
   {
     "against": "a8ad9d3039aef8206df7937119bb572bcbda701c6683b2fd59f4e831e3660ce6",
     "anchor": {
-      "item": "creative_craft_gates",
+      "item": "CREATIVE-CRAFT-GATES-RETIRED",
       "module": "SKILL.md"
     },
     "basis": "declared-absent: predecessor Drive doc, retired.md",
     "kind": "declare",
-    "sentinel": "Dual creative craft gates NC-01..NC-09 and CV-REJ/CV-REV active.",
-    "summary": "Declares qualitative creative craft gates NC-01..NC-09 plus automatic reject rules CV-REJ-01..06 and revise triggers CV-REV-01..07 for narrative, world, cast, faction, and ending reviews.",
+    "sentinel": "RETIRED: see canonical_home (checklists/drift-checks.md, docs/expansion.md)",
+    "summary": "RETIRED (UNBLOCK-INST-04): Declares qualitative creative craft gates NC-01..NC-09 plus automatic reject rules CV-REJ-01..06 and revise triggers CV-REV-01..07 for narrative, world, cast, faction, and ending reviews.",
     "value": {
       "auto_reject_codes": {
         "CV-REJ-01": "Self-closure citing only producer-edited artifact without distinct independent verification record and separate session identity",
@@ -280,6 +298,14 @@
         "declared-absent: predecessor Drive doc, retired"
       ],
       "source_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
-    }
+    },
+    "prior_anchor_item": "creative_craft_gates",
+    "status": "retired",
+    "retired_by_ticket": "UNBLOCK-INST-04",
+    "retired_reason": "Predecessor orphaned pillar_breadth_audit entry; retired from active instance grading and re-homed to canonical repo surface(s) without deleting historical value.",
+    "canonical_home": [
+      "checklists/drift-checks.md",
+      "docs/expansion.md"
+    ]
   }
 ]

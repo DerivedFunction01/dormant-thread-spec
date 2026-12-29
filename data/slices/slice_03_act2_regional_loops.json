@@ -336,7 +336,51 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "L131-147",
         "note": "Zone 5 early Act 2 timberland and causeway"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "approach_hamlets_openly_vs_detour_up_exposed_scree",
+        "reversible_vs_irreversible": "route_choice_shifts_detection_and_seal_wear",
+        "consequence_window": "regional_loop_entry",
+        "player_choice_impact": "sets_opening_faction_exposure_and_scree_progress"
+      },
+      "voice_register": {
+        "narrative_voice": "wetland_logistics_log",
+        "diegetic_channel": "telemetry_and_signpost_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "solo_route_planning",
+        "speaker_roles": [
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Flooded causeway ahead. Check IP67 seal integrity before crossing timberland.",
+          "Hamlet smoke to the west; cold scree ridge rises north."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "enter_basin_with_sealed_chassis_and_intact_seed_records",
+        "competing_pressure": "water_ingress_and_early_patrol_sighting",
+        "stakes_if_deferred": "delayed_winter_relief_window"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-SEED-MANIFEST",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-TRAVERSE-Z5-TO-HAMLETS",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-TRAVERSE-Z5-TO-SCREE",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A2-FRONTIER-HAMLETS": {
       "zone_id": "REGION_FRONTIER_HAMLETS",
@@ -363,7 +407,57 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 3 L99-100",
         "note": "Low prosperity, high taboo fear"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "help_villagers_at_battery_cost_vs_preserve_charge_for_city_archive",
+        "reversible_vs_irreversible": "trust_and_grain_acceptance_persist_across_act_3",
+        "consequence_window": "multi_node_regional_ripple",
+        "player_choice_impact": "shifts_regional_hope_and_opens_petition_branch"
+      },
+      "voice_register": {
+        "narrative_voice": "plain_spoken_rural_exchange",
+        "diegetic_channel": "clipped_trade_and_petition_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "functional_barter_and_petition",
+        "speaker_roles": [
+          "village_elder_stub",
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Village elder points to rusted sluice gate before offering dry grain.",
+          "Each repair costs pack charge and builds a rumor nobody forgets."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "earn_local_trust_and_access_oral_fall_history",
+        "competing_pressure": "finite_battery_and_rumor_leakage_to_guild",
+        "stakes_if_deferred": "harsher_winter_and_closed_village_doors"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-LEXICON-POSTURE",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-AXIOM-DEMO-COMM",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-TRAVEL-HAMLETS-TO-GUILD",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-TRAVEL-HAMLETS-TO-AFTERMATH",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A2-GUILD-CITY": {
       "zone_id": "REGION_GUILD_CITY",
@@ -390,7 +484,57 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 3 L101-102",
         "note": "High prosperity, high bureaucracy"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "submit_recipes_to_escrow_vs_withhold_for_bargaining_leverage",
+        "reversible_vs_irreversible": "escrow_disclosure_cannot_be_unseen_by_clerks",
+        "consequence_window": "act_2_to_act_3_charter",
+        "player_choice_impact": "gates_diplomatic_e1_and_resource_e3_access"
+      },
+      "voice_register": {
+        "narrative_voice": "ledger_clerk_procedural",
+        "diegetic_channel": "contract_clause_and_seal_registry",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "escrow_negotiation_stub",
+        "speaker_roles": [
+          "guild_clerk_stub",
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Guild clerk asks for wax seal provenance before opening the vault.",
+          "Escrow buys safe passage and surrenders exclusive control."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "acquire_certified_materials_and_archive_cross_checks",
+        "competing_pressure": "guild_monopoly_on_copper_and_seals",
+        "stakes_if_deferred": "higher_bounty_risk_and_scarcer_copper"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-INSPECT-ARBITRAGE-LEDGER",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-ESCROW-RECIPE-CHARTER",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-TRAVEL-GUILD-TO-ACADEMY",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-TRAVEL-GUILD-TO-CONTESTED",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A2-ACADEMY-ENCLAVE": {
       "zone_id": "REGION_ACADEMY_ENCLAVE",
@@ -416,7 +560,52 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 3 L103-104",
         "note": "High knowledge, rigid dogma"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "share_diagnostics_for_rune_theory_vs_protect_firmware_secrecy",
+        "reversible_vs_irreversible": "diagnostic_logs_permanently_alter_schism_state",
+        "consequence_window": "act_3_e4_prerequisite",
+        "player_choice_impact": "advances_rune_vm_mastery_and_forensic_ledger"
+      },
+      "voice_register": {
+        "narrative_voice": "analytical_scholastic_debate",
+        "diegetic_channel": "annotation_and_marginalia_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "technical_verification_exchange",
+        "speaker_roles": [
+          "academy_scholar_stub",
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Scholar circles the mismatched ink stamp beside the relay formula.",
+          "Comparing notes accelerates mastery while flagging your anomaly to peers."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "validate_rune_vm_bounds_and_verify_archive_forgeries",
+        "competing_pressure": "institutional_fear_of_unlicensed_computation",
+        "stakes_if_deferred": "locked_out_of_bounded_recompilation_path"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-GLOSSARY-BALANCE",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-COMPLETE-REGIONAL-LOOP",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-TRIGGER-OVERDRIVE-EMERGENCY",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A2-CONTESTED-MARCH": {
       "zone_id": "REGION_CONTESTED_MARCH",
@@ -442,7 +631,52 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 3 L105-106",
         "note": "High danger, acute scarcity"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "mediate_border_standoff_or_slip_through_uninvolved",
+        "reversible_vs_irreversible": "march_casualty_or_sanction_locks_faction_debt",
+        "consequence_window": "regional_crisis_arc",
+        "player_choice_impact": "modifies_grief_debt_and_act3_faction_debt_tier"
+      },
+      "voice_register": {
+        "narrative_voice": "terse_dispatch_and_field_triage",
+        "diegetic_channel": "runner_note_and_telemetry",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "high_stakes_dispatch_prompt",
+        "speaker_roles": [
+          "march_captain_stub",
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Two banners claim the same water trench. No neutral exit stays open.",
+          "Intervention spends copper and goodwill; silence leaves a bitter ledger."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "keep_corridor_passable_without_triggering_open_war",
+        "competing_pressure": "competing_guild_and_hamlet_demands",
+        "stakes_if_deferred": "closed_supply_line_and_rising_grief_debt"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-CONVOY-STATUS",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-DELIVER-RELIEF-PACK",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-RETURN-CONTESTED-TO-GUILD",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A2-AFTERMATH-CAMP": {
       "zone_id": "REGION_AFTERMATH_CAMP",
@@ -468,7 +702,52 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 3 L107-108",
         "note": "Recovering, moral friction"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "commit_spare_output_to_relief_convoy_vs_conserve_for_caldera",
+        "reversible_vs_irreversible": "relief_commitment_records_permanent_moral_cost",
+        "consequence_window": "act_2_to_act_3_transition",
+        "player_choice_impact": "balances_regional_hope_against_grief_debt"
+      },
+      "voice_register": {
+        "narrative_voice": "quiet_post_crisis_inventory",
+        "diegetic_channel": "ration_and_manifest_ledger",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "quiet_beat_log_exchange",
+        "speaker_roles": [
+          "camp_quartermaster_stub",
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Half the lanterns burn low. Count the dry blankets before counting victories.",
+          "Relief earns endurance, never an easy exit."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "stabilize_survivors_without_exhausting_endgame_reserves",
+        "competing_pressure": "acute_human_need_vs_zone_7b_entry_floor",
+        "stakes_if_deferred": "higher_grief_debt_and_lost_allies"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-RATION-LOCKER",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-PLANT-SEED-LOT",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-RETURN-AFTERMATH-TO-HAMLETS",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A2-Z6M-RIDGE-SCREE": {
       "zone_id": "ZONE_6M_RIDGE_SCREE",
@@ -492,7 +771,46 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 1 L40",
         "note": "Zone 6 separation enforced; no inhabited settlement on wreck ridge"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "push_steep_ridge_for_kilopower_vs_retreat_before_overdrive",
+        "reversible_vs_irreversible": "kilopower_lock_and_fault_accumulation_persist",
+        "consequence_window": "act_3_e2_prerequisite",
+        "player_choice_impact": "gates_kilopower_secured_and_stealth_ridge_route"
+      },
+      "voice_register": {
+        "narrative_voice": "sparse_high_altitude_telemetry",
+        "diegetic_channel": "thermal_and_radiation_readout",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "solo_hazard_checkpoint",
+        "speaker_roles": [
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Loose scree above the ridge. Thermal spikes warn before actuators lock.",
+          "Securing the containment tap here unlocks the silent ending path."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "recover_reliable_base_load_power_for_containment",
+        "competing_pressure": "overdrive_fault_and_battery_cliff",
+        "stakes_if_deferred": "forced_reliance_on_faction_copper"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-SCAN-KILOPOWER-RAD",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-RETURN-SCREE-TO-CAUSEWAY",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A2-REGIONAL-LOOP-COMPLETE": {
       "zone_id": "REGION_ACADEMY_ENCLAVE",
@@ -507,7 +825,35 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 4 & Sec 12.2",
         "note": "Act 2 loop target exit node for slice validation"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "review_faction_ledgers_and_commit_act_3_approach",
+        "reversible_vs_irreversible": "marks_exit_eligibility_for_act_3_matrix",
+        "consequence_window": "act_3_convergence",
+        "player_choice_impact": "carries_verified_regional_state_into_zone_7a"
+      },
+      "voice_register": {
+        "narrative_voice": "composed_ledger_consolidation",
+        "diegetic_channel": "summary_manifest_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "checkpoint_summary",
+        "speaker_roles": [
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Regional obligations tallied. Every promise now maps to a caldera load.",
+          "Proceed when reserve margin clears the approach threshold."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "enter_act_3_with_coherent_evidence_and_allied_options",
+        "competing_pressure": "unpaid_faction_debts_narrow_viable_endings",
+        "stakes_if_deferred": "risk_of_stalemate_fallback_at_zone_7b"
+      },
+      "player_verbs": []
     },
     "N-A2-FAIL-OVERDRIVE-FAULT": {
       "zone_id": "REGION_ACADEMY_ENCLAVE",
@@ -524,7 +870,35 @@
         "note": "100% stress mandatory offline cooldown / fault state"
       },
       "recovery_note": "Terminal fault stand-down state when overdrive_stress_pct reaches 100%; exits are intentionally empty pending pre-commit autosave rollback or cooldown reset per LANE-E Sec 1.2.",
-      "pre_commit_autosave_recovery": true
+      "pre_commit_autosave_recovery": true,
+      "agency_model": {
+        "decision_tension": "accept_cool_down_slot_and_fault_penalty_to_recover",
+        "reversible_vs_irreversible": "fault_log_persists_until_bench_service",
+        "consequence_window": "immediate_recovery",
+        "player_choice_impact": "prevents_softlock_from_act_2_overdrive_fault"
+      },
+      "voice_register": {
+        "narrative_voice": "failsafe_diagnostic",
+        "diegetic_channel": "actuator_fault_text",
+        "brevity_rule": "max_16_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "fault_recovery_prompt",
+        "speaker_roles": [
+          "failsafe_monitor"
+        ],
+        "sample_log_lines": [
+          "Overdrive threshold breached. Torque limited until thermal margin resets.",
+          "Step down power draw and route back to stable ground."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "halt_cascade_damage_and_restore_safe_control",
+        "competing_pressure": "lost_time_slot_and_wear_increment",
+        "stakes_if_deferred": "chassis_loss_toward_abort_scuttle"
+      },
+      "player_verbs": []
     }
   },
   "verbs_and_transitions": [
@@ -1184,5 +1558,17 @@
       ],
       "note": "Provenance hydrated from CHALLENGE-LOG Snapshot 127 without altering or masking open seam flags DT-SEAM-S3-01 (comm_stage) or DT-SEAM-S3-02 (seed_bank_lot_yield_kg)."
     }
-  ]
+  ],
+  "agency_voice_profile": {
+    "schema_version": "1.0.0",
+    "ticket_ref": "WT-4da9eed405d7",
+    "status": "implemented_unverified",
+    "headless_only": true,
+    "voice_register": "institutional_friction_and_practical_tradeoffs",
+    "zero_llm_runtime": true,
+    "zero_visual_audio_filler": true,
+    "agency_pillar": "regional_faction_leverage_vs_forensic_disclosure_cost",
+    "motive_arc": "trade_bounded_technical_help_for_archival_clues_and_winter_survival",
+    "dialogue_budget": "short_role_tagged_exchanges_and_contract_clauses"
+  }
 }

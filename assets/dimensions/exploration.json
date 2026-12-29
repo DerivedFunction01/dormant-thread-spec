@@ -26,11 +26,24 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-I route risk bands; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "depth_hazard_gate",
+      "form": "vocabulary",
+      "values": [
+        "IP54_SURFACE",
+        "IP65_SPORE_DAMP",
+        "IP65_HIGH_EMI_VAULT",
+        "IP67_THERMAL_IMMERSION",
+        "IP67_FARADAY_120WH_CORE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Adopted from SEED-SUBNAUTICA-DATABANK depth-gated mystery ladder (ticket WT-fce863ca8234, implemented_unverified); maps escalating physical access gates to assets/routes.jsonl route_state.ip_rating_min and entry_power_floor_wh."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "WT-fce863ca8234 world-seeds sprint (implemented_unverified; pending independent verifier challenge and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,6 +60,12 @@
         "candidate_axis": "zone_id",
         "outcome": "axis_refused",
         "reason": "Owned by assets/zones.jsonl (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "depth_hazard_gate",
+        "outcome": "axis_adopted",
+        "reason": "Adopted at round 1 (status: implemented_unverified): anchors non-linear clue discovery to physical IP/EMI/power-floor gates in assets/routes.jsonl."
       }
     ]
   },

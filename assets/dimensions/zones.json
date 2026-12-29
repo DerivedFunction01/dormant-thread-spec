@@ -26,11 +26,23 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-C zone resource density; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "route_friction_and_sightline_tokens",
+      "form": "vocabulary",
+      "values": [
+        "OPEN_SIGHTLINE_LOW_FRICTION",
+        "BROKEN_SIGHTLINE_MODERATE_FRICTION",
+        "OBSCURED_HIGH_FRICTION",
+        "BLIND_EXTREME_FRICTION",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Adopted from SEED-BOTW-CAPTURED-MEMORIES and SEED-MUSHOKU-TENSEI-CORE headless worldbuilding benchmark (ticket WT-fce863ca8234, implemented_unverified); grounds non-visual landmark pull and C_rr/slope travel friction across assets/routes.jsonl and docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "WT-fce863ca8234 world-seeds sprint (implemented_unverified; pending independent verifier challenge and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,6 +59,12 @@
         "candidate_axis": "storyline_edge_flags",
         "outcome": "axis_refused",
         "reason": "Owned by graph/storyline.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "route_friction_and_sightline_tokens",
+        "outcome": "axis_adopted",
+        "reason": "Adopted at round 1 (status: implemented_unverified): headless replacement for visual-only landmarks and flat traversal; verified across all 9 zones in assets/zones.jsonl and 11 symmetric routes in assets/routes.jsonl."
       }
     ]
   },

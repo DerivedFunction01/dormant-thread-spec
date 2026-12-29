@@ -12,11 +12,25 @@
       "regional calamity ecology: phased abandonment history grounded in threat physics explains why sites emptied; transfer limit: phases must derive from the receiving world's own threat model",
       "autonomous traveler ambience: non-quest travelers and ambient road encounters outside economic convoys; transfer limit: must not displace a zero-sapient opening act rule"
     ],
-    "extracted": [],
+    "extracted": [
+      {
+        "what": "Headless environmental storytelling vignettes mapped across all 9 spatial zones via zone terrain and sightline tokens (crater pod perimeter, basalt wash, fungal hamlet, sunken conduit vaults, sulfur gorge, flooded causeway, limestone basin, ridge approach, caldera core)",
+        "into": "assets/zones.jsonl; assets/routes.jsonl; assets/dimensions/zones.json",
+        "round": 1
+      },
+      {
+        "what": "Non-linear spatial graph with 11 symmetric routes including 3 bypass spurs (Zone 1 to Zone 3, Zone 2 to Zone 4, Zone 4 to Zone 6) enabling out-of-order zone discovery with grounded distance, Wh burn, friction, sightline, and hazard fields",
+        "into": "assets/routes.jsonl; assets/dimensions/exploration.json",
+        "round": 1
+      },
+      {
+        "what": "Route friction and sightline token axis adopted as headless replacement for visual-only landmark pull (ticket WT-fce863ca8234, status implemented_unverified)",
+        "into": "assets/dimensions/zones.json",
+        "round": 1
+      }
+    ],
     "remainder": [
-      "environmental storytelling vignettes for sites (audit state: missing, keyword counts zero in the sites lane)",
-      "non-linear clue graph edges for the opening slice (audit state: 0 edges, 9 unspecified vars, 1 conflicting var)",
-      "ambient road encounters and non-quest travelers outside economic convoys (audit state: thin)"
+      "ambient road encounters and non-quest travelers outside economic convoys (audit state: thin; owned by Act 2+ encounters lane)"
     ],
     "classes": [
       "exploration",
@@ -24,8 +38,39 @@
       "storyline_spine",
       "interactions"
     ],
-    "draw_events": [],
-    "provenance_class": "external"
+    "draw_events": [
+      {
+        "round": 1,
+        "decision": "drawn",
+        "draw_reason": "empty_cell_no_remainder",
+        "no_draw_reason": null,
+        "provenance_class": "external",
+        "yield": {
+          "new_dimensions": [
+            "zones.route_friction_and_sightline_tokens"
+          ],
+          "new_properties": [
+            "zones.label",
+            "zones.terrain",
+            "routes.route_state.sightline_tokens",
+            "routes.route_state.friction_tier"
+          ],
+          "new_relations": [
+            "ZONE_1_APPROACH<->ZONE_3",
+            "ZONE_2<->ZONE_4",
+            "ZONE_4<->ZONE_6"
+          ],
+          "connectivity_links": [
+            "assets/zones.jsonl",
+            "assets/routes.jsonl",
+            "assets/dimensions/zones.json",
+            "assets/dimensions/exploration.json"
+          ]
+        }
+      }
+    ],
+    "provenance_class": "external",
+    "remainder_staleness_date": "2027-01-12"
   },
   {
     "seed_id": "SEED-SUBNAUTICA-DATABANK",
@@ -40,12 +85,26 @@
       "isolation-to-contact emotional arc: beat-level cadence from solitude through anomaly suspicion to first contact; transfer limit: requires authored beats, a zero-sapient rule alone does not supply the arc",
       "endgame unlock logic grounded in evidence: ending predicates keyed to discovered evidence with non-overlapping boundaries; transfer limit: overlapping predicate bands void the pattern"
     ],
-    "extracted": [],
+    "extracted": [
+      {
+        "what": "Physical depth-and-hazard gate ladder encoded on all 11 symmetric routes using IP ratings (IP54, IP65, IP67), RF attenuation (4 to 45 dB/km), mana density (0.4 to 240 MF/m3), and Zone 7B entry power floor (120.0 Wh)",
+        "into": "assets/routes.jsonl; assets/dimensions/exploration.json",
+        "round": 1
+      },
+      {
+        "what": "Out-of-order log discovery pacing and inter-event trigger cadence anchored to exploration route topology and physical access gates rather than formula-only migration (ticket WT-fce863ca8234, status implemented_unverified)",
+        "into": "assets/dimensions/events.json; assets/dimensions/exploration.json",
+        "round": 1
+      },
+      {
+        "what": "Headless external focalization boundary separating observable sensor logs from unverified internal states during isolation-to-first-contact escalation",
+        "into": "assets/dimensions/first_contact.json",
+        "round": 1
+      }
+    ],
     "remainder": [
-      "out-of-order discovery pacing curve for the 16-entry log corpus (audit state: thin, capped on formula migration)",
-      "beat-level isolation-to-contact emotional cadence (audit state: missing)",
-      "distinct survivor voices for predecessor failures in place of dry hardware fault codes (audit state: thin)",
-      "non-overlapping ending predicate boundary at the shared band edge, plus specified entry floor and post-ending return state (audit state: contradiction)"
+      "distinct survivor voices for predecessor failures in place of dry hardware fault codes (audit state: thin; owned by narrative dialogue lane)",
+      "non-overlapping ending predicate boundary at shared band edge plus post-ending return state (endings owned by graph/storyline.json and assets/constants.json)"
     ],
     "classes": [
       "storyline_spine",
@@ -53,8 +112,38 @@
       "endings_matrix",
       "interactions"
     ],
-    "draw_events": [],
-    "provenance_class": "external"
+    "draw_events": [
+      {
+        "round": 1,
+        "decision": "drawn",
+        "draw_reason": "empty_cell_no_remainder",
+        "no_draw_reason": null,
+        "provenance_class": "external",
+        "yield": {
+          "new_dimensions": [
+            "first_contact.external_focalization_boundary",
+            "exploration.depth_hazard_gate",
+            "events.inter_event_pacing_band"
+          ],
+          "new_properties": [
+            "routes.route_state.ip_rating_min",
+            "routes.route_state.hazard_gate",
+            "routes.route_state.entry_power_floor_wh"
+          ],
+          "new_relations": [
+            "ZONE_7A_APPROACH<->ZONE_7B_CALDERA:120.0Wh"
+          ],
+          "connectivity_links": [
+            "assets/routes.jsonl",
+            "assets/dimensions/first_contact.json",
+            "assets/dimensions/exploration.json",
+            "assets/dimensions/events.json"
+          ]
+        }
+      }
+    ],
+    "provenance_class": "external",
+    "remainder_staleness_date": "2027-01-12"
   },
   {
     "seed_id": "SEED-GENSHIN-ARCHON-QUEST",
@@ -2238,11 +2327,26 @@
       "lived-in character progression and flawed protagonist stakes: long-arc personal growth driven by irreversible mistakes, regret, and social debt rather than stat inflation; transfer limit: requires authored dialogue beats and relationship state consequences, not abstract power tiers",
       "grounded civic world texture and autonomous off-screen lives: towns, guilds, families, and travelers change independently of the protagonist with real travel friction, currency limits, and seasonal obligations; transfer limit: requires populated settlement, trade-route, and NPC backstory registers"
     ],
-    "extracted": [],
+    "extracted": [
+      {
+        "what": "External focalization boundary axis adopted in first_contact register so companion and town-lead interactions surface observable actions, stated positions, and physical tells without omniscient mind-reading in headless prose (ticket WT-fce863ca8234, status implemented_unverified)",
+        "into": "assets/dimensions/first_contact.json",
+        "round": 1
+      },
+      {
+        "what": "Inter-zone travel friction rules parameterized across all 11 routes (C_rr rolling resistance, slope grades, Wh/km burn unshielded 27.95 and shielded 30.93, travel duration in hours) grounding autonomous civic and traveler movement costs",
+        "into": "assets/routes.jsonl; assets/zones.jsonl; assets/dimensions/zones.json",
+        "round": 1
+      },
+      {
+        "what": "Source kind normalized from light_novel to canonical seed_source_kind vocabulary value book for L-09 schema conformance",
+        "into": "assets/seeds.json",
+        "round": 1
+      }
+    ],
     "remainder": [
-      "dialogue samples contrasting private motive vs stated position for core companions and town leads",
-      "long-arc flaw/regret payoff ledger tying irreversible Act 1/2 losses to Act 3 relationship endings",
-      "autonomous off-screen NPC relocation/debt updates and inter-town travel friction rules"
+      "dialogue samples contrasting private motive vs stated position for core companions and town leads (owned by narrative dialogue lane)",
+      "long-arc flaw/regret payoff ledger tying irreversible Act 1/2 losses to Act 3 relationship endings (owned by graph/storyline.json)"
     ],
     "classes": [
       "personas",
@@ -2251,7 +2355,36 @@
       "worlds",
       "storyline_spine"
     ],
-    "draw_events": [],
-    "provenance_class": "external"
+    "draw_events": [
+      {
+        "round": 1,
+        "decision": "drawn",
+        "draw_reason": "empty_cell_no_remainder",
+        "no_draw_reason": null,
+        "provenance_class": "external",
+        "yield": {
+          "new_dimensions": [
+            "first_contact.external_focalization_boundary",
+            "zones.route_friction_and_sightline_tokens"
+          ],
+          "new_properties": [
+            "routes.route_state.c_rr_baseline",
+            "routes.route_state.slope_mean_deg",
+            "routes.route_state.friction_tier"
+          ],
+          "new_relations": [
+            "ZONE_5<->ZONE_6",
+            "ZONE_4<->ZONE_6"
+          ],
+          "connectivity_links": [
+            "assets/routes.jsonl",
+            "assets/dimensions/first_contact.json",
+            "assets/dimensions/zones.json"
+          ]
+        }
+      }
+    ],
+    "provenance_class": "external",
+    "remainder_staleness_date": "2027-01-12"
   }
 ]

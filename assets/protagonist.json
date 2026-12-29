@@ -36,7 +36,50 @@
     "local_flash_gb": 64.0,
     "telemetry_ring_buffer_mb": 64.0,
     "auxiliary_quadruped_allowed": true,
-    "auxiliary_quadruped_note": "Quadrupeds are strictly separate auxiliary bots or drones, never the Prime Body (ADR-002)."
+    "auxiliary_quadruped_note": "Quadrupeds are strictly separate auxiliary bots or drones, never the Prime Body (ADR-002).",
+    "interiority": {
+      "schema_mode": "headless_planner_v1",
+      "channels": [
+        "intent",
+        "uncertainty",
+        "value_tension",
+        "memory_echo"
+      ],
+      "state_vector_bps": {
+        "intent": 5000,
+        "uncertainty": 5000,
+        "value_tension": 0,
+        "memory_echo": 2500
+      },
+      "last_reflection_tick": 0
+    },
+    "agency": {
+      "decision_authority": "player_directed",
+      "override_cost_bps": 1500,
+      "autonomous_fallback_policy": "preserve_core_anchors",
+      "commitment_axes": [
+        "ending_id",
+        "teaching_balance",
+        "mana_compute_origin"
+      ]
+    },
+    "cognitive_budget": {
+      "ssot_ref": "sim/dormant_thread_ssot.py:COGNITION_BUDGET_SPEC",
+      "working_memory_slots": 16,
+      "active_thread_cap": 4,
+      "salience_floor_bps": 250,
+      "pruning_grace_ticks": 4,
+      "min_retained_core_anchors": 4,
+      "max_prune_loss_pct_per_tick": 12.5,
+      "prune_loss_classes": [
+        "NONE",
+        "DETAIL_COMPRESS",
+        "EPISODIC_DROP",
+        "ANCHOR_DEGRADE"
+      ],
+      "last_prune_loss_class": "NONE",
+      "last_prune_loss_bps": 0
+    }
   },
   "superseded_pairs": [
     {

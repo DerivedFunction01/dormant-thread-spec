@@ -482,7 +482,52 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Node_Graph Row 7",
         "note": "BOTTLENECK / DEEP"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "spend_battery_for_pass_ascent_vs_abort_under_deep_cold_stress",
+        "reversible_vs_irreversible": "budget_check_reversible; pass_ascent_commits_wh_and_thermal_margin",
+        "consequence_window": "immediate_next_node",
+        "player_choice_impact": "routes_to_zone_4_pass_or_brownout_recovery"
+      },
+      "voice_register": {
+        "narrative_voice": "clinical_field_log",
+        "diegetic_channel": "chassis_telemetry_buffer",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "solo_telemetry_and_internal_checksum",
+        "speaker_roles": [
+          "player_unit_log",
+          "pod_link_buffer"
+        ],
+        "sample_log_lines": [
+          "Conduit hull split. Relay trenches cold. Check transmit margin before climbing.",
+          "Deep cold drops pack output. Unscheduled burst risks brownout before the crest."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "confirm_power_margin_and_exit_barren_quarantine_zone",
+        "competing_pressure": "cold_sag_brownout_penalty_on_transmit_spikes",
+        "stakes_if_deferred": "delayed_contact_and_compounded_night_drain"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-TX-BUDGET",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-ASCEND-ZONE4-PASS",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-DEEP-COLD-TX-STRESS",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A1-08": {
       "zone_id": "ZONE_4_PASS",
@@ -510,7 +555,62 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Node_Graph Row 9",
         "note": "Act 1 to Act 2 gate"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "commit_first_contact_boundary_now_or_stay_on_ridge_unseen",
+        "reversible_vs_irreversible": "boundary_crossing_locks_act_2_flag_irreversibly",
+        "consequence_window": "act_2_campaign_persistent",
+        "player_choice_impact": "sets_act_2_boundary_crossed_and_first_contact_catalyst"
+      },
+      "voice_register": {
+        "narrative_voice": "taut_threshold_observation",
+        "diegetic_channel": "acoustic_and_optical_summary_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "threshold_decision_prompt_zero_sapient_until_crossed",
+        "speaker_roles": [
+          "player_unit_log",
+          "distant_valley_signal_note"
+        ],
+        "sample_log_lines": [
+          "Pass cleared. Smoke plumes sit below the treeline. Crossing ends solo anonymity.",
+          "Keep emitters silent until the descent line is locked in."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "establish_safe_contact_to_gather_external_context_and_parts",
+        "competing_pressure": "stealth_exposure_and_unverified_local_hostility",
+        "stakes_if_deferred": "stall_at_pass_under_falling_ambient_temperature"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-TX-BUDGET",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-SCAN-COURIER-SATCHEL",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-WAIT-RESONANCE-SHIFT",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-CROSS-ACT2-BOUNDARY",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-DEEP-COLD-TX-STRESS",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A2-CROSSING": {
       "zone_id": "ZONE_5_FRONTIER_EDGE",
@@ -550,7 +650,42 @@
           "dispatches_catalyst": "deterministic_first_contact_vector_selection",
           "prior_sapients_encountered": 0
         }
-      }
+      },
+      "agency_model": {
+        "decision_tension": "confirm_non_hostile_posture_under_active_human_scrutiny",
+        "reversible_vs_irreversible": "first_impression_bias_persists_across_act_2_factions",
+        "consequence_window": "regional_reputation_arc",
+        "player_choice_impact": "anchors_entry_state_for_slice_03_regional_loops"
+      },
+      "voice_register": {
+        "narrative_voice": "grounded_minimal_first_contact",
+        "diegetic_channel": "shared_gesture_and_clipped_translation_buffer",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "pre_grammar_referential_exchange",
+        "speaker_roles": [
+          "player_unit_log",
+          "frontier_witness_prompt"
+        ],
+        "sample_log_lines": [
+          "Witness freezes ten paces back. No weapon raised. Hold posture and log response.",
+          "Boundary crossed. Act 1 silence ends; every later ledger remembers this hour."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "signal_harmless_intent_without_exposing_pod_coordinates",
+        "competing_pressure": "witness_fear_of_damaged_or_glowing_chassis",
+        "stakes_if_deferred": "rumor_escalation_at_frontier_hamlets"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-TX-BUDGET",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        }
+      ]
     },
     "N-A1-FAIL-BROWNOUT": {
       "zone_id": "ZONE_4_PASS",
@@ -574,7 +709,46 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 6.3 L222-226",
         "note": "4-tier brownout ladder prevents silent softlock"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "accept_recovery_cost_to_restore_floor_vs_retry_unprepared",
+        "reversible_vs_irreversible": "recovery_consumes_time_slot_and_logs_fault_event",
+        "consequence_window": "immediate_recovery_loop",
+        "player_choice_impact": "prevents_softlock_by_returning_to_playable_charge_floor"
+      },
+      "voice_register": {
+        "narrative_voice": "low_power_failsafe_readout",
+        "diegetic_channel": "emergency_bus_text",
+        "brevity_rule": "max_16_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "failsafe_status_and_recovery_option",
+        "speaker_roles": [
+          "failsafe_monitor"
+        ],
+        "sample_log_lines": [
+          "Bus voltage collapsed under cold sag. Shed nonessential loads to recover.",
+          "Recovery Beacon ready. Resume ascent only with confirmed reserve margin."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "preserve_core_thread_and_regain_minimum_mobility_charge",
+        "competing_pressure": "lost_daylight_slot_and_exposure_debt",
+        "stakes_if_deferred": "repeated_brownout_cycle"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-TX-BUDGET",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-RECOVER-BROWNOUT-TO-PASS",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     }
   },
   "verbs_and_transitions": [
@@ -884,5 +1058,17 @@
       ],
       "note": "Exact percentages verified: 100%, 68%, 60%, 45%"
     }
-  ]
+  ],
+  "agency_voice_profile": {
+    "schema_version": "1.0.0",
+    "ticket_ref": "WT-4da9eed405d7",
+    "status": "implemented_unverified",
+    "headless_only": true,
+    "voice_register": "terse_telemetry_and_cautious_first_contact",
+    "zero_llm_runtime": true,
+    "zero_visual_audio_filler": true,
+    "agency_pillar": "crossing_threshold_with_irreversible_power_and_contact_risk",
+    "motive_arc": "reach_inhabited_basin_before_cold_sag_without_leaking_unshielded_identity",
+    "dialogue_budget": "short_diegetic_log_lines_and_choice_prompts"
+  }
 }

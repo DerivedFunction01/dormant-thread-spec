@@ -91,9 +91,12 @@ class PowerThermalSpec:
     p_avionics_min_w: float = 11.0
     p_avionics_max_w: float = 14.0
     mmrtg_continuous_w: float = 110.0
+    mmrtg_35yr_floor_w: float = 19.66
     pod_idle_w: float = 180.0
     pod_night_mild_net_w: float = -70.0
     pod_night_cold_net_w: float = -88.0
+    pod_night_mild_net_35yr_floor_w: float = -160.34
+    pod_night_cold_net_35yr_floor_w: float = -178.34
     corridor_abort_floor_wh_historical: float = 74.49
     zone_7b_entry_floor_wh: float = 120.0
     transport_wh_per_km_shielded: float = 30.93
@@ -142,13 +145,25 @@ class SeedBankTravelBounds:
 
 @dataclass(frozen=True)
 class XlS4OriginDeltaPlaceholder:
-    """Typed placeholder for XL-S4-01 (e4_thermal_penalty_delta numeric tuning)."""
+    """Grounded calibration record for XL-S4-01 (e4_thermal_penalty_delta, DT-SEAM-S4-01)."""
 
     var_name: str = "e4_thermal_penalty_delta"
-    default_value: float = 0.0
-    status: str = "UNSPECIFIED_PLACEHOLDER_XL_S4_01"
+    default_value: float = 450.0
+    status: str = "SPECIFIED_PER_LANE_B_SEC_15_1"
     linked_dt_id: str = "DT-SEAM-S4-01"
-    note: str = "Qualitative branch deltas locked; numeric E4 calibration penalty pending tuning."
+    unit: str = "bps_per_macro_tick"
+    domain_min_bps: int = 0
+    domain_max_bps: int = 1200
+    nominal_e4_bps: int = 450
+    hardcore_e4_bps: int = 562
+    passive_cool_bps: int = 300
+    shunt_throttle_at_bps: int = 9500
+    shunt_throttle_net_bps: int = -75
+    note: str = (
+        "Grounded per DT-SEAM-S4-01 and DT-SEAM-S16-01 (LANE-B v8.12 Sec 15.1): "
+        "nominal_e4=450, hardcore_e4=562, passive_cool_bps=300, "
+        "shunt_throttle_at_bps=9500 (net -75 bps_per_macro_tick)."
+    )
 
 
 @dataclass(frozen=True)
@@ -165,6 +180,82 @@ class XlS4Sal07OffloadBounds:
     shed_tier3_soc_pct: float = 25.0
     status: str = "BOUNDED_PER_LANE_A_SEC_9_2"
     linked_dt_id: str = "DT-SEAM-S4-02"
+
+
+@dataclass(frozen=True)
+class CognitionBudgetSpec:
+    """Typed cognitive-budget, interiority, and pruning-loss bounds (WT-37fcbe1ecf21)."""
+
+    local_flash_capacity_gb: float = 64.0
+    telemetry_ring_buffer_mb: float = 64.0
+    active_thread_cap: int = 4
+    working_memory_slots: int = 16
+    salience_floor_bps: int = 250
+    pruning_grace_ticks: int = 4
+    min_retained_core_anchors: int = 4
+    agency_override_cost_bps: int = 1500
+    max_prune_loss_pct_per_tick: float = 12.5
+    interiority_channels: Tuple[str, ...] = (
+        "intent",
+        "uncertainty",
+        "value_tension",
+        "memory_echo",
+    )
+    prune_loss_classes: Tuple[str, ...] = (
+        "NONE",
+        "DETAIL_COMPRESS",
+        "EPISODIC_DROP",
+        "ANCHOR_DEGRADE",
+    )
+
+    def compute_pruning_loss_bps(
+        self,
+        demand_slots: int,
+        available_slots: int,
+        protected_slots: int | None = None,
+    ) -> int:
+        """Return deterministic pruning loss in basis points [0, 10000]."""
+        if demand_slots < 0 or available_slots < 0:
+            raise ValueError("demand_slots and available_slots must be non-negative")
+        core = self.min_retained_core_anchors if protected_slots is None else protected_slots
+        if core < 0:
+            raise ValueError("protected_slots must be non-negative")
+        if demand_slots == 0 or demand_slots <= available_slots:
+            return 0
+        overflow = demand_slots - available_slots
+        raw_loss_bps = round((overflow / demand_slots) * 10000)
+        if available_slots < core:
+            # Anchor degradation penalty when capacity falls below protected core anchors.
+            raw_loss_bps = max(raw_loss_bps, 5000)
+        return min(10000, max(0, raw_loss_bps))
+
+    def classify_loss(
+        self,
+        loss_bps: int,
+        available_slots: int,
+        protected_slots: int | None = None,
+    ) -> str:
+        """Map a pruning-loss value to its canonical loss class."""
+        core = self.min_retained_core_anchors if protected_slots is None else protected_slots
+        if loss_bps <= 0:
+            return "NONE"
+        if available_slots < core:
+            return "ANCHOR_DEGRADE"
+        if loss_bps <= 1250:
+            return "DETAIL_COMPRESS"
+        return "EPISODIC_DROP"
+
+
+@dataclass(frozen=True)
+class PruningLossRecord:
+    """Immutable headless telemetry record for one tick of cognitive pruning."""
+
+    tick_index: int
+    loss_class: str
+    loss_bps: int
+    pruned_entries: int
+    protected_retained: int
+    note: str = ""
 
 
 @dataclass(frozen=True)
@@ -225,6 +316,8 @@ SEED_BANK_TRAVEL_BOUNDS: Final[SeedBankTravelBounds] = SeedBankTravelBounds()
 XL_S4_01_PLACEHOLDER: Final[XlS4OriginDeltaPlaceholder] = XlS4OriginDeltaPlaceholder()
 
 XL_S4_02_BOUNDS: Final[XlS4Sal07OffloadBounds] = XlS4Sal07OffloadBounds()
+
+COGNITION_BUDGET_SPEC: Final[CognitionBudgetSpec] = CognitionBudgetSpec()
 
 HW_READY_GATE: Final[HwReadyGate] = HwReadyGate()
 
@@ -317,6 +410,8 @@ def run_self_check() -> Dict[str, object]:
     assert spec.p_avionics_min_w <= spec.p_avionics_nominal_w <= spec.p_avionics_max_w
     assert spec.mmrtg_continuous_w - spec.pod_idle_w == spec.pod_night_mild_net_w
     assert spec.pod_night_cold_net_w == spec.pod_night_mild_net_w - 18.0
+    assert round(spec.mmrtg_35yr_floor_w - spec.pod_idle_w, 2) == spec.pod_night_mild_net_35yr_floor_w
+    assert round(spec.pod_night_mild_net_35yr_floor_w - 18.0, 2) == spec.pod_night_cold_net_35yr_floor_w
     assert spec.zone_7b_entry_floor_wh >= spec.corridor_abort_floor_wh_historical
     assert spec.transport_wh_per_km_shielded > spec.transport_wh_per_km_unshielded
     assert len(EndingId) == 7
@@ -338,6 +433,22 @@ def run_self_check() -> Dict[str, object]:
     assert STARTER_SEED_LOCKBOX.outer_mass_kg == 20.0
     assert STARTER_SEED_LOCKBOX.inner_vial_mass_kg == 1.4
     assert len(RETIRED_NPC_NAMES) == 6
+    assert XL_S4_01_PLACEHOLDER.default_value == 450.0
+    assert "PLACEHOLDER" not in XL_S4_01_PLACEHOLDER.status
+    assert XL_S4_01_PLACEHOLDER.domain_min_bps <= XL_S4_01_PLACEHOLDER.nominal_e4_bps <= XL_S4_01_PLACEHOLDER.hardcore_e4_bps <= XL_S4_01_PLACEHOLDER.domain_max_bps
+    cb = COGNITION_BUDGET_SPEC
+    assert cb.local_flash_capacity_gb == 64.0
+    assert cb.telemetry_ring_buffer_mb == 64.0
+    assert cb.active_thread_cap >= 1
+    assert cb.working_memory_slots >= cb.min_retained_core_anchors >= 1
+    assert 0 <= cb.salience_floor_bps <= 10000
+    assert 0 <= cb.agency_override_cost_bps <= 10000
+    assert cb.compute_pruning_loss_bps(12, 16) == 0
+    assert cb.compute_pruning_loss_bps(20, 16) == 2000
+    assert cb.classify_loss(0, 16) == "NONE"
+    assert cb.classify_loss(1000, 16) == "DETAIL_COMPRESS"
+    assert cb.classify_loss(2000, 16) == "EPISODIC_DROP"
+    assert cb.classify_loss(cb.compute_pruning_loss_bps(10, 2), 2) == "ANCHOR_DEGRADE"
     return {
         "status": "PASS",
         "schema_version": SSOT_SCHEMA_VERSION,
@@ -347,6 +458,10 @@ def run_self_check() -> Dict[str, object]:
         "comm_stage_range": list(COMM_STAGE_RANGE),
         "ep_slots_count": len(EP_SLOTS),
         "retired_npc_count": len(RETIRED_NPC_NAMES),
+        "power_35yr_floor_mild_net_w": spec.pod_night_mild_net_35yr_floor_w,
+        "power_35yr_floor_cold_net_w": spec.pod_night_cold_net_35yr_floor_w,
+        "xl_s4_01_status": XL_S4_01_PLACEHOLDER.status,
+        "cognition_budget_working_memory_slots": cb.working_memory_slots,
     }
 
 

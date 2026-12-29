@@ -102,11 +102,23 @@
         "EMBED_TOWN_GATE"
       ],
       "admission_basis": "Adopted at the founding dimension challenge as a candidate beyond Lane L's vector: supplied by seed row SEED-GAP-AUDIT-6-STRUCTURAL-EXTRACTION (non-verbal first contact posture enumeration), enumerated in Lane L section 20 (dormant_thread.fc_posture.v1), and referenced by graph nodes N-FC-04 and N-FC-08; recurrence across three independent places, independent variation, and pricing consequence through the posture schema's leak rates."
+    },
+    {
+      "axis_id": "external_focalization_boundary",
+      "form": "vocabulary",
+      "values": [
+        "SENSOR_LOG_ONLY",
+        "OBSERVABLE_BEHAVIOR_ONLY",
+        "STATED_POSITION_VS_TELL",
+        "INDIRECT_RUMOR_REPORT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Adopted from SEED-MUSHOKU-TENSEI-CORE and SEED-SUBNAUTICA-DATABANK headless prose benchmarks (ticket WT-fce863ca8234, implemented_unverified); enforces non-omniscient external focalization so logs and dialogue distinguish observable facts from inferred motives."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "founding dimension challenge (begin-programme coordinator's challenge lane; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
+    "last_round": 1,
+    "challenger": "WT-fce863ca8234 world-seeds sprint (implemented_unverified; pending independent verifier challenge and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -199,6 +211,12 @@
         "candidate_axis": "settlement analogue axes as a group (size_tier, founding_reason, water_source, defense_form, economic_base, buildings, external_relation)",
         "outcome": "axis_refused",
         "reason": "Refused as transfers: each describes how a settlement varies, and no first-contact instance (graph/storyline.json N-FC-01..N-FC-25) or first_contact seed row varies on any of them; they are named individually in analogue_axes_without_counterpart. Adopting any of them would fail dimension criteria 2 and 3 for this class."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "external_focalization_boundary",
+        "outcome": "axis_adopted",
+        "reason": "Adopted at round 1 (status: implemented_unverified): keeps headless first-contact logs and dialogue grounded in observable sensor/behavior evidence without omniscient internal narration."
       }
     ]
   },

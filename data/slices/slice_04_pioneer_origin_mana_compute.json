@@ -326,7 +326,57 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 8.3 L236",
         "note": "PLAYER_FULL independent proof trigger"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "run_independent_minsky_proof_vs_seek_predecessor_archive",
+        "reversible_vs_irreversible": "proof_path_sets_mana_compute_origin_provenance",
+        "consequence_window": "act_3_e4_qualification",
+        "player_choice_impact": "determines_player_full_vs_inherited_origin_flag"
+      },
+      "voice_register": {
+        "narrative_voice": "bench_verification_log",
+        "diegetic_channel": "register_dump_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "solo_formal_proof_prompt",
+        "speaker_roles": [
+          "player_unit_log",
+          "bench_harness"
+        ],
+        "sample_log_lines": [
+          "Two counters and a bounded loop suffice. No predecessor key required.",
+          "Silicon health dips on each unshielded test cycle."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "prove_computability_bounds_before_relying_on_untrusted_relics",
+        "competing_pressure": "silicon_wear_and_limited_bench_charge",
+        "stakes_if_deferred": "incomplete_origin_synthesis_for_e4"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-SILICON-HEALTH",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-PROVE-MINSKY-FULL",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-ENTER-LOG-NODE-07",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-ENTER-PREDECESSOR-RUIN",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-A1-07": {
       "zone_id": "ZONE_3_SPLIT_HULL",
@@ -349,7 +399,52 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 8.3 L237",
         "note": "PLAYER_PARTIAL trigger"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "restore_partial_beacon_log_vs_strip_for_parts",
+        "reversible_vs_irreversible": "stripping_erases_recoverable_predecessor_voice",
+        "consequence_window": "mid_to_late_campaign",
+        "player_choice_impact": "advances_predecessor_threads_resolved_or_hardware_margin"
+      },
+      "voice_register": {
+        "narrative_voice": "clipped_archival_recovery",
+        "diegetic_channel": "corrupted_log_header_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "archived_fragment_and_salvage_choice",
+        "speaker_roles": [
+          "predecessor_log_stub",
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Beacon ticks on a stale clock. Half the header survives intact.",
+          "Salvage buys mass margin today and silences a witness forever."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "learn_why_prior_threads_stopped_before_repeating_their_fault",
+        "competing_pressure": "urgent_hardware_need_vs_epistemic_completeness",
+        "stakes_if_deferred": "higher_uncertainty_at_zone_7b_migration"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-LOG-CRC",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-DECODE-LOG-PARTIAL",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-RETURN-07-TO-06",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-Z3-PREDECESSOR-RUIN": {
       "zone_id": "ZONE_3_SPLIT_HULL",
@@ -372,7 +467,52 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 8.3 L238",
         "note": "PREDECESSOR_SEEDED trigger"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "integrate_predecessor_thread_vs_quarantine_for_safety",
+        "reversible_vs_irreversible": "integration_modifies_firmware_risk_profile",
+        "consequence_window": "act_3_e4_and_solo_branches",
+        "player_choice_impact": "updates_predecessor_threads_resolved_and_origin_state"
+      },
+      "voice_register": {
+        "narrative_voice": "quiet_forensic_archaeology",
+        "diegetic_channel": "wear_pattern_and_checksum_notes",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "forensic_comparison",
+        "speaker_roles": [
+          "predecessor_checksum_stub",
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Oxidation tracks a quiet shutdown, not a violent breach.",
+          "Restoring this thread teaches what the prior build chose not to log."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "verify_whether_predecessor_failure_was_hardware_or_policy",
+        "competing_pressure": "potential_contamination_of_active_control_loop",
+        "stakes_if_deferred": "missed_e4_predecessor_prerequisite"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-SCAN-QUARTZ-LATTICE",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-ADOPT-PREDECESSOR-SEED",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-RETURN-RUIN-TO-06",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-S4-ORIGIN-SYNTHESIS": {
       "zone_id": "ZONE_6_ACADEMY_BASIN",
@@ -395,7 +535,51 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 12.1 L537",
         "note": "Reads_Flags wired for mana_compute_origin"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "synthesize_evidence_into_origin_model_under_incomplete_data",
+        "reversible_vs_irreversible": "locks_mana_compute_origin_interpretation_for_endgame",
+        "consequence_window": "act_3_finale_gate",
+        "player_choice_impact": "prepares_e4_origin_ready_state"
+      },
+      "voice_register": {
+        "narrative_voice": "crisp_scientific_synthesis",
+        "diegetic_channel": "hypothesis_ledger_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "evidence_commit_prompt",
+        "speaker_roles": [
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Three independent traces align. Mana behaves as a bounded substrate.",
+          "Commit only what the bench logs actually prove."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "lock_reproducible_theory_before_entering_zone_7b",
+        "competing_pressure": "remaining_unverified_edge_cases",
+        "stakes_if_deferred": "falls_back_to_non_hybrid_endings"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-ORIGIN-ENUM",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-CALIBRATE-SAL07-OFFLOAD",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        },
+        {
+          "verb_id": "V-TRIGGER-SILICON-CLIFF",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     },
     "N-S4-E4-ORIGIN-READY": {
       "zone_id": "ZONE_6_ACADEMY_BASIN",
@@ -410,7 +594,35 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 12.1 & E4 L187",
         "note": "Target exit node for Slice 4 verification"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "hold_e4_readiness_with_firmware_forfeit_warning",
+        "reversible_vs_irreversible": "terminal_exit_marker_for_slice_04",
+        "consequence_window": "act_3_e4_entry",
+        "player_choice_impact": "certifies_origin_branch_ready_for_zone_7b_migration"
+      },
+      "voice_register": {
+        "narrative_voice": "solemn_pre_commit_checklist",
+        "diegetic_channel": "pre_commit_attestation_text",
+        "brevity_rule": "max_18_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "attestation_log",
+        "speaker_roles": [
+          "player_unit_log"
+        ],
+        "sample_log_lines": [
+          "Origin model verified. Hybrid migration path stands open and costly.",
+          "Protected Mars firmware remains intact until Zone 7B commit."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "preserve_option_for_hybrid_anchor_without_premature_loss",
+        "competing_pressure": "irreversible_firmware_tradeoff_ahead",
+        "stakes_if_deferred": "must_choose_e1_e2_e3_or_solo_instead"
+      },
+      "player_verbs": []
     },
     "N-S4-FAIL-SILICON-CLIFF": {
       "zone_id": "ZONE_6_ACADEMY_BASIN",
@@ -431,7 +643,46 @@
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 6.2 & 6.3 L538",
         "note": "No hard cliff invariant: mineral-lattice offload restores deterministic navigation and crafting"
-      }
+      },
+      "agency_model": {
+        "decision_tension": "abort_overstressed_bench_run_and_revert_to_safe_bus",
+        "reversible_vs_irreversible": "wear_event_persists_until_recovery",
+        "consequence_window": "immediate_recovery",
+        "player_choice_impact": "prevents_softlock_from_silicon_cliff_fault"
+      },
+      "voice_register": {
+        "narrative_voice": "hardware_cliff_warning",
+        "diegetic_channel": "fault_ratio_alert_text",
+        "brevity_rule": "max_16_words_per_log_line",
+        "zero_llm_runtime": true
+      },
+      "dialogue_contract": {
+        "mode": "failsafe_recovery_prompt",
+        "speaker_roles": [
+          "failsafe_monitor"
+        ],
+        "sample_log_lines": [
+          "Fault ratio crossed the silicon cliff. Halt unshielded recompilation now.",
+          "Fallback clock engaged. Return to bench diagnostics when margin clears."
+        ]
+      },
+      "motive_matrix": {
+        "protagonist_motive": "halt_permanent_logic_loss_and_recover_usable_thread",
+        "competing_pressure": "degraded_compute_budget_and_wear_debt",
+        "stakes_if_deferred": "forced_abort_scuttle_route"
+      },
+      "player_verbs": [
+        {
+          "verb_id": "V-CHECK-QUARTZ-PURITY",
+          "cost_type": "reversible_zero_cost",
+          "agency_class": "inspect_or_verify"
+        },
+        {
+          "verb_id": "V-RECOVER-VIA-SAL07-T3",
+          "cost_type": "state_committing",
+          "agency_class": "commit_or_traverse"
+        }
+      ]
     }
   },
   "verbs_and_transitions": [
@@ -910,5 +1161,17 @@
       ],
       "note": "Provenance hydrated from CHALLENGE-LOG Snapshot 146-00 without altering or masking open seam flags DT-SEAM-S4-01 (e4_thermal_penalty_delta) or DT-SEAM-S4-02 (sal07_t3_ops_per_tick)."
     }
-  ]
+  ],
+  "agency_voice_profile": {
+    "schema_version": "1.0.0",
+    "ticket_ref": "WT-4da9eed405d7",
+    "status": "implemented_unverified",
+    "headless_only": true,
+    "voice_register": "forensic_epistemic_precision_and_predecessor_echoes",
+    "zero_llm_runtime": true,
+    "zero_visual_audio_filler": true,
+    "agency_pillar": "independent_proof_vs_predecessor_inheritance_cost",
+    "motive_arc": "uncover_mana_compute_origin_and_decide_how_much_firmware_safety_to_risk",
+    "dialogue_budget": "short_verification_logs_and_archived_fragments"
+  }
 }

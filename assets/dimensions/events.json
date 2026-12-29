@@ -24,11 +24,23 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-K branch permanence; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "inter_event_pacing_band",
+      "form": "vocabulary",
+      "values": [
+        "IMMEDIATE_BEAT",
+        "SHORT_TRANSIT_SLOT",
+        "MULTI_SLOT_SORTIE",
+        "MULTI_DAY_ARC",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Adopted from SEED-SUBNAUTICA-DATABANK diegetic log pacing curve (ticket WT-fce863ca8234, implemented_unverified); tracks inter-event pacing across DAWN/DAY/DUSK/NIGHT 6-hour slots from assets/constants.json."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "WT-fce863ca8234 world-seeds sprint (implemented_unverified; pending independent verifier challenge and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -45,6 +57,18 @@
         "candidate_axis": "ending_id",
         "outcome": "axis_refused",
         "reason": "Finite class owned by graph/storyline.json and sim/dormant_thread_ssot.py."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "inter_event_pacing_band",
+        "outcome": "axis_adopted",
+        "reason": "Adopted at round 1 (status: implemented_unverified): grounds out-of-order log/event discovery cadence in 6-hour travel slots and route duration."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "ending_predicate_band",
+        "outcome": "axis_refused",
+        "reason": "Endings register is not a standalone file under assets/dimensions/; disjoint ending predicates and ending_ids remain owned by graph/storyline.json and assets/constants.json (single-owner rule; ticket WT-fce863ca8234)."
       }
     ]
   },

@@ -126,10 +126,10 @@
     "NIGHT"
   ],
   "xl_s4_01_placeholder": {
-    "default_value": 0.0,
+    "default_value": 450.0,
     "linked_dt_id": "DT-SEAM-S4-01",
-    "note": "Qualitative branch deltas locked; numeric E4 calibration penalty pending tuning.",
-    "status": "UNSPECIFIED_PLACEHOLDER_XL_S4_01",
+    "note": "Grounded per DT-SEAM-S4-01 and DT-SEAM-S16-01 (LANE-B v8.12 Sec 15.1): unit=bps_per_macro_tick, domain=0..1200, nominal_e4=450, hardcore_e4=562, passive_cool_bps=300, shunt_throttle_at_bps=9500 (net -75 bps_per_macro_tick).",
+    "status": "SPECIFIED_PER_LANE_B_SEC_15_1",
     "var_name": "e4_thermal_penalty_delta"
   },
   "xl_s4_02_bounds": {

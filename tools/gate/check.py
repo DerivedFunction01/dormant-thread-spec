@@ -8,7 +8,7 @@ The form difference is recorded in the build notes for the coordinator
 delta record.
 
 Implemented mechanically: L-08, L-09, L-10, L-11, L-14, L-22, L-23, L-24,
-L-25, L-27, plus two named mechanical subsets, L-03S (superseded-term subset) and
+L-25, L-27, L-29, plus two named mechanical subsets, L-03S (superseded-term subset) and
 L-16S (unchallenged-dimension subset). Every other register row is
 reported as declared-not-implemented with its register ID, never skipped
 silently.
@@ -472,6 +472,49 @@ def check_l16s(root: Path, findings: list) -> None:
             findings.append(finding("L-16S", "unchallenged_dimension", path, root, "class has axes or additions and its challenge block carries no records (mechanical subset of L-16)"))
 
 
+def check_l29(root: Path, findings: list) -> None:
+    # Verb parity: the code-ward leg of reference resolution, ported from
+    # the starter's reference-resolution scanner (c605907) into this
+    # repo's Python gate form. A target declares verb surfaces in
+    # tools/gate/data/reference-resolution.json: the tool, the files or
+    # roots whose mandates are read, a mandate pattern whose first
+    # capture group is the verb, and a verb pattern whose first capture
+    # group is a verb the tool's source defines. A mandated verb with
+    # no definition in the tool's source is convicted at its mandate
+    # site; an unreadable declared tool fails closed. With no data
+    # file the leg stands idle, as in the starter form.
+    data_path = root / "tools" / "gate" / "data" / "reference-resolution.json"
+    if not data_path.exists():
+        return
+    data = load_json(data_path)
+    if not isinstance(data, dict):
+        findings.append(finding("L-29", "unresolvable_reference", data_path, root, "verb-parity data file does not parse; the leg fails closed"))
+        return
+    for surface in data.get("verb_surfaces", []):
+        tool_rel = surface.get("tool", "")
+        tool_path = root / tool_rel
+        try:
+            tool_text = tool_path.read_text(encoding="utf-8")
+        except OSError:
+            findings.append(finding("L-29", "unresolvable_reference", tool_path, root, "declared verb-surface tool could not be read; the leg fails closed"))
+            continue
+        verb_re = re.compile(surface["verb_pattern"])
+        defined = {match.group(1) for match in verb_re.finditer(tool_text)}
+        mandate_re = re.compile(surface["mandate_pattern"])
+        mandate_files: list[Path] = [root / rel for rel in surface.get("files", [])]
+        for rel_root in surface.get("roots", []):
+            mandate_files.extend(iter_files(root / rel_root, {".md", ".json", ".txt"}) or [])
+        for path in sorted(set(mandate_files)):
+            try:
+                text = path.read_text(encoding="utf-8", errors="ignore")
+            except OSError:
+                continue
+            for lineno, line in enumerate(text.splitlines(), start=1):
+                for match in mandate_re.finditer(line):
+                    if match.group(1) not in defined:
+                        findings.append(finding("L-29", "unresolvable_reference", path, root, f"verb \"{match.group(1)}\" is mandated for {tool_rel} at line {lineno}, whose source defines no such verb"))
+
+
 def run_gate(root: Path) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
@@ -487,6 +530,7 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l03s(root, findings)
     check_l16s(root, findings)
     check_l27(root, findings)
+    check_l29(root, findings)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,

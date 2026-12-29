@@ -80,6 +80,7 @@ Coverage classes for the reference checks, stated once here and binding on every
 | L-25 | JSON printed form | authored JSON files and scripted writers' output, vendored skill files excluded | a JSON file that parses but stands on a single line, beyond a bare empty container, against the printed form its writer must emit | `docs/canonical-form.md` rule (j) | `drift` | yes |
 | L-26 | Prompt-literal scan | role trigger prompt strings | ticket IDs, slice names, freeze lists, or snapshot labels inside prompt strings, against the board and ledger vocabularies | `checklists/completeness-map.md` row D9 | `restated_canonical_value` | yes |
 | L-27 | Tasks form scan | `tasks/*/TASK.md` | hash-like hex runs, schedule_id strings, harness identifiers, and minute-mark spacing patterns in canonical task files, against the rule that hashes, harness identifiers, and spacing live only in the generated index and the binding | `tasks/OWNERSHIP.md`, `bindings/gemini/OWNERSHIP.md` | `drift` | yes |
+| L-29 | Verb parity (reference resolution, code-ward) | verb surfaces declared in `tools/gate/data/reference-resolution.json` | every verb a declared mandate file or root mandates for the declared tool, against the verbs the tool's source defines (the `add_parser` form); an unreadable declared tool fails closed | the declared tool's source (`ledger/ledger.py`); the data file's declared surfaces | `unresolvable_reference` | yes |
 
 ## Lint rule form
 

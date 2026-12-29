@@ -1,0 +1,20 @@
+{
+  "verb_surfaces": [
+    {
+      "files": [
+        "tools/manifest.json"
+      ],
+      "mandate_pattern": "ledger\\.py (\\w+)",
+      "roots": [
+        "tasks",
+        "bindings",
+        "loop",
+        "docs",
+        "checklists",
+        "tests"
+      ],
+      "tool": "ledger/ledger.py",
+      "verb_pattern": "add_parser\\(\"(\\w+)\""
+    }
+  ]
+}

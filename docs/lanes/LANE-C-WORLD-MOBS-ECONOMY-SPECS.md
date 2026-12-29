@@ -788,7 +788,7 @@ Source-tier precision note per :40 SOURCE-VERIFY-AUDIT-19: Community-wiki figure
 * Tick Base: integer sim_clock_ticks = 10 ms (base_ticks == minutes * 6000); synced to CANONICAL-CONSTANTS-AND-ZONE-LOCK (P_av = 22.0 W avionics draw, 564.00 Wh nominal battery, 383.52 Wh usable at -15 C, 120.00 Wh reserve, 74.49 Wh corridor abort floor, 18.0 W winter battery heater, 19.66 W 35-yr MMRTG floor).
 * PAUSE_MENU (sim_paused = true): delta_ticks = 0, P_draw = 0.0 W, delta_wh = 0.00 Wh. All thermal, battery, wear, weather, and acoustic timers freeze deterministically.
 * IDLE_ACTIVE (in-world, zero movement input): P_draw = 22.0 W continuous (0.3667 Wh/min, 0.00611 Wh/s).
-   * Full nominal 564.00 Wh to 120.00 Wh reserve (444.00 Wh delta): 20.18 hr (1,210.9 min, approx 7,265,455 ticks).
+   * Full nominal 564.00 Wh to 120.00 Wh reserve (444.00 Wh delta): 20.18 hr (1,210.9 min, 7,265,455 base ticks, rounded from 7,265,454.5).
    * Cold -15 C usable 383.52 Wh to 120.00 Wh reserve (263.52 Wh delta): 11.98 hr (718.7 min).
    * Reserve 120.00 Wh to abort floor 74.49 Wh (45.51 Wh delta): 2.07 hr (124.1 min).
    * Cold heater active outside Zone 0 safe perimeter (22.0 W + 18.0 W = 40.0 W, 0.6667 Wh/min): 383.52 Wh to 120.00 Wh reserve in 6.59 hr (395.3 min).

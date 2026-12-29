@@ -1638,6 +1638,19 @@ def check_regression_set(
         reasons: List[str] = []
         observed: Dict[str, Any] = {}
 
+        # GOV-A06: invalidate any regression case whose explicit assertion source and target are the same artifact
+        _src_raw = case.get("assertion_source") or assertion.get("source") or case.get("source")
+        _tgt_raw = case.get("target") or assertion.get("target") or case.get("slice_path") or case.get("path")
+        if _src_raw and _tgt_raw:
+            _src_norm = str(_src_raw).strip().replace("\\", "/").lstrip("./")
+            _tgt_norm = str(_tgt_raw).strip().replace("\\", "/").lstrip("./")
+            if _src_norm and _src_norm == _tgt_norm:
+                case_ok = False
+                reasons.append(f"GOV-A06 self_referential_regression_case: source and target both resolve to {_src_norm}")
+                results.append({"id": cid, "kind": kind, "status": "FAIL", "reasons": reasons, "observed": observed})
+                failed += 1
+                continue
+
         try:
             if kind in ("gm_kit_probe", "gm_kit_fixture", "gm_kit"):
                 if isinstance(case.get("fixture"), dict):

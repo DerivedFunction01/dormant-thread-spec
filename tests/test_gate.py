@@ -112,3 +112,40 @@ def test_per_slice_exit_reachability_gate():
     assert payload["status"] == "PASS"
     assert payload["total_slices"] >= 6
     assert payload["unreachable_slices"] == []
+
+
+def test_loop_config_prop_chk_03_bounds():
+    cfg = load(ROOT / "loop" / "config.json")
+    bounds = cfg.get("bounds")
+    assert isinstance(bounds, dict), "loop/config.json missing bounds block (INTAKE-11-4)"
+    assert bounds["slice_01_dag_edge_floor"] >= 9
+    assert bounds["slice_01_min_nodes"] >= 4
+    assert bounds["max_unmitigated_failure_modes_per_slice"] == 0
+    assert bounds["max_unbounded_emergent_interactions_per_slice"] == 0
+    s1 = load(ROOT / "data" / "slices" / "slice_01_act1_opening.json")
+    assert len(s1.get("verbs_and_transitions", [])) >= bounds["slice_01_dag_edge_floor"]
+    assert len(s1.get("scenes_and_nodes", [])) >= bounds["slice_01_min_nodes"]
+
+
+def test_regression_set_rejects_self_referential_source_target():
+    import tempfile
+    sys.path.insert(0, str(ROOT / "sim"))
+    import dt_sim_validator as dtv  # noqa: E402
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as tf:
+        json.dump({
+            "cases": [{
+                "id": "SYNTH-SELF-REF",
+                "kind": "text_guard",
+                "assertion_source": "docs/instances/pillar_breadth_audit.json",
+                "path": "docs/instances/pillar_breadth_audit.json",
+                "assertion": {"must_contain": ["genshin_bar"]},
+            }]
+        }, tf)
+        tmp_path = tf.name
+    try:
+        res = dtv.check_regression_set(tmp_path, fixture_root=str(ROOT))
+        assert res["status"] != "PASS", f"Expected FAIL on self-referential case, got {res}"
+        assert res["failed"] == 1
+        assert any("GOV-A06" in r for r in res["cases"][0]["reasons"])
+    finally:
+        Path(tmp_path).unlink(missing_ok=True)

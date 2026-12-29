@@ -101,5 +101,13 @@
     "creatures": "every_24_rounds",
     "storyline_graph": "every_12_rounds",
     "vertical_slices": "on_sim_change"
+  },
+  "bounds": {
+    "source_ticket": "INTAKE-11-4",
+    "prop_id": "PROP-CHK-03",
+    "slice_01_dag_edge_floor": 9,
+    "slice_01_min_nodes": 4,
+    "max_unmitigated_failure_modes_per_slice": 0,
+    "max_unbounded_emergent_interactions_per_slice": 0
   }
 }

@@ -793,7 +793,7 @@ Strict Target Predicate and Mundane Rejection:
 * Predicate: (has_active_mana_core == true) OR (is_biological_living == true).
 * Mundane inorganic targets fail with ERR_RELIC_TARGET_MUNDANE, effect = 0.00, while still incurring 10% probe drain and full LF 100 Hz magnetic induction leak.
 Dual-Band Shielding Hardware Specification:
-* Unlined Baseline (thin Al Faraday foil only): blocks HF E-field (400 MHz to 40 GHz, >85 dB) ONLY; Cu skin depth at 100 Hz is approximately 6.6 mm, leaving 100% LF 100 Hz magnetic induction leak, +4.0 W continuous waste heat, and max 3 pulses per Dock Cold Scrub.
+* Unlined Baseline (thin Al Faraday foil only): blocks HF E-field (400 MHz to 40 GHz, >85 dB) ONLY; Cu skin depth at 100 Hz is 6.61 mm (rho_Cu = 0.01724 ohm*mm^2/m at 20 C), leaving 100% LF 100 Hz magnetic induction leak, +4.0 W continuous waste heat, and max 3 pulses per Dock Cold Scrub.
 * Mu-Metal / Ferrite Sleeve Liner: reduces LF 100 Hz amplitude to 12% (-18.42 dB = 20 * log10(0.12)), adds +1.80 kg liner mass (6.20 kg continuous safe / 12.20 kg burst remaining), adds +5.2 W continuous waste heat under the -25% Faraday cooling derate (0.75x multiplier), and raises limit to 6 pulses per Dock Cold Scrub (2.0x).
 * Combined Dual Mitigation (Opto-Isolator + Mu-Metal Liner): 0.42 + 1.80 = 2.22 kg total mitigation mass, leaving 5.78 kg continuous safe (11.78 kg burst) payload on the Prime Body.
 Scrub and Lockout Guard:

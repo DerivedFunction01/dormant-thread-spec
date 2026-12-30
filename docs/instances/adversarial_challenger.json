@@ -68,5 +68,34 @@
       "physics_parity": "g_local = 9.81 m/s^2 (never 9.42 m/s^2); rho_0 = 1.225 kg/m^3 (never 1.18 kg/m^3); Prime Body shielded dry mass = 37.86 kg (bipedal humanoid, ADR-002)",
       "power_boundary": "12.0 W Zone 0 outpost watchdog rail + 4.0 to 6.0 W starter seed lockbox heater = 16.0 to 18.0 W total inside 19.66 W 35-yr NASA MMRTG floor (distinct from <= 1.5 W Prime Body rad-hard MCU watchdog); -0.5 W parasitic cap"
     }
+  },
+  {
+    "against": "1f7f3beafc641607c60c94212f4e4e29aa144e82617c934f1c594efe60af5a1b",
+    "anchor": {
+      "item": "promotion-unanimity-and-severity-floor",
+      "module": "SKILL.md"
+    },
+    "anchor_line": 37,
+    "basis": "ledger/defects.jsonl GOV-B28 (META-ANALYSIS-CHECKLIST-RULESET Doc B section 5.1) and loop/config.json",
+    "kind": "augment-item",
+    "repaired_by_ticket": "GOV-B28",
+    "sentinel": "**Verdict.**",
+    "status": "implemented-unverified",
+    "summary": "Promotion condition enforcing panel unanimity and blanket zero-P0/zero-P1 severity floor across every challenger seat",
+    "value": {
+      "dissent_effect": "any single non-pass seat or unresolved P0/P1 finding blocks baseline promotion",
+      "loop_config_binding": "severity floor policy pairs with loop/config.json; programme promotion requires unanimous pass/pass-with-notes and zero open P0 or P1 findings",
+      "max_open_p0": 0,
+      "max_open_p1": 0,
+      "non_independent_block": true,
+      "panel_unanimity_required": true,
+      "verdict_closed_set": [
+        "pass",
+        "pass with notes",
+        "blocked-unverified",
+        "diverging",
+        "non-independent"
+      ]
+    }
   }
 ]

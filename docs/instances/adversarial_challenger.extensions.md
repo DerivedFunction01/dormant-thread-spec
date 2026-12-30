@@ -25,3 +25,11 @@ Anchor module: SKILL.md
 Anchor item: wrong-if
 State: overridden
 Candidate core matches: SKILL.md:19
+
+## Promotion condition enforcing panel unanimity and blanket zero-P0/zero-P1 severity floor across every challenger seat
+
+Kind: augment-item
+Anchor module: SKILL.md
+Anchor item: promotion-unanimity-and-severity-floor
+State: overridden
+Candidate core matches: SKILL.md:37

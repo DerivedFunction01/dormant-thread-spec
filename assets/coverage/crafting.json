@@ -1,4 +1,230 @@
 {
   "class_id": "crafting",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "recipe_tier": "IMPROVISED",
+        "failure_mode": "SAFE_WASTE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "IMPROVISED",
+        "failure_mode": "DEGRADED_OUTPUT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "IMPROVISED",
+        "failure_mode": "HAZARD_RELEASE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "IMPROVISED",
+        "failure_mode": "PARTIAL_DISCOVERY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "IMPROVISED",
+        "failure_mode": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "FIELD",
+        "failure_mode": "SAFE_WASTE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "FIELD",
+        "failure_mode": "DEGRADED_OUTPUT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "FIELD",
+        "failure_mode": "HAZARD_RELEASE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "FIELD",
+        "failure_mode": "PARTIAL_DISCOVERY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "FIELD",
+        "failure_mode": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "BENCH",
+        "failure_mode": "SAFE_WASTE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "BENCH",
+        "failure_mode": "DEGRADED_OUTPUT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "BENCH",
+        "failure_mode": "HAZARD_RELEASE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "BENCH",
+        "failure_mode": "PARTIAL_DISCOVERY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "BENCH",
+        "failure_mode": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "MASTERWORK",
+        "failure_mode": "SAFE_WASTE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "MASTERWORK",
+        "failure_mode": "DEGRADED_OUTPUT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "MASTERWORK",
+        "failure_mode": "HAZARD_RELEASE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "MASTERWORK",
+        "failure_mode": "PARTIAL_DISCOVERY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "MASTERWORK",
+        "failure_mode": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "OPEN_FORM_EXT",
+        "failure_mode": "SAFE_WASTE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "OPEN_FORM_EXT",
+        "failure_mode": "DEGRADED_OUTPUT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "OPEN_FORM_EXT",
+        "failure_mode": "HAZARD_RELEASE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "OPEN_FORM_EXT",
+        "failure_mode": "PARTIAL_DISCOVERY"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "recipe_tier": "OPEN_FORM_EXT",
+        "failure_mode": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

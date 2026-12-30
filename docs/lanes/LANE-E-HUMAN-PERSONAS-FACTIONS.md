@@ -750,7 +750,7 @@ Hygiene Self-Check
 * Em-dashes: 0. En-dashes: 0. Middots: 0. Unicode bullets: 0. Vertical pipes: 0. Triple-dash horizontal rules: 0.
 * Hardcoded stop dates: 0. Runtime LLM: 0. Visuals/audio: 0. Act 1 sapients: 0.
 * Register transitions queued strictly as implemented-unverified in CHALLENGE-LOG.
-End of LANE-E-V7-ADDENDUM-DT-SRX19-01-E06.md
+End of Addendum Block v7 (DT-SRX19-01-E06; LANE-E continues through line 1555 below; mid-file EOF sentinel updated by extra_builder_1, implemented_unverified).
 Part IV: Consolidated v8 Patch Addendum (Sections 13 to 15, DT-DISC-N03, O01, O02)
 LANE-E V8 Addendum: Human Personas & Factions (DT-DISC-N03, DT-DISC-O01, DT-DISC-O02) (v8.9, Snapshot 141, 2026-12-26)
 * Lane Scope: Cluster E, Lane E (Human Personas & Factions)
@@ -1157,7 +1157,7 @@ Section 34: Snapshot 129 Cluster E Slices for DT-PROG-08 and Sibling Continuity 
 * Act 2+ settlements adjacent to the 5 Zone 2 to 6 shortcuts (Z3_RUIN07_CAGE, Z2_TERRACE_WINCH, Z4_GORGE_ZIPTETHER, Z5_CAUSEWAY_SLUICE, Z6_LIMESTONE_HOIST) recognize mastered-route transit (3500 bps haul floor, 10-cycle 6.0 Wh maintenance sink) for deterministic upkeep compliance. Unmaintained shortcuts trigger a polite guild notice before any access restriction applies.
 34.4 DT-REQ-09 (P3, Sibling Slice, zero row-level double-count): Hygiene, Living-Doc MIME, and SSOT Pointer Check
 * Updated in-place (v8.7 to v8.8) with zero duplicate .md uploads, zero deletions, zero banned separators, and all sibling Drive IDs routed strictly through README-INDEX (retired-drive-doc).
-End of LANE-E-V8-ADDENDUM-DT-DISC-N03-O01-O02.md.
+End of Addendum Block v8 (DT-DISC-N03-O01-O02; LANE-E continues through line 1555 below; mid-file EOF sentinel updated by extra_builder_1, implemented_unverified).
 35. DT-SRX30-01 (P2, Cluster E / LANE-E Slice): Custodial Vault Governance, Depositor Ownership, and Non-Salvage Norms (v8.9, Snapshot 141)
 * Status: implemented-unverified (final missing Narrative Cluster E slice completing A + B + E; zero self-closure; queued for :25/:55 Independent Narrative Verifier). Pre-code specification only; zero runtime LLM calls; Act 1 strictly zero-sapient.
 * Source Anchor: Verified against SOURCE-VERIFY-AUDIT-30 (9/9 supported, Snapshot 125) and synced to LANE-A v20 Sec 21, LANE-M v21 Sec 23, and LANE-B v8.9 Sec 14.26.2.

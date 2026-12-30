@@ -1,4 +1,275 @@
 {
   "class_id": "civil_engineering",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "structure_class": "SHELTER",
+        "integrity_state": "INTACT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SHELTER",
+        "integrity_state": "WEATHERED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SHELTER",
+        "integrity_state": "DAMAGED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SHELTER",
+        "integrity_state": "RUINED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SHELTER",
+        "integrity_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SPAN_CROSSING",
+        "integrity_state": "INTACT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SPAN_CROSSING",
+        "integrity_state": "WEATHERED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SPAN_CROSSING",
+        "integrity_state": "DAMAGED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SPAN_CROSSING",
+        "integrity_state": "RUINED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "SPAN_CROSSING",
+        "integrity_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "CONDUIT",
+        "integrity_state": "INTACT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "CONDUIT",
+        "integrity_state": "WEATHERED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "CONDUIT",
+        "integrity_state": "DAMAGED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "CONDUIT",
+        "integrity_state": "RUINED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "CONDUIT",
+        "integrity_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "RETAINING",
+        "integrity_state": "INTACT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "RETAINING",
+        "integrity_state": "WEATHERED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "RETAINING",
+        "integrity_state": "DAMAGED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "RETAINING",
+        "integrity_state": "RUINED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "RETAINING",
+        "integrity_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "FORTIFICATION",
+        "integrity_state": "INTACT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "FORTIFICATION",
+        "integrity_state": "WEATHERED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "FORTIFICATION",
+        "integrity_state": "DAMAGED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "FORTIFICATION",
+        "integrity_state": "RUINED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "FORTIFICATION",
+        "integrity_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "OPEN_FORM_EXT",
+        "integrity_state": "INTACT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "OPEN_FORM_EXT",
+        "integrity_state": "WEATHERED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "OPEN_FORM_EXT",
+        "integrity_state": "DAMAGED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "OPEN_FORM_EXT",
+        "integrity_state": "RUINED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "structure_class": "OPEN_FORM_EXT",
+        "integrity_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

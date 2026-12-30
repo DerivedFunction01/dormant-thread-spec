@@ -1,4 +1,275 @@
 {
   "class_id": "bestiary",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "threat_tier": "AMBIENT",
+        "biome_affinity": "TEMPERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "AMBIENT",
+        "biome_affinity": "ALPINE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "AMBIENT",
+        "biome_affinity": "ARID"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "AMBIENT",
+        "biome_affinity": "SUBTERRANEAN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "AMBIENT",
+        "biome_affinity": "WETLAND"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "AMBIENT",
+        "biome_affinity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPPORTUNISTIC",
+        "biome_affinity": "TEMPERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPPORTUNISTIC",
+        "biome_affinity": "ALPINE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPPORTUNISTIC",
+        "biome_affinity": "ARID"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPPORTUNISTIC",
+        "biome_affinity": "SUBTERRANEAN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPPORTUNISTIC",
+        "biome_affinity": "WETLAND"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPPORTUNISTIC",
+        "biome_affinity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "TERRITORIAL",
+        "biome_affinity": "TEMPERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "TERRITORIAL",
+        "biome_affinity": "ALPINE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "TERRITORIAL",
+        "biome_affinity": "ARID"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "TERRITORIAL",
+        "biome_affinity": "SUBTERRANEAN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "TERRITORIAL",
+        "biome_affinity": "WETLAND"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "TERRITORIAL",
+        "biome_affinity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "APEX",
+        "biome_affinity": "TEMPERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "APEX",
+        "biome_affinity": "ALPINE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "APEX",
+        "biome_affinity": "ARID"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "APEX",
+        "biome_affinity": "SUBTERRANEAN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "APEX",
+        "biome_affinity": "WETLAND"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "APEX",
+        "biome_affinity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPEN_FORM_EXT",
+        "biome_affinity": "TEMPERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPEN_FORM_EXT",
+        "biome_affinity": "ALPINE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPEN_FORM_EXT",
+        "biome_affinity": "ARID"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPEN_FORM_EXT",
+        "biome_affinity": "SUBTERRANEAN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPEN_FORM_EXT",
+        "biome_affinity": "WETLAND"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "threat_tier": "OPEN_FORM_EXT",
+        "biome_affinity": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

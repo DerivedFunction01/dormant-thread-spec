@@ -1,4 +1,275 @@
 {
   "class_id": "combat",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "engagement_mode": "STEALTH_AVOID",
+        "detection_state": "UNSEEN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "STEALTH_AVOID",
+        "detection_state": "SUSPICIOUS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "STEALTH_AVOID",
+        "detection_state": "ALERTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "STEALTH_AVOID",
+        "detection_state": "COMMITTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "STEALTH_AVOID",
+        "detection_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "AMBUSH",
+        "detection_state": "UNSEEN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "AMBUSH",
+        "detection_state": "SUSPICIOUS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "AMBUSH",
+        "detection_state": "ALERTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "AMBUSH",
+        "detection_state": "COMMITTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "AMBUSH",
+        "detection_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_SKIRMISH",
+        "detection_state": "UNSEEN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_SKIRMISH",
+        "detection_state": "SUSPICIOUS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_SKIRMISH",
+        "detection_state": "ALERTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_SKIRMISH",
+        "detection_state": "COMMITTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_SKIRMISH",
+        "detection_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "ATTRITION",
+        "detection_state": "UNSEEN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "ATTRITION",
+        "detection_state": "SUSPICIOUS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "ATTRITION",
+        "detection_state": "ALERTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "ATTRITION",
+        "detection_state": "COMMITTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "ATTRITION",
+        "detection_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "RETREAT",
+        "detection_state": "UNSEEN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "RETREAT",
+        "detection_state": "SUSPICIOUS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "RETREAT",
+        "detection_state": "ALERTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "RETREAT",
+        "detection_state": "COMMITTED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "RETREAT",
+        "detection_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_FORM_EXT",
+        "detection_state": "UNSEEN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_FORM_EXT",
+        "detection_state": "SUSPICIOUS"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_FORM_EXT",
+        "detection_state": "ALERTED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_FORM_EXT",
+        "detection_state": "COMMITTED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "engagement_mode": "OPEN_FORM_EXT",
+        "detection_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

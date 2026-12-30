@@ -639,11 +639,11 @@
         "register": "quiet_awe_after_attrition",
         "physical_cues": [
           "Thermal-vent sulfur smell gives way to pine resin and wet woodsmoke across the Zone 4 ridge.",
-          "Boot tread impressions in thawed mud—heeled leather, not lugged rubber—bracket a shallow ring of white ash.",
-          "Two hand-turned stakes support a cooling iron kettle; the water inside is still above ambient by roughly twelve degrees.",
+          "Boot tread impressions in thawed mud (heeled leather, not lugged rubber) bracket a shallow ring of white ash.",
+          "Two hand-turned stakes support a cooling iron kettle; the water inside is still above ambient by 12 degrees Celsius nominal.",
           "Beyond the treeline, a brass-toned bell rings twice on an irregular human interval instead of a mechanical crystal clock."
         ],
-        "prose_scene": "At the crest above the scree, the wind drops and the passive stereo pair stops logging pure basalt. Forty paces downslope, a flattened ring of river stones holds a gray crust of birch ash still warm enough to lift a thin shimmer in the cold-soak lens. The biped lowers both articulated arms out of climb posture and stalls its stride beside a pair of heel-cut tracks pressed into wet clay—too narrow for fauna, too even for a scavenger drag. No radio beacon answers the ping. No precursor relay clicks back. Only woodsmoke drifting uphill through the spruce, and, far down the ravine, the deliberate double stroke of a bronze bell struck by a hand that does not run on quartz.",
+        "prose_scene": "At the crest above the scree, the wind drops and the passive stereo pair stops logging pure basalt. Forty paces downslope, a flattened ring of river stones holds a gray crust of birch ash still warm enough to lift a thin shimmer in the cold-soak lens. The biped lowers both articulated arms out of climb posture and stalls its stride beside a pair of heel-cut tracks pressed into wet clay: too narrow for fauna, too even for a scavenger drag. No radio beacon answers the ping. No precursor relay clicks back. Only woodsmoke drifting uphill through the spruce, and, far down the ravine, the deliberate double stroke of a bronze bell struck by a hand that does not run on quartz.",
         "handoff_contract": {
           "sets_flag": "act_2_boundary_crossed == true",
           "prime_body_invariant": "two_arm_humanoid_mana_inert_start",

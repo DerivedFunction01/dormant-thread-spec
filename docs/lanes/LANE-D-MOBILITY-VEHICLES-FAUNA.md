@@ -126,7 +126,7 @@ Every movement option below specifies:
    * State 2 (Graded Compacted Dirt Road, RASSOR blade/drum pass): Wheels C_rr = 0.040 to 0.045, sinkage 0 to 5 mm, abrasion wear -75%; cost 680 nominal Wh/100 m (RASSOR excavator at 2.5 kW * 0.27 hr) + 1.5 hr work, OR 450 kg imported gravel ballast if swampy Zone 5 substrate.
    * State 3 (Flagstone / Sintered Brick Paved Road, Zone 6 / Outpost arterial): Wheels C_rr = 0.025 to 0.035, zero mud sinkage; cost 1,200 nominal kg stone/sintered brick + mortar + 4.5 hr labor + 350 Wh mixer/roller draw.
 * Acoustic Signature During Construction: State 1 = 62 dB (quiet hand-pry); State 2 = 82 dB (excavator drum/blade); State 3 = 88 dB (ramming/sintering).
-* ROI Threshold (Wheeled Rover 125 kg): Upgrading 1 km of Zone 1 wash (C_rr 0.09 -> 0.04) saves 22.0 Wh/km nominal; break-even on a 6.8 kWh State 2 grading investment occurs at 309.1 km of cumulative transit (or ~110 km with a 552 kg Warthog-class hauler).
+* ROI Threshold (Wheeled Rover 125 kg): Upgrading 1 km of Zone 1 wash (C_rr 0.09 -> 0.04) saves 22.0 Wh/km nominal; break-even on a 6.8 kWh State 2 grading investment occurs at 309.1 km of cumulative transit (or 110 km nominal with a 552 kg Warthog-class hauler).
 * Act Unlock: State 1 Early Act 1; State 2 Mid/Late Act 1 (after Zone 3 RASSOR salvage); State 3 Act 2 (mason collaboration / sintered brick kiln).
 2. Mechanical Vehicles and Haulers (GAP-28, GAP-30)
 2.1 Compact Electric Utility Rover: Clearpath Husky A200-class [CORE]

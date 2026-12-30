@@ -5,9 +5,12 @@
       "item": "stale-handwaves-become-defects",
       "module": "SKILL.md"
     },
+    "anchor_line": 20,
     "basis": "tasks/SHARED-CONTRACT.md and ledger/defects.jsonl active repo workflow",
     "kind": "declare",
+    "repaired_by_ticket": "UNBLOCK-INST-01",
     "sentinel": "**Stale handwaves become defects.**",
+    "status": "implemented-unverified",
     "summary": "Dormant Thread blocker-age bounds, addendum merge ceiling, and handwave deferral SLA",
     "value": {
       "addendum_merge_ceiling_per_base_module": 0,
@@ -23,9 +26,12 @@
       "item": "probes-run-in-classes",
       "module": "SKILL.md"
     },
-    "basis": "tasks/SHARED-CONTRACT.md (G-SCOPE-01) and docs/canonical-form.md",
+    "anchor_line": 18,
+    "basis": "tasks/SHARED-CONTRACT.md (G-SCOPE-01), docs/canonical-form.md, docs/expansion.md, loop/config.json, and assets/seeds.json",
     "kind": "augment-item",
+    "repaired_by_ticket": "UNBLOCK-INST-01",
     "sentinel": "**The probes run in classes, routed to their owners.**",
+    "status": "implemented-unverified",
     "summary": "Anti-Facade Ending Gate, Thin-Worldbuilding Gate, scope exclusion, and addendum-debt redesign trigger",
     "value": {
       "anti_facade_ending_gate": "FAIL and REOPEN ending tickets (E1..E4, SOLO_INTACT, abort_scuttle, DT-END-DEPTH-01) unless divergence is proven across lives/deaths, polity/order survival, permanent hardware/memory/magic capability loss or transformation, and cumulative player-decision locks/unlocks",
@@ -39,7 +45,7 @@
         "unmerged addenda per base module >= 2"
       ],
       "scope_exclusions": "G-SCOPE-01 excludes visual assets, audio assets, and production code",
-      "thin_worldbuilding_gate": "HARD FAIL skeletal/1-line stubs or abstract-only schemas lacking concrete authored content against the Three-Game Pre-Code Design Bar (docs/instances/pillar_breadth_audit.json)"
+      "thin_worldbuilding_gate": "HARD FAIL skeletal/1-line stubs or abstract-only schemas lacking concrete authored content against the canonical expansion bar (docs/expansion.md, loop/config.json) and active benchmark seeds in assets/seeds.json (SEED-BOTW-CAPTURED-MEMORIES, SEED-SUBNAUTICA-DATABANK, SEED-FRIEREN-CORE, SEED-MUSHOKU-TENSEI-CORE); former FOUR-GAME-PRE-CODE-DESIGN-BAR-RETIRED in docs/instances/pillar_breadth_audit.json was retired under UNBLOCK-INST-04"
     }
   },
   {
@@ -48,11 +54,15 @@
       "item": "wrong-if",
       "module": "SKILL.md"
     },
-    "basis": "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md, docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md, and sim/dormant_thread_ssot.py",
+    "anchor_line": 19,
+    "basis": "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md, docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md, assets/constants.json, and sim/dormant_thread_ssot.py",
     "kind": "augment-item",
+    "repaired_by_ticket": "UNBLOCK-INST-01",
     "sentinel": "**Every load-bearing clause carries its wrong-if.**",
+    "status": "implemented-unverified",
     "summary": "Dormant Thread canonical constant and component-boundary wrong-if parity checks",
     "value": {
+      "basis_note": "Full physics and power constants (9.81, 1.225, 37.86, 12.0, 4.0 to 6.0, 19.66, 1.5, -0.5) are carried in LANE-A and LANE-M; starter seed lockbox cargo bounds (outer_mass_kg=20.0, inner_vial_mass_kg=1.4) are additionally asserted in assets/constants.json and sim/dormant_thread_ssot.py",
       "cargo_boundary": "20.0 kg nominal insulated starter seed lockbox enclosing 1.4 kg inner starter seed vial",
       "drift_tag": "DRIFT-CONST-MISMATCH (or UNVERIFIED_TOOL_BLOCKED if Python execution is unavailable)",
       "physics_parity": "g_local = 9.81 m/s^2 (never 9.42 m/s^2); rho_0 = 1.225 kg/m^3 (never 1.18 kg/m^3); Prime Body shielded dry mass = 37.86 kg (bipedal humanoid, ADR-002)",

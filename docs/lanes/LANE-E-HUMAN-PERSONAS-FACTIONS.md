@@ -1547,4 +1547,9 @@ RED_FORD_MARCH Named External Polity Adjuncts (role_tier: EXTERNAL_POLITY_ADJUNC
   - core_contradiction: Enforces Banner-Vow anti-smuggling confiscation rules by day while trading off-book iron flare parts for medicine destined for her garrison's winter infirmary.
   - memory_pruning_stake: Linked to EP-SLOT-04 ring-buffer cap; surrogate fallback -> NPC_CARAVAN_FACTOR_TOWN07 (seasonal escrow) -> NPC_RF_CAPTAIN_VANE.
 
-Roster Count Note: 15 canonical CORE/OPT primary personas (Sec 10) + 4 Regional Resident Adjuncts (Sec 36.3) + 2 External Polity Adjuncts (RED_FORD_MARCH, Sec 36.7) = 21 named entries; zero conflict with Sec 10 KIT-01..05 15-persona primary count and zero retired Conflict Triangle aliases.
+Reed Archive Circle Named Tribunal Adjunct (role_tier: TRIBUNAL_ADJUNCT, INTAKE-15-11 parity with LANE-K Sec 38.2 and LANE-L):
+* NPC_VERENA_COIL (Senior Keeper Verena Coil, Reed Archive Circle / QST-FCT-ARCHIVE, Y-26 Schouw Audit tribunal proctor and legal witness): Presides alongside Master Lyren Orlov and Pell Ashbrook on Docket CA-Y26-FOL4 (LANE-E line 1314) and guards reading-cloister custody protocol (LANE-L DT-WLD-KNOW-01-P3 and DT-WLD-MAGIC-01-P2).
+  - field_proxy_fallback: Outside the Y-26 tribunal, NPC_LYREN_ORLOV serves as her field proxy so cross-lane scenes never inflate the 15-persona daily simulation cast or soft-lock archive inquiries.
+  - status: implemented_unverified (extra_builder_1, 2026-12-29; awaiting independent verifier closure).
+
+Roster Count Note: 15 canonical CORE/OPT primary personas (Sec 10) + 4 Regional Resident Adjuncts (Sec 36.3) + 2 External Polity Adjuncts (RED_FORD_MARCH, Sec 36.7) + 1 Tribunal Adjunct (NPC_VERENA_COIL, Reed Archive Circle) = 22 named entries; zero conflict with Sec 10 KIT-01..05 15-persona primary count and zero retired Conflict Triangle aliases.

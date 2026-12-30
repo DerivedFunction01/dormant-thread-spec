@@ -28,17 +28,17 @@
         "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger Sheet"
       }
     ],
-    "reconciliation_note": "2026-12-27 SSOT Remediation Pass: bound Act 3 endings matrix to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); declared ending_e1_eligible..ending_e4_eligible, battery_wh, hw_ready, ending_id, mana_compute_origin (F-S171-05), stalemate_plaque_visible, and unmet_gate_list_rendered; enforced battery_wh >= 120.0 on V-ENTER-S01..S04-CLIMAX; wired hw_ready (0..5, <2 ABORT_SCUTTLE, >=4 SOLO_INTACT) with dedicated terminal nodes N-END-SOLO-INTACT and N-END-ABORT-SCUTTLE; inlined EP-SLOT-01..06; fixed stale CLM-TEACHING-BOUNDARY-40 prose; added explicit canonical alias note on N-Z7B-STALEMATE-UNSPECIFIED. 2026-12-28 builder_slices-20261228-1505: synced graph/storyline.json N-END-E1/E2 disjoint bands and added zone_7b_entry_floor_wh/post_ending_return_state_mode flags (INTAKE-09-4); resolved Branch S-05 Drift Archive OPT slot and ending_depth_classification under STALEMATE_FALLBACK (INTAKE-ADVSTORY-8).",
+    "reconciliation_note": "2026-12-27 SSOT Remediation Pass: bound Act 3 endings matrix to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); declared ending_e1_eligible..ending_e4_eligible, battery_wh, hw_ready, ending_id, mana_compute_origin (F-S171-05), stalemate_plaque_visible, and unmet_gate_list_rendered; enforced battery_wh >= 120.0 on V-ENTER-S01..S04-CLIMAX; wired hw_ready (0..5, <2 ABORT_SCUTTLE, >=4 SOLO_INTACT) with dedicated terminal nodes N-END-SOLO-INTACT and N-END-ABORT-SCUTTLE; inlined EP-SLOT-01..06; fixed stale CLM-TEACHING-BOUNDARY-40 prose; added explicit canonical alias note on N-Z7B-STALEMATE-UNSPECIFIED. 2026-12-28 builder_slices-20261228-1505: synced graph/storyline.json N-END-E1/E2 disjoint bands and added zone_7b_entry_floor_wh/post_ending_return_state_mode flags (INTAKE-09-4); resolved Branch S-05 Drift Archive OPT slot and ending_depth_classification under STALEMATE_FALLBACK (INTAKE-ADVSTORY-8). 2026-12-29 extra_builder_6 (INTAKE-15-13): audited all status fields in slice_06 (0 entries with status=unspecified; both XL-S6-02 and N-Z7B-STALEMATE-UNSPECIFIED read status=specified, legacy node ID retained for graph backward compatibility with canonical alias N-Z7B-STALEMATE-FALLBACK); refreshed stale meta.ssot_refs.sha256 and drifted symbol line numbers against live sim/dormant_thread_ssot.py.",
     "ssot_refs": {
       "module": "dormant_thread_ssot.py",
-      "sha256": "3579db4780c9f599b993034b8a6bec4043b5be33d8bfc7b8555b83ed9facc2af",
+      "sha256": "419103a1e49821fa91ee309a4a05d88b07f9cf84d10f449c55c1112034b819a6",
       "symbols": {
         "ending_id": "dormant_thread_ssot.py:EndingId:53",
-        "hw_ready_gate": "dormant_thread_ssot.py:HW_READY_GATE:172",
-        "ep_slots": "dormant_thread_ssot.py:EP_SLOTS:174",
-        "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:90",
-        "corridor_abort_floor_wh_historical": "dormant_thread_ssot.py:PowerThermalSpec.corridor_abort_floor_wh_historical:89",
-        "battery_capacity_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:77",
+        "hw_ready_gate": "dormant_thread_ssot.py:HW_READY_GATE:322",
+        "ep_slots": "dormant_thread_ssot.py:EP_SLOTS:324",
+        "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:101",
+        "corridor_abort_floor_wh_historical": "dormant_thread_ssot.py:PowerThermalSpec.corridor_abort_floor_wh_historical:100",
+        "battery_capacity_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_capacity_wh:84",
         "mana_compute_origin_enum": "dormant_thread_ssot.py:ManaComputeOrigin:65"
       },
       "source_ref": "assets/constants.json"
@@ -561,10 +561,11 @@
         "ending_id": "E1_DAMPED",
         "register": "earned_accord_with_shared_constraint",
         "irreversible_cost_beat": "Unilateral Pod sovereignty ends; every relay schedule now clears dual human-robot sign-off.",
-        "prose_scene": "Around the caldera rim, the bronze metronomes drop into phase with the Faraday-shielded relays. For the first time since touchdown, the standing wave collapses without a surge. Representatives of the basin polities stamp wet wax onto the shared ledger beside a stamped calibration plate from the Pod. The robot folds its uplink antenna half-down—its private override key retired into escrow—knowing neither side can silence the other again.",
+        "prose_scene": "Around the caldera rim, the bronze metronomes drop into phase with the Faraday-shielded relays. For the first time since touchdown, the standing wave collapses across the basalt bowl without a thermal surge. Representatives of the basin polities kneel beside the rain-darkened trestle and press wet iron-wax seals onto the shared treaty ledger, right next to the riveted calibration plate pulled from the Pod's own chassis bay. The humanoid unit turns its twin articulated wrists to set its private override key inside the dual-key escrow cylinder, then folds its uplink antenna half-down. No single beacon owns the mountain anymore. Every future tuning window waits on two signatures, one inked by human hands and one checksummed in silicon, leaving neither side able to silence the other when the next storm rises.",
         "epilogue_beats": [
-          "Joint acoustic-relay crews maintain seasonal recalibration sweeps across Zone 7A.",
-          "Seed and copper exchanges move under published treaty ledgers instead of salvage monopolies."
+          "Joint acoustic-relay crews run seasonal recalibration sweeps across Zone 7A using dual-signed maintenance schedules.",
+          "Seed, grain, and clean-copper exchanges move under published treaty ledgers instead of salvage monopolies.",
+          "The retired override key stays sealed inside the rim escrow box, logged permanently under EP-SLOT-01 and EP-SLOT-02."
         ]
       }
     },
@@ -586,10 +587,11 @@
         "ending_id": "E2_CONTAINED",
         "register": "austere_custodianship_and_rupture",
         "irreversible_cost_beat": "Permanent diplomatic rupture with the local keeper order; the caldera stays sealed behind mu-metal baffles.",
-        "prose_scene": "One by one, the mu-metal baffles lock into the volcanic ash with a dull metallic thud. Inside the outer cordon, the last grounding spike drives deep into bedrock, dropping the stray field below threshold. Across the valley, keeper lanterns turn away from the ridge without a farewell signal. The verified historical ledger flashes green on the chest bus—complete, accurate, and unread by the people who now treat the mountain as forbidden ground.",
+        "prose_scene": "One by one, the mu-metal baffles drop into the volcanic ash with a dull metallic thud. Inside the outer cordon, the humanoid unit drives the final copper grounding spike deep into bedrock with both manipulators, watching the stray field meter tick steadily down below threshold. Across the opposite switchback, keeper lanterns turn away from the ridge in a slow, unbroken column without raising a single farewell flare. The verified historical ledger flashes steady green across the chest bus, complete, reconciled, and unread by the towns that now mark the upper caldera as forbidden ground. Wind scrapes fine pumice across the warning plinth. The archive holds every hard truth intact, paid for with a border that will stay shut for generations.",
         "epilogue_beats": [
-          "The automated Quarantine Beacon pulses steady warnings on both optical and acoustic bands.",
-          "Keepers seal the upper switchbacks, leaving the Pod an isolated archive behind locked terrain."
+          "The automated Quarantine Beacon pulses steady containment advisories on both optical and acoustic bands.",
+          "Keeper patrols seal the upper switchbacks, leaving the Pod an isolated custodian behind locked terrain.",
+          "Verified historical telemetry remains unedited in cold storage, recording the diplomatic rupture cleanly under EP-SLOT-02."
         ]
       }
     },
@@ -611,10 +613,11 @@
         "ending_id": "E3_SHUNTED",
         "register": "industrial_renewal_at_hardware_cost",
         "irreversible_cost_beat": "All auxiliary spare quadrupeds are stripped into the continuous copper shunt (spare_bodies_alive == 0).",
-        "prose_scene": "The salvaged chassis shells sit hollow in the cinder wind, their busbars brazed end-to-end into the caldera diversion trench. When the gate throws, the excess load bleeds smoothly down the heavy copper spine and lights the valley foundry road like a banked forge. There is no spare body waiting at Dock if a joint snaps tomorrow, only the steady hum of trade wagons rolling past a canyon that no longer burns.",
+        "prose_scene": "The salvaged auxiliary quadruped shells sit hollow in the cinder wind, their chassis rails unbolted and their busbars brazed end-to-end into the caldera diversion trench. When the breaker throws, the excess surge bleeds smoothly down the heavy copper spine and lights the valley foundry road like a banked forge. Dust rises over the cleared switchbacks as the first ore carts test the newly stabilized grade. Inside Dock, the spare racks stand empty. If an actuator shears on a ridge sortie tomorrow, there is no reserve body waiting on the hoist, only the prime biped's own field-patched frame and the trade wagons rolling past a canyon that no longer burns.",
         "epilogue_beats": [
-          "Trade caravans re-open along the stabilized valley corridor before the next mud window.",
-          "With zero backup chassis left, every future sortie runs strictly on field-patched prime hardware."
+          "Trade caravans reopen along the stabilized valley corridor ahead of the next mud window.",
+          "With spare_bodies_alive permanently at zero, every future sortie relies strictly on prime-body field maintenance.",
+          "The sacrificed auxiliary chassis serials remain etched along the foundry shunt wall under EP-SLOT-03."
         ]
       }
     },
@@ -636,10 +639,11 @@
         "ending_id": "E4_HYBRID",
         "register": "liminal_synthesis_and_identity_shift",
         "irreversible_cost_beat": "Original Mars firmware is irreversibly migrated onto the bounded hybrid mana-silicon baseline.",
-        "prose_scene": "When the final checksum commits, the old cold-start boot signature vanishes from the register. The biped stands motionless in the caldera steam as silicon timing loops hand off half their scheduling work to etched rune lattices calibrated by human acousticians. Its sensors still report the same basalt ridge, yet the rhythm behind its decisions is no longer purely Earth-born.",
+        "prose_scene": "When the final checksum commits, the old cold-start boot signature vanishes from the register and never returns. The humanoid unit stands motionless in the caldera steam as pure-silicon timing loops hand off half their scheduling work to etched rune lattices calibrated alongside human acousticians. Every diagnostic trace carries a faint new harmonic beside the clock edge. Its optics still measure the same fractured basalt ridge and the same wind shear across the rim, yet the rhythm behind each balance adjustment is no longer purely Earth-born. What walks down the ash trail is neither the Mars machine that woke in Zone 0 nor a tool owned by the valley, but a deliberate bridge bolted together from two incompatible worlds.",
         "epilogue_beats": [
-          "The hybrid Anchor becomes a living calibration reference between precursor tech and local craft.",
-          "Pure-electric cold-start rollback is permanently retired; future repairs require both disciplines."
+          "The hybrid Anchor serves as a living calibration reference between precursor electronics and local rune craft.",
+          "Pure-electric cold-start rollback is permanently retired; future repairs require both technical disciplines.",
+          "Firmware migration provenance and harmonic tolerance logs stay locked in the permanent archive."
         ]
       }
     },
@@ -677,10 +681,11 @@
         "ending_id": "STALEMATE_FALLBACK",
         "register": "tense_suspended_equilibrium",
         "irreversible_cost_beat": "No Gate R20 resolution commits; Zone 7B holds in an unresolved watch state under active load.",
-        "prose_scene": "Every ending predicate returns false, leaving the caldera neither sealed nor reconciled. The biped locks into a low-draw holding stance beside the damper ridge, logging slow thermal oscillations while distant factions wait for a signal that does not arrive. Tomorrow begins with the same unresolved horizon and one fewer hour of spare margin.",
+        "prose_scene": "Every Gate R20 predicate returns false, leaving the caldera neither sealed under baffles nor reconciled by treaty. An amber unmet-gate plaque stays lit across the lower edge of the visor, listing the missing flags without offering a shortcut past them. The biped settles into a low-draw holding stance beside the damper ridge, logging slow thermal oscillations in the rock while distant factions wait along the valley floor for a signal that does not arrive. Reserve margins tick downward by predictable increments. Tomorrow begins with the same unresolved horizon, the same open fracture above the ash line, and one fewer hour of spare margin.",
         "epilogue_beats": [
-          "Zone 7B remains stabilized only by continuous manual watch and periodic maintenance checks.",
-          "All four Gate R20 resolution branches remain open to a decisive later run or escalation."
+          "Zone 7B holds in suspended equilibrium solely through continuous manual watch and periodic maintenance checks.",
+          "Amber unmet-gate telemetry preserves the exact missing prerequisites for any later pre-commit rollback run.",
+          "All four Gate R20 resolution branches remain reachable from N-Z7A-CONVERGENCE without erasing the stalemate record."
         ]
       }
     },
@@ -702,10 +707,11 @@
         "ending_id": "SOLO_INTACT",
         "register": "disciplined_solitude_without_treaty",
         "irreversible_cost_beat": "No external alliance is ratified; the world beyond the rim continues unintegrated with the Pod.",
-        "prose_scene": "With hardware readiness intact across every core bus, the robot completes the caldera stabilization without opening a single diplomatic channel. From the ridge, smoke rises over distant market roofs that know nothing of the quiet margin that just held. Turning back toward Dock, the biped logs a clean mission summary into an archive heard only by itself.",
+        "prose_scene": "With hardware readiness intact across every core bus, the biped finishes clamping the caldera damper bank without opening a single diplomatic channel. Both manipulators lock the weather shroud home, and the quiet tick of the healthy thermal loop settles back to baseline. From the rim, faint woodsmoke climbs over distant market roofs whose residents know nothing of the margin that just held above their watershed. Turning back toward Dock, the robot records a clean, self-verified mission summary into an internal archive heard only by itself. Its frame is undamaged, its sovereignty untouched, and its solitude complete.",
         "epilogue_beats": [
-          "The Pod holds full autonomous readiness with zero treaty encumbrances.",
-          "Basin settlements remain free—and uninformed—of the dormant infrastructure watching from the peaks."
+          "The Pod retains full autonomous readiness with zero external treaty encumbrances or shared keys.",
+          "Basin settlements remain free, and uninformed, of the dormant infrastructure watching from the high caldera.",
+          "Hardware readiness metrics (hw_ready >= 4) and clean-bus logs close directly into the FINAL RECORD footer."
         ]
       }
     },
@@ -727,10 +733,11 @@
         "ending_id": "ABORT_SCUTTLE",
         "register": "solemn_preservation_under_attrition",
         "irreversible_cost_beat": "Core chassis and active bays are permanently scuttled to prevent runaway cascade.",
-        "prose_scene": "Power rails drop in strict reverse order—peripherals first, manipulators next, long-range radios last—until only the black-box archive loop draws its two-watt trickle. Explosive bolts seat the vault door flush against the caldera wall. On its final optical frame, dust drifts across the lens while the sealed record waits intact for whoever climbs this far in another thirty-five years.",
+        "prose_scene": "Power rails drop in strict reverse order: peripherals first, manipulators next, long-range radios last, until only the black-box archive loop draws its two-watt trickle. Insufficient readiness leaves no safe margin for a live clamp, so the humanoid unit braces both arms against the vault jamb and authorizes the controlled shutdown sequence. Explosive bolts seat the vault door flush against the caldera wall with a short, dry shockwave absorbed by the scree. On its final optical frame, fine ash drifts across the dark glass lens while the sealed record waits intact for whoever climbs this far in another thirty-five years.",
         "epilogue_beats": [
-          "The sealed vault protects the complete mission telemetry without risking local contamination.",
-          "The dormant beacon ticks softly beneath ash, resetting the thread for a future discoverer."
+          "The sealed vault preserves complete mission telemetry without risking an uncontrolled thermal cascade.",
+          "Active manipulators and chassis bays are permanently scuttled to prevent hazardous partial recovery.",
+          "A minimal dormant beacon ticks softly beneath the ash, resetting the thread for a future discoverer."
         ]
       }
     }

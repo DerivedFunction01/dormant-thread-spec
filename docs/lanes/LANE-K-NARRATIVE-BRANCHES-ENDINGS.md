@@ -1481,6 +1481,8 @@ Counterfactual Divergence Checks:
 
 ## 28.2 DT-BMK-09 (P2, Cluster D Narrative Slice): Modular Epilogue Convergence Slide Ledger
 
+> **[CANONICAL SUPERSESSION NOTE - INTAKE-15-5]**: Superseded as a standalone EP-SLOT-01..06 schema by Section 38.1 (Unified Canonical EP-SLOT-01..06 Schema); retained for historical trace only (implemented_unverified, extra_builder_1, 2026-12-29; awaiting independent verifier closure).
+
 
 Model Reference: Fallout: New Vegas modular slot-based epilogue architecture. Replaces combinatorial full-script endings with 6 deterministic, independently evaluated convergence slots executed across N-END-E1 to N-END-E4 after canonical ending precedence (E4 > E3 > E2 > E1, with SOLO_INTACT fallback when act_2_boundary_crossed == FALSE or solo route completes with zero surviving party companions).
 
@@ -2629,6 +2631,8 @@ Positive quest-architecture contract alongside negative decoupling checks:
 
 
 ## 37.7 PROP-QUEST-01 (P1, open to implemented-unverified)
+
+> **[CANONICAL AUTHORITY NOTE - INTAKE-15-10]**: Active canonical source of truth for the 4 unified faction questline spines, indexed alongside legacy subtitle reconciliation in Section 38.3 (which supersedes standalone labels in Sec 29.2 and Sec 32.1). Status: implemented_unverified (extra_builder_1, 2026-12-30; awaiting independent verifier closure).
 Four multi-beat faction questline spines with machine-checkable storylet headers and irreversible forks:
 1. Spillway Tally Guild Spine (QST-FCT-TALLY)
 - storylet_id: STL-QST-TALLY-B1..B4

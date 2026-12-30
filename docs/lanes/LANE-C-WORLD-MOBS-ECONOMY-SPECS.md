@@ -457,7 +457,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 4.2 Core vs. Optional Feature Tags
 * CORE (Must lock for v0.3 spine):
    * Zones 0, 1, 2, 3, 4 (complete Act 1 loop including boundary guardian shift) + Zone 6 civilized fringe anchor. Coupling risk: High.
-   * Closed Energy/Thermal/Mass/Data/EMI sortie economy with 19.66 W NASA / 45.35 W eMMRTG 35-yr decayed MMRTG soft-lock floor (<= 18.0 W Mode A Zone 0 outpost bare-sleep watchdog rail, distinct from <= 1.5 W Prime Body MCU watchdog). Coupling risk: High.
+   * Closed Energy/Thermal/Mass/Data/EMI sortie economy with 19.66 W NASA / 45.35 W eMMRTG 35-yr decayed MMRTG soft-lock floor (WD_RAIL_POD_BARE_SLEEP <= 18.0 W Mode A Zone 0 outpost bare-sleep rail, distinct from WD_RAIL_BODY_MCU <= 1.5 W Prime Body MCU watchdog). Coupling risk: High.
    * Archetypes 1 (Copper-Mite), 2 (Silt-Back), 3 (Vent-Stalker), 6 (Errant Unit), 7 (Ruin Sentinel), and 8 (Boundary Apex Guardian). Coupling risk: High.
    * Deterministic towing/winch physics preventing effortless carry of heavier wrecked subagents. Coupling risk: Medium.
    * Electric vs. mana Faraday isolation coupling and deterministic bit-flip rates. Coupling risk: High.
@@ -571,7 +571,7 @@ Pod Power Mode
 	Deterministic Auto-Shed Rule
 	POD_SLEEP_TRICKLE (Warm >= 0 C)
 	32 W (22 W av + 10 W keepalive)
-	19.66 W NASA (45.35 W eMMRTG) decayed MMRTG [Mode A bare-sleep <= 18.0 W]
+	19.66 W NASA (45.35 W eMMRTG) decayed MMRTG [WD_RAIL_POD_BARE_SLEEP Mode A bare-sleep <= 18.0 W]
 	+78 W
 	7.23 hr
 	Default overnight dock mode (zero deficit)
@@ -792,7 +792,7 @@ Source-tier precision note per :40 SOURCE-VERIFY-AUDIT-19: Community-wiki figure
    * Cold -15 C usable 383.52 Wh to 120.00 Wh reserve (263.52 Wh delta): 11.98 hr (718.7 min).
    * Reserve 120.00 Wh to abort floor 74.49 Wh (45.51 Wh delta): 2.07 hr (124.1 min).
    * Cold heater active outside Zone 0 safe perimeter (22.0 W + 18.0 W = 40.0 W, 0.6667 Wh/min): 383.52 Wh to 120.00 Wh reserve in 6.59 hr (395.3 min).
-* AUTO_SLEEP_WATCHDOG (Zone 0 safe perimeter ONLY): triggers after 180 s (18,000 ticks) of zero input inside Zone 0 safe perimeter (r < 32.0 m) or via manual dock sleep. Transitions to POD_SLEEP_TRICKLE bare watchdog draw <= 18.0 W (heater OFF in Mode A), sustained by 19.66 W 35-yr MMRTG floor with +1.66 W net positive margin, preventing accidental Minute-0 battery drain-out while idle. Outside Zone 0 safe perimeter, AUTO_SLEEP_WATCHDOG is disabled and IDLE_ACTIVE continues with low-battery warning telemetry at 150.0 Wh and 120.0 Wh.
+* AUTO_SLEEP_WATCHDOG (Zone 0 safe perimeter ONLY): triggers after 180 s (18,000 ticks) of zero input inside Zone 0 safe perimeter (r < 32.0 m) or via manual dock sleep. Transitions to POD_SLEEP_TRICKLE WD_RAIL_POD_BARE_SLEEP bare-sleep rail draw <= 18.0 W (heater OFF in Mode A), sustained by 19.66 W 35-yr MMRTG floor with +1.66 W net positive margin, preventing accidental Minute-0 battery drain-out while idle. Outside Zone 0 safe perimeter, AUTO_SLEEP_WATCHDOG is disabled and IDLE_ACTIVE continues with low-battery warning telemetry at 150.0 Wh and 120.0 Wh.
 11.2 Non-Destructive Starter Seed Lockbox Mash Guard (DT-SIM-06, Cluster C1 Lane C Slice)
 * Item ID: ITEM-LOCKBOX-SEED-01 (DG-9 parity fix, Status: implemented-unverified, synced to CANONICAL-CONSTANTS-AND-ZONE-LOCK Sec 7.3 and LANE-K v21 Sec 25.3): 20.0 kg nominal (15 to 25 kg class, MLI plus phase-change wax buffer, 4.0 to 6.0 W duty-cycled average heater) enclosing the 1.4 kg inner starter seed vial payload. Physics coupling: 20.0 kg equals 250.0% of the 8.0 kg continuous safe payload cap and 142.9% of the 14.0 kg burst overload cap, so transport MUST use tow/winch/sled mode rather than handheld carry. The 1.4 kg inner starter seed vial may be handheld-extracted only after state reaches OPENED (17.5% of 8.0 kg continuous cap). Separate 760.0 kg bio-ISRU/seeding rack completes the 780.0 kg total manifest line (20.0 + 760.0 = 780.0 kg). Act 1 zero-sapient.
 * State Machine (lockbox_guard_state): SEALED_LOCKED -> INSPECTED -> UNLATCH_READY -> OPENED.

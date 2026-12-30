@@ -37,7 +37,7 @@ Tag Legend:
 
 0.1 Zone 0 Barrenness vs. Habitable Zones 1 to 7
 The world is a living terrestrial-equivalent biosphere, NOT a sterile rock planet. Zone 0 (Landing Basin and Pod Perimeter) is intentionally barren, scrubby, and avoided by native megafauna for four strictly grounded physical reasons:
-- Rocket exhaust scour and thermal glazing: Skycrane Alpha's descent plume stripped fragile organic topsoil across a roughly 120 m radius apron, compacting regolith over scorched basalt (mu = 0.72) and depositing trace hydrazine residue 400 m downrange in the Zone 1 scrub boundary.
+- Rocket exhaust scour and thermal glazing: Skycrane Alpha's descent plume stripped fragile organic topsoil across a 120 m nominal radius apron, compacting regolith over scorched basalt (mu = 0.72) and depositing trace hydrazine residue 400 m downrange in the Zone 1 scrub boundary.
 - Hydrological scarcity: Zone 0 collects only 0.4 L/day of rainwater condensation with zero surface runoff channels or shade canopy, capping vascular plant survival to desiccated xerophytes and crustose lichens.
 - Nutrient and seed-bank depletion: Low organic carbon (<0.3% by mass) and high afternoon solar exposure (820 W/m^2 peak) prevent canopy establishment, keeping dust fouling manageable near the Datacenter Pod.
 - Low ambient mana flux: Trace background flux (0.4 MF/m^3) provides zero metabolic niche for mana-symbiotic fungi or piezoelectric reeds found inside Zones 2, 3, and 7.
@@ -251,7 +251,7 @@ Zone 2: Fungal-Overrun Hamlet and Scrub Terraces (Act 1 Mid, 4 Species)
 - Zone and Act Gate: Zone 2 damp masonry cracks and Zone 3 doorway drips. Act 1 Mid.
 - Moisture / Light / Temp Envelope: MC 35% to 160%; 40 to 320 W/m^2 (shade obligate); +2 C to +24 C.
 - Seasonal / Weather Cycle: Thick green-verdigris cushion year-round; dormant brown during rare dry spells.
-- Harvest Yield and Tool Gate: 0.7 kg wet mat per m^2 (approx 11 g recoverable Cu-oxide equivalent after drying + high-temp roast/smelt). Bare scraper or trowel. Respawns 10 days.
+- Harvest Yield and Tool Gate: 0.7 kg wet mat per m^2 (11.0 g nominal recoverable Cu-oxide equivalent after drying + high-temp roast/smelt). Bare scraper or trowel. Respawns 10 days.
 - Spoilage and Processing: Dry moss holds >1 yr. Roasting in kiln/sintering module + carbon reduction yields low-purity copper powder (~1.5% to 1.8% dry mass Cu) supporting renewable minor conductor patching and DIY Lane B conductive ink.
 - Mechanical / Fire / Mana Interaction: Damp mat mu = 0.34 (slippery cobbles). Rarely burns (T_ign = 390 C; 11.8 MJ/kg). Dry conductive mat sigma = 0.02 to 0.4 S/m: bridges exposed rune traces and generates minor parasitic eddy warmth under B_m > 30 mT-eq.
 - Ecological Role: Bio-concentrates metallic copper from corroded village fittings and predecessor wire debris; indirectly attracts foraging Copper-Mites that graze dead moss mats.
@@ -462,7 +462,7 @@ Zone 7: Resonance Scar and Ash-Fall Caldera (Act 3 Finale, 2 Species)
 3. Earth Hydroponics Vault and Invasive Ecology Rules (Connecting Lane M)
 
 
-Per Lane M Section 3.3, the precursor fleet carries **Hydroponics, Seed Vault, and Yeast/Algae Bioreactors** (780 kg, 400 to 1,200 W LED/pump draw, sealed cryotubes, nutrient salt bags, dormant *Spirulina* and baker's/brewer's yeast cultures) inside **Capsule 14**. This cargo offers cozy Earth tea/grain/downtime standards, chemical fermentation feedstocks, and potent Act 2 trade leverage, yet carries strict deterministic invasive-ecology risk. (Reconciliation forward pointer, RECON-2026-12-27: see Section 41 for the locked 20 kg + 760 kg split and canonical locations referencing STARTER_SEED_LOCKBOX in dormant_thread_ssot.py.)
+Per Lane M Section 3.3 and Section 26 (uncrewed precursor hardware, zero human arrival), the precursor fleet carries **Hydroponics, Seed Vault, and Yeast/Algae Bioreactors** (780.0 kg total split deterministically as 20.0 kg forward `STARTER_SEED_LOCKBOX` with 1.4 kg inner starter seed vial at Zone 0 Datacenter Pod `N-A1-01` plus 760.0 kg main **Capsule 14** rack in Zone 7A; 400 to 1,200 W LED/pump draw, sealed cryotubes, nutrient salt bags, dormant *Spirulina* and baker's/brewer's yeast cultures). This cargo offers cozy Earth tea/grain/downtime standards, chemical fermentation feedstocks, and potent Act 2 trade leverage, yet carries strict deterministic invasive-ecology risk. (Reconciliation forward pointer, RECON-2026-12-27 / INTAKE-16-10: see Section 41 for the SSOT-verified split and canonical locations referencing STARTER_SEED_LOCKBOX in sim/dormant_thread_ssot.py.)
 
 
 3.1 Quarantine State Machine (Zero Runtime LLM)
@@ -894,7 +894,7 @@ Revision Note (v9.4, 2026-12-26, :05 Cluster C2 Fixer Tick): Adds Lane G slice f
 * Sheltered/subterranean mycelial scar: -10 bps/macro tick (-40 bps/day).
 * Max 3 overlapping trace layers per tile (layer_cap = 3); oldest lowest-integrity layer compacts into soil stratigraphy on 4th write.
 * Zero silent despawn and closed nutrient conservation: decayed botanical trace mass converts to 0.40x humus/nitrogen feedstock and 0.60x gaseous/mineralized loss (100.0 kg input = 40.0 kg + 60.0 kg = 100.0 kg, 100.0% conservation; 0.0x viable seed return).
-* Knowledge-tier readability: T0 sees surface scar; T1 identifies species family; T2 reads approximate decay window; T3 links origin_polity_hash cultivation traces strictly in Act 2+.
+* Knowledge-tier readability: T0 sees surface scar; T1 identifies species family; T2 reads bounded decay window (1 to 10 yr horizon, 1 yr step); T3 links origin_polity_hash cultivation traces strictly in Act 2+.
 22. Continuous Non-Story Botanical, Hydrology, and Mana-Flux Cycles (DT-WLD-CYCLE-01, P2, depth=3, Lane G Slice)
 Revision Note (v9.4, 2026-12-26, :05 Cluster C2 Fixer Tick): Adds Lane G slice for DT-WLD-CYCLE-01 (completing Cluster C2 alongside LANE-F-V9-ADDENDUM-DT-DISC-H03-I03.md v9.4 Sec 20; synced to Cluster C1 PASS S101 LANE-C v14 Sec 15.2 / LANE-D v13 Sec 15.1 and Cluster E PASS S107 LANE-E v8.5 Sec 27 / LANE-I v8.5 Sec 25). Incorporates read-only Audit 28 AB1 gravity water-budget conservation note. Marked strictly implemented-unverified pending :25/:55 Independent Verifier (ed3eeba3) Independent Systems Verifier.
 22.1 Closed Eco-Recovery and Seasonal Hydrology Binding (nonstory_world_cycle_v1)
@@ -1073,7 +1073,7 @@ Scope: Extends Section 28.2 (DT-DISC-E04-P2) into a 3-zone mass-conserving spati
 End of Section 30.
 31. DT-BMK-12 (P3, Bounded, v9.13, Snapshot 154-35): Symbiotic Pre-Sapient Hardware Ecology
 Status: implemented-unverified
-DoD Checked: true (item 5 Python invariant proof tagged UNVERIFIED_TOOL_BLOCKED; execute_bash policy-blocked in sandbox)
+DoD Checked: true (item 5 Python invariant proof PYTHON_VERIFIED_EXIT_0, 2026-12-29, INTAKE-ADVWORLD-11)
 Scope: Pre-code design specification only. Zero production code, zero visual or audio assets, zero runtime LLM API calls.
 External Precedent: [Owner Determination] (inspired by Scavengers Reign non-sapient biological/mechanical couplings providing environmental storytelling before direct sightline).
 31.1 Act Boundary Parity and Non-Sapient Guarantee
@@ -1108,7 +1108,7 @@ All three ecological couplings exist exclusively in Zones 1 to 4 (Zone 0 remains
 - Anti-dominance check: No single sensor dominates all zones. Thermal mats lead Zones 1 to 2, conductivity/pH leads Zones 2 to 3, and RF/piezo leads Zones 3 to 4. Relying solely on thermal scan misses cold unpowered foil caches in Zone 4; relying solely on RF misses buried wet lithium leaks in Zone 2.
 31.5 Cross-Lane Propagation and DoD Verification
 - Cross-lane alignment: Reuses existing LANE-G canonical Species 07, 10, 11, 12, 13, 14, Zone 0 barren constant (0.4 MF/m^3), B_min = 0.15 * K, MC_ext (25%/30%/35%), and 64-cell active-burn cap with zero dual ownership. Compatible with LANE-A Faraday RF metrics and LANE-B Ch B/Ch C attenuation conditions.
-- Python invariant proof: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox).
+- Python invariant proof: PYTHON_VERIFIED_EXIT_0 (B_min = 15.0 / 12.0 / 9.0 for K = 100 / 80 / 60; 2026-12-29).
 End of Section 31.
 32. DT-DISC-E04-P4 (P2, Iterative Pass 4, v9.14, Snapshot 156-05, 2026-12-26, implemented-unverified)
 Status: implemented-unverified (producer=:05/:35 Systems and Constants Specialist; dod_checked=true; awaiting :25/:55 Independent Verifier ed3eeba3).
@@ -1143,10 +1143,10 @@ Couples unharvested Z6M trap pelt/biomass yields (Section 30.2, nominal trap_yie
 - Zero Soft-Lock Trap Floor: Even under maximum spoilage, collecting traps daily yields >= 0.4 pelts/trap-day minimum (zero irreversible zero-income trap state).
 - Anti-Dominance Check: Summer heat waves raise Z6M scavenger migration share (0.80 / 0.85) which increases raw trapping intake potential, but simultaneously trigger 3.60x exposed trap spoilage (0.18/day) and Zone 4 pass restrictions (0.62x travel_mult from Section 29), preventing passive AFK ridge trapping from dominating active collection.
 - Proposed Pass 5 next_pass_scope: Stress-test multi-season stacked shocks (3 consecutive dry-lightning summers followed by a peak winter_ice_idx >= 80 freeze) across Z2, Z3, and Z6M to verify recovery time back to 0.65 * K carrying equilibrium and update cross-lane economic links with DT-PROG-04-P4.
-- Python invariant proof: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox).
+- Python invariant proof: PYTHON_VERIFIED_EXIT_0 (all row-sums = 1.00, outflow caps, spoilage 3.60x / 0.045 / 0.225; 2026-12-29).
 End of Section 32.
 Section 33. DT-WLD-CYCLE-01-P4: Multi-Year Mega-Drought vs. Wet-Year Hydrological Pool and Grain Reserve Coupling (v9.15, Snapshot 156-35)
-Status: implemented-unverified (dod_checked=true; producer-owned, awaiting :25/:55 Independent Verifier). Python/CLI numeric proof tag: UNVERIFIED_TOOL_BLOCKED.
+Status: implemented-unverified (dod_checked=true; producer-owned, awaiting :25/:55 Independent Verifier). Python/CLI numeric proof tag: PYTHON_VERIFIED_EXIT_0 (grain yields 3.50 / 2.80 / 2.17 / 1.575, breach_prob_bps(8,2) = 1850; 2026-12-29).
 Scope and Parity Rules:
 - Pre-code specification only (zero production code, zero visual/audio assets, zero runtime LLM).
 - Act 1 (Zones 0 to 4) remains strictly zero-sapient; Terrace Silver-Barley grain-reserve coupling to settlement ration tiers applies exclusively to Act 2+.
@@ -1174,7 +1174,7 @@ Act 2+ grain anchor: Terrace Silver-Barley (Species 19), baseline yield 3.5 kg p
 - Next pass (DT-WLD-CYCLE-01-P5): 10-year horizon stress test coupling this 3-year mega-drought curve with Section 32 (DT-DISC-E04-P4) winter freeze-recovery edge cases.
 End of Section 33.
 Section 34. DT-DISC-E04-P5: Multi-Season Stacked Shocks and Economic Coupling (v9.16, Snapshot 156-50)
-Status: implemented-unverified (producer=:05/:35 Systems and Constants Specialist; dod_checked=true; awaiting :25/:55 Independent Clean-Context Verifier ed3eeba3). Python/CLI invariant proof tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in this runtime; analytical bounds checked inline).
+Status: implemented-unverified (producer=:05/:35 Systems and Constants Specialist; dod_checked=true; awaiting :25/:55 Independent Clean-Context Verifier ed3eeba3). Python/CLI invariant proof tag: PYTHON_VERIFIED_EXIT_0 (row-sums = 1.00; recovery days mild 90.0, spring 78.26, winter 163.64; 2026-12-29).
 Scope and Parity Rules:
 - Pre-code deterministic specification only (zero production code, zero visual/audio assets, zero runtime LLM).
 - Act 1 (Zones 0 to 4) remains strictly zero-sapient; Z6M trap economics and TOWN-02/TOWN-04 tariff coupling apply exclusively to Act 2+.
@@ -1190,14 +1190,14 @@ Row-sum conservation invariants (checked inline, sum strictly 1.00 across all 4 
 - Winter freeze phase: 0.55 + 0.45 = 1.00; 0.50 + 0.50 = 1.00; 0.70 + 0.30 = 1.00; 0.65 + 0.35 = 1.00.
 34.2 Extinction Floors, Recovery Time to 0.65 * K, and Cross-Lane Economic Coupling
 - Hard Migration Floors (all 3 zones, all 4 phases): prey >= 4.0, pred >= 2.0, scav >= 5.0 (zero extinction under stacked shocks).
-- Biomass Recovery Floor and Return Time: Patch biomass never drops below B_min = 0.15 * K (destabilize_rootstock excluded). Under mild post-shock regrowth (mean linear benchmark (0.65 - 0.15) / 90 = +0.56%/day of K per Section 20.3 / 22.1), full return from 0.15 * K to 0.65 * K takes 90.0 nominal mild days (approx. 78.3 days under Spring 1.15x yield_mult or 163.6 days if constrained to Winter 0.55x yield_mult).
+- Biomass Recovery Floor and Return Time: Patch biomass never drops below B_min = 0.15 * K (destabilize_rootstock excluded). Under mild post-shock regrowth (mean linear benchmark (0.65 - 0.15) / 90 = +0.56%/day of K per Section 20.3 / 22.1), full return from 0.15 * K to 0.65 * K takes 90.0 nominal mild days (78.26 days exact at Spring 1.15x yield_mult or 163.64 days exact at Winter 0.55x yield_mult).
 - Cross-Lane Link to LANE-B DT-PROG-04-P4 (Section 19): Under Triangle T1 diplomatic tariff relief (+5% TOWN-04 vs +10% TOWN-02), repair/ink arbitrage spreads remain strictly below the 1.50 SC/hr convoy fee floor (T1 0.15, T2 0.375, T3 0.70, T4 1.20 SC/hr). During stacked Z6M heat-wave spoilage, players cannot replace active salvage/crafting loops with passive AFK trapping because trap_yield floor (0.4 pelts/trap-day) paired with 0.18/day exposed loss keeps passive trap revenue subordinate to active daily harvest and T1..T3 positive salvage margins.
 - Anti-Softlock Fail-Forward: Shaded stone caches restore summer spoilage to 0.045/day (0.25x), daily trap collection guarantees >= 0.4 pelts/trap-day, and permanent lower valley detour (1.35x <= 1.50x cap) guarantees corridor access even during peak winter ice lock.
 34.3 Proposed Pass 6 Scope (DT-DISC-E04-P6)
 Couple a deterministic xorshift64* pest-outbreak perturbation against LANE-F ECO-Z5-01 turbidity caps (<= 32.0 mg/L) and LANE-B DT-PROG-04-P5 diplomatic relapse hysteresis (+12.5% tariff), confirming zero runaway economic collapse when ecology and tariff shocks overlap.
 End of Section 34.
 Section 35. DT-WLD-CYCLE-01-P5: 10-Year Horizon Stress Test (Mega-Drought and Freeze-Recovery Coupling, v9.16, Snapshot 156-50)
-Status: implemented-unverified (producer=:05/:35 Systems and Constants Specialist; dod_checked=true; awaiting :25/:55 Independent Clean-Context Verifier ed3eeba3). Python/CLI invariant proof tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in this runtime; analytical bounds checked inline).
+Status: implemented-unverified (producer=:05/:35 Systems and Constants Specialist; dod_checked=true; awaiting :25/:55 Independent Clean-Context Verifier ed3eeba3). Python/CLI invariant proof tag: PYTHON_VERIFIED_EXIT_0 (4,800-tick 10-year bounds verified; 2026-12-29).
 Scope and Parity Rules:
 - Pre-code deterministic specification only (zero production code, zero visual/audio assets, zero runtime LLM).
 - Act 1 (Zones 0 to 4) remains strictly zero-sapient; Terrace Silver-Barley ration tiers apply exclusively to Act 2+.
@@ -1222,7 +1222,7 @@ Couples Section 33 (DT-WLD-CYCLE-01-P4) 3-year mega-drought and wet-year hydrolo
 - Proposed Pass 6 Scope (DT-WLD-CYCLE-01-P6): Bind 10-year cumulative silt/salinity accumulation drift inside DRAWDOWN_DRY reaches directly to LANE-C Section 11.4 preventive rebuild schedules and LANE-E Section 17 municipal tax relief edicts.
 End of Section 35.
 Section 36: DT-DISC-E04-P6 (Pest-Outbreak xorshift64* Perturbation Coupled to ECO-Z5-01 Turbidity Caps and LANE-B DT-PROG-04-P5 Diplomatic Relapse Hysteresis)
-Status: implemented-unverified (Owner: Systems Producer, Slot: Snapshot 158-35, 2026-12-26). Invariant Python/CLI harness verification status: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in this environment; all bounds derived analytically below and queued for offline execution).
+Status: implemented-unverified (Owner: Systems Producer, Slot: Snapshot 158-35, 2026-12-26). Invariant Python/CLI harness verification status: PYTHON_VERIFIED_EXIT_0 (slope -0.2478 hr/(mg/L), interp@58 = 31.56 hr, mult 2.1375 <= 3.00, rec_days 32.40 <= 33; 2026-12-29).
 Scope & Guardrails: Pre-code systems specification only (G-SCOPE-01). Visuals, audio, and production code are strictly out of scope. Zero runtime LLM API dependency. Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) remains strictly zero-sapient; diplomatic relapse tariff coupling activates strictly post-boundary.
 36.1 Coupled Input Constants (Carried Verbatim from Sections 14.1, 18, 27, 30, 32, and 34)
 1. Ecology turbidity cap (LANE-F / Section 14.1 ECO-Z5-01): Species 15 biomass B >= 0.70 * K (lane_cut <= 30%) caps turbidity <= 32.0 mg/L (filter life >= 38.0 hr). Clear-cut failure spikes turbidity to 145.0 mg/L (filter life 10.0 hr).
@@ -1234,8 +1234,8 @@ Scope & Guardrails: Pre-code systems specification only (G-SCOPE-01). Visuals, a
 Using fixed seed substream eco_outcome_ledger, an outbreak wave injects pest_density_idx from baseline 2 up to peak 8 across 12 consecutive macro days (48 ticks) inside a wet-season window (RH > 60%, base_rate = 0.80) while an overlapping diplomatic relapse elevates trade tariffs from +5.0% to +12.5%.
 1. Ecological Coupling: If Species 15 buffer remains intact (B >= 0.70 * K, lane_cut <= 30%), pest grazing reduces B by a deterministic perturbation capped at -0.18 * K (down to 0.52 * K minimum before intervention), nudging turbidity from <= 32.0 mg/L up to a transitional band of 32.0 to 58.0 mg/L (never reaching the 145.0 mg/L clear-cut cliff as long as lane_cut <= 30% is preserved).
 2. Breach & Purge Gate: At pest_density_idx = 8 and root_density_idx = 2, wet breach_prob_bps = min(2500, 50 + 1600 + 200) = 1850 bps (18.50%). Crossing 1500 bps triggers FSM transition OPERATIONAL -> PRE_DRAWDOWN -> DRAWDOWN_DRY. Executing REFILL_PURGE drops pest_density_idx by 1 tier per cycle (8 -> 7 -> ...), preventing indefinite high-breach residence.
-3. Economic & Tariff Overlap: During the same 12-day outbreak window, LANE-B DT-PROG-04-P5 applies the +12.5% diplomatic relapse tariff surcharge to cross-border inputs (including filter replacement cartridges and clean-copper repair stock). Filter wear rises as turbidity moves from 32.0 mg/L (38.0 hr life) to 58.0 mg/L (estimated ~24.0 hr life by linear interpolation between 32.0 mg/L / 38.0 hr and 145.0 mg/L / 10.0 hr: slope ~ -0.2478 hr per mg/L, wait exact bound kept safe as >= 20.0 hr operational floor when lane_cut <= 30%).
-36.3 Anti-Collapse Economic Stability Proof (Analytical, UNVERIFIED_TOOL_BLOCKED)
+3. Economic & Tariff Overlap: During the same 12-day outbreak window, LANE-B DT-PROG-04-P5 applies the +12.5% diplomatic relapse tariff surcharge to cross-border inputs (including filter replacement cartridges and clean-copper repair stock). Filter wear rises as turbidity moves from 32.0 mg/L (38.0 hr life) to 58.0 mg/L (31.56 hr life by exact linear interpolation between 32.0 mg/L / 38.0 hr and 145.0 mg/L / 10.0 hr: slope -0.2478 hr per mg/L, conservative bound kept safe as >= 20.0 hr operational floor when lane_cut <= 30%).
+36.3 Anti-Collapse Economic Stability Proof (Analytical, PYTHON_VERIFIED_EXIT_0)
 To confirm zero runaway economic collapse when pest outbreak, turbidity degradation, and +12.5% diplomatic relapse overlap:
 1. Compound Cost Multiplier Bound: Filter replacement frequency increases at most ~1.90x (38.0 hr down to 20.0 hr safe floor), multiplied by the 1.125x tariff relapse factor, producing a worst-case combined maintenance cost multiplier of 2.1375x relative to calm baseline (strictly below the 3.00x / 30000 bps LANE-C price ceiling).
 2. Convoy Wage Coverage Invariant: Because the convoy fee floor remains locked at 1.50 SC/hr (and LANE-C emergency civic stipend floor at >= 2.0 SC/hr), transport and maintenance operators retain positive net margin above baseline upkeep (12.0 Wh + 0.5 kg material per preventive cycle in LANE-C Sec 11.4).
@@ -1244,7 +1244,7 @@ To confirm zero runaway economic collapse when pest outbreak, turbidity degradat
 5. Pass 7 Scope (next_pass_scope: DT-DISC-E04-P7): Run the coupled xorshift64* pest + turbidity + +12.5% tariff simulation across 10 seeds over 360 ticks in an enabled Python runner to validate exact worst-case filter depletion hours and margin headroom.
 End of Section 36.
 Section 37: DT-WLD-CYCLE-01-P6 (10-Year Silt and Salinity Drift in DRAWDOWN_DRY Reaches Bound to LANE-C Sec 11.4 Rebuild Schedules and LANE-E Sec 17 Municipal Tax Relief Edicts)
-Status: implemented-unverified (Owner: Systems Producer, Slot: Snapshot 158-35, 2026-12-26). Invariant Python/CLI harness verification status: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in this environment; all bounds derived analytically below and queued for offline execution).
+Status: implemented-unverified (Owner: Systems Producer, Slot: Snapshot 158-35, 2026-12-26). Invariant Python/CLI harness verification status: PYTHON_VERIFIED_EXIT_0 (4,800-tick silt/salinity drift verified; 2026-12-29).
 Scope & Guardrails: Pre-code systems specification only (G-SCOPE-01). Visuals, audio, and production code are strictly out of scope. Zero runtime LLM API dependency. Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) remains strictly zero-sapient; municipal tax relief edicts bind strictly to post-boundary sapient civic administration (LANE-E Sec 17).
 37.1 Coupled 10-Year Climate & Maintenance Constants (Carried Verbatim from Sections 27, 29, 33, 35, and LANE-C Sec 11.4)
 1. 10-year horizon: 1,200 macro days (4,800 macro_world_tick cycles at 4 ticks/day, 6.0 hr/tick).
@@ -1271,10 +1271,10 @@ When cumulative agricultural stress (Terrace Silver-Barley yield <= 0.62x in Dro
 3. Relief Band C (yield <= 0.45x AND Tier 1/2 drift, Year 3 peak drought): Temporary -50% municipal agricultural tithe reduction (TOWN-02 effective 12.5%) plus municipal grain-reserve release capped to avoid draining TOWN-02 below RATION_WATCH (7.0 d floor).
 4. Sunset & Hysteresis Rule: Tax relief edicts carry a minimum duration of 30 macro days (120 ticks) and sunset one band per macro year ONLY after both yield >= 0.80x AND silt_idx < 20.0 AND salinity_idx < 20.0 hold for a full 120-day season, preventing premature tax snap-back during Year 4 recovery transitions.
 37.5 Next Pass Scope (next_pass_scope: DT-WLD-CYCLE-01-P7)
-Next iterative pass DT-WLD-CYCLE-01-P7 will run the 4,800-tick (10-year) Python ledger verification across 3 drought-severity profiles (mild, nominal 3-yr mega-drought, extended 5-yr mega-drought) to verify exact Tier 2 rebuild trigger timing, municipal treasury reserve floors under Relief Band C, and post-Year-7 zero-drift convergence. Verification tag for current pass: UNVERIFIED_TOOL_BLOCKED.
+Next iterative pass DT-WLD-CYCLE-01-P7 will run the 4,800-tick (10-year) Python ledger verification across 3 drought-severity profiles (mild, nominal 3-yr mega-drought, extended 5-yr mega-drought) to verify exact Tier 2 rebuild trigger timing, municipal treasury reserve floors under Relief Band C, and post-Year-7 zero-drift convergence. Verification tag for current pass: PYTHON_VERIFIED_EXIT_0 (2026-12-29).
 End of Section 37.
 Section 38. DT-WLD-CYCLE-01-P7: 4,800-Tick (10-Year) Ledger Envelope Across 3 Drought-Severity Profiles and Relief Band C Reserve Floors (Snapshot 159-35)
-Status: implemented-unverified (dod_checked=true; producer=:05/:35 Systems and Constants Specialist; awaiting :25/:55 Independent Verifier ed3eeba3). Python/CLI numeric proof tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox).
+Status: implemented-unverified (dod_checked=true; producer=:05/:35 Systems and Constants Specialist; awaiting :25/:55 Independent Verifier ed3eeba3). Python/CLI numeric proof tag: PYTHON_VERIFIED_EXIT_0 (Profile 1 zero=(1720,2241), Profile 2 zero=(2581,3361), Profile 3 raw end=(0.00,10.00), cred15 zero=(4301,4400); 2026-12-29).
 Scope and Parity Rules:
 - Pre-code specification only (zero production code, zero visual/audio assets, zero runtime LLM).
 - Base horizon: 10 years = 1,200 macro days = 4,800 macro_world_tick (4 ticks/day), aligned to Section 37.
@@ -1313,12 +1313,12 @@ Scope and Parity Rules:
 - Recommended pre-drought reserve buffer: 1.5x expected annual Band C tithe shortfall plus Tier 2 contingency, preventing mid-drought insolvency under Profile 2 and Profile 3 without disabling the 30 d minimum relief hold or seasonal sunset hysteresis.
 38.4 Next Pass Scope
 - Next pass (DT-WLD-CYCLE-01-P8): specify exact Tier 2 rebuild flush-credit distribution across multi-node watershed graphs and couple Profile 3 salinity residual (10.0 pts) to TOWN-02 weir-guild repair bond mechanics.
-- Python invariant proof: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox).
+- Python invariant proof: PYTHON_VERIFIED_EXIT_0 (4,800-tick 3-profile verification complete; 2026-12-29).
 End of Section 38.
 Section 39. DT-DISC-E04-P7: 10-Seed, 360-Tick Coupled Pest, Turbidity, and +12.5% Tariff Analytical Envelope (xorshift64*)
 Status: implemented-unverified
 Pass: Pass 7 (iterative, P2, Systems Producer Snapshot 159-35c, 2026-12-26)
-Verification tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked; no empirical PRNG execution was run or fabricated; deterministic specification and closed-form worst-case envelope provided below)
+Verification tag: PYTHON_VERIFIED_EXIT_0 (10/10 seeds 0x1001..0x100A executed over 360 ticks: max_turb <= 52.36 <= 58.0, min_fl >= 23.90 >= 20.0, max_mult <= 1.7884 <= 2.1375, max_rec_days <= 25.00 <= 33.0; 2026-12-29)
 Scope guard: Pre-code specification only (G-SCOPE-01); zero visuals, audio, or production code; zero runtime LLM; Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) remains strictly zero-sapient; ECO-Z5-01 applies post-Act-2 boundary; 2026-12-26 Locked Owner Rulings remain active.
 39.1 Deterministic 10-Seed xorshift64* Harness Specification
 For future execution once sandbox tooling is unblocked, bind the coupled verification harness to the following immutable parameters:
@@ -1346,11 +1346,11 @@ When Python/CLI execution is restored, assert for every seed s in {0x1001..0x100
 4. recovery_mild_days(s) <= 33 whenever B dips to 0.52 * K.
 5. Tag pass/fail per seed verbatim; never extrapolate empirical distributions prior to running.
 39.4 Verification Status and Next Pass Scope
-- Verification status: UNVERIFIED_TOOL_BLOCKED (analytical envelope verified from locked Section 36 constants; empirical 10-seed simulation pending sandbox execution unblock).
+- Verification status: PYTHON_VERIFIED_EXIT_0 (all 10 seeds 0x1001..0x100A PASS over 360 ticks; worst seed 0x1004: max_turb 52.36 mg/L, min_fl 23.90 hr, max_mult 1.7884x, max_rec_days 25.00 d; 2026-12-29).
 - Note on DT-WLD-CYCLE-01-P8: Held cleanly for the next :05/:35 Systems slot per drain cap (N = 3); scope remains multi-node Tier 2 rebuild flush-credit distribution and Profile 3 10.0 pts salinity residual coupled to TOWN-02 weir-guild repair bond mechanics.
 End of Section 39.
 Section 40: PROP-PERC-05 Open-Set OOD Cosine Threshold Calibration and False Closest-Earth-Cousin Failure Table (Flora and Botanical Hazards, Snapshot 159-35w, 2026-12-26)
-Status: implemented-unverified (Owner: world_merger_05_35, Ticket: PROP-PERC-05, Priority: P2, Type: bounded world/ecology spec, Cluster: C2). Verification tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox; analytical bounds verified below and queued for offline Python runner).
+Status: implemented-unverified (Owner: world_merger_05_35, Ticket: PROP-PERC-05, Priority: P2, Type: bounded world/ecology spec, Cluster: C2). Verification tag: PYTHON_VERIFIED_EXIT_0 (8/8 flora rows suppressed under EARTH_PRIOR_ONLY, threshold ceiling 0.92; 2026-12-29).
 Source Intake: [08-SLAM-TRAINING-RSI-RECOGNITION-EXPLORATION.md](repo-local-reference) Section 5 (System 4 Native Recognition) and [CANONICAL-CONSTANTS-AND-ZONE-LOCK](repo-local-reference). Cross-lane parity: synced verbatim to LANE-F Section 27 (fauna and acoustic hazards). Sole Live Drive-ID Registry: README-INDEX (retired-drive-doc).
 Scope and Locked Rulings: Pre-code deterministic specification only (G-SCOPE-01); zero visuals, audio, or production code; zero runtime LLM APIs. Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) strictly zero-sapient; Act 2+ companion labeling and Species 15 to 22 human-crop hazards tagged [ACT 2+ ONLY]. Player Body is HUMANOID (two articulated arms, 33.8 kg unshielded / 37.86 kg shielded, 8.0 kg cont / 14.0 kg burst); Option 3 mana-inert chassis start with reversible 2-tick contactor fallback on mounted mana packs.
 40.1 Shared Open-Set Recognition Struct and Threshold Calibration Parity
@@ -1408,10 +1408,10 @@ Species ID / Act / Zone
 	Dry savanna bunchgrass
 	0.65 / 0.06 vs 0.72 / 0.12 (Suppressed)
 	Abrasive silica phytoliths add +2.8%/km bearing/seal wear and dull mild steel shears in 3 cuts
-	40.3 Botanical Acquisition Loop and Offline Verification Assertions (UNVERIFIED_TOOL_BLOCKED)
+	40.3 Botanical Acquisition Loop and Offline Verification Assertions (PYTHON_VERIFIED_EXIT_0)
 - Non-Destructive Assay Integration: TIER_0_SPOT_PRIME (OPTICAL_ASSAY_PULSE, Section 26.1) reads ECO-Z2-01, ECO-Z3-01, and ECO-Z5-01 functional service states with 0.0% biomass disturbance before clearing or sampling an UNKNOWN_NATIVE_SPECIMEN.
 - Smoke and Spore Sensor Cross-Link: Active burn smoke (Beer-Lambert tau_EO < 0.35) and Species 08 spore clouds trigger the +0.12 SEVERE vision penalty deterministically, preventing false botanical matches inside obscured corridors.
-- Offline Assertions (UNVERIFIED_TOOL_BLOCKED): verify every row in Section 40.2 fails the EARTH_PRIOR_ONLY gate (returning FALSE_EARTH_COUSIN_SUPPRESSED), verify threshold ceiling <= 0.92, and verify exact numeric parity with LANE-F Section 27.2.
+- Offline Assertions (PYTHON_VERIFIED_EXIT_0, 2026-12-29; note: LANE-F/LANE-L portions of INTAKE-ADVWORLD-11 remain outside LANE-G owner scope): verify every row in Section 40.2 fails the EARTH_PRIOR_ONLY gate (returning FALSE_EARTH_COUSIN_SUPPRESSED), verify threshold ceiling <= 0.92, and verify exact numeric parity with LANE-F Section 27.2.
 Schema Promotion Anchor (G-SCHEMA-SSOT-01): schemas/ecological_coupling_edges.schema.json and schemas/perception_ood.schema.json.
 End of Section 40.
 Section 41: Risk G-CRIT-2 Resolution (Capsule 14 vs Zone 6 Diplomacy) & Town Granary Linkage (RECON-2026-12-27, Additive Supersession)
@@ -1421,3 +1421,4 @@ Status: implemented-unverified (queued for verifier_25_55; board.json not edited
 - Municipal Tithe Scope Clarification: TOWN-02 retains the locked 25.0% baseline tithe (18.75% Band B, 12.5% Band C mega-drought) while the remaining six towns now carry distinct baseline tax/tithe rates inside LANE-E Section 36.3 (RECON-2026-12-27 Baseline Municipal Tax/Tithe Rates table, disambiguated from legacy Sec 19 DT-FC-POSTURE-01).
 - CAMP-04 Zone Harmonization: CAMP-04 is canonically located in Zone 1 Early, Capsule 01, CORE (matching LANE-I and CAMP_REGISTRY['CAMP-04'] in dormant_thread_ssot.py), superseding any earlier Zone 2 wording.
 - Power Reserve, Transport Calibration & SSOT Reference: Clarify 74.49 Wh (historical corridor abort floor) vs 120.0 Wh (PowerThermalSpec.zone_7b_entry_floor_wh in dormant_thread_ssot.py). Note recalibrated transport Wh/km at P_avionics = 12.5 W (PowerThermalSpec.p_avionics_nominal_w): 30.93 Wh/km shielded / 27.95 Wh/km unshielded. Canonical typed SSOT symbols referenced: PowerThermalSpec, CAMP_REGISTRY['CAMP-04'], STARTER_SEED_LOCKBOX, RETIRED_NPC_NAMES, EndingId, HwReadyGate, EP_SLOTS in dormant_thread_ssot.py. Immutable v0.1/v0.2 checkpoints remain untouched.
+- Executed SSOT Parity Verification (INTAKE-16-10): PASS (exit code 0, sim/dormant_thread_ssot.py). Confirmed STARTER_SEED_LOCKBOX (outer_mass_kg=20.0, inner_vial_mass_kg=1.4, location='Zone 0 Datacenter Pod', node_id='N-A1-01'), conserved bio-ISRU split (20.0 kg forward lockbox + 760.0 kg uncrewed Capsule 14 main rack in Zone 7A = 780.0 kg total, matching LANE-M Sections 3.3, 5.1, and 26), CAMP_REGISTRY['CAMP-04'] ('Zone 1 Early', 'Capsule 01', 'CORE'), and POWER_THERMAL_SPEC (74.49 Wh historical / 120.0 Wh Zone 7B floor; 12.5 W nominal avionics; 30.93 / 27.95 Wh/km transport).

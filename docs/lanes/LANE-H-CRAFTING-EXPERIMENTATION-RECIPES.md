@@ -581,7 +581,7 @@ Test Case ID
 	TC-H-T2-04
 	Deploy 3x Tier 2 Piezo-Trickle Coils on one outpost bus
 	Aggregate output clamps strictly at 4.0 W canonical ceiling (no bypass via copy tier)
-	End of Lane H v4 Crafting, Experimentation, Assay, and Recipe-Discovery Specification (SAL-07 Hybrid Offload + DT-REQ-05 + DT-DISC-N02).
+End of Core Lane H v4 Specification (document continues through addenda Sections 2 to 8 and PROP-SKILL-02 below; premature EOF sentinel cleared by extra_builder_3, implemented_unverified).
 7.3 Equivalent Compute & Storage Progression Table by Refinement Tier (DT-DISC-SILICON-03, P1, Cluster A Slice)
 Revision Note (v5, 2026-12-25, :15 Cluster A Fixer Tick): Added Section 7.3 closing the Cluster A (Lanes A and H) slice of DT-DISC-SILICON-03 (implemented-unverified pending independent verifier). Cross-referenced to Lane A v5 (RAD750 435 DMIPS, 1 GB SDRAM, 256 KB EEPROM; PIC64-HPSC1000 26,000 DMIPS, 2 TOPS INT8). Lane B coupling intentionally left untouched (owned by Cluster B :20 tick). Zero banned separators, zero runtime LLM.
 All values below are deterministic pre-code simulation bounds [Owner Determination, DT-DISC-SILICON-03] benchmarked directly against untouched Mars-origin silicon in Lane A. Mineral-refined substrates never match factory sub-100 nm CMOS density on mass or J/op; they unlock sustainable, repairable local headroom as Mars silicon ages out.

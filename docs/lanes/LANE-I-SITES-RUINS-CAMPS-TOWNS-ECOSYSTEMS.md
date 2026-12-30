@@ -14,7 +14,7 @@ Status: MERGED living Google Doc (MERGE-SPRINT-01 Item 5, implemented-unverified
 0.2 Zone 0 Isolation Clause and Habitability Profile
 * Biosphere distribution: A habitable, terrestrial-equivalent carbon biosphere extends continuously across Zones 1 through 7.
 * Zone 0 Apparent Desolation: Zone 0 appears completely lifeless to initial remote sensor passes and direct initial visual inspection due to four independent physical causes:
-   * Rain-shadow alkali depression: Orographic drying limits regional condensation to approximately 0.4 L/day per square meter collector area; soil organic carbon content is below 0.3 percent.
+   * Rain-shadow alkali depression: Orographic drying limits regional condensation to 0.4 L/day nominal per square meter collector area; soil organic carbon content is below 0.3 percent.
    * Entry, Descent, and Landing (EDL) scour: Skycrane Alpha thermal descent burn produced a 120-meter radius glazed basalt apron with a low kinetic coefficient of friction (mu = 0.72) and pyrolyzed all surface organics.
    * Ambient flux depletion: Regional mana flux is 0.4 MF/m^3, preventing continuous natural crystalline or organic field stabilization.
    * Natural exclusion barrier: Zone 4 sulfur emissions, predator packs, and steep talus slopes form a natural geographic filter preventing migration of larger fauna into Zone 0.
@@ -32,7 +32,7 @@ Status: MERGED living Google Doc (MERGE-SPRINT-01 Item 5, implemented-unverified
 RUIN-01: Collapsed Relay Shrine
 * Location: Zone 2 (Act 1).
 * Structural Morphology: Circular dry-stone masonry ring filled with non-teleological fine ash. Three fractured basalt plinths surround a center socket containing a cracked piezoelectric chime base.
-* Forensic Audit: The chime base exhibits micro-fractures consistent with resonant frequency overload occurring approximately 12 years prior. Non-teleological ash layer contains calcium oxide and trace pine resin; no burial remains or devotional offerings present.
+* Forensic Audit: The chime base exhibits micro-fractures consistent with resonant frequency overload occurring 12 years prior (nominal forensic estimate). Non-teleological ash layer contains calcium oxide and trace pine resin; no burial remains or devotional offerings present.
 * Interactive Mechanics: Clearing basalt rubble requires Prime Body continuous safe capacity; reveals ungrounded copper terminal strip underneath center socket.
 RUIN-02: Sealed Aqueduct Vault
 * Location: Zone 2 (Act 1).
@@ -67,7 +67,7 @@ RUIN-07: Multi-Room Shortcut Dungeon, Buried Cistern-Keep
 RUIN-08: Predecessor / Mars Wreck-Merged Ruin
 * Location: Zone 3 Split Hull (Act 1).
 * Structural Morphology: Pre-EDL Mars-heritage structural titanium keel section embedded at a 42-degree angle into a pre-existing medieval-grade slate building wall.
-* Forensic Audit: Impact occurred at approximately terminal velocity after orbital decay. Local inhabitants previously scavenged thermal insulation blankets, securing their livestock sheds with salvaged high-tensile Dacron lashing straps.
+* Forensic Audit: Impact occurred at terminal velocity after orbital decay. Local inhabitants previously scavenged thermal insulation blankets, securing their livestock sheds with salvaged high-tensile Dacron lashing straps.
 * Interactive Mechanics: Keel bay 3 interface contains unbreached avionics conduit. Pry tool access allows extracting 4.2 meters of shielded mil-spec stranded conductor wire.
 RUIN-09: Abandoned Fungal-Overrun Greenhouse and Terrace Hamlet
 * Location: Zone 2 Mid (Act 1 Mid).
@@ -531,11 +531,11 @@ Interior Room-Graph (6 linked rooms, max 12 m span per vault):
 * R05 Sub-Floor Drain Vault (Grade -2.2 m): Wet-sump weir overflow chamber beneath R02. Access via bolted iron hatch (0.9 m x 0.9 m) in R02 and low brick culvert to R06.
 * R06 Upper Terrace Cistern Landing (Grade +3.4 m): Emergency sluice-spill balcony linked to R04 via bronze-pinned oak door (1.1 m clear width).
 Structural Load Ceiling:
-* R02 ledger plinths concentrate dead load at 980 kg/pier (below the 1,200 kg/pier ceiling), leaving only 220 kg/pier live-load margin for queued citizens or stacked copper crates during audit weeks. Adding more than 4 stacked SC copper pallets (approx 1.2 kg clean copper per SC unit) in a single bay triggers hairline lime-mortar shear.
+* R02 ledger plinths concentrate dead load at 980 kg/pier (below the 1,200 kg/pier ceiling), leaving only 220 kg/pier live-load margin for queued citizens or stacked copper crates during audit weeks. Adding more than 4 stacked SC copper pallets (1.2 kg clean copper per SC unit, canonical coinage lock) in a single bay triggers hairline lime-mortar shear.
 * R04 aqueduct thrust transfers lateral pressure against the travertine retaining wall; weep-hole clogging raises hydrostatic surcharge by an estimated 18% per 30 days of neglected silt clearing.
 Fire, Flood, and Egress Bottlenecks:
 * Primary bottleneck B1 (R04 stair choke): Single 1.3 m stone flight is the only normal exit from R04 down to R02. Smoke from lamp-oil spills in R02 rises directly into R04 because the stairwell lacks a masonry fire-break door.
-* Secondary bottleneck B2 (R05 hatch trap): Single 0.9 m vertical ladder hatch from R05; if the upper headgate in R04 sticks open, floodwater fills R05 to 1.6 m depth in approximately 14 minutes.
+* Secondary bottleneck B2 (R05 hatch trap): Single 0.9 m vertical ladder hatch from R05; if the upper headgate in R04 sticks open, floodwater fills R05 to 1.6 m depth in 14 minutes (nominal headgate flow estimate).
 * Fail-forward egress rule: Unbolting the bronze-pinned door in R06 allows lateral escape onto the upper guild terrace without passing through R02; opening the R05 low culvert sluice-flap diverts overflow into the outer storm channel (wet exit, forces soaked status and 10 min delay, zero soft-lock).
 B. TOWN-03 (Academy Archive Enclave, COLLEGIATE_ARCHIVE Seat): Collegiate Archive Vaults
 Typology: Isolated limestone plateau, single guarded switchback ramp, windowless granite scriptorium vaults, lead-sheathed dome caps, quarantine gatehouse.
@@ -550,7 +550,7 @@ Structural Load Ceiling:
 * Windowless granite barrel vault carries 1,140 kg/pier dead load from lead-sheathed dome cap and overburden slab, leaving only 60 kg/pier spare margin under the 1,200 kg/pier DT-BASE-CEILING-01 ceiling. Heavy iron chests cannot be relocated into the center bay without timber load-spreader skids.
 Fire, Flood, and Egress Bottlenecks:
 * Primary bottleneck B1 (V01 single-ramp choke): One guarded switchback ramp serves both routine egress and evacuation; smoke or gate lock-down traps occupants inside the enclave perimeter.
-* Secondary bottleneck B2 (V03-to-V05 anoxic trap): Windowless granite vault + airtight lime airlock starves oxygen within approximately 22 minutes if wax/tallow fire spreads from V04 into V03 and the outer door drops to protect manuscripts.
+* Secondary bottleneck B2 (V03-to-V05 anoxic trap): Windowless granite vault + airtight lime airlock starves oxygen within 22 minutes (nominal sealed-vault estimate) if wax/tallow fire spreads from V04 into V03 and the outer door drops to protect manuscripts.
 * Fail-forward egress rule: Unbolting the V06 vertical shaft smoke-damper allows upward escape onto the lead dome exterior catwalk (exposes actor to high wind and trespass sanction flag if witnessed, zero soft-lock); V04 cliff-rim service flue opens as a tight crawl-bypass out of the bindery fire zone.
 C. RUIN-07 (Buried Cistern-Keep, Zone 3 Late, Act 1 Zero Sapients): Multi-Room Shortcut Dungeon
 Typology: Phase C (Y-14 to Y-9) civic cistern-keep embedded into shallow bedrock. Strictly zero sapient direct contact in Act 1 (act_2_boundary_crossed == false).
@@ -629,7 +629,7 @@ A. TOWN-02 (Terraced Guild City, WEIR_GUILD Seat): R02 Sluice-Ledger Hall and R0
   - R02 pier overload: stacked live load exceeds 220 kg/pier headroom (more than 4 stacked SC copper pallets in a single bay, pushing total load past 1,200 kg/pier). Triggers hairline lime-mortar shear at 1,201 to 1,280 kg/pier and local plinth settlement (18 mm drop, cracks stone ledger frame) above 1,280 kg/pier.
   - R04 hydrostatic retaining-wall surge: 30+ days neglected aqueduct weep-hole silting (+18% hydrostatic surcharge per 30 days) combined with spring_melt_idx >= 85 (LANE-G Sec 29) triggers weeping mortar blowout and lateral bowing of the upper stair landing.
 - Deterministic Shoring BOM (Emergency Hold, prevents collapse for 14 days / 56 macro_world_ticks):
-  - Timber: 6 seasoned oak raking shores (150 mm x 150 mm x 3.2 m, approx 0.43 m^3).
+  - Timber: 6 seasoned oak raking shores (150 mm x 150 mm x 3.2 m, 0.432 m^3 exact).
   - Mortar / wedges: 12 oak folding wedges + 25 kg hydraulic lime-sand grout.
   - Hardware: 8 wrought-iron tie cramps (0.6 kg each, 4.8 kg total).
   - Labor: 12 worker-hours (2 Weir-Guild masons x 6 hr; or player + 1 mason using Humanoid articulated arms and <= 8.0 kg continuous carry loads per step).
@@ -662,7 +662,7 @@ C. RUIN-07 (Buried Cistern-Keep, Zone 3 Late, Act 1 Zero Sapients): C03 Sand-Fil
 - Collapse / Shear Triggers:
   - C03 crown shear: baseline 1,180 kg/pier leaves only 20 kg/pier margin under 1,200 kg/pier ceiling. Attempting to haul heavy salvage (> 20 kg net added bay surcharge) across C03 without first clearing slumped quartz gravel or setting props, OR heavy rain surface surge raising C02 weir head by +0.6 m, triggers partial crown slab drop sealing the 0.7 m gravel crawlway.
 - Deterministic Shoring BOM (Player Solo/Auxiliary Field Hold, strictly zero sapients in Act 1):
-  - Timber: 4 salvaged dry-oak trench props (100 mm x 100 mm x 2.1 m, approx 0.084 m^3; hauled in <= 8.0 kg continuous Humanoid arm loads per piece or sled-towed).
+  - Timber: 4 salvaged dry-oak trench props (100 mm x 100 mm x 2.1 m, 0.084 m^3 exact; hauled in <= 8.0 kg continuous Humanoid arm loads per piece or sled-towed).
   - Mortar / wedges: 8 split-slate leveling shims + 10 kg bagged dry clay/lime pack.
   - Hardware: 6 salvaged wrought cramps or iron tie-bars (3.6 kg total).
   - Labor: 6 player-hours (reduced to 4.5 hr if assisted by an auxiliary quadruped haul-bot, obeying 2026-12-26 Locked Owner Ruling that player body is HUMANOID and quadrupeds are auxiliary drones only).

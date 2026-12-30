@@ -5,17 +5,20 @@
       "item": "register-accounting-computed-from-rows",
       "module": "SKILL.md"
     },
+    "anchor_line": 23,
     "basis": "ledger/defects.jsonl, ledger/STATUS.md via ledger/ledger.py, and tasks/SHARED-CONTRACT.md",
     "kind": "declare",
+    "repaired_by_ticket": "UNBLOCK-INST-03",
     "sentinel": "The register's accounting is computed from its rows, never narrated:",
+    "status": "implemented-unverified",
     "summary": "Dormant Thread severity weights, blocker-age bound, recurrence trigger, and repo ledger register root",
     "value": {
       "active_register": "ledger/defects.jsonl and ledger/STATUS.md via ledger/ledger.py",
       "blocker_age_bound_hours": 6,
       "latest_snapshot_active": {
         "defects_jsonl": "ledger/defects.jsonl",
-        "status_md": "ledger/STATUS.md",
-        "generator": "ledger/ledger.py"
+        "generator": "ledger/ledger.py",
+        "status_md": "ledger/STATUS.md"
       },
       "queueing_stability": "rho < 1 counted on bounded open+reopened tickets only",
       "recurrence_trigger": 2,
@@ -33,9 +36,12 @@
       "item": "blockers-gate-the-round",
       "module": "SKILL.md"
     },
+    "anchor_line": 25,
     "basis": "tasks/SHARED-CONTRACT.md and ledger/defects.jsonl active blocker SLA",
     "kind": "augment-item",
+    "repaired_by_ticket": "UNBLOCK-INST-03",
     "sentinel": "Blockers gate the round.",
+    "status": "implemented-unverified",
     "summary": "Dormant Thread SYNC-LAG and PRIORITY-INVERSION bounded-blocker starvation hard gates",
     "value": {
       "priority_inversion_gate": "HARD FAIL whenever producers spend a tick solely on iterative Pass 2/3 polish while any bounded blocker is open/reopened past 6 hours or F/E addendum debt remains unmerged",
@@ -48,15 +54,20 @@
       "item": "closures-stand-against-contradiction",
       "module": "SKILL.md"
     },
+    "anchor_line": 24,
     "basis": "tasks/SHARED-CONTRACT.md, ledger/defects.jsonl, and sim/dormant_thread_ssot.py",
     "kind": "augment-item",
+    "repaired_by_ticket": "UNBLOCK-INST-03",
     "sentinel": "Closures stand against contradiction, swept before they settle.",
+    "status": "implemented-unverified",
     "summary": "Dormant Thread contradiction-sweep anchors and read-only legacy archive boundary",
     "value": {
       "defect_prefixes": [
         "DG-*",
         "DT-SEAM-*",
-        "DRIFT-CONST-MISMATCH"
+        "DRIFT-CONCURRENT-TALLY",
+        "DRIFT-CONST-MISMATCH",
+        "DRIFT-DOC-STALE-REF"
       ],
       "independent_verifier_requirement": "producer_session_id != verifier_session_id (isolated verifier session)",
       "legacy_archive_read_only": "archive/CHALLENGE-LOG.md",

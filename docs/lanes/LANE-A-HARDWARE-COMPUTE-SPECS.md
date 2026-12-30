@@ -466,7 +466,7 @@ All facilities follow Ascendance of a Bookworm and Dr. Stone supply-chain realis
 7. RISK-A7 (Closed by Canonical Lock): Cross-lane units synchronized to CANONICAL-CONSTANTS-AND-ZONE-LOCK (g_local = 9.81 m/s^2, rho_0 = 1.225 kg/m^3, Prime Body 37.86 kg shielded dry / 8.0 kg continuous payload, 12 Wh Dock Cold Scrub, 1 MU = 1.0 J vs. MF/m^3 flux).
 
 
-End of LANE-A-HARDWARE-COMPUTE-SPECS.md (v8 Canonical Lock) [LEGACY-SENTINEL-SUPERSEDED-BY-SECS-5-TO-10].
+End of Core LANE-A-HARDWARE-COMPUTE-SPECS.md v8 Canonical Lock (document continues through Sections 5 to 22 and addenda to EOF; legacy mid-file sentinel updated by extra_builder_2, implemented_unverified).
 
 
 Revision Note (v3, 2026-12-25, :20 Fixer Tick): Documented explicit loose-scree rolling resistance assumption C_rr = 0.22 beside the ANYmal X 20 deg tow figure: exact normal-force formula gives 323.5 N (compare 279.2 N at C_rr = 0.14, 257.1 N at C_rr = 0.10; prior ~331.4 N / 284.2 N / 260.6 N omitted cos(20 deg); addresses DT-GRAD-02). Synced shielded Prime Body flat basalt floor locomotion reference to 33.3 Wh/km exact (33.33 Wh/km at 37.86 kg, g = 9.81 m/s^2, C_rr = 0.14, eta_drive = 0.52, P_avionics = 22 W, v_ground = 1.1 m/s; unshielded 33.8 kg = 30.4 Wh/km; addresses DT-GRAD-01). Synced default 12 J Palm Shove shielded recoil velocity rounding to 0.80 m/s (0.796 m/s exact; unshielded 0.84 m/s; addresses DT-GRAD-02). All touched register rows remain implemented-unverified pending independent :40/:50 verification.

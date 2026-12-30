@@ -555,16 +555,16 @@ Mobility Profile
 	> +15 dBm TX
 	Triggers SWARM_DEFENSE_AGGRO
 	Solo foot scout (INERT_SPOOF_ACTIVE)
-	0.0 W propulsion, <= 12.5 W watchdog
+	0.0 W propulsion, <= 12.5 W standby (P_avionics incl. WD_RAIL_BODY_MCU <= 1.5 W)
 	0 dBm RF (TX muted)
 	Remains non-triggered; valid traversal
 	13.2 Inert-Spoof Posture and Non-Escalation Retreat Contract
-* Inert-Spoof Entry: When approaching a mapped or sensed DEAD_ZONE_SWARM_FIELD, the player may engage INERT_SPOOF_ACTIVE (0.0 W propulsion draw, <= 12.5 W watchdog floor, 0 dBm RF TX). Powered vehicles exceeding 35.0 W cannot enter INERT_SPOOF_ACTIVE while rolling and emit ERR_SPOOF_DRAW_EXCEEDED.
+* Inert-Spoof Entry: When approaching a mapped or sensed DEAD_ZONE_SWARM_FIELD, the player may engage INERT_SPOOF_ACTIVE (0.0 W propulsion draw, <= 12.5 W standby floor (P_avionics incl. WD_RAIL_BODY_MCU <= 1.5 W, distinct from WD_RAIL_POD_BARE_SLEEP <= 18.0 W), 0 dBm RF TX). Powered vehicles exceeding 35.0 W cannot enter INERT_SPOOF_ACTIVE while rolling and emit ERR_SPOOF_DRAW_EXCEEDED.
 * Safe Boundary Retreat (QUARANTINE_MARKED): Exiting the perimeter without firing, pulsing, or exceeding signature thresholds transitions the sector state to QUARANTINE_MARKED (synced to LANE-K v13 Sec 18.2 quarantine_exit_state), awarding full valid non-escalation completion without combat penalty.
 * No Brute-Force Guarantee: Heavy vehicle escalation does not unlock additional Act 1 rewards; it degrades mobility components deterministically and forces retreat or field repair.
 13.3 Analytical Check
 * Propulsion cutoff in INERT_SPOOF_ACTIVE: 0.0 W (strictly below 35.0 W trigger floor).
-* Watchdog ceiling in INERT_SPOOF_ACTIVE: <= 12.5 W (at least 22.5 W headroom below the 35.0 W active draw trigger).
+* Standby draw ceiling in INERT_SPOOF_ACTIVE: <= 12.5 W (P_avionics incl. WD_RAIL_BODY_MCU <= 1.5 W) (at least 22.5 W headroom below the 35.0 W active draw trigger).
 * RF emission ceiling in INERT_SPOOF_ACTIVE: 0 dBm (15 dB margin below the +15 dBm RF trigger threshold).
 * Act 1 zero-sapient, zero runtime LLM, zero visuals/audio (G-SCOPE-01) verified.
 14. Precursor Fleet Mobility Integration and Active Subunit Caps (DT-COMP-FLEET-01, v12)

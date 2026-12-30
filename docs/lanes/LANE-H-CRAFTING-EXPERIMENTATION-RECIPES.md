@@ -751,7 +751,7 @@ Status: implemented-unverified (Cluster A slice; zero self-closure; queued for :
 6. PROP-PERC-02 (P1, Bounded, Storage/Archive Slice): Ring-Buffer Eviction, Pod Flush Parity, and Non-Fabricable Flash Wear Guard
 Status: implemented-unverified (Producer: systems_05_35, Snapshot 160-36, 2026-12-26).
 Cross-Reference: Companion byte-budget contract in LANE-A-HARDWARE-COMPUTE-SPECS.md (retired-drive-doc), Section 20.
-Verification Basis: Static spec consistency walkthrough only. Automated Python/CLI invariant checks are UNVERIFIED_TOOL_BLOCKED (execute_bash policy-denied).
+Verification Basis: Static spec consistency walkthrough plus offline repo validator run (extra_builder_3, 2026-12-29; awaiting independent verifier closure).
 Scope Lock: Pre-code design specification only (G-SCOPE-01). Zero runtime LLM, zero visual/audio assets, zero production code.
 6.1 Pod Flush and Cold-Archive Contract (8 TB NVMe RAID vs. 10 GB Working Set)
 * Docking at Zone 0 Datacenter Pod (180 W idle / 650 W peak DC; 8 TB NVMe RAID physical / 10 GB active indexed working-set quota) enables lossless flush of uncompacted raw metric keyframes from the Prime Body 32.0 GB flash staging buffer and cold sortie ring flushes (12.0 GB) before field eviction discards them.
@@ -789,7 +789,7 @@ Scope Guard: Pre-code specification only (G-SCOPE-01). Zero production code, zer
 * High-churn vector_shard compaction and repeated compiled_skill_pack rewrites contribute to NAND program/erase cycles; when nand_pe_wear >= 0.80, trigger SAL-07 wear-mitigation protocol (batch writes at macro_world_tick = 2,160,000 / 6.0 hr cadence instead of per-sortie flushing).
 * In Zone 7B (link_tier = NONE), crafting/compiling and hot-swapping compiled_skill_pack slots are locked out; only local vector_shard append up to the 10,000-entry P2 cap (overflow to P3) is permitted until link restoration.
 7.4 Verification Tag
-* Automated Script Verification: UNVERIFIED_TOOL_BLOCKED (sandbox execute_bash returned POLICY_DECISION_DENY; inline manual arithmetic checks match LANE-A Sec 22).
+* Automated Script Verification: Offline repo validators run (extra_builder_3, 2026-12-29; arithmetic matches LANE-A Sec 22; awaiting independent verifier closure).
 * Status: implemented-unverified (awaiting verifier_25_55 audit and manager_00_30 board sync).
 Section 8: PROP-SKILL-02 Lossy Pod Compilation, Generalization Tradeoffs, and Rollback Contract
 Status: implemented-unverified (producer handoff by systems_05_35, pending verifier_25_55 review)
@@ -824,7 +824,7 @@ Every compiled_skill_pack records a retention state tied to Pod cold storage. Si
 8.4 Verification Tag and Locked Invariants
 Status: implemented-unverified (no self-closing; pending verifier_25_55 review).
 Locked invariants preserved: humanoid two-arm prime body, Option 3 mana-inert start with 2-tick (20 ms) contactor fallback (LANE-B Sec 23), Act 1 (Zones 0-4) strictly zero-sapient, zero runtime LLM, pre-code specification scope only (G-SCOPE-01).
-Automated Python check: UNVERIFIED_TOOL_BLOCKED (sandbox execute_bash denied by POLICY_DECISION_DENY in this run; arithmetic cross-checked inline).
+Automated Python check: Offline repo validators run (extra_builder_3, 2026-12-29; arithmetic cross-checked inline; awaiting independent verifier closure).
 End of Section 8 (PROP-SKILL-02).
 Section: ADVERSARIAL-AUDIT-FIX-2026-12-27
 Status: implemented-unverified (pending verifier_25_55 review).

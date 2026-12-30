@@ -147,7 +147,7 @@ Scope: Pre-code deterministic worldbuilding satisfying ACTIVE-DISPATCH-BOARD Sec
    * Mid Unit: Brass Mark (1 BM = 12 CT, perforated square coin, ~6.0 g; tool sharpening, toll gate fee, inn bunk).
    * High Unit: Silver Charter (1 SC = 12 BM = 144 CT, stamped scale wreath, ~11.5 g; pack mule lease, archive copy fee, bail bond).
 * Barter Parity Rule: Outside Guild City desks, frontier hamlets accept weighed copper salvage (1.2 kg clean wire = 1 SC equivalent at +15 percent broker haircut) or salt bricks.
-* Canonical Coinage Parity Lock (INTAKE-ADVWORLD-5): Single authoritative expansions across all lanes — `CT` = Copper Tally, `BM` = Brass Mark (`1 BM = 12 CT`), `SC` = Silver Charter (`1 SC = 12 BM = 144 CT`; `1.2 kg clean copper = 1 SC`). Alternate expansions of `CT`, `BM`, or `SC` are retired and forbidden.
+* Canonical Coinage Parity Lock (INTAKE-ADVWORLD-5): Single authoritative expansions across all lanes: `CT` = Copper Tally, `BM` = Brass Mark (`1 BM = 12 CT`), `SC` = Silver Charter (`1 SC = 12 BM = 144 CT`; `1.2 kg clean copper = 1 SC`). Alternate expansions of `CT`, `BM`, or `SC` are retired and forbidden.
 3. Languages and Dialects (Deterministic Translation Stage Mapping)
 * Common Weir-Speech (Lingua Franca): Spoken across REGION_GUILD_CITY and REGION_FRONTIER_HAMLETS; trade-heavy clipped consonants.
 * High Archive Script (Liturgical/Scribal): Dead-root written canon used in REGION_ACADEMY_ENCLAVE ledgers, watermarked water-board keur plates, and pre-incident boundary stones.

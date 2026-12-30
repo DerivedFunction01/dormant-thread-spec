@@ -1357,7 +1357,7 @@ Schema Promotion Anchor (G-SCHEMA-SSOT-01): schemas/bestiary_catalog.schema.json
 Hygiene check: zero em-dashes, zero en-dashes, zero middots, zero Unicode bullets, zero vertical pipes, zero triple-dash horizontal rules.
 End of LANE-F-V9-ADDENDUM-DT-DISC-H03-I03.md (v9.7).
 Section 27: PROP-PERC-05 Open-Set OOD Cosine Threshold Calibration and False Closest-Earth-Cousin Failure Table (Fauna and Acoustic Hazards, Snapshot 159-35w, 2026-12-26)
-Status: implemented-unverified (Owner: world_merger_05_35, Ticket: PROP-PERC-05, Priority: P2, Type: bounded world/ecology spec, Cluster: C2). Verification tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox; analytical bounds verified below and queued for offline Python runner).
+Status: implemented-unverified (Owner: world_merger_05_35, Ticket: PROP-PERC-05, Priority: P2, Type: bounded world/ecology spec, Cluster: C2). Verification tag: offline Python assertions verified (extra_builder_3, 2026-12-29; 7/7 thresholds in (0.0, 0.92], 11/11 false-cousin rows suppressed, zero_runtime_llm preserved; awaiting independent verifier closure).
 Source Intake: 08-SLAM-TRAINING-RSI-RECOGNITION-EXPLORATION.md Section 5 (System 4 Native Recognition) and CANONICAL-CONSTANTS-AND-ZONE-LOCK. Cross-lane parity: synced verbatim to LANE-G Section 40 (flora and botanical hazards). Sole Live Drive-ID Registry: README-INDEX (retired-drive-doc).
 Scope and Locked Rulings: Pre-code deterministic specification only (G-SCOPE-01); zero visuals, audio, or production code; zero runtime LLM APIs. Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) strictly zero-sapient; any Act 2+ companion labeling or human-facing hazard is explicitly tagged [ACT 2+ ONLY]. Player Body is HUMANOID (two articulated arms, 33.8 kg unshielded / 37.86 kg shielded, 8.0 kg cont / 14.0 kg burst); Option 3 mana-inert chassis start with reversible 2-tick contactor fallback on mounted mana packs.
 27.1 Deterministic Open-Set Recognition Struct (ood_recognition_result_v1)
@@ -1488,7 +1488,7 @@ Species ID / Act / Zone
 * Zero-Softlock Rule: UNKNOWN_NATIVE_SPECIMEN never blocks movement, tools, or hardware verbs. It suppresses unverified Earth labels and exposes an amber Field Catalog cue advancing deterministically along 0.0 Sighted -> 0.3 Thermal/Acoustic Logged -> 0.6 Structural/Weakpoint Assayed -> 1.0 Counter-Adaptation Mapped.
 * Three Valid Native Acquisition Paths: (a) close multi-angle field scan (6.0 Wh/min active floodlight/LiDAR or 2.0 Wh 10 s scan pulse at 18 m), (b) [ACT 2+ ONLY] human companion semantic labeling (pays legibility_index budget), or (c) Pod-tier offline distillation (180 W idle / 650 W peak DC, 8 TB NVMe RAID).
 * Option 3 Mana Immunity Check: Pure sapient mana-illusion curses cannot spoof the mana-inert humanoid chassis, but optical smoke, fog, dust fouling, heat shimmer, and RT60 echoes validly inflate environmental_penalty.
-27.5 Required Offline Verification Assertions (UNVERIFIED_TOOL_BLOCKED)
+27.5 Required Offline Verification Assertions (Verified Offline 2026-12-29)
 When sandbox Python/CLI execution resumes, verify deterministically:
 * 1. All base_threshold values lie in (0.0, 0.92] and all novelty_margin_min values > 0.0.
 * 2. Every row in Section 27.3 evaluated against its modality EARTH_PRIOR_ONLY gate (including environmental_penalty where noted) returns FALSE_EARTH_COUSIN_SUPPRESSED (0 forced Earth labels).

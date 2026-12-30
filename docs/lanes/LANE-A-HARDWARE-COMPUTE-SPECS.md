@@ -1543,7 +1543,7 @@ Section: REOPENED-SYSTEMS-TICKET-CLOSURE-2026-12-27 (Structured DoD & Live Spec 
 
 1. **Typed Watchdog Power-Rail Disambiguation (`INTAKE-ADVSYS-10`, zero 11x budget conflation):**
    - `WD_RAIL_POD_BARE_SLEEP`: Zone 0 outpost/Pod bare-sleep watchdog keep-alive rail, `<= 18.0 W` continuous (`432.0 Wh/day`, fits inside conservative `19.66 W` 35-yr NASA MMRTG floor with `+1.66 W` margin; heater OFF).
-   - `WD_RAIL_BODY_MCU`: Prime Body humanoid rad-hard MCU supervisor watchdog rail, `<= 1.5 W` continuous (`36.0 Wh/day`; combined with `3.0–6.0 W` shielded COTS ARM/Linux module = `4.5–7.5 W` total ceiling).
+   - `WD_RAIL_BODY_MCU`: Prime Body humanoid rad-hard MCU supervisor watchdog rail, `<= 1.5 W` continuous (`36.0 Wh/day`; combined with `3.0 to 6.0 W` shielded COTS ARM/Linux module = `4.5 to 7.5 W` total ceiling).
    - **Rule:** Prose and telemetry tables MUST use the typed IDs (`WD_RAIL_POD_BARE_SLEEP` vs `WD_RAIL_BODY_MCU`); unqualified `watchdog` is forbidden for power-budget arithmetic.
 2. **Single Canonical Pod Active Working-Set Quota (`INTAKE-13-1`, zero 2.0x double-allocation):**
    - Shared verbatim across `LANE-A`, `LANE-C`, `LANE-H` Sec 8.2, and `LANE-M` Sec 25.1 (`PROP-PERC-03`): `PINNED_OS_FW_SCHEMA = 1,024 MB`, `PINNED_ACTIVE_ZONE_STATE = 2,048 MB`, `QUARANTINE_MANA_RELAY = 1,024 MB`, `LRU_RECENT_LOGS_INDEX = 2,048 MB`, `DISTILL_SCRATCH_BUFFER = 2,048 MB`, `STAGED_MODEL_SHARD_LIB = 2,048 MB` (exact additive sum = `10,240 MB` / `10.0 GB` binary MiB; cold overflow spills strictly to `8 TB` NVMe RAID).

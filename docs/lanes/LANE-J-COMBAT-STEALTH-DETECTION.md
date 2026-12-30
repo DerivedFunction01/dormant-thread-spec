@@ -528,4 +528,18 @@ Every playable beat and encounter window classifies into exactly one mutually ex
 * Zero random pacing timers or runtime LLM sentiment scoring; all transitions evaluate deterministically on integer threat_pts, tick counts, and declared verb dB/RF bounds.
 
 
+
+## 21. Zero Runtime LLM Determinism Audit (GOV-B07, Doc B R6)
+
+Status: implemented_unverified (extra_builder_5 producer audit; awaiting independent verifier closure).
+Scope: Zero runtime LLM determinism scan across extra_builder_5 owned lanes (LANE-G, LANE-J, and assets/zones.jsonl) using an 18-term pattern set (llm, openai, anthropic, gemini, claude, gpt, api_key, api key, runtime_llm, zero_runtime_llm, stochastic, embedding, prompt_template, llm_call, external_api, network_call, generative, non-deterministic).
+
+Audit Results:
+- docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md (1,424 lines): 36 hits (33 policy assertions of zero runtime LLM, 3 row-stochastic Markov spillover weight math terms at L1055, L1115, L1117). 0 live runtime LLM API calls.
+- docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md (514 lines): 18 hits (all policy assertions of zero runtime LLM / deterministic formulas). 0 live runtime LLM API calls.
+- assets/zones.jsonl (9 lines): 0 hits.
+
+Disposition: PASS (0 runtime LLM, external API, embedding, or non-deterministic generative mechanics detected in extra_builder_5 owned lanes). Proposed companion repo-wide check: register this 18-term mechanical scan inside checklists/drift-checks.md once the owning governance lane promotes GOV-B07.
+
+
 End of LANE-J-COMBAT-STEALTH-DETECTION.md.

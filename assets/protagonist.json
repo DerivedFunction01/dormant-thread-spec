@@ -43,15 +43,41 @@
         "intent",
         "uncertainty",
         "value_tension",
-        "memory_echo"
+        "memory_echo",
+        "flaw",
+        "regret",
+        "social_debt"
       ],
       "state_vector_bps": {
         "intent": 5000,
         "uncertainty": 5000,
         "value_tension": 0,
-        "memory_echo": 2500
+        "memory_echo": 2500,
+        "flaw": 0,
+        "regret": 0,
+        "social_debt": 0
       },
-      "last_reflection_tick": 0
+      "last_reflection_tick": 0,
+      "flaw_state": {
+        "active_flaw_tags": [],
+        "max_concurrent_flaws": 3,
+        "flaw_origin_events": [],
+        "flaw_resolution_mode": "consequence_driven_only"
+      },
+      "regret_state": {
+        "regret_entries": [],
+        "cumulative_regret_bps": 0,
+        "max_regret_bps": 10000,
+        "decay_on_idle_allowed": false
+      },
+      "social_debt_state": {
+        "obligations": [],
+        "net_debt_ct": 0,
+        "net_debt_bm": 0,
+        "net_debt_sc": 0,
+        "overdue_obligation_count": 0
+      },
+      "note": "GAP-MUSH-02: extended with flaw, regret, and social_debt state fields (implemented_unverified)."
     },
     "agency": {
       "decision_authority": "player_directed",

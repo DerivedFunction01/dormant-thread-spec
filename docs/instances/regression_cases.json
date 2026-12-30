@@ -53,7 +53,7 @@
       "rule_anchor": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT P0 slice_01 finding",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_01_act1_opening.json",
-      "slice_sha256": "681bb19d0517bd5525be83f2357a0679e5540252e6b593b41133f96620d53e2e",
+      "slice_sha256": "00faabedc1806a429ccc11de41b2a5cd75dbbc12c1d8b43884f5f9e2734ab348",
       "title": "Live slice_01 Act 1 opening passes offline validator (0 P0, 0 P1, 0 P2; implemented_unverified)"
     },
     {

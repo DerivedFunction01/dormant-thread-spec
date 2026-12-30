@@ -1167,7 +1167,12 @@
       "linked_dt_ids": [
         "DT-REQ-01"
       ],
-      "note": "RECONCILED (implemented_unverified pending independent verifier closure): LANE-A L1146 and LANE-C L378/L601 align on 10 GB active Zone 0 Pod working archive and 8 TB deep cold-storage NVMe RAID vault."
+      "note": "RECONCILED (implemented_unverified pending independent verifier closure; SEAM-S01-XL-03): LANE-A (L269/L640/L1146/L1504/L1511) and LANE-C (L378/L601) align verbatim on 10 GB (10,240 MB) active Zone 0 Pod working archive and 8 TB deep cold-storage NVMe RAID vault.",
+      "seam_ticket": "SEAM-S01-XL-03",
+      "verified_refs": {
+        "LANE_A": "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md (L269, L640, L1146, L1504, L1511)",
+        "LANE_C": "docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md (L378, L601)"
+      }
     },
     {
       "check_id": "XL-04",

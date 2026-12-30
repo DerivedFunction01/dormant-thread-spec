@@ -222,5 +222,32 @@
     },
     "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
     "repaired_by_ticket": "UNBLOCK-INST-06"
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "storylet-qbn-header-schema",
+      "module": "SKILL.md"
+    },
+    "basis": "GOV-B16 (Doc B R15); machine-checkable storylet header schema extension",
+    "kind": "augment-item",
+    "sentinel": "**Typed single source of truth (SSOT).**",
+    "summary": "Dormant Thread storylet QBN quality header schema extension (preconditions, qualities, cooldowns)",
+    "value": {
+      "required_qbn_fields": [
+        "preconditions",
+        "qualities",
+        "cooldowns"
+      ],
+      "base_storylet_fields": [
+        "entry_state",
+        "exit_state",
+        "flag_delta",
+        "voice_owner",
+        "prose_mode"
+      ],
+      "enforcement": "fail_if_missing_qbn_field_on_checked_storylet_headers",
+      "ticket_id": "GOV-B16"
+    }
   }
 ]

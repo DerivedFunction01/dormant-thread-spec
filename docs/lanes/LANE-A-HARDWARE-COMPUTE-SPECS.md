@@ -1268,29 +1268,9 @@ Piecewise linear thermal bias multiplier m_thermal (bounded [1.00, 3.20], [Owner
    * Shielded chassis (>85 dB Faraday, 37.86 kg): m_emf clamped to 1.00 (no EMF yaw penalty; pays -25% passive cooling derate and +4.06 kg mass penalty).
 19.5 Telemetry Struct and Fail-Forward Recovery (vio_slam_drift_state_v1)
 Fixed 64-byte runtime telemetry record logged at 1 Hz inside the P1 sortie ring buffer lane (24,576 KB cap inside 64 MB / 65,536 KB total ring buffer; 1 hour sortie = 3,600 records = 230.4 KB, or 0.94% of P1 budget):
-* struct_version: uint8 (1)
-* active_mode: uint8 (0=stereo_lidar, 1=stereo_passive, 2=mono_degraded, 3=imu_dead_reckon, 4=drift_fallback)
-* lc_state: uint8 (0=open_loop, 1=candidate, 2=verified, 3=rejected)
-* dynamic_mask_active: uint8 (0=off, 1=on)
-* zone_id: uint8 (0 to 4 in Act 1)
-* flags: uint8 (bit0=faraday_shielded, bit1=thermal_hysteresis, bit2=fouling_degraded, bit3=emf_yaw_locked, bit4=fallback_latched)
-* reserved_pad: uint16 (0)
-* dist_since_lc_m: float32
-* est_trans_err_m: float32
-* est_yaw_err_deg: float32
-* t_imu_c: float32
-* m_thermal: float32
-* lens_fouling_pct: float32
-* m_fouling: float32
-* m_emf: float32
-* active_feature_count: uint16
-* tracked_keyframe_pct: uint16 (0 to 10000 basis points; Cemetery anchor = 8700)
-* lidar_pulse_cooldown_s: uint16
-* crc16_ccitt: uint16
-* timestamp_tick: uint32
-* Header (8 bytes): struct_version (u8), active_mode (u8), lc_state (u8), dynamic_mask_active (u8), zone_id (u8), flags (u8), reserved_pad (u16).
+* Header (8 bytes): struct_version (u8, 1), active_mode (u8: 0=stereo_lidar, 1=stereo_passive, 2=mono_degraded, 3=imu_dead_reckon, 4=drift_fallback), lc_state (u8: 0=open_loop, 1=candidate, 2=verified, 3=rejected), dynamic_mask_active (u8: 0=off, 1=on), zone_id (u8, 0 to 4 in Act 1), flags (u8: bit0=faraday_shielded, bit1=thermal_hysteresis, bit2=fouling_degraded, bit3=emf_yaw_locked, bit4=fallback_latched), reserved_pad (u16, 0).
 * Core metrics (32 bytes): dist_since_lc_m (f32), est_trans_err_m (f32), est_yaw_err_deg (f32), t_imu_c (f32), m_thermal (f32), lens_fouling_pct (f32), m_fouling (f32), m_emf (f32).
-* Counters and integrity (12 bytes): active_feature_count (u16), tracked_keyframe_bps (u16), lidar_pulse_cooldown_s (u16), crc16_ccitt (u16), timestamp_tick (u32).
+* Counters and integrity (12 bytes): active_feature_count (u16), tracked_keyframe_bps (u16, 0 to 10000 basis points; Cemetery anchor = 8700), lidar_pulse_cooldown_s (u16), crc16_ccitt (u16), timestamp_tick (u32).
 * Alignment pad (12 bytes): reserved_future (12 x u8, zeroed).
 * Exact total: 8 + 32 + 12 + 12 = 64 bytes.
 Fail-forward DRIFT_FALLBACK transitions:

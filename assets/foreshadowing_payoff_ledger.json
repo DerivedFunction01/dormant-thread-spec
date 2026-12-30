@@ -5,42 +5,100 @@
       "setup_node": "N-A1-01",
       "payoff_node": "N-A1-08",
       "seed_cue": "Unlogged diagnostic voltage dip on relay mast three.",
-      "payoff_delta": "Dip matches prior crew abort signature before uplink lock."
+      "payoff_delta": "Dip matches prior crew abort signature before uplink lock.",
+      "act_setup": "ACT_1",
+      "act_payoff": "ACT_1",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
     },
     {
       "id": "FP-02",
       "setup_node": "N-A1-03",
       "payoff_node": "N-MR-02",
       "seed_cue": "Chalk tally scratched beneath the intake hatch frame.",
-      "payoff_delta": "Tally belongs to the witness who rerouted regional supply."
+      "payoff_delta": "Tally belongs to the witness who rerouted regional supply.",
+      "act_setup": "ACT_1",
+      "act_payoff": "ACT_2",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
     },
     {
       "id": "FP-03",
       "setup_node": "N-A1-05",
       "payoff_node": "N-FC-11",
       "seed_cue": "Sealed archive partition stamped with a mismatched launch date.",
-      "payoff_delta": "Partition reveals deliberate log pruning to save compute margin."
+      "payoff_delta": "Partition reveals deliberate log pruning to save compute margin.",
+      "act_setup": "ACT_1",
+      "act_payoff": "ACT_2",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
     },
     {
       "id": "FP-04",
       "setup_node": "N-A1-06",
       "payoff_node": "N-RR-02",
       "seed_cue": "Empty battery sled bolted down with fresh copper shims.",
-      "payoff_delta": "Shims prove the caretaker bled reserve power to keep the beacon warm."
+      "payoff_delta": "Shims prove the caretaker bled reserve power to keep the beacon warm.",
+      "act_setup": "ACT_1",
+      "act_payoff": "ACT_2",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
     },
     {
       "id": "FP-05",
       "setup_node": "N-S1-01",
       "payoff_node": "N-S3-01",
       "seed_cue": "Twin radio callsigns echoing four seconds out of phase.",
-      "payoff_delta": "Echo originates from the surviving onboard mirror node."
+      "payoff_delta": "Echo originates from the surviving onboard mirror node.",
+      "act_setup": "ACT_1",
+      "act_payoff": "ACT_2",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
     },
     {
       "id": "FP-06",
       "setup_node": "N-S2-01",
       "payoff_node": "N-FC-20",
       "seed_cue": "Handwritten warning tucked inside the dry-suit liner pocket.",
-      "payoff_delta": "Warning unlocks the solo-intact seal decision without external consent."
+      "payoff_delta": "Warning unlocks the solo-intact seal decision without external consent.",
+      "act_setup": "ACT_2",
+      "act_payoff": "ACT_2",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
+    },
+    {
+      "id": "FP-07",
+      "setup_node": "N-A1-02",
+      "payoff_node": "N-END-E1",
+      "act_setup": "ACT_1",
+      "act_payoff": "ACT_3",
+      "seed_cue": "Faint harmonic hum in the unshielded bus whenever solar voltage dips below threshold.",
+      "payoff_delta": "Harmonic signature recurs during the E1 damped handover as proof of the preserved baseline margin.",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
+    },
+    {
+      "id": "FP-08",
+      "setup_node": "N-A1-07",
+      "payoff_node": "N-END-E3",
+      "act_setup": "ACT_1",
+      "act_payoff": "ACT_3",
+      "seed_cue": "Stamped copper seal on the inner bulkhead listing a reserve quota nobody logged.",
+      "payoff_delta": "Quota ledger matches the E3 upper-band release record tying Act 1 rationing to the final ending state.",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
+    },
+    {
+      "id": "FP-09",
+      "setup_node": "N-FC-01",
+      "payoff_node": "N-END-E4",
+      "act_setup": "ACT_2",
+      "act_payoff": "ACT_3",
+      "seed_cue": "First Contact greeting pause where the witness studies the weathered hinge plate instead of the lamp.",
+      "payoff_delta": "Same hinge mark reopens in E4 as the shared covenant token closing the cross-act recognition arc.",
+      "setup_in_storyline_graph": true,
+      "payoff_in_storyline_graph": true
     }
-  ]
+  ],
+  "schema_note": "PROP-STORY-03 (INTAKE-09-6): Act 1 to Act 3 foreshadowing-to-payoff ledger; producer status implemented_unverified pending independent verifier review."
 }

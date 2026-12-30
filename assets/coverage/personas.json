@@ -129,9 +129,9 @@
       "state": "empty",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CAUTIOUS:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CAUTIOUS:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CAUTIOUS:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "offscreen_goal": "mirrored:CAUTIOUS:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md; TRIBUNAL_ADJUNCT binding NPC_VERENA_COIL (Senior Keeper Verena Coil, QST-FCT-ARCHIVE, Docket CA-Y26-FOL4, LANE-E line 1551, LANE-K Sec 38.2, LANE-L line 933)",
+      "contradiction": "mirrored:CAUTIOUS:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md; NPC_VERENA_COIL upholds seven-generation reading-cloister custody oath while declining to conceal bindery soot-ring evidence on Docket CA-Y26-FOL4",
+      "memory_pruning": "mirrored:CAUTIOUS:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md; outside the Y-26 tribunal NPC_LYREN_ORLOV serves as NPC_VERENA_COIL field proxy so daily simulation cast stays at 15 core personas"
     },
     {
       "cell": {

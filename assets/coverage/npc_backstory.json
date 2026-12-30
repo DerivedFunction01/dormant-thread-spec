@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-PUBLIC; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (PUBLIC disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with PUBLIC trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-GUARDED; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (GUARDED disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with GUARDED trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-SENSITIVE; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (SENSITIVE disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with SENSITIVE trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-EXISTENTIAL; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (EXISTENTIAL disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with EXISTENTIAL trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-OPEN_FORM_EXT; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (OPEN_FORM_EXT disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=EXT_DEFERRED: reserved extension slot; requires ADR before binding; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with OPEN_FORM_EXT trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-OPEN_FORM_EXT trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-PUBLIC; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (PUBLIC disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with PUBLIC trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-GUARDED; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (GUARDED disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with GUARDED trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-SENSITIVE; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (SENSITIVE disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with SENSITIVE trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-EXISTENTIAL; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (EXISTENTIAL disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with EXISTENTIAL trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-OPEN_FORM_EXT; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (OPEN_FORM_EXT disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=EXT_DEFERRED: reserved extension slot; requires ADR before binding; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with OPEN_FORM_EXT trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-OPEN_FORM_EXT trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-PUBLIC; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (PUBLIC disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on EXILE home anchor with PUBLIC trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-GUARDED; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (GUARDED disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on EXILE home anchor with GUARDED trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-SENSITIVE; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (SENSITIVE disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on EXILE home anchor with SENSITIVE trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-EXISTENTIAL; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (EXISTENTIAL disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on EXILE home anchor with EXISTENTIAL trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-OPEN_FORM_EXT; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (OPEN_FORM_EXT disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=EXT_DEFERRED: reserved extension slot; requires ADR before binding; schedule_hook=diurnal shift check on EXILE home anchor with OPEN_FORM_EXT trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-OPEN_FORM_EXT trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-PUBLIC; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (PUBLIC disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on OUTSIDER home anchor with PUBLIC trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-GUARDED; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (GUARDED disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on OUTSIDER home anchor with GUARDED trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-SENSITIVE; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (SENSITIVE disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on OUTSIDER home anchor with SENSITIVE trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-EXISTENTIAL; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (EXISTENTIAL disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on OUTSIDER home anchor with EXISTENTIAL trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-OPEN_FORM_EXT; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (OPEN_FORM_EXT disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=EXT_DEFERRED: reserved extension slot; requires ADR before binding; schedule_hook=diurnal shift check on OUTSIDER home anchor with OPEN_FORM_EXT trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-OPEN_FORM_EXT trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OPEN_FORM_EXT-PUBLIC; role_tier=TIER_OPEN_FORM_EXT; deterministic_motivation=deterministic role duty for OPEN_FORM_EXT (PUBLIC disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on OPEN_FORM_EXT home anchor with PUBLIC trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OPEN_FORM_EXT-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OPEN_FORM_EXT-GUARDED; role_tier=TIER_OPEN_FORM_EXT; deterministic_motivation=deterministic role duty for OPEN_FORM_EXT (GUARDED disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on OPEN_FORM_EXT home anchor with GUARDED trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OPEN_FORM_EXT-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OPEN_FORM_EXT-SENSITIVE; role_tier=TIER_OPEN_FORM_EXT; deterministic_motivation=deterministic role duty for OPEN_FORM_EXT (SENSITIVE disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on OPEN_FORM_EXT home anchor with SENSITIVE trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OPEN_FORM_EXT-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OPEN_FORM_EXT-EXISTENTIAL; role_tier=TIER_OPEN_FORM_EXT; deterministic_motivation=deterministic role duty for OPEN_FORM_EXT (EXISTENTIAL disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on OPEN_FORM_EXT home anchor with EXISTENTIAL trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OPEN_FORM_EXT-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OPEN_FORM_EXT-OPEN_FORM_EXT; role_tier=TIER_OPEN_FORM_EXT; deterministic_motivation=deterministic role duty for OPEN_FORM_EXT (OPEN_FORM_EXT disclosure tier).",
+      "contradiction": "GOV-B12 relationship_boundary=EXT_DEFERRED: reserved extension slot; requires ADR before binding; schedule_hook=diurnal shift check on OPEN_FORM_EXT home anchor with OPEN_FORM_EXT trigger predicate.",
+      "memory_pruning": "GOV-B12 retention: retain BR-NB-OPEN_FORM_EXT-OPEN_FORM_EXT trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     }
   ]
 }

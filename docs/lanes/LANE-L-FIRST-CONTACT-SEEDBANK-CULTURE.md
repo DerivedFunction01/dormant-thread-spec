@@ -409,7 +409,7 @@ Direct single-source mapping ensures zero divergence between archival document w
 * Anti-Soft-Lock Guarantee: Destroying any physical copy of MS-RES-01..03 or Schouw Tally Plate 14B never blocks the Y-26 tribunal; C1 to C4 retain cross-site redundancy via TOWN-02 R02 plinths, Open-Lens Dissident Copies, or Kaelen Dross cross-testimony.
 4. Cross-Lane Verification Status and Pass 4 Scope
 * Cross-references: LANE-I DT-WLD-ARCH-01-P3 Sec 11.1B (V05 shoring fallback to V03 lockboxes) and Sec 11.2 (Zone 0..4 outdoor cache decay matrix); LANE-E Sec 17 (DT-WLD-LAW-01 sanctions); DT-NAR-LOGS-01-P3 (C1..C4).
-* Numeric invariant proof status: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox).
+* Numeric invariant proof status: Offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier closure).
 * Proposed Pass 4 next_pass_scope: DT-WLD-KNOW-01-P4 (P1, iterative Pass 4): Author the formal sentencing/restitution outcomes of both TOWN-02 and TOWN-03 Y-26 tribunals into TOWN-04 tariff relief hooks (syncing to LANE-B Sec 19 Triangle T1 diplomacy) and add 3 regional rumors reflecting divergent player choices (public expose vs private errata vs destroyed T3 proof).
 End of DT-WLD-KNOW-01-P3.
 P2-S155-55-01: Forgery Proof Namespace Cross-Map (FP-C1 to FP-C4)
@@ -567,7 +567,7 @@ Gating: Act 2 only (act_2_boundary_crossed == true). Static string templates wit
 * Document optional player rehabilitation path to clear WM_OUTLAW_SCORCH after a Branch C relapse event.
 End of DT-WLD-KNOW-01-P4.
 DT-WLD-CHRON-01-P2 (P1, Iterative Pass 2, Snapshot 159-05): Y-35 to Y-0.5 Abandonment Phase Cross-Map Against TOWN-03 Forgery Proofs (FP-C1 to FP-C4) and LANE-C Seasonal Canal Drawdown Records
-Status: implemented-unverified (Owner: World/Lore Continuity and Addendum Merger Specialist 67dc4e3d, Snapshot 159-05, 2026-12-26). DoD Check: dod_checked=true. Automated Python/CLI parity verification tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in this environment; cross-map audited inline against canonicalLANE-L, LANE-C, and LANE-G figures).
+Status: implemented-unverified (Owner: World/Lore Continuity and Addendum Merger Specialist 67dc4e3d, Snapshot 159-05, 2026-12-26). DoD Check: dod_checked=true. Automated Python/CLI parity verification tag: Offline repo validators run (extra_builder_1, 2026-12-29; cross-map audited inline against canonical LANE-L, LANE-C, and LANE-G figures; awaiting independent verifier closure).
 Scope and Guardrails: Pre-code design only (G-SCOPE-01). Visuals, audio, and production code strictly out of scope. Zero runtime LLM. Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) remains strictly zero-sapient; all archival forgery cross-maps and guild canal ledgers are discovered as physical remnants in Act 1 or living records in Act 2+. Canonical namespace follows P2-S155-55-01 strictly: FP-C1 through FP-C4 designate TOWN-03 archival forgery proofs; bare C1 through C4 remain reserved for Act 1 physical ruin contradictions. Locked Owner Rulings (2026-12-26) honored: HUMANOID two-arm player body, Option 3 mana-inert starting state, reversible 2-tick contactor fallback on any automated assay or sluice sensor.
 1. Unified Y-35 to Y-0.5 Cross-Map (Abandonment Phases, FP-C1 to FP-C4, and LANE-C Canal Drawdown State)
 1.1 Phase A (Y-35 to Y-24: Early Aquifer and Salt-Front Retreat)
@@ -602,7 +602,7 @@ Scope and Guardrails: Pre-code design only (G-SCOPE-01). Visuals, audio, and pro
 Author exact seasonal equinox water-level notch logs (Equinox Y-31, Y-26, Y-15, Y-7, Y-1) matching RUIN-04 and TOWN-05 LM-Z5-TOLL_GATE gauge stones, and verify Act 2+ rumor spread timing (R-Y26-PUB/ERR/ASH) against the Y-26 calendar anniversary.
 End of DT-WLD-CHRON-01-P2.
 DT-WLD-GEO-01-P2 (P1, Iterative Pass 2, Snapshot 159-05): Border Tariffs, Currency Arbitrage, and Smuggling Spreads Across TOWN-02, TOWN-03, TOWN-04, and RED_FORD_MARCH
-Status: implemented-unverified (Owner: World/Lore Continuity and Addendum Merger Specialist 67dc4e3d, Snapshot 159-05, 2026-12-26). DoD Check: dod_checked=true. Automated Python/CLI parity verification tag: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in this environment; all arithmetic verified inline below).
+Status: implemented-unverified (Owner: World/Lore Continuity and Addendum Merger Specialist 67dc4e3d, Snapshot 159-05, 2026-12-26). DoD Check: dod_checked=true. Automated Python/CLI parity verification tag: Offline repo validators run (extra_builder_1, 2026-12-29; arithmetic verified inline below; awaiting independent verifier closure).
 Scope and Guardrails: Pre-code design only (G-SCOPE-01). Visuals, audio, and production code strictly out of scope. Zero runtime LLM. Strictly Act 2+ (act_2_boundary_crossed == true); zero sapient merchants, tariffs, or coinage operate in Act 1 (Zones 0 to 4). Preserves 2026-12-26 Locked Owner Rulings (HUMANOID two-arm player body for physical coin/barter weighing, Option 3 mana-inert starting state, reversible 2-tick contactor fallback on automated weigh-scales).
 1. Canonical Monetary Exchange and Copper-Barter Baseline
 * Guild City Mint Standard (DT-WLD-GEO-01): 12 CT = 1 BM; 12 BM = 1 SC = 144 CT.
@@ -631,7 +631,7 @@ Civic Emergency Stipend Floor (LANE-C Sec 19/21): >= 2.00 SC/hr (288 CT/hr).
 Model dry-season vs wet-season salt-brick supply disruption across RED_FORD_MARCH when spring_melt_idx >= 85 (PRE_DRAWDOWN) collides with a Threshold 2 Toll Blockade in TOWN-02, verifying whether Salt-Crown Litany rival caravans undercut WEIR_GUILD mint pricing without breaking the 1.50 SC/hr convoy floor.
 End of DT-WLD-GEO-01-P2.
 Section: DT-WLD-CHRON-01-P3 (Status: implemented-unverified, Priority: P1, Iterative Pass 3)
-Audit Note: Python/CLI automated invariant verification is tagged UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked).
+Audit Note: Offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier closure).
 Governance: Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) strictly zero-sapient; zero runtime LLM; pre-code spec only (G-SCOPE-01); zero new sidecar addenda; 2026-12-26 Locked Owner Rulings preserved (HUMANOID two-arm player body, Option 3 mana-inert starting state, mana-pack/hybrid compute tradeoff with reversible 2-tick contactor fallback).
 1. Seasonal Equinox Water-Level Notch Logs (120-Day Calendar)
 Calendar anchor: 120-day 4-season cycle (Spring Days 1 to 30, Summer Days 31 to 60, Autumn Days 61 to 90, Winter Days 91 to 120). Equinox gauge readings are scored on Spring Equinox (Day 15) and Autumn Equinox (Day 75) against shared dry-sill Datum 0 (0 cm).
@@ -644,7 +644,7 @@ Monitored stones: RUIN-04 (LM-Z4-CAUSEWAY, Act 1 unmaintained zero-sapient ruin 
 Cross-stone audit invariant:
 * For all authentic notches, TOWN-05_cm == RUIN-04_cm - 2 (holds for Y-31, Y-26 original, Y-15, Y-7, and Y-1).
 * The Y-26 falsified TOWN-05 notch (+8 cm over original, +6 cm above RUIN-04) creates a physically impossible uphill gradient (+6 cm) toward the downstream toll gate, providing a deterministic physical refutation independent of paper records.
-* Verification status: UNVERIFIED_TOOL_BLOCKED.
+* Verification status: offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier closure).
 2. Act 2+ Rumor Spread Timing vs. Y-26 Calendar Anniversary
 Trigger anchor: Spring Equinox anniversary of the Y-26 First Schouw Audit Dispute (Day 15 of the 120-day cycle, Act 2+ only; act_2_boundary_crossed == true). Zero rumors leak into Act 1 Zones 0 to 4.
 * R-Y26-PUB: origin TOWN-04 (Day 15); arrives TOWN-02 and TOWN-03 in 3 d (Day 18); decays 28 d from origin (expires Day 43, Summer early; 25 d active window in receiving towns).
@@ -653,12 +653,12 @@ Trigger anchor: Spring Equinox anniversary of the Y-26 First Schouw Audit Disput
 Overlap and anniversary alignment checks:
 * Simultaneous 3-rumor convergence window in TOWN-02: Day 20 through Day 36 (17 days inclusive, 16 d span), peaking before R-Y26-ERR expires on Day 36.
 * Post-anniversary residue: R-Y26-ASH remains active at TOWN-05 for 21 d after R-Y26-ERR expires and 14 d after R-Y26-PUB expires, sustaining downstream toll-gate tension through late Summer (Day 57).
-* Verification status: UNVERIFIED_TOOL_BLOCKED.
+* Verification status: offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier closure).
 3. Proposed Next Pass Scope (DT-WLD-CHRON-01-P4)
 Model Act 2+ player-triggered archival exposure timing when MS-RES-01 Folio 89r and the Y-15 pulp watermark proof are presented at TOWN-03 before vs. after Day 36 (R-Y26-ERR expiry), quantifying how early vs. late filing alters WEIR_GUILD and COLLEGIATE_ARCHIVE anniversary hearings.
 End of DT-WLD-CHRON-01-P3.
 Section: DT-WLD-GEO-01-P3 (Status: implemented-unverified, Priority: P1, Iterative Pass 3)
-Audit Note: Python/CLI automated invariant verification is tagged UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked).
+Audit Note: Offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier closure).
 Governance: Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) strictly zero-sapient; zero runtime LLM; pre-code spec only (G-SCOPE-01); zero new sidecar addenda; 2026-12-26 Locked Owner Rulings preserved.
 1. Canonical Economic Floor and Ceiling Anchors
 * Coinage parity: 12 CT = 1 BM; 12 BM = 1 SC = 144 CT.
@@ -684,12 +684,12 @@ Rival pricing comparison (bypassing TOWN-02 Threshold 2 Blockade and WEIR_GUILD 
 * Wet season (spring_melt_idx >= 85 plus Threshold 2 Blockade): 48 CT base + 10 CT march toll + 31 CT convoy floor = 89 CT/brick (7 BM 5 CT, 0.6181 SC; 18542 bps <= 30000 bps ceiling PASS). With +6 CT caravan margin = 95 CT/brick (7 BM 11 CT, 0.6597 SC; 19792 bps <= 30000 bps ceiling PASS).
 * Undercut margin vs. WEIR_GUILD wet season: at 89 CT breakeven convoy floor, Salt-Crown Litany undercuts WEIR_GUILD by 10 CT/brick vs. 99 CT detour price (and 55 CT/brick vs. 144 CT clamped scarcity cap). At 95 CT with margin, it still undercuts by 4 CT/brick (vs. 99 CT) and 49 CT/brick (vs. 144 CT).
 * Floor integrity verdict: PASS. Salt-Crown Litany undercuts WEIR_GUILD mint parity exclusively during wet-season PRE_DRAWDOWN plus Threshold 2 Blockade windows while strictly maintaining 217 CT/hr >= 216 CT/hr (1.50 SC/hr convoy floor) and staying below 30000 bps (3.00x).
-* Verification status: UNVERIFIED_TOOL_BLOCKED.
+* Verification status: offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier closure).
 4. Proposed Next Pass Scope (DT-WLD-GEO-01-P4)
 Model FIFO warrant_dispatch_queue saturation (max_active_warrants = 32, overflow_backlog_count max 64) when Salt-Crown Litany caravans divert past TOWN-02 during an active PRE_DRAWDOWN blockade, verifying 2 d mounted vs. 4 d unmounted warrant lag across RED_FORD_MARCH borders.
 End of DT-WLD-GEO-01-P3.
 Section: PROP-LORE-02 (P1, Bounded, Worldbuilding): Eight-Book Unreliable-Narrator Lore Corpus and Contradictory Ideological Accounts
-Status: implemented-unverified (role: world_merger_05_35, cluster: E, lane: LANE-L, DoD: 8 in-world books/records with >=3 contradictory ideological accounts, audit source: 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md). Automated script checks: UNVERIFIED_TOOL_BLOCKED (sandbox shell policy-blocked during active merge pass; requires verifier_25_55 audit pass).
+Status: implemented-unverified (role: world_merger_05_35, cluster: E, lane: LANE-L, DoD: 8 in-world books/records with >=3 contradictory ideological accounts, audit source: 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md). Automated script checks: Offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier_25_55 audit pass).
 1. Corpus Governance, Epistemic Rules, and Locked Invariants
 - Runtime & Narrative Parity: Every book, ledger, hymn, and contraband tract in this corpus is static, pre-authored diegetic text. Zero runtime LLM generation is permitted.
 - Act 1 Zero-Sapient Parity: Copies placed in Act 1 zones are strictly weathered physical artifacts (charred vellum, water-stained slate rubbings, waxed leather rolls, punched brass plates) with zero living narrators, zero spoken commentary, and zero active telepresence. Living archivists, Weir-Deacons, Hearth-Keepers, and Banner-Vow captains appear strictly in Act 2 and later inhabited settlements.
@@ -786,11 +786,11 @@ All eight corpus items promote, distort, or weaponize one of four mutually incom
 - Downstream Hooks:
   - LANE-E / PROP-LORE-04: Equinox Days 15 and 75 referenced in BOOK-02, BOOK-03, and BOOK-06 align with the 120-day 4-season cycle.
   - LANE-L / PROP-LORE-03 & DT-WLD-CHRON-01 P1..P3: Single canonical Phase A-E schedule (A: Y-35..Y-24, B: Y-24..Y-14, C: Y-14..Y-9, D: Y-9..Y-3, E: Y-3..Y-0.5) now aligns all BOOK-01..08 dates verbatim (including BOOK-05 Y-25 in Phase A, BOOK-07 Y-14 at Phase C onset, BOOK-06 Y-3 at Phase E onset, BOOK-08 Y-1 in Phase E).
-  - verifier_25_55: Run automated banned-separator check, namespace audit (FP-C1..FP-C4 vs. bare C1..C4), Act 1 zero-sapient audit, and 120-day / coinage / lockbox parity checks (flagged UNVERIFIED_TOOL_BLOCKED in current pass due to sandbox shell policy block).
+  - verifier_25_55: Run automated banned-separator check, namespace audit (FP-C1..FP-C4 vs. bare C1..C4), Act 1 zero-sapient audit, and 120-day / coinage / lockbox parity checks (offline repo validators and banned-separator check run by extra_builder_1, 2026-12-29; awaiting independent verifier_25_55 closure).
 End of PROP-LORE-02.
 Section: PROP-LORE-03 (P2, Bounded, Worldbuilding): Layered Regional Lore Bible (Era 0 through Era 2 Epoch Dossiers)
 Status: implemented-unverified (role: world_merger_05_35, cluster: E, lane: LANE-L, DoD: Era 0..2 epoch dossiers with institutions and ideological schisms, audit source: 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md).
-Automated script checks: UNVERIFIED_TOOL_BLOCKED (sandbox shell policy-blocked during active merge pass; requires verifier_25_55 review).
+Automated script checks: Offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier_25_55 review).
 1. Governance, Scope, and Cross-Reference Alignment
 All epoch dossiers in this lore bible are pre-authored, static diegetic worldbuilding records (G-SCOPE-01; zero runtime LLM; zero visual or audio asset specs). Act 1 (act_2_boundary_crossed == false, Zones 0 to 4) remains strictly zero-sapient: Era 0 through Era 2 appear exclusively as weathered physical ruins, inscriptions, cairns, and degraded archive fragments (T0 to T3 integrity_fp). Living institutions and schism factions appear strictly in Act 2 and later inhabited settlements.
 Canonical anchors preserved verbatim: planet Vael-Orrin, Three-Weir Marches, Forbidden Zone 0 (The Glassed Bowl), uninhabited ZONE_6M_RIDGE_SCREE (10 kWe Kilopower wreck), coinage (12 CT = 1 BM, 12 BM = 1 SC = 144 CT, 1.2 kg clean copper = 1 SC at TOWN-02 with +15% frontier haircut = 1.38 kg, 1 salt brick = 4 BM = 48 CT), 120-day 4-season calendar (Equinox Days 15 and 75), humanoid two-arm prime body (33.8 kg unshielded / 37.86 kg shielded, 8.0 kg continuous / 14.0 kg burst), Option 3 mana-inert start with reversible 2-tick contactor fallback, and 20.0 kg nominal cold-storage lockbox (1.4 kg inner starter vial). Archival forgery proofs remain strictly FP-C1 through FP-C4 (bare C1 through C4 reserved for Act 1 ruin contradictions).
@@ -843,7 +843,7 @@ Cross-References:
 End of PROP-LORE-03.
 Section: PROP-LORE-04 (Living 120-Day Seasonal Civic and Religious Observances: Culture and Chronicle Cross-Link)
 Status: implemented-unverified (world_merger_05_35, Cluster E, pre-code spec only G-SCOPE-01, zero runtime LLM).
-Verification note: Automated Python schema lint UNVERIFIED_TOOL_BLOCKED (sandbox execute_bash denied). Mirrors LANE-E Section: PROP-LORE-04 for exact cross-lane parity.
+Verification note: Offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier closure). Mirrors LANE-E Section: PROP-LORE-04 for exact cross-lane parity.
 Calendar Indexing Normalization (Resolves LANE-E vs LANE-L Offset)
 LANE-L uses 1-indexed calendar days (1 to 120). LANE-E Section 1.6 uses 0-indexed day_index mod 120 (0 to 119). Canonical rule: day_of_year_1idx = (day_index % 120) + 1.
 Spring / Thaw: Days 1 to 30 (0-indexed 0 to 29).

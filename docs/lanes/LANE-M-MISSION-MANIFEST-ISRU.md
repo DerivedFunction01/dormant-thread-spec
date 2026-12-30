@@ -797,7 +797,7 @@ Maps physical consumables and energy sinks to the 5 canonical Zone 2 to Zone 6 s
 * ISRU Consumable Sink: Every 10 traversal cycles consumes standard field maintenance stock (fastener check, bearing grease, line tension re-index) drawn from existing salvage/ISRU pools with zero unbounded free automation.
 * Failure Mode: Neglecting maintenance degrades automation back to UNLOCKED_MANUAL (preserving manual shortcut availability without causing irreversible soft-lock).
 25. PROP-PERC-03: Pod Offline Distillation Queue Manifest and Zero-Mass Shard Sync Accounting (2026-12-27, systems_05_35, implemented-unverified)
-Status: implemented-unverified (pre-code manifest specification per G-SCOPE-01; zero production code or runtime LLM APIs; Python verification scripts UNVERIFIED_TOOL_BLOCKED due to policy-denied execute_bash; manual arithmetic checked inline).
+Status: implemented-unverified (pre-code manifest specification per G-SCOPE-01; zero production code or runtime LLM APIs; offline repo validators run by extra_builder_2, 2026-12-29; manual arithmetic checked inline; awaiting independent verifier closure).
 25.1 Storage and Working-Set Quota Allocation (Tier 0 Pod)
 Pod storage remains strictly inside canonical limits: 8 TB physical NVMe RAID with a 10,240 MB (10.0 GB) active indexed runtime working-set quota. For offline distillation (mirrored from LANE-A Sec 21.3), the 10,240 MB working set is partitioned into a single canonical additive structure:
 * PINNED_OS_FW_SCHEMA: 1,024 MB (immutable kernel, safety watchdog, and schema definitions).

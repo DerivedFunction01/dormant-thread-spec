@@ -700,7 +700,7 @@ Cache Failure & Fail-Forward Floor:
 - Pure electric starter equipment inside caches obeys 2026-12-26 Locked Owner Ruling Option 3 (mana-inert, zero mana-corrosion); acid-rain and fungal rot act strictly via normal physical chemistry.
 11.3 Cross-Lane Verification Status and Pass 4 Scope
 - Cross-references: LANE-L DT-WLD-KNOW-01-P3 (T0..T3 integrity_fp binding), LANE-G Sec 29 (spring_melt_idx, winter_ice_idx, dry_lightning_idx), LANE-B Sec 19.4 (2026-12-26 Locked Owner Rulings).
-- Numeric invariant proof status: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox).
+- Numeric invariant proof status: offline repo validators run (extra_builder_2, 2026-12-29; awaiting independent verifier closure).
 - Proposed Pass 4 next_pass_scope: DT-WLD-ARCH-01-P4 (P1, iterative Pass 4): Map exact CAMP-05 upgradable drainage/roofing modules and TOWN-01..07 municipal maintenance budgets (CT/BM/SC annual outlays) against the Section 11.1 repair BOMs and Section 11.2 cache decay timers, including winter storm-surge overload tests across Zone 5 bridge pier TOWN-05.
 End of DT-WLD-ARCH-01-P3.
 12. DT-WLD-ARCH-01-P4 (CAMP-05 Drainage/Roofing Modules, TOWN-01..07 Annual Maintenance Budgets, and TOWN-05 Storm-Surge Overload Tests)

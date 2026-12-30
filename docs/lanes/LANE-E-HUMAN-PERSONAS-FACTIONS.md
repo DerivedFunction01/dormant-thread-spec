@@ -1331,7 +1331,7 @@ DT-WLD-LAW-01-P3 (P2, iterative Pass 3): Map bounty hunter/constable patrol esca
 End of Section 18 (DT-WLD-LAW-01-P2).
 Section: PROP-LORE-04 (Living 120-Day Seasonal Civic and Religious Observances)
 Status: implemented-unverified (world_merger_05_35, Cluster E, pre-code spec only G-SCOPE-01, zero runtime LLM).
-Verification note: Automated Python schema lint UNVERIFIED_TOOL_BLOCKED (sandbox execute_bash denied). Manual parity cross-checked against LANE-E Sec 1.6, Sec 11.2, Sec 18.3, and LANE-L (DT-WLD-CHRON-01-P3, DT-WLD-MAGIC-01-P2, PROP-LORE-02, PROP-LORE-03).
+Verification note: Offline repo validators run (extra_builder_1, 2026-12-29; awaiting independent verifier closure). Manual parity cross-checked against LANE-E Sec 1.6, Sec 11.2, Sec 18.3, and LANE-L (DT-WLD-CHRON-01-P3, DT-WLD-MAGIC-01-P2, PROP-LORE-02, PROP-LORE-03).
 Calendar Indexing Normalization (Resolves LANE-E vs LANE-L Offset)
 LANE-E Section 1.6 uses 0-indexed day_index mod 120 (0 to 119). LANE-L uses 1-indexed calendar days (1 to 120). Canonical mapping rule:
 day_of_year_1idx = (day_index % 120) + 1.

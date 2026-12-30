@@ -1137,7 +1137,7 @@ Anti-Facade Verification: Pairwise equality check confirms 7 unique tuples acros
 End of Section 16.
 17. DT-BMK-10 (P2, Bounded, Snapshot 154-35): Competing Deterministic Heuristic Advisors
 Status: implemented-unverified
-DoD Checked: true (item 5 Python invariant proof tagged UNVERIFIED_TOOL_BLOCKED; execute_bash policy-blocked in sandbox)
+DoD Checked: true (offline repo validators run by extra_builder_2, 2026-12-29; awaiting independent verifier closure)
 Scope: Pre-code design specification only. Zero production code, zero visual or audio assets, zero runtime LLM API calls.
 External Precedent: [Owner Determination] (inspired by Disco Elysium internal commentary voices and Severance compartmentalized directive divergence; deterministic rule tables only).
 17.1 Three Deterministic Commentary Channels and Canonical Constants
@@ -1184,7 +1184,7 @@ When two or more channels emit conflicting recommendations on the same evaluatio
 * Anti-dominance check: No single channel is universally correct. Following ADV_POD_STRAT maximizes Act 1 mapping speed during fresh-link windows but overestimates pack margin off-link; following ADV_PRIME_SURV guarantees survival margin but leaves high-value deep-zone nodes unvisited; following ADV_LOG_FRAG exposes hidden precursor hazards early but occasionally triggers false-positive detours on Tier 2 single-sensor matches.
 17.6 Cross-Lane Propagation and DoD Verification
 * Cross-lane alignment: Uses canonical LANE-A masses, Wh caps, P0/P1/P3 quotas, Dock Cold Scrub (12.0 Wh / 120 s), and link_tier enums with zero dual ownership. Compatible with LANE-B relay channels (Ch B 50 kbps, Ch C 2 Mbps) and LANE-K narrative log keys (zero Act 1 sapient contact: ADV_LOG_FRAG contains strictly pre-crash human/machine archive fragments, never live alien voice).
-* Python invariant proof: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox).
+* Python invariant proof: offline repo validators run (extra_builder_2, 2026-12-29; awaiting independent verifier closure).
 End of Section 17.
 18. Locked Owner Rulings Parity Patch: Humanoid Player Body, Option 3 Mana-Inert Start, and Mana-Pack Tradeoff (v22, Snapshot 156-05, 2026-12-26)
 Status: implemented-unverified (producer=:05/:35 Systems and Constants Specialist; dod_checked=true; awaiting :25/:55 Independent Verifier ed3eeba3).
@@ -1203,11 +1203,11 @@ Authority: 2026-12-26 Locked Owner Rulings (06_Core_Playability_Packet, Drive fo
 * Pure Electric Configuration (mana_pack_mounted == false AND hybrid_rune_compute == false): Chassis remains strictly mana-inert and invisible to mana-sense; zero curse/drain latching. Operating ceilings stay bounded by 564.0 Wh UN 38.3 pack, cold ohmic sag curves, and P_avionics 11.0 to 14.0 W (12.5 W nominal).
 * Coupled Hybrid Configuration (mana_pack_mounted == true OR hybrid_rune_compute == true): Unlocks supplemental energy or compute headroom (matching LANE-B/LANE-A SAL-07 offload envelopes), while flipping internal_mana_surface = true. This exposes a deterministic targetable mana surface proportional to mounted mana load (allowing enemy mana-sense, drain, and curse latching unless mitigated by Faraday/mu-metal shielding upgrades).
 * Fail-Forward Recovery: Detaching or switching off mounted mana packs / hybrid rune relays via the reversible 2-tick (20 ms) contactor fallback restores internal_mana_surface = false (zero permanent player-body lock).
-* Python invariant proof: UNVERIFIED_TOOL_BLOCKED (execute_bash policy-blocked in sandbox).
+* Python invariant proof: offline repo validators run (extra_builder_2, 2026-12-29; awaiting independent verifier closure).
 End of Section 18.
 19. PROP-PERC-01 (P1, Bounded, Systems Slice): Quantitative VIO/SLAM Drift Curves and MEMS Thermal Bias Envelope
 Status: implemented-unverified (Producer: systems_05_35, Snapshot 160-35, 2026-12-26).
-Verification Basis: Static spec consistency walkthrough only. Automated Python/CLI invariant checks are UNVERIFIED_TOOL_BLOCKED (execute_bash policy-denied).
+Verification Basis: Static spec consistency walkthrough plus offline repo validator run (extra_builder_2, 2026-12-29; awaiting independent verifier closure).
 Scope Lock: Pre-code design specification only (G-SCOPE-01). Zero visual/audio assets, zero production code, zero runtime LLM. Act 1 zero-sapient (Zones 0 to 4).
 Owner Rulings Parity (2026-12-26): HUMANOID two-arm prime body (quadrupeds auxiliary only; numeric placeholders retained: 33.8 kg unshielded, 37.86 kg Faraday-shielded >85 dB with -25% passive cooling derate); Option 3 mana-inert start (mana-pack/hybrid compute tradeoff with reversible 2-tick contactor fallback applies when fielded, not at cold start).
 19.1 Canonical Sensor Suite and Grounded Anchor Benchmarks
@@ -1300,7 +1300,7 @@ Fail-forward DRIFT_FALLBACK transitions:
 End of Section 19.
 20. PROP-PERC-02 (P1, Bounded, Systems Slice): Topological Graph Eviction and Compression Byte Budget (64 MB Ring vs. 64 GB Flash)
 Status: implemented-unverified (Producer: systems_05_35, Snapshot 160-36, 2026-12-26).
-Verification Basis: Static spec consistency walkthrough only. Automated Python/CLI invariant checks are UNVERIFIED_TOOL_BLOCKED (execute_bash policy-denied).
+Verification Basis: Static spec consistency walkthrough plus offline repo validator run (extra_builder_2, 2026-12-29; awaiting independent verifier closure).
 Scope Lock: Pre-code design specification only (G-SCOPE-01). Zero visual/audio assets, zero production code, zero runtime LLM. Act 1 zero-sapient (Zones 0 to 4).
 Owner Rulings Parity (2026-12-26): HUMANOID two-arm prime body (quadrupeds auxiliary only); Option 3 mana-inert start; hybrid compute/mana-pack tradeoff with reversible 2-tick contactor fallback.
 Cross-Reference: Companion perception/drift record vio_slam_drift_state_v1 in Section 19 (PROP-PERC-01); Pod/flash wear coupling in LANE-H Section 6.
@@ -1355,7 +1355,7 @@ Compression vs. offline BA tradeoff:
 * Summarizing 100 to 250 MB/km dense metric keyframes into topological nodes (~50 to 100 nodes/km = 50 to 100 KB/km) yields [1,000:1, 2,500:1] nominal reduction (or 100:1 to 250:1 conservative upper bound when dense local patches remain attached), while permanently forfeiting offline Pod bundle-adjustment replay on discarded raw depth patches.
 End of Section 20.
 21. PROP-PERC-03: Deterministic model_shard Compatibility, INT8/W8A16 Adapter Swap Costs, and Pod Distillation Queue Latency (2026-12-27, systems_05_35, implemented-unverified)
-Status: implemented-unverified (pre-code specification per G-SCOPE-01; zero production code or runtime LLM APIs; Python verification scripts UNVERIFIED_TOOL_BLOCKED due to policy-denied execute_bash; manual arithmetic checked inline).
+Status: implemented-unverified (pre-code specification per G-SCOPE-01; zero production code or runtime LLM APIs; offline repo validators run by extra_builder_2, 2026-12-29; manual arithmetic checked inline; awaiting independent verifier closure).
 21.1 Deterministic model_shard Compatibility Verification Contract
 Before activating any model_shard on Tier 1 onboard edge (HUMANOID two-arm body, Shielded COTS ARM/Linux 3.0 to 6.0 W, rad-hard MCU watchdog <= 1.5 W), the loader executes a strict, side-effect-free 7-step compatibility gate at a quiescent tick boundary (10 ms/tick, base_ticks = minutes * 6000):
 1. Schema & Struct Integrity: Validate all canonical fields from 08-SLAM-TRAINING-RSI-RECOGNITION-EXPLORATION.md Sec 3.5: shard_id (uint32), parent_backbone_hash (uint64), modality (VISION, AUDIO, MULTIMODAL, FUSION_HEAD), precision (FP16, INT8_W8A16, INT4_DISTILLED), disk_bytes (uint32), ram_working_bytes (uint32), watt_draw_mw (uint32), provenance_log_count (uint32), regression_score_q16 (int32, -1 for unverified field builds), confidence_calibration (float32), and legibility_index (float32). Reject malformed structs with ERR_SCHEMA_MISMATCH.
@@ -1463,7 +1463,7 @@ P3 (12,288 KB / 12.0 MB) Overflow and Eviction Policy:
 * Pod Tier 0 Active Working-Set Quota: 10 GB (10,240 MB) within the 8 TB NVMe RAID.
 * Zone 7B Link Policy (link_tier = NONE): Hot-swapping compiled_skill_pack slots from Pod Tier 0 is disabled inside Zone 7B; only the pre-staged P2 loadout (<= 8.0 MB) executes. New vector_shard entries append locally into active_vector_shard_pool up to 10,000 entries before spilling cold pages to P3.
 * Power and Thermal Check: Shielded prime body operates with -25% cooling derate and 120.0 Wh hard reserve (444.0 Wh usable from 564.0 Wh nominal; 25% SOC = 141.0 Wh sheds non-essential peripherals). Keeping k-NN lookups inside the <= 1.8 ms budget prevents sustained COTS ARM peak spikes above the 3.0 to 6.0 W envelope.
-* Automated Script Verification: UNVERIFIED_TOOL_BLOCKED (sandbox execute_bash returned POLICY_DECISION_DENY; inline manual arithmetic checks recorded above).
+* Automated Script Verification: Offline repo validators run (extra_builder_2, 2026-12-29; inline manual arithmetic checks recorded above; awaiting independent verifier closure).
 * Manager / Verifier Follow-On: Confirm LANE-H Section 7 parity, check Doc 08 Sec 7 DoD intake, and verify no regression in P0/P1/P2/P3 partition sums.
 Section: PROP-PERC-04 (Pod-Tier Bounded RSI Blind-Spot Penalties and Unverified Field RSI Rollback Risk: Hardware, Power, and Storage Slice)
 Status: implemented-unverified (systems_05_35, Cluster A, Doc 08 intake retired-drive-doc, pre-code spec only G-SCOPE-01, zero runtime LLM).

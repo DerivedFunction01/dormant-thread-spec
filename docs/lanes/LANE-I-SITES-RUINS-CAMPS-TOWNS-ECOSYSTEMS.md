@@ -1327,3 +1327,33 @@ Cross-lane parity verified between `LANE-I` and `LANE-L` (producer session `buil
 - **Settlement Preservation:** All 7 living towns (`TOWN-01..07`) retained with zero erasure or collapse into ruin sites.
 - **Canonical Coinage Lock:** `CT` (Copper Tally), `BM` (Brass Mark = 12 CT), `SC` (Silver Charter = 12 BM = 144 CT; 1.2 kg clean copper = 1 SC); all generic coin prices converted in Sec 7.1 (`INTAKE-16-4`).
 - **Canonical Archive Lock:** `Collegiate Archive of Oren-Keld` (`COLLEGIATE_ARCHIVE`) is the sole archive name; `Reed Archive Circle` is strictly its Act 2 quest-order alias.
+
+
+## Section 36: 120-Day Seasonal Civic and Religious Observance Calendar (INTAKE-09-16 / PROP-LORE-04)
+Status: `implemented-unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Wires four concrete, deterministic seasonal civic and religious observances to the canonical 120-day year (`macro_world_tick` cadence, Act 2+ only where sapient participation occurs; zero runtime LLM calls; canonical coinage `CT`, `BM = 12 CT`, `SC = 12 BM = 144 CT`; zero banned separators).
+
+### 36.1 Day 1 to Day 15: The Wax-Breaking & Flood-Stone Tally (`TOWN-01`, `TOWN-02`)
+- **Civic role:** Public reading of spring high-water elevations carved into `TOWN-01` flood-crest stones and unsealing of winter margin folios at `TOWN-02`.
+- **Economic effect:** Ferry and culvert tolls settle in `CT` (Copper Tally) with fixed 1 `BM` seasonal inspection fee per cart axle; rumor boards refresh spring haul contracts.
+- **State hook:** `calendar_observance_active = WAX_BREAKING` during days 1 to 15; missed settlement attendance logs a civic trust penalty (`public_tally_absent = true`).
+
+### 36.2 Day 35 to Day 48: Hearth-Ledger Vigil (`TOWN-03`, `Collegiate Archive of Oren-Keld`)
+- **Religious/cultural role:** Quiet archival remembrance honoring prior-wave losses and verifying seed-lockbox warmth without falsifying deficit numbers.
+- **Material ritual:** Paper slips listing unresolved water-table warnings are hung on iron hooks beside shuttered vents; no open bonfires near permafrost foundations (`<= 0.5 W` parasitic conduction discipline preserved).
+- **State hook:** `calendar_observance_active = HEARTH_LEDGER_VIGIL`; unlocks optional disclosure dialogue if the player carries `archive_disclosure_tone = FULL_LEDGER`.
+
+### 36.3 Day 61 to Day 74: Caravan Unsealing & Bell-Weighing (`TOWN-07`, Eastern Margin)
+- **Civic role:** Day-61 seasonal reopening of `TOWN-07` caravan depot; iron camelid bells are inspected and weighed against brass standard weights.
+- **Economic effect:** Bulk trade switches from `BM` to `SC` (Silver Charter, `1.2 kg` clean copper parity) for long-haul copper and optical-glass lots; caravan escorts post time-decaying Act 2+ contracts.
+- **State hook:** `calendar_observance_active = CARAVAN_UNSEALING`; activates seasonal market stock rotation in `TOWN-07`.
+
+### 36.4 Day 105 to Day 120: Salt-Closing & Door-Count (`TOWN-01..07`)
+- **Civic/religious role:** End-of-year audit sealing winter grain cribs, locking sluice gates, and counting every living resident who crossed the threshold back from the ridge before alkali windstorms peak.
+- **Consequence tie-in:** Any named Act 2+ NPC who died permanently during the cycle receives a blank wooden tally peg set beside their hearth door (`door_count_memorial_pegs += 1`).
+- **State hook:** `calendar_observance_active = SALT_CLOSING`; snapshots year-end settlement standing before rolling cleanly to Day 1.
+
+### 36.5 Verification Criteria
+- All 4 observance windows fall strictly within days 1 to 120 with zero overlapping ranges.
+- Uses canonical `CT`/`BM`/`SC` coinage and `Collegiate Archive of Oren-Keld` naming verbatim.
+- Zero Drive IDs, zero banned separators, and status stays strictly `implemented_unverified` pending independent verifier closure.

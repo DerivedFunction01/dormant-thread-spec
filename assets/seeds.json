@@ -172,7 +172,14 @@
       "factions",
       "storyline_spine"
     ],
-    "draw_events": [],
+    "draw_events": [
+      {
+        "round": 1,
+        "decision": "refused",
+        "draw_reason": null,
+        "no_draw_reason": "unextracted_above_bound"
+      }
+    ],
     "provenance_class": "external"
   },
   {
@@ -202,7 +209,14 @@
       "worlds",
       "npc_backstory"
     ],
-    "draw_events": [],
+    "draw_events": [
+      {
+        "round": 1,
+        "decision": "refused",
+        "draw_reason": null,
+        "no_draw_reason": "unextracted_above_bound"
+      }
+    ],
     "provenance_class": "external"
   },
   {

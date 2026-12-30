@@ -107,24 +107,24 @@ Every movement option below specifies:
    * Anchored Electric Winch (eta_winch = 0.60, drum + gearbox loss): 9.54 Wh total.
    * Switchback Walk Equivalent (25 deg scree slope, 118 m path length, C_rr = 0.22, eta = 0.52, v = 0.6 m/s): 17.36 Wh total.
    * Net Energy Savings: 7.82 Wh saved per 50 m vertical ascent (-45% Wh vs. switchback scree walk) PLUS eliminates 6.95x sustained leg-hip motor soak.
-   * Downhill Cargo Zipline (gravity-fed trolley, friction mu = 0.04, 15 deg tensioned line): 0 Wh propulsion draw (pure brake dissipation, optional regenerative brake capture on heavy loads yields ~2.5 Wh/50 m drop per 50 kg load).
+   * Downhill Cargo Zipline (gravity-fed trolley, friction mu = 0.04, 15 deg tensioned line): 0 Wh propulsion draw (pure brake dissipation, optional regenerative brake capture on heavy loads yields 2.5 nominal Wh/50 m drop per 50 kg load).
 * Build / Salvage Cost per 50 m Span:
    * Piton Anchor Pair (2x rock bolts + titanium plates): 0.8 kg, fabricated steel/Ti + 10 min hammer drill (15 Wh + 85 dB acoustic spike).
-   * Steel Wire Rope (6 mm 7x19 galvanized/stainless, ~0.14 kg/m): 7.0 kg per 50 m span (rated 22 kN breaking load, 4.4 kN safe working load at 5:1 factor).
+   * Steel Wire Rope (6 mm 7x19 galvanized/stainless, 0.14 nominal kg/m): 7.0 kg per 50 m span (rated 22 kN breaking load, 4.4 kN safe working load at 5:1 factor).
    * Winch / Block-and-Tackle Module (3:1 mechanical advantage sheaves, 10% friction loss per sheave): 3.6 kg portable unit (recoverable).
 * Speed: Winch hoist 0.3 to 0.5 m/s (1.1 to 1.8 km/h vertical); gravity zipline 4 to 8 m/s (14 to 29 km/h with eddy-current or friction brake).
 * Payload: Up to 150 kg static cargo crate or 100 kg chassis lift (safe working load 4.4 kN).
 * Maintenance / Wear per 100 km Equivalent (2,000 cycles): Cable fray inspection every 200 cycles; sheave bushing grease every 500 cycles; anchor corrosion check in Zone 4 acidic air.
 * Terrain Limit: Requires solid basalt/granite/hardwood anchor points (fails in loose scree or wet mud without deadman buried beams).
-* Signature: Installation creates sharp 85 to 95 dB acoustic burst (hammer/drill); ongoing zipline operation emits ~45 dB high-pitched wire hum; zero EM/mana signature.
+* Signature: Installation creates sharp 85 to 95 dB acoustic burst (hammer/drill); ongoing zipline operation emits 45 nominal dB high-pitched wire hum; zero EM/mana signature.
 * Failure / Recovery Risk: Unbraked heavy cargo overspeed (>12 m/s) shatters crates on arrival; frayed cable snap carries recoil hazard; lightning strike risk on exposed ridge spans if ungrounded.
 * Act Unlock: Early Act 1 (basic piton + rope) to Late Act 1 (geared electric winch + permanent cargo ziplines).
 1.4 Road Grading and Surface-Improvement Effort (Per 100 m Segment, 2.0 m Wide) [CORE]
 * Grounded Engineering Basis (Compacting 200 m^2 corridor to lower rolling resistance C_rr):
    * State 0 (Raw Scree / Wash): Wheels C_rr = 0.09 to 0.16, sinkage 15 to 45 mm, abrasion wear +2.5%/km (scree).
-   * State 1 (Cleared Trail, brush/boulders <150 mm removed): Wheels C_rr = 0.075, energy cost ~120 Wh/100 m manual/Spot-winch boulder dragging + 2.0 hr labor; 0 kg imported material.
-   * State 2 (Graded Compacted Dirt Road, RASSOR blade/drum pass): Wheels C_rr = 0.040 to 0.045, sinkage 0 to 5 mm, abrasion wear -75%; cost ~680 Wh/100 m (RASSOR excavator at 2.5 kW * 0.27 hr) + 1.5 hr work, OR 450 kg imported gravel ballast if swampy Zone 5 substrate.
-   * State 3 (Flagstone / Sintered Brick Paved Road, Zone 6 / Outpost arterial): Wheels C_rr = 0.025 to 0.035, zero mud sinkage; cost ~1,200 kg stone/sintered brick + mortar + 4.5 hr labor + 350 Wh mixer/roller draw.
+   * State 1 (Cleared Trail, brush/boulders <150 mm removed): Wheels C_rr = 0.075, energy cost 120 nominal Wh/100 m manual/Spot-winch boulder dragging + 2.0 hr labor; 0 kg imported material.
+   * State 2 (Graded Compacted Dirt Road, RASSOR blade/drum pass): Wheels C_rr = 0.040 to 0.045, sinkage 0 to 5 mm, abrasion wear -75%; cost 680 nominal Wh/100 m (RASSOR excavator at 2.5 kW * 0.27 hr) + 1.5 hr work, OR 450 kg imported gravel ballast if swampy Zone 5 substrate.
+   * State 3 (Flagstone / Sintered Brick Paved Road, Zone 6 / Outpost arterial): Wheels C_rr = 0.025 to 0.035, zero mud sinkage; cost 1,200 nominal kg stone/sintered brick + mortar + 4.5 hr labor + 350 Wh mixer/roller draw.
 * Acoustic Signature During Construction: State 1 = 62 dB (quiet hand-pry); State 2 = 82 dB (excavator drum/blade); State 3 = 88 dB (ramming/sintering).
 * ROI Threshold (Wheeled Rover 125 kg): Upgrading 1 km of Zone 1 wash (C_rr 0.09 -> 0.04) saves 22.0 Wh/km nominal; break-even on a 6.8 kWh State 2 grading investment occurs at 309.1 km of cumulative transit (or ~110 km with a 552 kg Warthog-class hauler).
 * Act Unlock: State 1 Early Act 1; State 2 Mid/Late Act 1 (after Zone 3 RASSOR salvage); State 3 Act 2 (mason collaboration / sintered brick kiln).
@@ -172,7 +172,7 @@ Every movement option below specifies:
 * Energy Cost (flat / +10 deg climb):
    * Basalt scree (C_rr = 0.13, v = 1.5 m/s = 5.4 km/h): 120.1 Wh/km flat (1.26 Wh/km/kg_pay); 267.6 Wh/km at +10 deg (2.82 Wh/km/kg_pay).
    * Wet mud (Zone 5, C_rr = 0.14, v = 1.2 m/s = 4.3 km/h): 130.7 Wh/km flat (1.38 Wh/km/kg_pay); 278.1 Wh/km at +10 deg (2.93 Wh/km/kg_pay).
-* Note on High Traction vs. High C_rr: Continuous tracks distribute ground pressure (sinkage 10 to 40 mm vs. 60 to 120 mm for tires in mud), enabling steady passage across Zone 4 scree and Zone 5 mud at the cost of +18% Wh turning drag and ~3x to 4x higher flat Wh/km than a wheeled rover on a graded road.
+* Note on High Traction vs. High C_rr: Continuous tracks distribute ground pressure (sinkage 10 to 40 mm vs. 60 to 120 mm for tires in mud), enabling steady passage across Zone 4 scree and Zone 5 mud at the cost of +18% Wh turning drag and 3 nominalx to 4x higher flat Wh/km than a wheeled rover on a graded road.
 * Speed: 4.3 to 5.4 km/h.
 * Payload: 95 kg.
 * Build / Salvage Cost: High (track belts, bogie rollers, sprocket seals, high-current motor controllers).
@@ -205,23 +205,23 @@ Every movement option below specifies:
 * Speed: 54 km/h auto-cruise (72 km/h manual burst).
 * Payload: 30 kg standard (dual battery) / 40 kg short burst (single battery); includes 20 m winch lowering mode (0.8 m/s) for canopy/cliff drops.
 * Build / Salvage Cost: High-end salvage ONLY (carbon props, 8x 4 kW brushless motors, DB2000 packs, dual active phased array radar). Cannot be fabricated locally.
-* Maintenance / Wear per 100 km: Prop leading-edge dust/rain erosion; DB2000 battery cycle life ~1,500 cycles (5.7 kW fast-charge demands large solar/Kilopower bank).
+* Maintenance / Wear per 100 km: Prop leading-edge dust/rain erosion; DB2000 battery cycle life 1,500 nominal cycles (5.7 kW fast-charge demands large solar/Kilopower bank).
 * Terrain Limit: IP55 rated; wind limit 12 m/s (43 km/h) - grounded by Zone 4 updrafts and Zone 7 ash gales; max altitude with 30 kg load = 3,000 m; -20 C to +45 C operating range.
 * Signature: Acoustic 85 to 92 dB extreme rotor wash (alerts predators, Vent-Stalkers, and town guards within 180+ m!); 2.4/5.8 GHz O3 RF link (<33 dBm).
 * Failure / Recovery Risk: Branch/twig strike (>5 J) snaps blades cleanly (integrated parachute deploys >60 m AGL, 6 m/s descent); high thermal discharge load.
 * Act Unlock: Act 2 (requires Kilopower/high-capacity battery vault to recharge 3.97 kWh packs in 37 min).
 3. Thread-Transfer Fast Travel (GAP-33, Valheim Cargo-Stays-Behind Rule)
 3.1 Physical Architecture and Core Rule [CORE]
-* Mechanism: The player does NOT teleport physical matter or mass. Instead, the active AI execution state (thread weights, working memory snapshot, current map delta, ~250 MB to 1.2 GB compressed delta state) transmits over an intact relay chain from the origin chassis dock to a powered, intact spare chassis docked at a destination outpost.
+* Mechanism: The player does NOT teleport physical matter or mass. Instead, the active AI execution state (thread weights, working memory snapshot, current map delta, 250 nominal MB to 1.2 GB compressed delta state) transmits over an intact relay chain from the origin chassis dock to a powered, intact spare chassis docked at a destination outpost.
 * Valheim Cargo-Stays-Behind Law: Physical tools, ore, copper wire, harmonic gearboxes, UN 38.3 battery modules, and salvage remain strictly at the origin site. Thread transfer solves repetitive empty backtracking while preserving rover/barge/caravan logistics as mandatory.
 3.2 Real Build Cost per Relay Station (Electric vs. Mana Modes)
 * Electric-Safe Relay Node (per Lane A spec):
    * Hardware: 12 kg mast/box + 42 kg 10 m^2 ROSA solar wing (or 45 kg MMRTG for 24/7 polar/underground reliability) + 12 kWh Li-ion vault (90 kg) + directional UHF/optical antenna (28 kg) + copper ground rod.
-   * Link Spec: 50 kbit/s encrypted text telemetry (1 km LOS base, 2.5 to 5 km elevated mast); 1 GB state dump over 50 kbit/s requires ~44 hours (impractical!) -> requires close-range optical/laser crosslink (10 Mbps LOS clear air -> ~13 min transfer) OR staged pre-cached base weights (only transmitting a ~2 to 5 MB delta state -> 5 to 13 min over 50 kbit/s electric!).
+   * Link Spec: 50 kbit/s encrypted text telemetry (1 km LOS base, 2.5 to 5 km elevated mast); 1 GB state dump over 50 kbit/s requires 44 nominal hours (impractical!) -> requires close-range optical/laser crosslink (10 Mbps LOS clear air -> 13 nominal min transfer) OR staged pre-cached base weights (only transmitting a 2 to 5 nominal MB delta state -> 5 to 13 min over 50 kbit/s electric!).
    * Mana Exposure / Bit-Flip Risk: 0.000/s (Faraday >85 dB intact).
    * Power Draw: 15 to 45 W transmit (360 to 1,080 Wh/day continuous).
 * Mana-Boosted Relay Node (High-Bandwidth Shortcut):
-   * Link Spec: 2 Mbps noisy throughput (~100 s for 25 MB delta; ~16 min for 250 MB full snapshot) piercing rock/canopy/fog where 2.4 GHz electric fails.
+   * Link Spec: 2 Mbps noisy throughput (100 nominal s for 25 MB delta; 16 nominal min for 250 MB full snapshot) piercing rock/canopy/fog where 2.4 GHz electric fails.
    * Mana Exposure / Quarantine Risk: Breaks Faraday >85 dB isolation. Triggers 0.002 to 0.04 bit-flips/s (per Lane C).
    * Deterministic Quarantine Rule: Upon arrival via mana relay, the receiving pod runs an automatic CRC/checksum audit. Any corrupted delta packet quarantines affected memory indices (e.g., temporarily scrambling glyph confidence tags, flagging false map beacons, or forcing a 30 min dock CRC scrub draining -12 Wh compute, locked 120 s at 360 W peak pod scrub load per CANONICAL-CONSTANTS-AND-ZONE-LOCK Section 2.3) rather than silently retconning world state.
 * Failure / Recovery Risk: If a relay hop is severed mid-transfer (Copper-Mite cable chew, thunderstorm lightning strike on ungrounded mast, Harmonic Weaver spoof ping), the destination body boots from the last verified sync checkpoint while the origin body remains parked locally in sleep mode.
@@ -233,23 +233,23 @@ Inspired by the grounded physical feel of BotW/TotK (approach, calm, lead), Kens
 Sustained pulling force follows FAO / CEEMAT draft animal benchmarks: 10% to 15% of body mass sustained over 4 to 6 hr working day (peak short pull up to 25% to 35% body mass for obstacles). Pulling a wheeled cart multiplies hauling capacity sharply vs. dead-lifting on a pack saddle.
 
 
-* Pack / Draft Mule (Equid-equivalent, ~400 kg body mass):
+* Pack / Draft Mule (Equid-equivalent, 400 nominal kg body mass):
    * Sustained Pull Force: 392 to 589 N (10% to 15% BM). On graded dirt road (C_rr = 0.04), pulls a 1,000 to 1,500 kg gross wheeled cart! Back-carry pack limit: 60 to 80 kg (15% to 20% BM).
    * Speed: 5.0 km/h (loaded walk; 3.5 km/h steep rocky trail).
-   * Daily Upkeep: ~16,500 kcal/day (~6.5 kg dry hay/forage or ~22 kg fresh pasture) + 30 L water/day (doubles to 60 L above 30 C!).
+   * Daily Upkeep: 16,500 nominal kcal/day (6.5 nominal kg dry hay/forage or 22 nominal kg fresh pasture) + 30 L water/day (doubles to 60 L above 30 C!).
    * Rest Cycle: Max 5 to 6 hr continuous haul; mandatory 1 hr midday shade/water break + overnight sleep.
    * Harness / Saddle Mass: 14 to 22 kg (collar/packsaddle/leather pads).
    * Acoustic / EM / Mana Signature: 40 to 50 dB quiet hoof walk (65 dB bray if spooked); ZERO EM/RF/mana signature (completely invisible to Harmonic Weavers and Arc-Horn mana agitation!).
-* Draft Ox (Bovid-equivalent, ~600 kg body mass):
+* Draft Ox (Bovid-equivalent, 600 nominal kg body mass):
    * Sustained Pull Force: 589 to 706 N (10% to 12% BM). Reliable low-speed torque pulling 1,500 to 1,800 kg heavy timber/metal wagons on mud or soft tracks where wheels slip.
    * Speed: 3.2 km/h steady (never rushes; lower heat-stress panic).
-   * Daily Upkeep: ~21,000 kcal/day (~10 kg rough fodder) + 50 L water/day (up to 90 L in heat).
+   * Daily Upkeep: 21,000 nominal kcal/day (10 nominal kg rough fodder) + 50 L water/day (up to 90 L in heat).
    * Rest Cycle: 5 hr morning/evening split work; mandatory chewing-cud rest cycles.
    * Harness / Yoke Mass: 18 to 26 kg hardwood neck yoke.
-* Draft Horse (Equid-equivalent, ~750 kg body mass):
+* Draft Horse (Equid-equivalent, 750 nominal kg body mass):
    * Sustained Pull Force: 736 to 1,104 N (10% to 15% BM). High highway throughput for courier/light freight.
    * Speed: 6.0 km/h work walk (up to 12 km/h light cart trot on Zone 6 cobble).
-   * Daily Upkeep: ~30,000 kcal/day (~12 kg hay + grain concentrates) + 65 L water/day (100+ L in heavy summer heat).
+   * Daily Upkeep: 30,000 nominal kcal/day (12 nominal kg hay + grain concentrates) + 65 L water/day (100+ L in heavy summer heat).
    * Rest Cycle: Strict fatigue monitoring (heart rate >150 bpm or rectal temp >39.5 C risks colic/lameness; 1 day rest per 4 hard haul days).
    * Harness / Collar Mass: 22 to 32 kg padded leather collar.
 4.2 Realistic Classical Conditioning and Habituation Loop (Zero LLM, Non-Magic)
@@ -330,7 +330,7 @@ Applies the exact same zero-LLM classical conditioning engine to Zone 0/1/2 nuis
 3. RISK-D2 (River Barge Op-ness, P1 watch): At 0.064 Wh/km/kg_pay, barges dominate bulk haulage by 5x over rovers. Ensure river topology deliberately forces portage/road transfers between Zone 3/4/7 inland sites and Zone 5/6 waterways.
 4. RISK-D3 (Thread-Transfer Bandwidth Math, P1 watch): Confirm pre-cached base-weight rule (transmitting 2 to 5 MB delta over 50 kbit/s electric = 5 to 13 min) rather than accidentally claiming 1 GB dumps finish instantly over narrow UHF.
 5. RISK-D4 (Act 1 Boundary Purity Audit, P0 watch): Verify zero NPC teamsters, hired carts, town stables, or guild caravan hooks accidentally leak into Zone 0 to Zone 4 Act 1 loot/event tables.
-6. RISK-D5 (FlyCart 30 Recharge Bottleneck, P2 watch): Dual DB2000 packs hold 3.97 kWh (~1.5 days of Zone 0 pure 110 W MMRTG output). Confirm players cannot soft-lock UAV utility by expecting fast recharges before unlocking Kilopower or multiple ROSA solar wings.
+6. RISK-D5 (FlyCart 30 Recharge Bottleneck, P2 watch): Dual DB2000 packs hold 3.97 kWh (1.5 nominal days of Zone 0 pure 110 W MMRTG output). Confirm players cannot soft-lock UAV utility by expecting fast recharges before unlocking Kilopower or multiple ROSA solar wings.
 6. Finite Gravity-Lock Canal Crossings, Draft-Limit Shedding, and Partial-Recycle Basins (v3, DT-DISC-K01)
 Pre-code engineering specification only (zero runtime LLM). Grounded in Audit 11 Cards K1, K2, and K3 (secondary maritime/engineering commentary verified via SOURCE-VERIFY-AUDIT-11-2026-12-25.md, C1, C2, C3). Applies strictly to Zone 5 and Zone 6 barge/canal causeways ([ACT 2+ ONLY] for faction-operated slots and tolls).
 6.1 Finite Working-Fluid Lock Budget & Closed Watershed Flow

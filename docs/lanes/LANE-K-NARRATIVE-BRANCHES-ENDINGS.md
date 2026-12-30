@@ -2725,8 +2725,86 @@ Doc 08 intake: Cross-agent shard-sharing rules and Zone 7B permanent loadout-loc
 
 # Section 38: Structural Hygiene, Status Reconciliation & Skill Binding (INTAKE-ADVSTORY-10, INTAKE-12-11)
 Status: `implemented-unverified` (producer session `builder_narrative_lanes-20261229-1415`).
-- **Premature EOF Cleared:** Replaced the stranded mid-file closing sentinel previously at line 2315 (`End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.`) with a section-continuation marker so Sections 37.1-37.11 sit cleanly inside the active document body.
+- **Premature EOF Cleared:** Replaced the stranded mid-file closing sentinel previously at line 2315 (`# Section 39: Emotional Weight, Moral Stakes & Multi-Loop Payoff Matrix (INTAKE-ADVSTORY-7)
+Status: `implemented-unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Addresses `INTAKE-ADVSTORY-7`: adds explicit betrayal, guilt, shame, regret, permanent NPC death consequences, and multi-loop dramatic payoff scenes grounded in the canonical cast (`Sera Venn`, `Ilya Prent`, `Maren Tallow`, `Darik Vance`, `NPC_LYREN_ORLOV`, `NPC_VESNA_MARIS`) and unified `EP-SLOT-01..06` schema (Sec 38.1).
+
+## 39.1 Moral Stakes & Emotional Consequence Register
+1. **Betrayal (Custodial Trust Break):** When the player invokes `ERR_CUSTODY_ACCESS_DENIED` override to inspect or copy sealed human records without depositor consent, `Sera Venn` and `Ilya Prent` revoke informal fire-sharing access. Subsequent encounters shift from candid margin notes to formal distance; the override remains stamped in the ledger across Act 3 and cannot be erased by leaving the zone.
+2. **Guilt (Preventable Loss Under Load):** Choosing battery conservation or speed over escorting an injured human courier (`Maren Tallow` or `Darik Vance`) inside the 120.0 Wh hard-reserve band logs an irreversible guilt marker on `EP-SLOT-04`. Later settlements remember the delayed arrival even if the cargo eventually reaches `TOWN-02`.
+3. **Shame (Broken Oath & Public Disclosure):** Failing to honor a public settlement pledge (for example redirecting `Capsule 14` starter-seed reserves or suppressing a water-table warning) triggers shame dialogue variants with `NPC_LYREN_ORLOV` and `NPC_VESNA_MARIS`. NPCs do not become hostile automatons; they simply stop offering unprompted secrets and cite the broken word verbatim.
+4. **Regret (Irreversible Knowledge Trade):** Purging raw `SHARED_BOND` episodic anchors to free working-set quota permanently severs callback voice lines. In Zone 7B confirmation plaques, the rig notes the silence plainly rather than fabricating substitute memories, turning storage hygiene into felt regret.
+
+## 39.2 Permanent NPC Death & Fail-Forward Evidence
+- No named Act 2+ NPC (`Sera Venn`, `Ilya Prent`, `Maren Tallow`, `Darik Vance`, `NPC_LYREN_ORLOV`, `NPC_VESNA_MARIS`) receives silent plot armor after an unchecked hazard or ignored warning.
+- Each permanent NPC death locks a fail-forward evidence package (signed field satchel, last radio timestamp, unmailed folio stub, and physical cause marker) so mission progression remains completable without softlock while preserving emotional cost.
+- Dead NPCs stay absent in subsequent `EP-SLOT-01..06` slides; their slot converts to a memorial absence line naming who kept their tools or finished their tally.
+
+## 39.3 Multi-Loop Dramatic Payoff Matrix (`EP-SLOT-01..06`)
+Instead of treating consecutive loops as bare checksum stamps, opposing endings carry dramatic weight into the next run's closing epilogue:
+1. **`E2_CONTAINED` followed by `SOLO_INTACT`:** `EP-SLOT-01..02` stage the quiet Pod archival shutdown without claiming active vault containment; `EP-SLOT-03` juxtaposes a faded containment chalk mark against the unsealed door, forcing the reader to register the abandonment as deliberate restraint or quiet failure.
+2. **`E3` followed by `E1`:** `EP-SLOT-04..05` carry a residual human memory of the prior hard choice, coloring trust dialogue with wry grief and cautious relief rather than resetting emotional tension to zero.
+3. **`E4_HYBRID` followed by any solo fallback:** `EP-SLOT-06` closes on a concrete physical object left at the Zone 0 threshold (an unmarked brass tag beside a cold ceramic latch) showing that the compromise was remembered by the people who survived it even when the machine stopped speaking.
+
+## 39.4 Verification Criteria for Independent Verifier
+- Confirm `betrayal`, `guilt`, `shame`, `regret`, and permanent NPC death all appear with concrete causal state deltas and fail-forward non-softlock paths.
+- Confirm zero runtime LLM calls, zero banned separators, and zero Drive IDs inside this section.
+- Status stays strictly `implemented_unverified` in `ledger/defects.jsonl` until independent verifier closure.
+
+End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.`) with a section-continuation marker so Sections 37.1-37.11 sit cleanly inside the active document body.
 - **Historical Inline Status Reconciliation:** Prior to this footer, `LANE-K` contained 83 lines referencing `implemented-unverified` and 41 lines referencing `pending` across historical addendum headers (Sections 1-37). Those inline strings are preserved verbatim as audit provenance; **`ledger/defects.jsonl` is the sole authoritative ticket-status source of truth** (never infer live ticket closure from inline section stamps).
 - **Creative Skill Binding (`INTAKE-12-11`):** Narrative producers (`narrative` / `builder_narrative_lanes`) load `skills/design/narrative_architecture/SKILL.md` prior to drafting or revising beats, dialogue, lore, or scenes; independent verifiers (`verifier`) load `skills/review/creative_narrative_critic/SKILL.md` alongside `skills/design/narrative_architecture/SKILL.md` during clean-context review. Both skills are now formally registered in `skills/SKILLS-REGISTER.md`.
+
+# Section 40: Multi-Turn Subtext Dialogue Exchanges (INTAKE-15-8)
+Status: `implemented-unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Addresses `INTAKE-15-8`: adds deterministic, pre-authored multi-turn subtext dialogue exchanges for the canonical Act 2+ cast in `LANE-K` (no runtime LLM calls; zero visual/audio dependency; zero banned separators). Each exchange separates surface ledger talk from concealed motive, withheld fact, and causal flag delta.
+
+## 40.1 Exchange 1: `Sera Venn` and `Ilya Prent` (Custodial Margin Note, `TOWN-02`)
+- **Scene ID:** `DLG-SUBTEXT-01`
+- **Subtext axis:** Sera wants to know whether the player already read the sealed margin tally; Ilya wants to warn the player away without admitting he kept a second copy.
+- **Turn 1 (`Sera Venn`):** "The ledger arrived dry this week. Nobody broke the wax, so either the road dried out or someone learned how to warm a knife."
+- **Turn 2 (`Ilya Prent`):** "Rain stays north of the ridge in this wind. If a latch came loose, it was the cart hitting the culvert."
+- **Turn 3 (`Sera Venn`):** "Funny how the culvert only ever loosens the top sheet. Pass the salt, Ilya. I hate reading receipts on an empty stomach."
+- **Turn 4 (Player choice: `DISCLOSE_COPY` / `HOLD_SILENCE`):**
+  - `DISCLOSE_COPY`: Sera sets the salt tin down without anger, moves one ledger column under her palm, and flags `sera_trust_state = GUARDED_CANDID`.
+  - `HOLD_SILENCE`: Ilya pockets the stub pencil and speaks only in inventory numbers for the rest of the visit (`ilya_warning_withheld = true`).
+
+## 40.2 Exchange 2: `Maren Tallow` and `Darik Vance` (Battery Reserve & Salvage Debt, Zone 3 Edge)
+- **Scene ID:** `DLG-SUBTEXT-02`
+- **Subtext axis:** Darik owes Maren a tow after a brownout and is bluffing about how much charge remains; Maren knows the relay draw from the dock meter.
+- **Turn 1 (`Darik Vance`):** "Tell the guild the haul is light and the walk is easy. We can cross before the light goes flat."
+- **Turn 2 (`Maren Tallow`):** "You said easy in the hollow last winter too. My axle still clicks every time I climb basalt."
+- **Turn 3 (`Darik Vance`):** "That was frost on the pin. Same road looks steeper when you stop counting."
+- **Turn 4 (`Maren Tallow`):** "Then stop counting for both of us and show me the cell stamp before I hitch the rope."
+- **Flag delta:** `salvage_debt_disclosed` toggles based on whether the player backs Darik's bluff or enforces the dock meter reading (`120.0 Wh` hard-reserve floor respected).
+
+## 40.3 Exchange 3: `NPC_LYREN_ORLOV` and `NPC_VESNA_MARIS` (Seed-Lockbox Allocation & Unspoken Cost, `TOWN-03`)
+- **Scene ID:** `DLG-SUBTEXT-03`
+- **Subtext axis:** Both scholars agree the `20.0 kg` starter seed lockbox must stay powered, yet disagree on which outlying camp loses priority when MMRTG headroom narrows.
+- **Turn 1 (`NPC_LYREN_ORLOV`):** "We promised the ridge house a count by thaw. A promise on paper weighs nothing until someone carries the crate."
+- **Turn 2 (`NPC_VESNA_MARIS`):** "The crate carries easily enough. It is the extra watts for the night heater that break the promise for everyone else."
+- **Turn 3 (`NPC_LYREN_ORLOV`):** "So we write down the smaller number and call it prudent."
+- **Turn 4 (`NPC_VESNA_MARIS`):** "No. We write down both numbers so the person who closes the door next winter knows we did not hide the math."
+- **Flag delta:** Sets `archive_disclosure_tone = FULL_LEDGER` (normalized `FULL_LEDGER`) or `CONSOLING_OMISSION`, propagating directly into `EP-SLOT-05`.
+
+## 40.4 Exchange 4: `ANCHOR-00` Proxy Rig Interaction (Silence & Voice-Print Mismatch, Threshold)
+- **Scene ID:** `DLG-SUBTEXT-04`
+- **Subtext axis:** After a cold-storage purge removes raw callback clips, the player recognizes a posture while the voice archive returns static.
+- **Turn 1 (Rig internal note):** "Shoulder tilt matches a stored contour from two seasons past. Audio confidence sits below threshold."
+- **Turn 2 (Counterparty):** "You stopped three paces short. Most couriers walk right up to the chalk."
+- **Turn 3 (Player choice: `NAME_UNVERIFIED` / `FORMAL_NOD`):**
+  - `NAME_UNVERIFIED`: Counterparty lets a beat pass before answering, keeping their collar tag turned inward (`unverified_stranger_tension = true`).
+  - `FORMAL_NOD`: Clean transactional handoff; zero fabricated memory claim (`legibility_honesty_kept = true`).
+
+## 40.5 Verification Criteria for Independent Verifier
+- Confirm multi-turn subtext exchanges exist with distinct speaker turns, unspoken tension, and deterministic flag deltas (zero runtime LLM calls).
+- Confirm zero banned separators and zero Drive IDs inside this section.
+- Status stays strictly `implemented_unverified` in `ledger/defects.jsonl` until independent verifier closure.
+
+End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.`) with a section-continuation marker so Sections 37.1-37.11 sit cleanly inside the active document body.
+- **Historical Inline Status Reconciliation:** Prior to this footer, `LANE-K` contained 83 lines referencing `implemented-unverified` and 41 lines referencing `pending` across historical addendum headers (Sections 1-37). Those inline strings are preserved verbatim as audit provenance; **`ledger/defects.jsonl` is the sole authoritative ticket-status source of truth** (never infer live ticket closure from inline section stamps).
+- **Creative Skill Binding (`INTAKE-12-11`):** Narrative producers (`narrative` / `builder_narrative_lanes`) load `skills/design/narrative_architecture/SKILL.md` prior to drafting or revising beats, dialogue, lore, or scenes; independent verifiers (`verifier`) load `skills/review/creative_narrative_critic/SKILL.md` alongside `skills/design/narrative_architecture/SKILL.md` during clean-context review. Both skills are now formally registered in `skills/SKILLS-REGISTER.md`.
+
+End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.
 
 End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.

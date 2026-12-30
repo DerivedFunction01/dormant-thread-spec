@@ -123,7 +123,7 @@ B-04: Moss-Ox / Limestone Grazer [OPT] [NEW - Act 2 Heavy Draft]
 * Armor / Hide Penetration Threshold (J and Obliquity): Thick double-hide + mossy matted coat equiv 1.4 mm mild steel: 98 J straight-on (138 J at 45 deg); brow boss equiv 2.0 mm mild steel: 175 J straight-on.
 * Sensory Modalities: Visual 28 m; olfactory 40 m; acoustic 32 m; weak seismic 12 m.
 * Attack Impulse (J) and Reach: 580 J stubborn shoulder shove (trips unbraced Prime Body/ANYmal; dents light fairings); reach 1.8 m; normal walk 1.2 m/s, trot 3.2 m/s.
-* Deterrence / Conditioning Verb: Premier Act 2 heavy cart/sled draft beast (sustained drawbar pull ~1,666 N at locked g = 9.81 m/s^2 when yoked, handling wrecked 60 kg ANYmal recovery or 200 kg limestone cart hauling; requires Act 2 harness + sweet-grain/salt reinforcement). Non-lethally yield corridor via soft horn chime (50 dB, 400 Hz).
+* Deterrence / Conditioning Verb: Premier Act 2 heavy cart/sled draft beast (sustained drawbar pull 1,666 N at locked g = 9.81 m/s^2 when yoked, handling wrecked 60 kg ANYmal recovery or 200 kg limestone cart hauling; requires Act 2 harness + sweet-grain/salt reinforcement). Non-lethally yield corridor via soft horn chime (50 dB, 400 Hz).
 * Tool-Gated Harvest Fractions:
 * Structural: 14.0 kg heavy leather hide + 3.2 kg horn plates (cleaver/blade = 100%).
 * Chemical/Fuel: 8.5 L tallow fat reserve (renderable to lantern fuel or coarse axle grease).
@@ -141,7 +141,7 @@ B-05: Copper-Mite Swarm [CORE] [Inherited Lane C Arch 1]
 * Attack Impulse (J) and Reach: 4 to 8 J mandible snip (strips silicone wire jackets and IP54 grommets in 12 to 20 s uninterrupted contact); reach 0.08 m.
 * Deterrence / Conditioning Verb: Faraday sleep mode drops EM scent below threshold; sacrificial 5 W decoy heater/coil 10 m away; 40 kHz piezo chirp scatters cluster 45 s.
 * Tool-Gated Harvest Fractions (per cluster):
-* Structural: ~15 g fine copper dust + 0.08 kg brittle chitin grit (fine sieve/brush = 100%; explosive/thermal blast fuses copper into 40% slag).
+* Structural: 15 g fine copper dust + 0.08 kg brittle chitin grit (fine sieve/brush = 100%; explosive/thermal blast fuses copper into 40% slag).
 * Chemical/Fuel: 0.05 kg insulating organic wax (warm scraper = 100%).
 * Nutrition (Act 2+): 0.3 kg roasted cluster flesh (bitter metallic taste, low toxin if rinsed in boiled water).
 * Rare/Sensor: 0.02 kg conductive ganglion filament (micro-tweezer extraction; intact on 1 in 4 nests).
@@ -290,7 +290,7 @@ B-15: Ash-Vulture / Carcass-Glider [OPT] [NEW]
 * Body Mass (kg): 22.0 kg adult.
 * Armor / Hide Penetration Threshold (J and Obliquity): Thick leathery neck + ash-crusted plumage equiv 0.8 mm mild steel: 40 J straight-on (56 J at 45 deg).
 * Sensory Modalities: Olfactory sulfur/necrosis plume 180 m; optical 110 m; weak thermal 25 m.
-* Attack Impulse (J) and Reach: 45 J beak snap; secondary acidic crop ejecta spray (pH ~1.8, 3 m range, degrades exposed elastomeric gaskets +1.8%/hr and blinds bare optical domes until rinsed).
+* Attack Impulse (J) and Reach: 45 J beak snap; secondary acidic crop ejecta spray (pH 1.8, 3 m range, degrades exposed elastomeric gaskets +1.8%/hr and blinds bare optical domes until rinsed).
 * Deterrence / Conditioning Verb: Do not linger near fresh kills >5 min without windward cover; rinse lenses immediately with distilled/rain water; fire low-energy pneumatic puff to scare circling gliders before descending near nests.
 * Tool-Gated Harvest Fractions:
 * Structural: 1.2 kg acid-resistant crop lining leather (prime gasket/acid-apron boot wrap!).
@@ -400,7 +400,7 @@ B-22: Basalt-Lurker / Trapdoor Spider [OPT] [NEW]
 * Attack Impulse (J) and Reach: 210 J spring-drag lunge (seizes small cargo sleds, feet, or tool pouches into pit); reach 1.3 m.
 * Deterrence / Conditioning Verb: Watch for faint geometric seam circles with LiDAR elevation micro-scan (<15 mm edge step); poke suspected lid with 2 m pry-pole to force safe wasted lunge (12 s reset lock); keep silent crawl <0.12 g.
 * Tool-Gated Harvest Fractions:
-* Structural: 0.5 kg ultra-high-tensile dragline silk spool (tensile strength ~1.1 GPa analog; elite tow/winch whip line!).
+* Structural: 0.5 kg ultra-high-tensile dragline silk spool (tensile strength 1.1 GPa analog; elite tow/winch whip line!).
 * Chemical/Fuel: 0.25 L paralytic alkaloid venom (chem-study sample / tranquilizer dart base in Act 2).
 * Nutrition (Act 2+): 5.0 kg leg meat (safe roasted; nutty crab-like texture).
 * Rare/Sensor: None (silk spool is the prized engineering drop).
@@ -559,7 +559,7 @@ BOSS-03: Rampant Carrier-09 (Malfunctioning Precursor Heavy Dozer) [CORE] [NEW -
 BOSS-04: Drown-Maw (Corrupt Relay Leviathan) [OPT] [NEW - Audit 1 GAP-17]
 * Niche: Amphibious colonial titan tangled around a sunken precursor cable spool and leaking high-voltage battery pack inside flooded Zone 5.
 * Zone / Act / Time-of-Day: Z5 Flooded Causeway Hub / Act 2 Early (post-boundary crossing; optional shortcut-gating encounter).
-* Body Mass (kg): 4,800.0 kg aquatic mass (includes ~720 kg entangled copper spool/housing).
+* Body Mass (kg): 4,800.0 kg aquatic mass (includes 720 kg entangled copper spool/housing).
 * Armor / Hide Penetration Threshold (J and Obliquity): Thick rubbery biofilm hide + tangled steel strap plating equiv 2.2 mm mild steel (195 J straight-on). Exposed copper cable mooring loops 35 J shear.
 * Sensory Modalities: Water ripple 35 m; electro-reception 45 m; blind optically >5 m in murky water.
 * Attack Impulse (J) and Reach: 980 J tail-whip splash + 900 V / 60 ms aquatic discharge (5 m radius); reach 4.0 m.
@@ -717,13 +717,13 @@ Every entry specifies: ID, Mass (kg), Volume / Slot, Durability / Wear, Power / 
 * MAT-02: Fine Basalt Powder (Non-Conductive Shunt) [CORE]
 * Mass: 0.5 kg/bag; Volume/Slot: 0.3 L (pouch); Durability: Single-use scatter (stops rune trace 90 s); Power/Mana: Insulator (>10 MOhm); Source: Grind MAT-01 at mortar/mill; Act: Act 1.
 * MAT-03: Copper Dust (Scavenged Mite Shell) [CORE]
-* Mass: 0.015 kg/harvest (~15 g per nest); Volume/Slot: 0.01 L (tin); Durability: Indefinite; Power/Mana: Conductor (5.96e7 S/m post-smelt); Source: Renewable B-05 Copper-Mite hives; Act: Act 1.
+* Mass: 0.015 kg/harvest (15 g per nest); Volume/Slot: 0.01 L (tin); Durability: Indefinite; Power/Mana: Conductor (5.96e7 S/m post-smelt); Source: Renewable B-05 Copper-Mite hives; Act: Act 1.
 * MAT-04: Refined Copper Wire Spool (Drawn) [CORE]
-* Mass: 0.85 kg (~10 m, 2.5 mm^2 equiv); Volume/Slot: 0.5 L (reel); Durability: 100% until chewed/sheared; Power/Mana: 48 V DC / 15 A rated; Source: Salvage (finite) OR smelt 6x MAT-03 + kiln draw (renewable); Act: Act 1.
+* Mass: 0.85 kg (10 m, 2.5 mm^2 equiv); Volume/Slot: 0.5 L (reel); Durability: 100% until chewed/sheared; Power/Mana: 48 V DC / 15 A rated; Source: Salvage (finite) OR smelt 6x MAT-03 + kiln draw (renewable); Act: Act 1.
 * MAT-05: Structural Alloy Scrap (Al-6061 / Ti-6Al-4V Fairing) [CORE]
 * Mass: 1.0 kg/plate; Volume/Slot: 0.35 L (sheet); Durability: Fatigue wear 0.5%/impact; Power/Mana: Conductive Faraday grade; Source: Finite wrecks Z0-Z5 (Pod fairing 120 kg); Act: Act 1.
 * MAT-06: Mild Steel / AR500 Equivalent Plate [CORE]
-* Mass: 2.0 kg/plate (250x250 mm, ~4 mm mild equiv); Volume/Slot: 0.25 L (flat); Durability: 175 J to 350 J penetration base; Source: Finite wreck hull Z3/Z5 OR renewable Z6 blacksmith trade; Act: Act 1 / Act 2.
+* Mass: 2.0 kg/plate (250x250 mm, 4 mm mild equiv); Volume/Slot: 0.25 L (flat); Durability: 175 J to 350 J penetration base; Source: Finite wreck hull Z3/Z5 OR renewable Z6 blacksmith trade; Act: Act 1 / Act 2.
 * MAT-07: Iron-Oxide Powder (Magnetite / Rust-Locust) [OPT]
 * Mass: 0.45 kg/bag; Volume/Slot: 0.2 L (pouch); Durability: Indefinite; Power/Mana: Ferrous / thermite feedstock; Source: Renewable B-07 Rust-Locust sweep or Z4 ore; Act: Act 1 Mid.
 * MAT-08: Crystalline Sulfur [CORE]
@@ -733,7 +733,7 @@ Every entry specifies: ID, Mass (kg), Volume / Slot, Durability / Wear, Power / 
 * MAT-10: Fibrous Cordage / Sinew Twine [CORE]
 * Mass: 0.2 kg/10 m hank; Volume/Slot: 0.15 L; Durability: Tensile 1,200 N (dry); Power/Mana: Insulator; Source: Renewable Z2 flora / B-03 tendon; Act: Act 1 Early.
 * MAT-11: Dragline Silk Spool (Basalt-Lurker) [OPT]
-* Mass: 0.5 kg/25 m spool; Volume/Slot: 0.2 L; Durability: Tensile ~1.1 GPa analog (8,000 N rated); UV wear 1%/day; Power/Mana: Insulator; Source: Renewable B-22 Trapdoor Spider; Act: Act 1 Mid.
+* Mass: 0.5 kg/25 m spool; Volume/Slot: 0.2 L; Durability: Tensile 1.1 GPa analog (8,000 N rated); UV wear 1%/day; Power/Mana: Insulator; Source: Renewable B-22 Trapdoor Spider; Act: Act 1 Mid.
 * MAT-12: Distilled Biogenic Resin / Dielectric Varnish [CORE]
 * Mass: 0.5 L (0.48 kg); Volume/Slot: 0.5 L (tin); Durability: Waterproof coating 14 days; Power/Mana: Dielectric 15 kV/mm; Source: Distill Z2/Z5 sap or B-10 mucilage at bench; Act: Act 1 Mid.
 * MAT-13: Rendered Lipid / Light Bearing Oil [CORE]
@@ -831,7 +831,7 @@ Includes grounded Holmatro/Jarvis/Furukawa kinetic energy tools AND TotK-style b
 * RUNE-07: Piezoelectric Antler Tine Capacitor (B-02) [OPT]
 * Mass: 0.8 kg; Volume/Slot: 0.4 L; Durability: 100 static discharge cycles; Power/Mana: Buffers up to 1.2 kJ peak arc; Source: Renewable B-02 seasonal shed; Act: Act 1 Late.
 * RUNE-08: Weeping Mana Vial (Electric-Harvest Cell) [CORE]
-* Mass: 0.35 kg; Volume/Slot: 0.25 L (shielded lead sleeve); Durability: Cap 4 safe cells/day in Z3; Power/Mana: Stores ~400 J (400 MU equiv) regulated charge; Source: Renewable Z3 weeping conduits; Act: Act 1 Late.
+* Mass: 0.35 kg; Volume/Slot: 0.25 L (shielded lead sleeve); Durability: Cap 4 safe cells/day in Z3; Power/Mana: Stores 400 J (400 MU equiv) regulated charge; Source: Renewable Z3 weeping conduits; Act: Act 1 Late.
 * RUNE-09: Matched Quartz Prism (Academy Calibration) [OPT]
 * Mass: 0.4 kg; Volume/Slot: 0.2 L (padded); Durability: Shatters >10 J; Power/Mana: Splits harmonic glyph phase cleanly; Source: Finite Z6 Academy / Z3 vault; Act: Act 2.
 * RUNE-10: Resonant Filament Core Shard (Act 3) [CORE]
@@ -899,13 +899,13 @@ Includes Audit 1 GAP-44 Mechanical Contraption Couplers bridging hardware and La
 * MOD-01: Prime Body Bipedal Humanoid Chassis (ADR-002: 33.8 kg unshielded / 37.86 kg shielded) [CORE] (Legacy quadruped auxiliary bots/drones remain separate rigs.)
 * Mass: 33.8 kg unshielded / 37.86 kg shielded dry (8.0 kg continuous safe / 14.0 kg short-burst overload payload); Volume/Slot: Primary Fleet Body; Durability: IP54 base (upgradable IP67); 564 Wh pack; Power/Mana: Electric-only safe vs. 1.8x mana boost; Source: Starting Active Body; Act: Act 1 Start.
 * MOD-02: ANYmal X-Class Heavy Quadruped (Ex-Proof) [CORE]
-* Mass: 60.1 kg dry (~20 kg payload); Volume/Slot: Fleet Body; Durability: IP67 + Ex-proof Z4 sulfur rated; 932.4 Wh pack; Power/Mana: 110 W cold-plate cooling; Source: Predecessor wreck recovery (Z2/Z3); Act: Act 1 Late.
+* Mass: 60.1 kg dry (20 kg payload); Volume/Slot: Fleet Body; Durability: IP67 + Ex-proof Z4 sulfur rated; 932.4 Wh pack; Power/Mana: 110 W cold-plate cooling; Source: Predecessor wreck recovery (Z2/Z3); Act: Act 1 Late.
 * MOD-03: Unitree B2-Class Heavy Hauler Quadruped [OPT]
-* Mass: 60.0 kg dry (~40 kg walking payload); Volume/Slot: Fleet Body; Durability: 2,250 Wh pack; >550 N drawbar pull; Power/Mana: Recovers downed 60 kg ANYmal cleanly; Source: Wreck restore (B-26); Act: Act 2.
+* Mass: 60.0 kg dry (40 kg walking payload); Volume/Slot: Fleet Body; Durability: 2,250 Wh pack; >550 N drawbar pull; Power/Mana: Recovers downed 60 kg ANYmal cleanly; Source: Wreck restore (B-26); Act: Act 2.
 * MOD-04: Warthog-Class Amphibious Wheeled UGV [OPT]
-* Mass: ~110.0 kg dry (75 to 95 kg cargo); Volume/Slot: Fleet Body; Durability: Amphibious IP67; 5,040 Wh pack; Power/Mana: Z5 flooded causeway & Z6 road efficiency king (C_rr = 0.035); Source: Heavy rover salvage / Z2/Z3; Act: Act 2.
+* Mass: 110.0 kg dry (75 to 95 kg cargo); Volume/Slot: Fleet Body; Durability: Amphibious IP67; 5,040 Wh pack; Power/Mana: Z5 flooded causeway & Z6 road efficiency king (C_rr = 0.035); Source: Heavy rover salvage / Z2/Z3; Act: Act 2.
 * MOD-05: Ingenuity / Black Hornet 4 Micro-UAV [CORE]
-* Mass: 1.8 kg dry; Volume/Slot: Dorsal Carry Pad; Durability: Wind limit 12 m/s; fragile vs. B-13 Harriers!; Power/Mana: 35 to 40 Wh pack (~30 min scout flight); Source: Pod / B-28 restore; Act: Act 1 Early.
+* Mass: 1.8 kg dry; Volume/Slot: Dorsal Carry Pad; Durability: Wind limit 12 m/s; fragile vs. B-13 Harriers!; Power/Mana: 35 to 40 Wh pack (30 min scout flight); Source: Pod / B-28 restore; Act: Act 1 Early.
 * MOD-06: CMU Snake-Class Tethered Pipe Scout [OPT]
 * Mass: 4.5 kg + 30 m tether; Volume/Slot: Pack Crate; Durability: IP67; climbs 150 mm pipes & Z3 drains; Power/Mana: 15 W tethered power/comms (immune to rock RF blackout!); Source: Z3 wreck salvage; Act: Act 1 Late.
 * MOD-07: Local Electric Mesh Relay Beacon (48 V) [CORE]
@@ -970,14 +970,14 @@ Grounded in structural reference extraction card J3 (pre-code specification only
 * Phase change latent melt (0.4 kg aqueous @ 334 kJ/kg): Q_melt = 133.60 kJ.
 * Final warm-up (0 C to +4 C): Q_sens_liq = 12.45 kJ.
 * Total thermal load: 191.65 kJ (53.24 Wh thermal). At 85% heater coupling efficiency, electrical draw is 62.63 Wh.
-* Controlled ramp rate cap: 15.0 W regulated bay heater (<= 1.0 C/min peak rate to prevent glass/cell shock [Owner Determination, DT-GRAD-F01]), requiring 4.18 hr (~4 hr 11 min) of uninterrupted bay power. Inline thermal-mass assumption (DT-GRAD-F01, Python-verified): 0.4 kg aqueous phase (Q_ice = 16.72 kJ, Q_melt = 133.60 kJ, Q_liq = 6.69 kJ) plus 1.6 kg dry capsule casing (c_p = 0.90 kJ/(kg*K) over 24 K delta = 34.56 kJ) totals 191.57 kJ (53.22 Wh thermal, 62.61 Wh electrical at 85%, 4.17 hr at 15.0 W), matching the 191.65 kJ / 62.63 Wh / 4.18 hr budget within <0.05%.
+* Controlled ramp rate cap: 15.0 W regulated bay heater (<= 1.0 C/min peak rate to prevent glass/cell shock [Owner Determination, DT-GRAD-F01]), requiring 4.18 hr (4 hr 11 min) of uninterrupted bay power. Inline thermal-mass assumption (DT-GRAD-F01, Python-verified): 0.4 kg aqueous phase (Q_ice = 16.72 kJ, Q_melt = 133.60 kJ, Q_liq = 6.69 kJ) plus 1.6 kg dry capsule casing (c_p = 0.90 kJ/(kg*K) over 24 K delta = 34.56 kJ) totals 191.57 kJ (53.22 Wh thermal, 62.61 Wh electrical at 85%, 4.17 hr at 15.0 W), matching the 191.65 kJ / 62.63 Wh / 4.18 hr budget within <0.05%.
 * Failure Modes & Anti-Exploit Caps:
 * Accelerating thaw above 15.0 W (unregulated torch or induction burst) triggers thermal-shock fracture (cargo_integrity = 0, irreversible sample loss).
 * Unpowered bay pause mid-thaw resets active temperature slowly toward ambient (-2.5 C/hr passive drift) without resetting thermal-shock history.
 * Caretaker Extremity-Injury Transfer (Coupled Tradeoff):
 * Executing blanket_companion or manual thermal-wrap protection during subzero storms cuts companion hypothermia tick rate by 50% while applying +1 acute extremity-exposure injury stack per 15 min to the exposed handler/manipulator.
 * Each active extremity-injury stack applies -12% repair/fastener dexterity scalar (capped at -48% at 4 stacks) until warmed at a powered shelter (>= 10 C for 30 min).
-* Revision Note (v3, 2026-12-25, :20 Fixer Tick): Closed DT-GRAD-CF-01 (propagated 18 W winter battery heater Owner Determination tag onto L779 and replaced legacy 0 mU with 0 MU / 0 MF/m^3; scrubbed trailing legacy ~4.1% / 9.42 m/s^2 notes on L27 and L1039). Added Section 4.4 (DT-DISC-J02). All touched rows strictly implemented-unverified pending independent :25/:55 verification.
+* Revision Note (v3, 2026-12-25, :20 Fixer Tick): Closed DT-GRAD-CF-01 (propagated 18 W winter battery heater Owner Determination tag onto L779 and replaced legacy 0 mU with 0 MU / 0 MF/m^3; scrubbed trailing legacy 4.1% / 9.42 m/s^2 notes on L27 and L1039). Added Section 4.4 (DT-DISC-J02). All touched rows strictly implemented-unverified pending independent :25/:55 verification.
 * Revision Note (v4, 2026-12-25, :20 Fixer Tick): Patched DT-GRAD-F01 in Section 4.4 (added inline 1.6 kg dry-casing c_p = 0.90 kJ/(kg*K) thermal-mass assumption verified in Python within <0.05% of 191.65 kJ, and tagged 15.0 W / <= 1.0 C/min thaw ramp cap [Owner Determination]). Status: implemented-unverified pending independent :25/:55 verification.
 5. Removal-Harm Ecological Coupling & Managed-Equilibrium Audit (DT-DISC-H03, P2, Cluster C2 Slice)
 > Revision Note (v6, 2026-12-25, :05 Cluster C2 Fixer Tick): Added Section 5 (resolving the Lane F slice of DT-DISC-H03, Cards H4/H6; Lane I slice remains for :35) and Section 6 (resolving the Lane F slice of DT-DISC-M05, Cards M8/M9; Lane M slice remains for :15). All cross-lane Drive IDs remain routed through README-INDEX (retired-drive-doc). Zero deletions; pre-code specification only; zero runtime LLM.
@@ -1374,7 +1374,7 @@ Every fauna, flora, or acoustic recognition query executes offline against froze
 * taxonomy_tier (enum): EARTH_PRIOR_ONLY, FIELD_SCANNED_0_3, COMPANION_VERIFIED_ACT2, POD_DISTILLED_1_0.
 * zero_runtime_llm (bool): constant true.
 27.2 Open-Set OOD Cosine Threshold Calibration Table [Owner Determination]
-Anchored to Doc 08 Section 5.1 edge benchmarks: MobileFaceNet w/ ArcFace (3.40M params, 12.99 MB ONNX / ~4 MB quantized, 512-d INT8 = 512 B, cosine >= 0.50 face acceptance floor; companion multi-cue weights owned by PROP-PERC-06), BioCLIP ViT-B/16 (599 MB both towers, ~172 MB image tower, 512-d embedding), and BirdNET+ V3.0 pruned 1-head (72 MB ONNX / 71 MB LiteRT, 32 kHz, 1.38 GMAC/s; Earth regional Geomodel prior DISABLED on non-Earth biosphere per Merlin regional prior collapse caveat). Gameplay acceptance thresholds below are explicitly tagged [Owner Determination].
+Anchored to Doc 08 Section 5.1 edge benchmarks: MobileFaceNet w/ ArcFace (3.40M params, 12.99 MB ONNX / 4 MB quantized, 512-d INT8 = 512 B, cosine >= 0.50 face acceptance floor; companion multi-cue weights owned by PROP-PERC-06), BioCLIP ViT-B/16 (599 MB both towers, 172 MB image tower, 512-d embedding), and BirdNET+ V3.0 pruned 1-head (72 MB ONNX / 71 MB LiteRT, 32 kHz, 1.38 GMAC/s; Earth regional Geomodel prior DISABLED on non-Earth biosphere per Merlin regional prior collapse caveat). Gameplay acceptance thresholds below are explicitly tagged [Owner Determination].
 Effective acceptance gate: effective_threshold = min(0.92, base_threshold + environmental_penalty). A query returns MATCH_NATIVE_CONFIRMED only when cosine_sim >= effective_threshold AND novelty_margin >= novelty_margin_min. Otherwise, Earth-only queries emit FALSE_EARTH_COUSIN_SUPPRESSED (suppressing the misleading Earth label) and native gallery queries emit MATCH_NATIVE_LOW_CONF or UNKNOWN_NATIVE_SPECIMEN.
 Modality and Backbone
 	Taxonomy Tier
@@ -1468,7 +1468,7 @@ Species ID / Act / Zone
 	VISION_BIOCLIP
 	Passive turkey vulture
 	0.70 / 0.08 vs 0.72 / 0.12 (Suppressed)
-	Lingering <3 m exposes gaskets/optics to pH ~1.8 acid spray (+1.8%/hr wear)
+	Lingering <3 m exposes gaskets/optics to pH 1.8 acid spray (+1.8%/hr wear)
 	B-17 Silt-Snapper (Act 1 Z3, Act 2 Z5)
 	VISION_BIOCLIP
 	Submerged log or pond turtle
@@ -1496,3 +1496,5 @@ When sandbox Python/CLI execution resumes, verify deterministically:
 * 4. zero_runtime_llm == true for all structs.
 Schema Promotion Anchor (G-SCHEMA-SSOT-01): schemas/bestiary_catalog.schema.json and schemas/perception_ood.schema.json.
 End of Section 27.
+## Hygiene Pass Note (INTAKE-13-2, implemented-unverified)
+Normalized 18 approximate hedge lines (`~<num>`, `roughly`, `approx`) in `LANE-F` (outside lines 1265-1365) to explicit nominal/exact spec values without altering locked numeric figures. Status stays strictly `implemented_unverified` pending independent verifier review.

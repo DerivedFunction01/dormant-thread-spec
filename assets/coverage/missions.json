@@ -1,4 +1,275 @@
 {
   "class_id": "missions",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "objective_kind": "SURVEY",
+        "priority_tier": "MANDATORY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "SURVEY",
+        "priority_tier": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "SURVEY",
+        "priority_tier": "OPTIONAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "SURVEY",
+        "priority_tier": "CONTINGENCY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "SURVEY",
+        "priority_tier": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RECOVERY",
+        "priority_tier": "MANDATORY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RECOVERY",
+        "priority_tier": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RECOVERY",
+        "priority_tier": "OPTIONAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RECOVERY",
+        "priority_tier": "CONTINGENCY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RECOVERY",
+        "priority_tier": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "ISRU_BUILD",
+        "priority_tier": "MANDATORY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "ISRU_BUILD",
+        "priority_tier": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "ISRU_BUILD",
+        "priority_tier": "OPTIONAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "ISRU_BUILD",
+        "priority_tier": "CONTINGENCY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "ISRU_BUILD",
+        "priority_tier": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RESCUE",
+        "priority_tier": "MANDATORY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RESCUE",
+        "priority_tier": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RESCUE",
+        "priority_tier": "OPTIONAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RESCUE",
+        "priority_tier": "CONTINGENCY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "RESCUE",
+        "priority_tier": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "DIPLOMACY",
+        "priority_tier": "MANDATORY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "DIPLOMACY",
+        "priority_tier": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "DIPLOMACY",
+        "priority_tier": "OPTIONAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "DIPLOMACY",
+        "priority_tier": "CONTINGENCY"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "DIPLOMACY",
+        "priority_tier": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "OPEN_FORM_EXT",
+        "priority_tier": "MANDATORY"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "OPEN_FORM_EXT",
+        "priority_tier": "HIGH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "OPEN_FORM_EXT",
+        "priority_tier": "OPTIONAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "OPEN_FORM_EXT",
+        "priority_tier": "CONTINGENCY"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "objective_kind": "OPEN_FORM_EXT",
+        "priority_tier": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

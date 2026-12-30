@@ -1,4 +1,185 @@
 {
   "class_id": "events",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "trigger_kind": "TIME_BASED",
+        "reversibility": "REVERSIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "TIME_BASED",
+        "reversibility": "PARTIAL_LOCK"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "TIME_BASED",
+        "reversibility": "IRREVERSIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "TIME_BASED",
+        "reversibility": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "LOCATION_ENTRY",
+        "reversibility": "REVERSIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "LOCATION_ENTRY",
+        "reversibility": "PARTIAL_LOCK"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "LOCATION_ENTRY",
+        "reversibility": "IRREVERSIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "LOCATION_ENTRY",
+        "reversibility": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "FLAG_THRESHOLD",
+        "reversibility": "REVERSIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "FLAG_THRESHOLD",
+        "reversibility": "PARTIAL_LOCK"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "FLAG_THRESHOLD",
+        "reversibility": "IRREVERSIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "FLAG_THRESHOLD",
+        "reversibility": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "NPC_INTERACTION",
+        "reversibility": "REVERSIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "NPC_INTERACTION",
+        "reversibility": "PARTIAL_LOCK"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "NPC_INTERACTION",
+        "reversibility": "IRREVERSIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "NPC_INTERACTION",
+        "reversibility": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "OPEN_FORM_EXT",
+        "reversibility": "REVERSIBLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "OPEN_FORM_EXT",
+        "reversibility": "PARTIAL_LOCK"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "OPEN_FORM_EXT",
+        "reversibility": "IRREVERSIBLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "trigger_kind": "OPEN_FORM_EXT",
+        "reversibility": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

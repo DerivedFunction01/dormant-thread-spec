@@ -1,4 +1,230 @@
 {
   "class_id": "economy",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "exchange_mode": "BARTER",
+        "scarcity_band": "ABUNDANT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "BARTER",
+        "scarcity_band": "BALANCED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "BARTER",
+        "scarcity_band": "TIGHT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "BARTER",
+        "scarcity_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "BARTER",
+        "scarcity_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "SCRIP",
+        "scarcity_band": "ABUNDANT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "SCRIP",
+        "scarcity_band": "BALANCED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "SCRIP",
+        "scarcity_band": "TIGHT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "SCRIP",
+        "scarcity_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "SCRIP",
+        "scarcity_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "CREDIT_LEDGER",
+        "scarcity_band": "ABUNDANT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "CREDIT_LEDGER",
+        "scarcity_band": "BALANCED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "CREDIT_LEDGER",
+        "scarcity_band": "TIGHT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "CREDIT_LEDGER",
+        "scarcity_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "CREDIT_LEDGER",
+        "scarcity_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "FAVOR_DEBT",
+        "scarcity_band": "ABUNDANT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "FAVOR_DEBT",
+        "scarcity_band": "BALANCED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "FAVOR_DEBT",
+        "scarcity_band": "TIGHT"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "FAVOR_DEBT",
+        "scarcity_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "FAVOR_DEBT",
+        "scarcity_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "OPEN_FORM_EXT",
+        "scarcity_band": "ABUNDANT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "OPEN_FORM_EXT",
+        "scarcity_band": "BALANCED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "OPEN_FORM_EXT",
+        "scarcity_band": "TIGHT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "OPEN_FORM_EXT",
+        "scarcity_band": "CRITICAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "exchange_mode": "OPEN_FORM_EXT",
+        "scarcity_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

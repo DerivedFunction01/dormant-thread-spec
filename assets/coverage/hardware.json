@@ -1,4 +1,329 @@
 {
   "class_id": "hardware",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "subsystem_class": "POWER",
+        "wear_band": "NOMINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "POWER",
+        "wear_band": "WORN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "POWER",
+        "wear_band": "DEGRADED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "POWER",
+        "wear_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "POWER",
+        "wear_band": "FAILED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "POWER",
+        "wear_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMPUTE",
+        "wear_band": "NOMINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMPUTE",
+        "wear_band": "WORN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMPUTE",
+        "wear_band": "DEGRADED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMPUTE",
+        "wear_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMPUTE",
+        "wear_band": "FAILED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMPUTE",
+        "wear_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "ACTUATION",
+        "wear_band": "NOMINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "ACTUATION",
+        "wear_band": "WORN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "ACTUATION",
+        "wear_band": "DEGRADED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "ACTUATION",
+        "wear_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "ACTUATION",
+        "wear_band": "FAILED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "ACTUATION",
+        "wear_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "SENSING",
+        "wear_band": "NOMINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "SENSING",
+        "wear_band": "WORN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "SENSING",
+        "wear_band": "DEGRADED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "SENSING",
+        "wear_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "SENSING",
+        "wear_band": "FAILED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "SENSING",
+        "wear_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMMS",
+        "wear_band": "NOMINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMMS",
+        "wear_band": "WORN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMMS",
+        "wear_band": "DEGRADED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMMS",
+        "wear_band": "CRITICAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMMS",
+        "wear_band": "FAILED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "COMMS",
+        "wear_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "OPEN_FORM_EXT",
+        "wear_band": "NOMINAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "OPEN_FORM_EXT",
+        "wear_band": "WORN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "OPEN_FORM_EXT",
+        "wear_band": "DEGRADED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "OPEN_FORM_EXT",
+        "wear_band": "CRITICAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "OPEN_FORM_EXT",
+        "wear_band": "FAILED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "subsystem_class": "OPEN_FORM_EXT",
+        "wear_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

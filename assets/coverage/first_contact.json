@@ -1,4 +1,572 @@
 {
   "class_id": "first_contact",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "PRESUMED_DEAD_RETURN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "TOO_LATE_SOLO"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "UNNOTICED_NEVER_MISSED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "FUGITIVE_OR_DESERTER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "CONVENIENTLY_REPLACED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "REFUSES_TO_RETURN_EXILE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "PARTIAL_TESTIMONY_DYING"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "PRESUMED_CAPTURED_RANSOM"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "BOTCHED_RAID_HEIST",
+        "return_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "PRESUMED_DEAD_RETURN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "TOO_LATE_SOLO"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "UNNOTICED_NEVER_MISSED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "FUGITIVE_OR_DESERTER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "CONVENIENTLY_REPLACED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "REFUSES_TO_RETURN_EXILE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "PARTIAL_TESTIMONY_DYING"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "PRESUMED_CAPTURED_RANSOM"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "WEATHER_WRECK_STRANDED",
+        "return_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "PRESUMED_DEAD_RETURN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "TOO_LATE_SOLO"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "UNNOTICED_NEVER_MISSED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "FUGITIVE_OR_DESERTER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "CONVENIENTLY_REPLACED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "REFUSES_TO_RETURN_EXILE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "PARTIAL_TESTIMONY_DYING"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "PRESUMED_CAPTURED_RANSOM"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "FRACTURED_EXPEDITION",
+        "return_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "PRESUMED_DEAD_RETURN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "TOO_LATE_SOLO"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "UNNOTICED_NEVER_MISSED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "FUGITIVE_OR_DESERTER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "CONVENIENTLY_REPLACED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "REFUSES_TO_RETURN_EXILE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "PARTIAL_TESTIMONY_DYING"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "PRESUMED_CAPTURED_RANSOM"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "DELIBERATE_EXILE_DUMP",
+        "return_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "PRESUMED_DEAD_RETURN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "TOO_LATE_SOLO"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "UNNOTICED_NEVER_MISSED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "FUGITIVE_OR_DESERTER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "CONVENIENTLY_REPLACED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "REFUSES_TO_RETURN_EXILE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "PARTIAL_TESTIMONY_DYING"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "PRESUMED_CAPTURED_RANSOM"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "MUTUAL_TRESPASS",
+        "return_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "PRESUMED_DEAD_RETURN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "TOO_LATE_SOLO"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "UNNOTICED_NEVER_MISSED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "FUGITIVE_OR_DESERTER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "CONVENIENTLY_REPLACED"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "REFUSES_TO_RETURN_EXILE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "PARTIAL_TESTIMONY_DYING"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "PRESUMED_CAPTURED_RANSOM"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "ROUTINE_CROSSING",
+        "return_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "PRESUMED_DEAD_RETURN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "TOO_LATE_SOLO"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "UNNOTICED_NEVER_MISSED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "FUGITIVE_OR_DESERTER"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "CONVENIENTLY_REPLACED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "REFUSES_TO_RETURN_EXILE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "PARTIAL_TESTIMONY_DYING"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "PRESUMED_CAPTURED_RANSOM"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "catalyst": "OPEN_FORM_EXT",
+        "return_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

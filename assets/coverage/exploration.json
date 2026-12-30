@@ -1,4 +1,275 @@
 {
   "class_id": "exploration",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "discovery_state": "UNKNOWN",
+        "traversal_risk": "LOW"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "UNKNOWN",
+        "traversal_risk": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "UNKNOWN",
+        "traversal_risk": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "UNKNOWN",
+        "traversal_risk": "EXTREME"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "UNKNOWN",
+        "traversal_risk": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "RUMORED",
+        "traversal_risk": "LOW"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "RUMORED",
+        "traversal_risk": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "RUMORED",
+        "traversal_risk": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "RUMORED",
+        "traversal_risk": "EXTREME"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "RUMORED",
+        "traversal_risk": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "SCOUTED",
+        "traversal_risk": "LOW"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "SCOUTED",
+        "traversal_risk": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "SCOUTED",
+        "traversal_risk": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "SCOUTED",
+        "traversal_risk": "EXTREME"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "SCOUTED",
+        "traversal_risk": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "MAPPED",
+        "traversal_risk": "LOW"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "MAPPED",
+        "traversal_risk": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "MAPPED",
+        "traversal_risk": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "MAPPED",
+        "traversal_risk": "EXTREME"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "MAPPED",
+        "traversal_risk": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "EXHAUSTED",
+        "traversal_risk": "LOW"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "EXHAUSTED",
+        "traversal_risk": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "EXHAUSTED",
+        "traversal_risk": "HIGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "EXHAUSTED",
+        "traversal_risk": "EXTREME"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "EXHAUSTED",
+        "traversal_risk": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "OPEN_FORM_EXT",
+        "traversal_risk": "LOW"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "OPEN_FORM_EXT",
+        "traversal_risk": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "OPEN_FORM_EXT",
+        "traversal_risk": "HIGH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "OPEN_FORM_EXT",
+        "traversal_risk": "EXTREME"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "discovery_state": "OPEN_FORM_EXT",
+        "traversal_risk": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

@@ -1084,7 +1084,7 @@
       {
         "claim_id": "CLM-SILICON-RAD750-RATIO",
         "source": "LANE-H v7 Sec 7.3 L665",
-        "description": "RAD750 (435 DMIPS) vs Tier 3 Mana-Quartz Lattice (0.28 DMIPS) ratio = 1,553.6x (~1,550x slower).",
+        "description": "RAD750 (435 DMIPS) vs Tier 3 Mana-Quartz Lattice (0.28 DMIPS) ratio = 1,553.6x (1,553.57x slower).",
         "linked_dt_ids": [
           "DT-DISC-SILICON-03"
         ]

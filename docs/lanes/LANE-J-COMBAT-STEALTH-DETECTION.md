@@ -49,7 +49,7 @@ Tag Legend:
 0. Canonical Constants and Act-Gating Contract
 0.1 Locked Constants (From CANONICAL-CONSTANTS-AND-ZONE-LOCK-v0.3-PREP.md)
 * Surface gravity: g_local = 9.81 m/s^2 (1.00 g; 2.637x Mars weight; 6.95x static-hold motor I^2R heat; 0.379x Al 7075 FoS multiplier).
-* Sea-level air density: rho_0 = 1.225 kg/m^3 (76.6x Mars 0.016 kg/m^3). Local hot zones (Zone 4 vents, Zone 7B caldera) compute reduced density (~1.13 to 1.17 kg/m^3) from the ideal gas law.
+* Sea-level air density: rho_0 = 1.225 kg/m^3 (76.6x Mars 0.016 kg/m^3). Local hot zones (Zone 4 vents, Zone 7B caldera) compute reduced density (1.13 to 1.17 nominal kg/m^3) from the ideal gas law.
 * Prime Body (bipedal humanoid, ADR-002): 33.8 kg unshielded dry mass; 37.86 kg shielded dry mass (+12% Faraday baked into chassis); 8.0 kg continuous safe payload (14.0 kg burst overload, thermal throttle within 90 s).
 * MLI vs. Faraday Separation: Stripping MLI thermal blankets relieves 6.95x actuator heat with zero EMI penalty. Faraday >85 dB shields high-frequency E-field (400 MHz to 40 GHz) ONLY; low-frequency coil induction (50 Hz to 1 kHz, 100 Hz ref) requires mass-accounted mu-metal or ferrite sleeve liners.
 * Mana Units: 1 MU = 1.0 J active energy; MF/m^3 ambient flux density (1 MF/m^3 = 0.5 mT-eq reference coupling proxy).

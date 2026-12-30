@@ -184,7 +184,7 @@
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "L52-53",
-        "note": "Locked DAWN spawn irradiance 185.0 W/m^2 (~0.25 of clear-day nominal 600-900 W/m^2 band)."
+        "note": "Locked DAWN spawn irradiance 185.0 W/m^2 (0.206x to 0.308x of clear-day nominal 600-900 W/m^2 band)."
       }
     },
     "battery_wh": {

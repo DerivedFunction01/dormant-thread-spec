@@ -1,4 +1,329 @@
 {
   "class_id": "interactions",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "interaction_channel": "VERBAL",
+        "trust_delta_band": "SEVERE_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "VERBAL",
+        "trust_delta_band": "MINOR_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "VERBAL",
+        "trust_delta_band": "NEUTRAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "VERBAL",
+        "trust_delta_band": "MINOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "VERBAL",
+        "trust_delta_band": "MAJOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "VERBAL",
+        "trust_delta_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "GESTURAL",
+        "trust_delta_band": "SEVERE_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "GESTURAL",
+        "trust_delta_band": "MINOR_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "GESTURAL",
+        "trust_delta_band": "NEUTRAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "GESTURAL",
+        "trust_delta_band": "MINOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "GESTURAL",
+        "trust_delta_band": "MAJOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "GESTURAL",
+        "trust_delta_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "SIGNAL_DEVICE",
+        "trust_delta_band": "SEVERE_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "SIGNAL_DEVICE",
+        "trust_delta_band": "MINOR_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "SIGNAL_DEVICE",
+        "trust_delta_band": "NEUTRAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "SIGNAL_DEVICE",
+        "trust_delta_band": "MINOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "SIGNAL_DEVICE",
+        "trust_delta_band": "MAJOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "SIGNAL_DEVICE",
+        "trust_delta_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "TRANSACTION",
+        "trust_delta_band": "SEVERE_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "TRANSACTION",
+        "trust_delta_band": "MINOR_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "TRANSACTION",
+        "trust_delta_band": "NEUTRAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "TRANSACTION",
+        "trust_delta_band": "MINOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "TRANSACTION",
+        "trust_delta_band": "MAJOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "TRANSACTION",
+        "trust_delta_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "ENVIRONMENTAL",
+        "trust_delta_band": "SEVERE_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "ENVIRONMENTAL",
+        "trust_delta_band": "MINOR_LOSS"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "ENVIRONMENTAL",
+        "trust_delta_band": "NEUTRAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "ENVIRONMENTAL",
+        "trust_delta_band": "MINOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "ENVIRONMENTAL",
+        "trust_delta_band": "MAJOR_GAIN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "ENVIRONMENTAL",
+        "trust_delta_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "OPEN_FORM_EXT",
+        "trust_delta_band": "SEVERE_LOSS"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "OPEN_FORM_EXT",
+        "trust_delta_band": "MINOR_LOSS"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "OPEN_FORM_EXT",
+        "trust_delta_band": "NEUTRAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "OPEN_FORM_EXT",
+        "trust_delta_band": "MINOR_GAIN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "OPEN_FORM_EXT",
+        "trust_delta_band": "MAJOR_GAIN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "interaction_channel": "OPEN_FORM_EXT",
+        "trust_delta_band": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

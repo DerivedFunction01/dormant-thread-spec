@@ -1,4 +1,329 @@
 {
   "class_id": "mobility",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "locomotion_mode": "ON_FOOT",
+        "terrain_rating": "IMPROVED_ROAD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "ON_FOOT",
+        "terrain_rating": "OPEN_FIELD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "ON_FOOT",
+        "terrain_rating": "ROUGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "ON_FOOT",
+        "terrain_rating": "STEEP"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "ON_FOOT",
+        "terrain_rating": "AQUATIC"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "ON_FOOT",
+        "terrain_rating": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "MOUNT_FAUNA",
+        "terrain_rating": "IMPROVED_ROAD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "MOUNT_FAUNA",
+        "terrain_rating": "OPEN_FIELD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "MOUNT_FAUNA",
+        "terrain_rating": "ROUGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "MOUNT_FAUNA",
+        "terrain_rating": "STEEP"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "MOUNT_FAUNA",
+        "terrain_rating": "AQUATIC"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "MOUNT_FAUNA",
+        "terrain_rating": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "WHEELED",
+        "terrain_rating": "IMPROVED_ROAD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "WHEELED",
+        "terrain_rating": "OPEN_FIELD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "WHEELED",
+        "terrain_rating": "ROUGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "WHEELED",
+        "terrain_rating": "STEEP"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "WHEELED",
+        "terrain_rating": "AQUATIC"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "WHEELED",
+        "terrain_rating": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "TRACKED",
+        "terrain_rating": "IMPROVED_ROAD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "TRACKED",
+        "terrain_rating": "OPEN_FIELD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "TRACKED",
+        "terrain_rating": "ROUGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "TRACKED",
+        "terrain_rating": "STEEP"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "TRACKED",
+        "terrain_rating": "AQUATIC"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "TRACKED",
+        "terrain_rating": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "GLIDE",
+        "terrain_rating": "IMPROVED_ROAD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "GLIDE",
+        "terrain_rating": "OPEN_FIELD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "GLIDE",
+        "terrain_rating": "ROUGH"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "GLIDE",
+        "terrain_rating": "STEEP"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "GLIDE",
+        "terrain_rating": "AQUATIC"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "GLIDE",
+        "terrain_rating": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "OPEN_FORM_EXT",
+        "terrain_rating": "IMPROVED_ROAD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "OPEN_FORM_EXT",
+        "terrain_rating": "OPEN_FIELD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "OPEN_FORM_EXT",
+        "terrain_rating": "ROUGH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "OPEN_FORM_EXT",
+        "terrain_rating": "STEEP"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "OPEN_FORM_EXT",
+        "terrain_rating": "AQUATIC"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "locomotion_mode": "OPEN_FORM_EXT",
+        "terrain_rating": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

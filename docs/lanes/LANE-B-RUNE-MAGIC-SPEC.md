@@ -125,7 +125,7 @@ Larger radius rings run slower but support higher spatial node density and bette
 \- Brine-filled basalt channel: 2.2 dB/m  
 \- Mana-quartz waveguide: 0.08 dB/m  
 \- Leakage Rate (lambda\_leak per tick):  
-\- Chalk: 0.14 per tick (loses memory within \~20 ticks)  
+\- Chalk: 0.14 per tick (loses memory within 20 ticks nominal)  
 \- Charcoal ink: 0.04 per tick  
 \- Silver ink: 0.008 per tick  
 \- Faceted quartz latch: 0.0002 per tick (persists for minutes/hours unpowered)  
@@ -191,7 +191,7 @@ In actual gameplay, physical reality strictly bounds the ideal Turing machine so
 
 ### **3.1 Deterministic Interaction Matrix**
 
-Mana fields carry dual-band spectral components coupled with local thermal/dielectric gradients: (1) High-Frequency E-Field Band (400 MHz to 40 GHz), the primary driver of PCB/logic bit-flip coupling (lambda\_bf), shielded to \>85 dB by thin conductive aluminum Faraday enclosures and honeycomb vents (\<0.4 mm aperture); and (2) Low-Frequency Induction Band (50 Hz to 1 kHz, nominal 100 Hz reference), which couples magnetically into unshielded copper coils (power harvesting, inductive relays, piezo-rectifiers) and is NOT attenuated by thin RF foil (\~6.6 mm copper skin depth at 100 Hz), requiring mass-accounted high-permeability mu-metal or ferrite sleeve liners. Interaction between electric hardware (copper traces, Li-ion packs, silicon/PCB buses, brushless motors) and active mana fields follows strict deterministic formulas:
+Mana fields carry dual-band spectral components coupled with local thermal/dielectric gradients: (1) High-Frequency E-Field Band (400 MHz to 40 GHz), the primary driver of PCB/logic bit-flip coupling (lambda\_bf), shielded to \>85 dB by thin conductive aluminum Faraday enclosures and honeycomb vents (\<0.4 mm aperture); and (2) Low-Frequency Induction Band (50 Hz to 1 kHz, nominal 100 Hz reference), which couples magnetically into unshielded copper coils (power harvesting, inductive relays, piezo-rectifiers) and is NOT attenuated by thin RF foil (6.6 mm nominal copper skin depth at 100 Hz), requiring mass-accounted high-permeability mu-metal or ferrite sleeve liners. Interaction between electric hardware (copper traces, Li-ion packs, silicon/PCB buses, brushless motors) and active mana fields follows strict deterministic formulas:
 
 \- Conductive Copper Traces / PCB Buses:  
 \- Unshielded electric traces pick up induced voltage V\_ind proportional to mana field strength B\_m (measured in mT-equivalent) and frequency overlap:  
@@ -248,7 +248,7 @@ dD/dt \= (B\_m \* atten\_factor) \* (1.0 if shield\_open else 10^(-shield\_dB / 
 
 \- Electric Relay (Sub-GHz / 2.4 GHz RF, Faraday-hardened):  
 \- Max single-hop range (open line-of-sight): 1,200 m (lightweight field beacon) to 3,000 m (mast).  
-\- Rock/rubble attenuation (SubT-grounded): \-25 dB per 10 m dry limestone; drops below receiver floor after \~22 m solid rock without repeaters.  
+\- Rock/rubble attenuation (SubT-grounded): \-25 dB per 10 m dry limestone; drops below receiver floor after 22 m nominal solid rock without repeaters.  
 \- Max legal hop count: 4 hops (4.8 km effective max).  
 \- Power draw: 4.5 W idle listen, 18 W transmit burst.  
 \- Payload: Text telemetry, joint fault codes, coarse position vector, numeric vitals. Zero imagery over single relay burst.  
@@ -256,7 +256,7 @@ dD/dt \= (B\_m \* atten\_factor) \* (1.0 if shield\_open else 10^(-shield\_dB / 
 
 \- Mana Relay (Resonant Quartz Carrier):  
 \- Max single-hop range (open): 12,000 m (10x electric reach).  
-\- Rock/rubble attenuation: \-3.2 dB per 10 m limestone (penetrates caves, ruins, and deep basements up to \~150 m solid rock).  
+\- Rock/rubble attenuation: \-3.2 dB per 10 m limestone (penetrates caves, ruins, and deep basements up to 150 m nominal solid rock).  
 \- Max legal hop count: 6 hops (72 km effective max).  
 \- Power draw: 2.0 W passive resonance, 32 MU/burst transmit.  
 \- Payload: Extended event logs, map chunks, low-res compressed still frames.  
@@ -313,7 +313,7 @@ Each entry uses uniform units: MU (1 MU \= 1 J), Thermal Waste Q\_waste (J), Exe
 \- Surface Lore Name: Apprentice's Pocket Hearth  
 \- Circle Structure: 1 closed chalk ring (r \= 0.15 m), 1 inner OP\_EMIT\_HEAT glyph, finger-touch trigger rim.  
 \- Mana Cost: 45 MU total per cycle (eta \= 0.25).  
-\- Thermal Waste: 33.75 J direct substrate heating (useful output \~11.25 J glow/warmth; warms 1 m radius slowly).  
+\- Thermal Waste: 33.75 J direct substrate heating (useful output 11.25 J nominal glow/warmth; warms 1 m radius slowly).  
 \- Execution Tick/Latency: 4 ticks (40 ms ignition); burns out passively over 300 ticks (3.0 s per pulse, repeatable while charged).  
 \- Failure Mode: Damp chalk arcs unpredictably, popping tiny sparks and leaving unlit half-ring (RUNE\_ERR\_OPEN\_LOOP).  
 \- Countermeasure: Wipe chalk dry with cloth; swap substrate to charcoal ink on ceramic tile.
@@ -398,7 +398,7 @@ Each entry uses uniform units: MU (1 MU \= 1 J), Thermal Waste Q\_waste (J), Exe
 \- Surface Lore Name: Over-Fed Ouroboros (banned guild taboo)  
 \- Circle Structure: Compact Moebius figure-eight ring with 4-way trident fan-out feeding an unguarded inner OP\_EMIT\_HEAT loop; no spiral counter, no containment chord.  
 \- Mana Cost: Substrate-gated. Cheap limestone chalk deterministically spalls at 120 C and caps at 150 J fizzle/smoke flare (95 dB acoustic aggro draw only). Exceeding 150 J (up to 4,500 MU dump in \<1.2 s until G\_max \= 256 ops/tick or T\_sub \>= T\_max) requires scarce silver-ink or faceted mana-quartz substrate. \[Owner Determination, D12: plausible balance cap, no external precedent analogue.\]  
-\- Thermal Waste: \~3,800 J violent localized heat burst inside 0.5 s (ignites parchment/wood, spalls stone, blinds thermal sensors, generates 95+ dB pop).  
+\- Thermal Waste: 3,800 J nominal violent localized heat burst inside 0.5 s (ignites parchment/wood, spalls stone, blinds thermal sensors, generates 95+ dB pop).  
 \- Execution Tick/Latency: Hits gas cap or thermal trip inside 15 to 120 ticks.  
 \- Failure Mode: Runs completely blind to friend/foe; guaranteed total destruction of the drawn circle substrate and nearby unshielded optics.  
 \- Countermeasure: Deploy exclusively via remote expendable chalk trigger or sacrificial UAV drop; never stand within 3 m with unshielded Li-ion packs.
@@ -509,16 +509,16 @@ Pre-code deterministic engineering specification only (zero runtime LLM). Supers
 \- \*\*Provenance Hygiene:\*\* Structural pattern inspired by Audit 12 Seed 2 (Apollo 13 emergency power-down and CO2 band relaxation). Any exact historical spacecraft amperage figures (such as unvetted forum snippet Quora 4.2.2) remain strictly excluded from this spec pending primary \`:40\` source verification. All numeric multipliers below are locked as \`\[Owner Determination, DT-DISC-L04\]\`.  
 \- \*\*Manual Lifeboat Mode (One-Third Power Draw Trade):\*\*  
 \- Trigger: Explicit player toggle on relay camps, field pods, or shielded rover chassis when battery endurance falls short of nominal return/repair horizon.  
-\- Draw Scaling: Cuts controllable non-essential bus load (cabin/bay heating, perimeter floodlights, redundant telemetry polling) to \*\*\`0.333x\` (\`\~1/3\`)\*\* nominal baseline draw (extending controllable battery endurance by \*\*\`3.00x\`\*\*).  
+\- Draw Scaling: Cuts controllable non-essential bus load (cabin/bay heating, perimeter floodlights, redundant telemetry polling) to \*\*\`0.333x\` (\`1/3 nominal\`)\*\* nominal baseline draw (extending controllable battery endurance by \*\*\`3.00x\`\*\*).  
 \- Coupled Cost (Zero Free Endurance): Active ambient cooling rate drops proportionally toward external temperature; while interior temperature sits below \`+5 C\`, delicate calibration/rune-scribing jobs incur \*\*\`+15%\` error/slip probability\*\* (deterministic seeded check) and operator fatigue/cold-stress accumulator increments \`+1 unit / 15 min\`.  
 \- Blackout Tension (Coupled to Lane M/C): Low-power bus cuts non-essential diagnostic indicator lamps unless temporarily pulsed (\`+2.0 W\` burst for \`30 s\`), preventing blind zero-risk toggling.  
-\- \*\*Dual-Threshold Emergency Ceiling Override (\`\~1:2\` Nominal-to-Emergency Band):\*\*  
+\- \*\*Dual-Threshold Emergency Ceiling Override (\`1:2 nominal\` Nominal-to-Emergency Band):\*\*  
 \- Nominal safety interlocks trip soft alarms at \`1.0x\` nominal limit (\`T\_nom\`, e.g., \`7.6\` reference units for life-support scrubbers or \`1.0x\` continuous thermal/flux rating).  
-\- Manual override elevates the hard shutdown ceiling to \*\*\`\~2.0x\` nominal (\`T\_emg \= 1.97x\` reference analogue, \`7.6\` to \`15.0\`)\*\* to keep critical life-support or repair bays running through short crisis windows.  
+\- Manual override elevates the hard shutdown ceiling to \*\*\`2.0x\` nominal (\`T\_emg \= 1.97x\` reference analogue, \`7.6\` to \`15.0\`)\*\* to keep critical life-support or repair bays running through short crisis windows.  
 \- \*\*Cumulative Risk Accumulator (Closed Sink):\*\* Every simulated tick spent inside \`(T\_nom, T\_emg\]\` increments \`overband\_wear\_acc \+= (reading \- T\_nom) / (T\_emg \- T\_nom)\` per tick. Crossing \`overband\_wear\_acc \>= 12.0\` triggers mandatory maintenance derate (\`-20%\` capacity until bench rebuild) or acute hazard fault.  
 \- Returning reading \`\<= T\_nom\` pauses accumulation but does \*\*not\*\* silently zero existing wear debt (cleared strictly by physical filter swap or bench service).
 
-\- \*\*Revision Note (v3, 2026-12-25, :20 Fixer Tick):\*\* Added Section 10 covering \`DT-DISC-F03\` (batch-validated 3-to-4-clue glyph confirmation) and \`DT-DISC-L04\` (manual 1/3-draw Lifeboat Mode and \~2x dual-threshold emergency ceiling override with cumulative wear accumulator). Status: \`implemented-unverified\` pending independent \`:50\` verification.
+\- \*\*Revision Note (v3, 2026-12-25, :20 Fixer Tick):\*\* Added Section 10 covering \`DT-DISC-F03\` (batch-validated 3-to-4-clue glyph confirmation) and \`DT-DISC-L04\` (manual 1/3-draw Lifeboat Mode and 2x nominal dual-threshold emergency ceiling override with cumulative wear accumulator). Status: \`implemented-unverified\` pending independent \`:50\` verification.
 
 Revision Note (v4, 2026-12-25, :20 Fixer Tick): Patched DT-GRAD-B01 adding explicit \[Owner Determination\] label to Hybrid Mana-Boost torque law (L193) and noting T\_max \= 180 C parchment/resin ink scorching (L38, L121) as an uncited plausible thermal onset bound. Marked strictly implemented-unverified pending independent :50 verification.
 
@@ -1248,7 +1248,7 @@ Grounding: Aligned strictly to Snapshot 62 owner-directed updates in CANONICAL-C
 
 ### **14.13.2 Tier 0 and Precursor Compute Heritage Precision Note (Cross-Ref Sec 14.7)**
 
-\* BAE RAD750 corrected per Snapshot 62 to Perseverance-heritage 256 MB EDAC DRAM / 2 GB flash (\~10 W) strictly for Tier 0 lockstep safety (retaining 435 DMIPS throughput ratio comparisons as historical benchmark reference in Sec 14.7).  
+\* BAE RAD750 corrected per Snapshot 62 to Perseverance-heritage 256 MB EDAC DRAM / 2 GB flash (10 W nominal) strictly for Tier 0 lockstep safety (retaining 435 DMIPS throughput ratio comparisons as historical benchmark reference in Sec 14.7).  
 \* PIC64-HPSC1000 (15 to 25 W, 26,000 DMIPS, 2 TOPS INT8) tagged explicitly as forward-projected 2030s precursor option (not current flight heritage).  
 \* Unmanned-Mission Principle honored across all Lane B contracts: zero crew food and zero human ECLSS/life-support consumables; starter seed lockbox thermal control is scoped strictly to colony seeding and bio-ISRU (20.0 kg nominal MLI plus PCM box, 4.0 to 6.0 W average heater; 12.0 W outpost keepalive (WD_RAIL_POD_BARE_SLEEP ceiling 18.0 W, distinct from WD_RAIL_BODY_MCU 1.5 W) \+ 4.0 to 6.0 W \= 16.0 to 18.0 W total, \+1.66 to \+3.66 W margin inside 19.66 W floor).
 
@@ -1344,7 +1344,7 @@ Every anomalous relic effect evaluates the strict boolean gate before consuming 
 
 ### **14.17.2 Mandatory LF 100 Hz Induction Leak, Mass/Heat Cost, and Scrub Burden**
 
-Grounded in CANONICAL-CONSTANTS-AND-ZONE-LOCK Sec 3.2 (dual-band separation: thin aluminum Faraday foil blocks HF 400 MHz to 40 GHz E-fields to \>85 dB, NOT 50 Hz to 1 kHz magnetic induction; copper skin depth at 100 Hz is \~6.6 mm):  
+Grounded in CANONICAL-CONSTANTS-AND-ZONE-LOCK Sec 3.2 (dual-band separation: thin aluminum Faraday foil blocks HF 400 MHz to 40 GHz E-fields to \>85 dB, NOT 50 Hz to 1 kHz magnetic induction; copper skin depth at 100 Hz is 6.6 mm nominal):  
 Parameter  
 Baseline (No Liner)  
 With Mu-Metal/Ferrite Liner  
@@ -1428,7 +1428,7 @@ Trust / Quarantine Partition
 Electric RF / Optical (50 kbit/s)  
 50,000 bps
 
-### **20.48 ms (\~3 base ticks @ 10 ms)**
+### **20.48 ms (3 base ticks rounded @ 10 ms)**
 
 ### **2.621 s (263 base ticks)**
 
@@ -1459,7 +1459,7 @@ Scope: Grounded in RESEARCH-ONBOARD-POD-AI-AND-FINAL-ZONE-D3-2026-12-25.md and :
 
 \* Engine Runtime Rule (Zero Runtime LLM APIs): The shipped simulation kernel and client perform zero runtime calls to external or local LLM inference APIs. Every state transition, dialogue branch, glyph check, quest predicate, and NPC reaction is strictly deterministic from fixed-point integers, enums, and lookup tables.  
 \* Diegetic In-World Rule (Allowed Frontier AI and Bounded RSI): Inside world lore and mechanics, the precursor expedition carries plausible 2028 to 2032 autonomous frontier AI, quantized Vision-Language-Action (VLA) / SLM models, classical AI planning/SLAM/control, and strictly sandboxed recursive self-improvement (RSI) inside the 850.0 kg Datacenter Pod.  
-\* Near-Future Hardware/Model Reference Baseline: Microchip PIC64-HPSC1000 / HPSC1100 (forward-projected 2030s precursor option; note per SOURCE-VERIFY S88 C1: 10 SoC cores total vs. 8 SiFive X280 CPU cores, 26,000 DMIPS, up to 2 TOPS INT8, WorldGuard memory isolation, Dual-Core Lockstep), BitVLA-class ternary/quantized VLA (\~1.4 GB RAM footprint; 1.5 to 4.0 GB mission-hardened field SLM envelope), and 564.0 Wh Prime Body pack (cold derate \-12% at 0 C, \-32% at \-15 C \= 383.52 Wh, \-40% at \-20 C \= 338.40 Wh, \-55% est at \-40 C \= 253.80 Wh; 120.0 Wh hard reserve floor).  
+\* Near-Future Hardware/Model Reference Baseline: Microchip PIC64-HPSC1000 / HPSC1100 (forward-projected 2030s precursor option; note per SOURCE-VERIFY S88 C1: 10 SoC cores total vs. 8 SiFive X280 CPU cores, 26,000 DMIPS, up to 2 TOPS INT8, WorldGuard memory isolation, Dual-Core Lockstep), BitVLA-class ternary/quantized VLA (1.4 GB nominal RAM footprint; 1.5 to 4.0 GB mission-hardened field SLM envelope), and 564.0 Wh Prime Body pack (cold derate \-12% at 0 C, \-32% at \-15 C \= 383.52 Wh, \-40% at \-20 C \= 338.40 Wh, \-55% est at \-40 C \= 253.80 Wh; 120.0 Wh hard reserve floor).  
 \* Bounded RSI Execution Isolation Note: Per :40 S88 C6 precision note, TDCommons defensive publication article 14825 (resolves to 13426\) is conceptual terminology precedent only (no lab tests); hard isolation in Dormant Thread is enforced directly by the Protected Firmware Partition in write-protected EEPROM/SUROM gated by SECDED Hamming (72,64), 64 KB CRC-32, and SHA-256 Dock Cold Scrub commit checks (Section 14.1.1).
 
 ### **14.19.2 Three-Tier Intelligence and Latency Split**
@@ -1546,7 +1546,7 @@ Total Verified Sum
 Deterministic  
 12.5  
 Matches S62 P\_avionics 12.5 W nominal  
-Inline checks: 8,192 \+ 16,384 \+ 16,384 \+ 23,040 \= 64,000 MB nominal usable (\~1.5 GB ECC/wear-leveling spare on 64 GiB physical NAND); 8,192 \+ 24,576 \+ 20,480 \+ 12,288 \= 65,536 KB (64.0 MB exact); 4.5 \+ 5.0 \+ 2.0 \+ 1.0 \= 12.5 W.
+Inline checks: 8,192 \+ 16,384 \+ 16,384 \+ 23,040 \= 64,000 MB nominal usable (1.5 GB nominal ECC/wear-leveling spare on 64 GiB physical NAND); 8,192 \+ 24,576 \+ 20,480 \+ 12,288 \= 65,536 KB (64.0 MB exact); 4.5 \+ 5.0 \+ 2.0 \+ 1.0 \= 12.5 W.
 
 ### **14.20.2 Safe Offload, Irreversible Off-Grid Loss, and Forced Cutover Rules**
 
@@ -1711,7 +1711,7 @@ Completes the last pending sibling lane for DT-SRX24-01 (Cluster A PASS S114, Cl
 \* Hop-by-Hop Echo-Ack Timer & Storm Rate-Stepping: Baseline echo-ack window 20.0 to 30.0 s (2,000 to 3,000 base ticks at 10 ms/tick). Dynamic rate multiplier steps deterministically on storm/outage codes: CLEAR \= 1.00x, BUILDING/FOG \= 0.50x, SEVERE \= 0.25x.  
 \* Deterministic Collision Arbitration: Opposing-direction TX races emit CTRL\_DIR\_CONFLICT and arbitrate strictly P0 safety \> P1 clue \> P2 telemetry \> P3 bulk (zero silent drop of P0 safety alerts).  
 \* Clearance Partition & Save-Load Determinism: Intermediate relays serialize with node\_clearance \= HOP\_BLIND\_CTRL\_ONLY (exposing only 10-code enum \+ hop\_src/hop\_dst/priority\_tier/frame\_crc). Attempting to read or dump payload plaintext on a blind relay returns ERR\_CLEARANCE\_PAYLOAD\_FORBIDDEN. Endpoint nodes serialize with ENDPOINT\_FULL.  
-\* Historical Grounding Note (SOURCE-VERIFY-AUDIT-24 honored): 556 Chappe stations, 1791 Brulon-Parce experimental line vs 1794 Paris-Lille operational line; throughput 36 symbols in \~32 min.  
+\* Historical Grounding Note (SOURCE-VERIFY-AUDIT-24 honored): 556 Chappe stations, 1791 Brulon-Parce experimental line vs 1794 Paris-Lille operational line; throughput 36 symbols in 32 min nominal.  
 14.26.2 DT-SRX30-01 Black-Box Custody, Disturbed-Ground Thermal Creep, and Heat-Isolated Outbuilding State Contract (open \-\> implemented-unverified; Audit 30 Cards AD1, AD2, AD3)  
 \* Black-Box Deposit Custody Guard: vault\_custody\_state enum (SEALED\_DEPOSITOR\_OWNED, WITHDRAWAL\_AUTHORIZED, CUSTODY\_BREACH\_FLAGGED). Under depositor\_ownership\_only \== true, custodian systems may execute exterior envelope checks (CRC/temperature/pressure) and security scans, but any payload inspection or alteration without matching depositor\_auth\_token fails deterministically with ERR\_CUSTODY\_ACCESS\_DENIED.  
 \* Disturbed-Ground Thermal Creep State: Tracks foundation\_meltwater\_intrusion\_mm (fixed-point integer, 0 to 100,000 mm; e.g., 15,000 mm \= 15.0 m intrusion into a 100.0 m access tunnel during extreme warm-rain anomaly). Triggers diegetic TUNNEL\_SLIP\_HAZARD terminal readout once intrusion \> 1,000 mm without flipping inner vault sealed state unless intrusion reaches the inner bulkhead (100,000 mm).  

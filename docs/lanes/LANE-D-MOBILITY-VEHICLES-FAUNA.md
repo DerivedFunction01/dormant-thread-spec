@@ -83,7 +83,7 @@ Every movement option below specifies:
    * Graded compacted dirt road (C_rr = 0.13): 34.2 Wh/km (4.27 Wh/km/kg_pay).
    * Graded dirt road +8 deg climb (C_rr = 0.13): 64.5 Wh/km (8.07 Wh/km/kg_pay).
    * Dressed stone/cobble (Zone 6, C_rr = 0.13): 34.2 Wh/km (4.27 Wh/km/kg_pay).
-* Note on C_rr Reduction Value: Grading a loose silt trail (C_rr 0.16 -> 0.13 for legs) saves 6.6 Wh/km (-16% total energy) for the quadruped, but saves a massive 48% to 55% for wheeled rovers (where C_rr drops from 0.09-0.12 down to 0.04).
+* Note on C_rr Reduction Value: Grading a loose silt trail (C_rr 0.16 -> 0.13 for legs) saves 6.6 Wh/km (-16% total energy) for the bipedal humanoid Prime Body, but saves a massive 48% to 55% for wheeled rovers (where C_rr drops from 0.09-0.12 down to 0.04).
 * Speed: 4.0 km/h flat (2.2 km/h on 20+ deg scree or mud splash).
 * Payload: 8.0 kg nominal safe thermal margin (14.0 kg short-burst overload cap; triggers 6.95x+ I^2R thermal throttle within 90 s).
 * Build/Salvage Cost: Start hardware (0 kg extra cost; 564 Wh pack).

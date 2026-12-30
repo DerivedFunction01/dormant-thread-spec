@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schemas/guild_expedition_window.schema.json",
+  "title": "guild_expedition_window_v1",
+  "description": "SSOT schema anchor for Act 2+ timing-gated arrival windows and faction patronage hooks referenced at LANE-E Section 25 (DT-ACT2-ARRIVAL-01 / GAP-MUSH-09). Producer status: implemented_unverified.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "window_id",
+    "world_seed",
+    "settlement_profile",
+    "act_2_boundary_crossed",
+    "t_arrive_macro",
+    "t_depart_macro",
+    "early_cutoff_macro_ticks",
+    "arrival_phase",
+    "player_window_disposition",
+    "party_size",
+    "solo_intact_continuity",
+    "tick_basis"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "guild_expedition_window_v1"
+    },
+    "window_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "world_seed": {
+      "type": "string",
+      "minLength": 1
+    },
+    "settlement_profile": {
+      "type": "string",
+      "enum": [
+        "REGION_FRONTIER_HAMLETS",
+        "REGION_GUILD_CITY",
+        "REGION_ACADEMY_ENCLAVE",
+        "REGION_CONTESTED_MARCH",
+        "REGION_AFTERMATH_CAMP",
+        "ABANDONED_RUINED_SITE"
+      ]
+    },
+    "parent_capital_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional parent SOVEREIGN_CAPITAL identifier for deterministic policy hash propagation to AUXILIARY_SATELLITE_TOWN nodes (VC-ARR-06)."
+    },
+    "act_2_boundary_crossed": {
+      "type": "boolean",
+      "description": "Must be true to expose live sapient patrons; false fails closed with ERR_ACT1_SAPIENT_LOCKED (VC-ARR-03)."
+    },
+    "t_arrive_macro": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "t_depart_macro": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "early_cutoff_macro_ticks": {
+      "type": "integer",
+      "maximum": 0,
+      "description": "Negative offset relative to t_depart_macro (default -24 macro ticks = -6.0 d). Settlement profile overrides: REGION_FRONTIER_HAMLETS=-16, REGION_GUILD_CITY=-24, REGION_ACADEMY_ENCLAVE=-32, REGION_CONTESTED_MARCH=-12, REGION_AFTERMATH_CAMP=0."
+    },
+    "arrival_phase": {
+      "type": "string",
+      "enum": [
+        "EARLY_ARRIVAL",
+        "MID_WINDOW_ARRIVAL",
+        "LATE_ARRIVAL"
+      ]
+    },
+    "player_window_disposition": {
+      "type": "string",
+      "enum": [
+        "UNSEEN",
+        "DECLINED",
+        "IGNORED",
+        "EXPIRED",
+        "COMMITTED"
+      ]
+    },
+    "party_size": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "solo_intact_continuity": {
+      "type": "boolean",
+      "description": "True preserves party_size = 0 when all party invitations are declined or expire."
+    },
+    "tick_basis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "macro_world_tick_base_ticks",
+        "faction_sim_tick_base_ticks",
+        "pause_menu_ticks"
+      ],
+      "properties": {
+        "macro_world_tick_base_ticks": {
+          "type": "integer",
+          "const": 2160000
+        },
+        "faction_sim_tick_base_ticks": {
+          "type": "integer",
+          "const": 4320000
+        },
+        "pause_menu_ticks": {
+          "type": "integer",
+          "const": 0
+        }
+      }
+    },
+    "offline_drift_bounds": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "window_days": {
+          "type": "integer",
+          "const": 30
+        },
+        "stockpile_delta_pct_abs_max": {
+          "type": "number",
+          "const": 25.0
+        },
+        "trust_delta_abs_max": {
+          "type": "number",
+          "const": 0.15
+        },
+        "attrition_pct_max": {
+          "type": "number",
+          "const": 5.0
+        }
+      }
+    },
+    "abandoned_site_forensic_archetype": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "ORDERED_WITHDRAWAL",
+        "T1_SCAVENGER_TAKEOVER",
+        "T2_TOOL_AMBUSH_DEN",
+        "ENVIRONMENTAL_FLOOD_FAILURE",
+        null
+      ]
+    },
+    "verification_bindings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "VC-ARR-01",
+          "VC-ARR-02",
+          "VC-ARR-03",
+          "VC-ARR-04",
+          "VC-ARR-05",
+          "VC-ARR-06"
+        ]
+      }
+    }
+  }
+}

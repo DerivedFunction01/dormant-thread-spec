@@ -134,7 +134,7 @@ Caretakers follow Section 20.1 T0..T3 ladder; T0/T1 attempting sealed Seed-Bank 
 * 29.2 DT-PROG-05 (P2): Chassis tier posture mapping (TIER_0_SPOT_PRIME >= 15 m, TIER_1_ANYMAL_X, TIER_2_B2_WARTHOG, TIER_3_UAV_SWARM_PAIR).
 * 29.3 DT-PROG-06 (P2): 5 Zone 2 to 6 shortcuts (3500 bps mastered-route haul floor, 10-cycle 6.0 Wh maintenance sink).
 * 29.4 DT-REQ-09 (P3): Hygiene, living-doc MIME, SSOT pointer routing via README-INDEX.
-End of LANE-L-FIRST-CONTACT-SEEDBANK-CULTURE (Merged Living Google Doc, Snapshot 150-35).
+End of Core LANE-L Snapshot 150-35 Block (document continues through line 935 below; premature mid-file EOF sentinel updated by extra_builder_1, implemented_unverified).
 DT-WLD-GEO-01 (P1, Worldbuilding): Geopolitics, Naming, Currency, Languages, and Rival Polities (Snapshot 150-35d, implemented-unverified)
 Scope: Pre-code deterministic worldbuilding satisfying ACTIVE-DISPATCH-BOARD Section 8 and Three-Game Bar (Skyrim concrete institutional depth). Strictly zero runtime LLM, zero visuals/audio (G-SCOPE-01), zero direct sapient contact in Act 1 (Zones 0 to 4). Owner determination.
 1. Planetary and Regional Naming

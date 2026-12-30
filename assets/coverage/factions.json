@@ -1,4 +1,275 @@
 {
   "class_id": "factions",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "stance_toward_player": "HOSTILE",
+        "resource_posture": "EXPANSIONIST"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "HOSTILE",
+        "resource_posture": "DEFENSIVE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "HOSTILE",
+        "resource_posture": "SCAVENGER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "HOSTILE",
+        "resource_posture": "ISOLATIONIST"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "HOSTILE",
+        "resource_posture": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "WARY",
+        "resource_posture": "EXPANSIONIST"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "WARY",
+        "resource_posture": "DEFENSIVE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "WARY",
+        "resource_posture": "SCAVENGER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "WARY",
+        "resource_posture": "ISOLATIONIST"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "WARY",
+        "resource_posture": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "NEUTRAL",
+        "resource_posture": "EXPANSIONIST"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "NEUTRAL",
+        "resource_posture": "DEFENSIVE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "NEUTRAL",
+        "resource_posture": "SCAVENGER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "NEUTRAL",
+        "resource_posture": "ISOLATIONIST"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "NEUTRAL",
+        "resource_posture": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "COOPERATIVE",
+        "resource_posture": "EXPANSIONIST"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "COOPERATIVE",
+        "resource_posture": "DEFENSIVE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "COOPERATIVE",
+        "resource_posture": "SCAVENGER"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "COOPERATIVE",
+        "resource_posture": "ISOLATIONIST"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "stance_toward_player": "COOPERATIVE",
+        "resource_posture": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "ALLIED",
+        "resource_posture": "EXPANSIONIST"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "ALLIED",
+        "resource_posture": "DEFENSIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "ALLIED",
+        "resource_posture": "SCAVENGER"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "ALLIED",
+        "resource_posture": "ISOLATIONIST"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "ALLIED",
+        "resource_posture": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "OPEN_FORM_EXT",
+        "resource_posture": "EXPANSIONIST"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "OPEN_FORM_EXT",
+        "resource_posture": "DEFENSIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "OPEN_FORM_EXT",
+        "resource_posture": "SCAVENGER"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "OPEN_FORM_EXT",
+        "resource_posture": "ISOLATIONIST"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "stance_toward_player": "OPEN_FORM_EXT",
+        "resource_posture": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    }
+  ]
 }

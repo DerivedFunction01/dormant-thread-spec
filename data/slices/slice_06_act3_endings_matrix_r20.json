@@ -229,7 +229,7 @@
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "LANE-K Section: PROP-STORY-02",
-        "note": "PROP-STORY-02 locked entry floor 120.0 Wh (canonical Tier-4 protected reserve floor; prior corridor abort floor 74.49 Wh retained as historical reference)."
+        "note": "PROP-STORY-02 / INTAKE-ADVSTORY-6 locked entry floor 120.0 Wh (canonical Tier-4 protected reserve floor per sim/dormant_thread_ssot.py; prior corridor abort floor 74.49 Wh retained as historical reference, not an active gating floor; the superseded 92.49 Wh damped Zone 7B entry figure is absent from the current tree and the SSOT (zero hits))."
       }
     },
     "post_ending_return_state_mode": {
@@ -246,7 +246,7 @@
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "LANE-K Section: PROP-STORY-02",
-        "note": "PROP-STORY-02 resolved: PRE_COMMIT_AUTOSAVE_ROLLBACK allows exploration from pre-ZONE_7B_CALDERA snapshot while keeping committed ending epilogue irreversible."
+        "note": "PROP-STORY-02 / INTAKE-ADVSTORY-6 resolved: PRE_COMMIT_AUTOSAVE_ROLLBACK allows exploration from pre-ZONE_7B_CALDERA snapshot (N-Z7A-CONVERGENCE) while keeping committed ending epilogue irreversible (FINAL RECORD stamp)."
       }
     },
     "ending_core_ready": {

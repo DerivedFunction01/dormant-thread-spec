@@ -198,7 +198,7 @@
       "rule_anchor": "PROP-CHK-01 / GAP-PAYLOAD-01 / DT-SEAM-S6-01",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_06_act3_endings_matrix_r20.json",
-      "slice_sha256": "dddd70f2bbcae9025849a4dbaff1932562ae735e39d1d3ffc32e444c6dde81ee",
+      "slice_sha256": "808d2823216a91b6ca2f160f8a2281e1ea90e2a81936f72c8c84ab59683641f6",
       "title": "Live slice_06 Act 3 endings matrix r20 guards teaching_balance disjointness, post_ending_return_state_mode, and open seams (0 P0, 1 P1 INV-L3, 1 P2)"
     }
   ],

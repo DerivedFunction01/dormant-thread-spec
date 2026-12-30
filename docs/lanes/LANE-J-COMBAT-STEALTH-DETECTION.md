@@ -284,7 +284,7 @@ Sensor State
 	DETECT_NONE
 	Normal movement or retreat
 	EM_SPOOF_MASKED
-	Inside DEAD_ZONE_SWARM_FIELD, INERT_SPOOF_ACTIVE (0.0 W propulsion, <= 12.5 W watchdog, 0 dBm RF)
+	Inside DEAD_ZONE_SWARM_FIELD, INERT_SPOOF_ACTIVE (0.0 W propulsion, <= 12.5 W standby (P_avionics incl. WD_RAIL_BODY_MCU <= 1.5 W, distinct from WD_RAIL_POD_BARE_SLEEP <= 18.0 W), 0 dBm RF)
 	DETECT_NONE (suppressed)
 	Stealth traversal or QUARANTINE_MARKED exit
 	EM_ACTIVE_TRIGGER

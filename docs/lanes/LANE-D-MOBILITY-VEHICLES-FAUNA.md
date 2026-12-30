@@ -87,7 +87,7 @@ Every movement option below specifies:
 * Speed: 4.0 km/h flat (2.2 km/h on 20+ deg scree or mud splash).
 * Payload: 8.0 kg nominal safe thermal margin (14.0 kg short-burst overload cap; triggers 6.95x+ I^2R thermal throttle within 90 s).
 * Build/Salvage Cost: Start hardware (0 kg extra cost; 564 Wh pack).
-* Maintenance / Wear per 100 km: Footpad elastomer wear (-4% grip/100 km on sharp scree); ball bearing L10 fatigue accelerated 18.34x vs. Mars (recalibration drift roughly +0.15 mm per 100 km).
+* Maintenance / Wear per 100 km: Footpad elastomer wear (-4% grip/100 km on sharp scree); ball bearing L10 fatigue accelerated 18.34x vs. Mars (recalibration drift +0.15 mm nominal per 100 km).
 * Terrain Limit: Max 22 deg continuous slope (30 deg scramble burst); 300 mm step; IP54 (blocks rain >15 s immersion without shelter).
 * Signature: Acoustic 52 to 58 dB walk (quiet); EM negligible inside Faraday (>85 dB); mana safe in electric mode.
 * Failure / Recovery Risk: 6.95x I^2R motor heat triggers thermal throttle (>85 C windings) on sustained climbs; drop >0.5 m risks Al 7075 leg buckling.
@@ -126,7 +126,7 @@ Every movement option below specifies:
    * State 2 (Graded Compacted Dirt Road, RASSOR blade/drum pass): Wheels C_rr = 0.040 to 0.045, sinkage 0 to 5 mm, abrasion wear -75%; cost ~680 Wh/100 m (RASSOR excavator at 2.5 kW * 0.27 hr) + 1.5 hr work, OR 450 kg imported gravel ballast if swampy Zone 5 substrate.
    * State 3 (Flagstone / Sintered Brick Paved Road, Zone 6 / Outpost arterial): Wheels C_rr = 0.025 to 0.035, zero mud sinkage; cost ~1,200 kg stone/sintered brick + mortar + 4.5 hr labor + 350 Wh mixer/roller draw.
 * Acoustic Signature During Construction: State 1 = 62 dB (quiet hand-pry); State 2 = 82 dB (excavator drum/blade); State 3 = 88 dB (ramming/sintering).
-* ROI Threshold (Wheeled Rover 125 kg): Upgrading 1 km of Zone 1 wash (C_rr 0.09 -> 0.04) saves roughly 22 Wh/km; break-even on a 6.8 kWh State 2 grading investment occurs at ~309 km of cumulative transit (or ~110 km with a 552 kg Warthog-class hauler).
+* ROI Threshold (Wheeled Rover 125 kg): Upgrading 1 km of Zone 1 wash (C_rr 0.09 -> 0.04) saves 22.0 Wh/km nominal; break-even on a 6.8 kWh State 2 grading investment occurs at 309.1 km of cumulative transit (or ~110 km with a 552 kg Warthog-class hauler).
 * Act Unlock: State 1 Early Act 1; State 2 Mid/Late Act 1 (after Zone 3 RASSOR salvage); State 3 Act 2 (mason collaboration / sintered brick kiln).
 2. Mechanical Vehicles and Haulers (GAP-28, GAP-30)
 2.1 Compact Electric Utility Rover: Clearpath Husky A200-class [CORE]
@@ -186,7 +186,7 @@ Every movement option below specifies:
 * Energy Cost (Buoyancy Efficiency Miracle):
    * Calm flatwater (80 N drag): 243 W -> 45.0 Wh/km (0.064 Wh/km/kg_pay)!!
    * Mild head-current/chop (120 N drag): 352 W -> 65.2 Wh/km (0.093 Wh/km/kg_pay).
-   * Solves Lane M RISK-M5 physically: moving 700 kg of Kilopower or Fabrication Bay modules by river barge uses roughly 1/5th the Wh/kg of a wheeled rover on a graded road and 1/20th of a tracked hauler on scree.
+   * Solves Lane M RISK-M5 physically: moving 700 kg of Kilopower or Fabrication Bay modules by river barge uses 1/5th nominal (0.20x) the Wh/kg of a wheeled rover on a graded road and 1/20th of a tracked hauler on scree.
 * Speed: 5.4 km/h calm (subtract river current speed 1 to 4 km/h upstream).
 * Payload: 700 kg (barge) / 120 kg (skiff) / 2 kg sensor tip (tethered ROV, 100 m fiber/power umbilical, 0.8 m/s, 45 W).
 * Build / Salvage Cost: Salvaged stainless sheet/transHab pontoon framing + sealed thruster/prop + marine sealant (non-fabricable Viton shaft seal).
@@ -201,7 +201,7 @@ Every movement option below specifies:
    * Dual battery (30 kg payload, 16 km max range, 18 min flight): 248.1 Wh/km (8.27 Wh/km/kg_pay).
    * Dual battery empty (0 kg payload, 28 km max range): 141.7 Wh/km.
    * Single battery emergency (40 kg payload, 8 km max range, 9 min flight): 248.1 Wh/km (6.20 Wh/km/kg_pay).
-* Note on Power Density: Roughly 25x worse Wh/km/kg_pay than a wheeled rover on a graded road and ~100x worse than a river barge, yet completely ignores mud, scree, walls, river chasms, and steep cliffs!
+* Note on Power Density: 25.0x nominal worse Wh/km/kg_pay than a wheeled rover on a graded road and 100.0x nominal worse than a river barge, yet completely ignores mud, scree, walls, river chasms, and steep cliffs!
 * Speed: 54 km/h auto-cruise (72 km/h manual burst).
 * Payload: 30 kg standard (dual battery) / 40 kg short burst (single battery); includes 20 m winch lowering mode (0.8 m/s) for canopy/cliff drops.
 * Build / Salvage Cost: High-end salvage ONLY (carbon props, 8x 4 kW brushless motors, DB2000 packs, dual active phased array radar). Cannot be fabricated locally.
@@ -514,7 +514,7 @@ Route planners evaluate live storm state on macro_world_tick rather than treatin
 * Geometry: Zone 0 safe basin centered at Dock Pod (0, 0) with playable radius R_rim = 45.0 m. Wrong-way heading is defined as moving radially outward away from Zone 1 basalt trail azimuth (delta_heading > 110 deg for >= 4.0 s / 400 ticks while r >= 32.0 m).
 * Three-Band Deterministic Terrain Progression (zero floating HUD arrows, strictly diegetic traction and telemetry state):
    * SAFE_INTERIOR (r in [0.0, 32.0) m): C_rr = 0.14, v = 1.10 m/s nominal, shielded flat basalt cost 33.33 Wh/km (unshielded 30.35 Wh/km).
-   * RIM_WARNING_TALUS (r in [32.0, 40.0) m): slope 14 deg, C_rr = 0.22, traction slip factor 0.85x, instantaneous energy approx 43.7 Wh/km shielded (+31% vs flat baseline). Emits rim_band = WARNING telemetry state.
+   * RIM_WARNING_TALUS (r in [32.0, 40.0) m): slope 14 deg, C_rr = 0.22, traction slip factor 0.85x, instantaneous energy 43.7 Wh/km nominal shielded (+31% vs flat baseline). Emits rim_band = WARNING telemetry state.
    * RIM_HARD_SCRIM (r in [40.0, 45.0] m): slope 24 deg, C_rr = 0.34, v clamped to 0.55 m/s, radial inward slide-back torque nudges chassis back toward r < 40.0 m. Hard boundary prevents exiting playable Zone 0 geometry without an Act 2+ anchored winch or climb kit.
 * Coupled Telemetry: Walking wrong-way on RIM_WARNING_TALUS raises loose-scree skid acoustic state per Lane J v9 Sec 10.1 without triggering premature hostile spawns (Zone 0 threat_level = 0).
 12.2 Act 2+ Civic Reconstruction Levy and Dispute-Court Queue (DT-DISC-L02, Cluster C1 Lane D Primary Slice)

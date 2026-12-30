@@ -138,6 +138,7 @@ Every item below carries grounded mass (kg), power draw or output (W / kWe), pri
       * CAN fabricate: Al/Ti/steel structural brackets, bushings, pins, bolts, simple spur gears, heatsink fins, nozzle tips, sintered refractory bricks, metal patch plates, tool shanks.
       * CANNOT fabricate: Neodymium rare-earth magnets, silicon wafers/CPUs/ASICs, rad-hard MRAM/NAND chips, optical-grade flint/quartz glass lenses, Li-ion polymer cell separators, matched high-precision ceramic balls/harmonic flexsplines, vulcanized elastomeric IP67 gaskets.
 3.3 Habitat and Human-Prep Cargo
+> **[RESOLUTION POINTER - SECTION 26]**: Legacy [OPT] line items in Sec 3.3 (ISS 98% ECLSS Rack, Medical Bay) are locked as historical placeholders only in Section 26 (line 832, RECON-2026-12-27; unmanned precursor baseline). Status: implemented_unverified (extra_builder_2, 2026-12-30; awaiting independent verifier closure).
 * Inflatable Habitat Module (TransHab-Derived Core) [OPT]
    * Real-World Anchor: NASA TransHab (13,154 kg mass, 11 m length, 4.3 m packed to 8.2 m expanded diameter, 339.8 m^3 pressurized volume). Precursor carries a compact uncrewed half-scale advance shell (~6,400 kg, ~160 m^3 expanded).
    * Mass: 6,400 kg.
@@ -545,6 +546,7 @@ Precursor external thermal radiators (380 kg distributed, Sec 3.1) operating ins
 * Heavy fouling (-40%): 0.75 * 0.60 = 45.0% effective rejection.
 Operational Rule: Clearing physical fouling restores the fouling factor to 1.00 (never removes the 0.75 Faraday housing derate) via the 25-cycle Light Inspection maintenance scrub (15 min, 6.0 Wh per Lane A v9 Sec 5.2).
 11.2 Hydroponic / Seed Vault -40 C Cold-Soak Freeze-Kill Schedule (780 kg Manifest, Capsule 14) [CORE]
+> **[RESOLUTION POINTER - INTAKE-16-10]**: The Capsule 14 780 kg bio-ISRU/seed payload split and Zone 7A vs Zone 6 placement are canonically locked in Section 26 (line 832, RECON-2026-12-27; implemented_unverified, extra_builder_2, 2026-12-30; awaiting independent verifier closure).
 Unpowered cold-soak exposure over a 24-hour cycle applies deterministic viability loss to dormant non-hardy Earth starter cultures (synced verbatim to verified Cluster C2 LANE-G v7 Sec 10.1):
 * Uninsulated frost band (mild sub-zero): -15.0% viability loss per 24 hr.
 * Uninsulated deep-freeze band: -45.0% viability loss per 24 hr.

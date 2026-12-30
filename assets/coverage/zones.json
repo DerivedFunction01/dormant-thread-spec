@@ -1,4 +1,275 @@
 {
   "class_id": "zones",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "hazard_profile": "BENIGN",
+        "resource_density": "BARREN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "BENIGN",
+        "resource_density": "SPARSE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "BENIGN",
+        "resource_density": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "BENIGN",
+        "resource_density": "DENSE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "BENIGN",
+        "resource_density": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "WEATHER",
+        "resource_density": "BARREN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "WEATHER",
+        "resource_density": "SPARSE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "WEATHER",
+        "resource_density": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "WEATHER",
+        "resource_density": "DENSE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "WEATHER",
+        "resource_density": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "FAUNA",
+        "resource_density": "BARREN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "FAUNA",
+        "resource_density": "SPARSE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "FAUNA",
+        "resource_density": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "FAUNA",
+        "resource_density": "DENSE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "FAUNA",
+        "resource_density": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "ENVIRONMENTAL",
+        "resource_density": "BARREN"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "ENVIRONMENTAL",
+        "resource_density": "SPARSE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "ENVIRONMENTAL",
+        "resource_density": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "ENVIRONMENTAL",
+        "resource_density": "DENSE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "ENVIRONMENTAL",
+        "resource_density": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "COMPOUND",
+        "resource_density": "BARREN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "COMPOUND",
+        "resource_density": "SPARSE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "COMPOUND",
+        "resource_density": "MODERATE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "hazard_profile": "COMPOUND",
+        "resource_density": "DENSE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "COMPOUND",
+        "resource_density": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "OPEN_FORM_EXT",
+        "resource_density": "BARREN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "OPEN_FORM_EXT",
+        "resource_density": "SPARSE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "OPEN_FORM_EXT",
+        "resource_density": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "OPEN_FORM_EXT",
+        "resource_density": "DENSE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    },
+    {
+      "cell": {
+        "hazard_profile": "OPEN_FORM_EXT",
+        "resource_density": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": null
+    }
+  ]
 }

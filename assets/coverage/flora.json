@@ -1,4 +1,329 @@
 {
   "class_id": "flora",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "growth_phase": "DORMANT",
+        "utility_role": "EDIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DORMANT",
+        "utility_role": "MEDICINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DORMANT",
+        "utility_role": "MATERIAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DORMANT",
+        "utility_role": "HAZARD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DORMANT",
+        "utility_role": "SIGNAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DORMANT",
+        "utility_role": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SPROUT",
+        "utility_role": "EDIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SPROUT",
+        "utility_role": "MEDICINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SPROUT",
+        "utility_role": "MATERIAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SPROUT",
+        "utility_role": "HAZARD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SPROUT",
+        "utility_role": "SIGNAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SPROUT",
+        "utility_role": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "MATURE",
+        "utility_role": "EDIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "MATURE",
+        "utility_role": "MEDICINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "MATURE",
+        "utility_role": "MATERIAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "MATURE",
+        "utility_role": "HAZARD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "MATURE",
+        "utility_role": "SIGNAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "MATURE",
+        "utility_role": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SEEDING",
+        "utility_role": "EDIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SEEDING",
+        "utility_role": "MEDICINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SEEDING",
+        "utility_role": "MATERIAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SEEDING",
+        "utility_role": "HAZARD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SEEDING",
+        "utility_role": "SIGNAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "SEEDING",
+        "utility_role": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DECAYING",
+        "utility_role": "EDIBLE"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DECAYING",
+        "utility_role": "MEDICINAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DECAYING",
+        "utility_role": "MATERIAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DECAYING",
+        "utility_role": "HAZARD"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DECAYING",
+        "utility_role": "SIGNAL"
+      },
+      "state": "thin",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "DECAYING",
+        "utility_role": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "OPEN_FORM_EXT",
+        "utility_role": "EDIBLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "OPEN_FORM_EXT",
+        "utility_role": "MEDICINAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "OPEN_FORM_EXT",
+        "utility_role": "MATERIAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "OPEN_FORM_EXT",
+        "utility_role": "HAZARD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "OPEN_FORM_EXT",
+        "utility_role": "SIGNAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "growth_phase": "OPEN_FORM_EXT",
+        "utility_role": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

@@ -2150,7 +2150,7 @@ Builds directly on Section 35 (DT-NAR-LOGS-01-P4, closed-verified S156-55). Link
 ### 36.2 DT-END-DEPTH-01-P3 (P1, iterative Pass 3): Multi-Loop Epilogue Persistence Across EP-SLOT-01..06
 
 
-Directly executes the proposed Pass 3 scope from Section 33.2: stress-tests deterministic multi-loop epilogue persistence across EP-SLOT-01..06 (DT-BMK-09, Section 28.2) when consecutive loops terminate in opposing endings. Zero runtime LLM; strict anti-leak invariant preventing unvisited polity lore from leaking into new loops.
+Directly executes the proposed Pass 3 scope from Section 33.2: stress-tests deterministic multi-loop epilogue persistence across EP-SLOT-01..06 (Unified Canonical Schema, Section 38.1) when consecutive loops terminate in opposing endings. Zero runtime LLM; strict anti-leak invariant preventing unvisited polity lore from leaking into new loops.
 
 
 - New Persistent Echo Flags (synced to Flag_Ledger rows 122..123):
@@ -2159,9 +2159,9 @@ Directly executes the proposed Pass 3 scope from Section 33.2: stress-tests dete
 
 
 - Opposing-Loop Pair Matrix (Deterministic Evaluation):
-  - Pair P1 (E2_CONTAINED followed by SOLO_INTACT): EP-SLOT-01..02 report current SOLO_INTACT Pod archival shutdown without claiming active vault containment; EP-SLOT-03 records a terse checksum mismatch stamp noting prior containment lock retired; EP-SLOT-04 suppresses all diplomatic polity names (anti-leak guard when act_2_boundary_crossed == FALSE in loop N).
-  - Pair P2 (E3_SHUNTED followed by E1_DAMPED): EP-SLOT-01..02 reflect E1_DAMPED regional equilibrium; opposing_loop_pair_detected flips TRUE and EP-SLOT-03 appends a non-blocking archival margin note referencing the prior over-expansion delta without altering current-loop capability vectors (DT-SEAM-S6-01 disjoint bands preserved).
-  - Pair P3 (E4_HYBRID followed by ABORT_SCUTTLE): EP-SLOT-01..02 reflect emergency manual recovery; EP-SLOT-05 falls back deterministically to surviving surrogate or FALLBACK_GENERIC summary without resurrecting dead actors; EP-SLOT-06 remains anchored physically to the dormant 20.0 kg nominal lockbox (1.4 kg inner starter seed vial).
+  - Pair P1 (E2_CONTAINED followed by SOLO_INTACT): EP-SLOT-01..02 report current SOLO_INTACT Pod archival shutdown without claiming active vault containment; EP-SLOT-04 records a terse checksum mismatch stamp noting prior containment lock retired; EP-SLOT-05 suppresses all diplomatic polity names (anti-leak guard when act_2_boundary_crossed == FALSE in loop N).
+  - Pair P2 (E3_SHUNTED followed by E1_DAMPED): EP-SLOT-01..02 reflect E1_DAMPED regional equilibrium; opposing_loop_pair_detected flips TRUE and EP-SLOT-04 appends a non-blocking archival margin note referencing the prior over-expansion delta without altering current-loop capability vectors (DT-SEAM-S6-01 disjoint bands preserved).
+  - Pair P3 (E4_HYBRID followed by ABORT_SCUTTLE): EP-SLOT-01..02 reflect emergency manual recovery; EP-SLOT-05 falls back deterministically to surviving surrogate or FALLBACK_GENERIC summary without resurrecting dead actors; EP-SLOT-03 remains anchored physically to the dormant 20.0 kg nominal lockbox (1.4 kg inner starter seed vial).
 
 
 - Anti-Leak and Unavailable-Actor Guardrails:
@@ -2170,12 +2170,12 @@ Directly executes the proposed Pass 3 scope from Section 33.2: stress-tests dete
 
 
 - Counterfactual Divergence Checks:
-  1. Check A (E2 followed by SOLO_INTACT vs First-Run SOLO_INTACT): Both produce identical current-loop capability vectors (Pod 100 percent, Memory 100 percent), but the sequential pair flips opposing_loop_pair_detected = TRUE and injects the checksum mismatch line in EP-SLOT-03 while keeping zero polity lore leakage in EP-SLOT-04.
-  2. Check B (E3 followed by E1 vs First-Run E1): E1_DAMPED retains strict teaching_balance in [-39, +39] equilibrium; opposing_loop_pair_detected = TRUE swaps only the archival comparison footer in EP-SLOT-03 without granting E3 power-shunt bonuses.
+  1. Check A (E2 followed by SOLO_INTACT vs First-Run SOLO_INTACT): Both produce identical current-loop capability vectors (Pod 100 percent, Memory 100 percent), but the sequential pair flips opposing_loop_pair_detected = TRUE and injects the checksum mismatch line in EP-SLOT-04 while keeping zero polity lore leakage in EP-SLOT-05.
+  2. Check B (E3 followed by E1 vs First-Run E1): E1_DAMPED retains strict teaching_balance in [-39, +39] equilibrium; opposing_loop_pair_detected = TRUE swaps only the archival comparison footer in EP-SLOT-04 without granting E3 power-shunt bonuses.
 
 
 - Proposed Pass 4 next_pass_scope (DT-END-DEPTH-01-P4):
-  - Stress-test 3-loop oscillation chains (for example E1 -> E4 -> E2) for EP-SLOT-03 checksum digest truncation safety inside the 64 MB sortie ring buffer and verify deterministic tie-breaking when two consecutive opposing loops share identical elapsed macro_world_tick counts.
+  - Stress-test 3-loop oscillation chains (for example E1 -> E4 -> E2) for EP-SLOT-04 checksum digest truncation safety inside the 64 MB sortie ring buffer and verify deterministic tie-breaking when two consecutive opposing loops share identical elapsed macro_world_tick counts.
 
 
 ### 36.3 Sheet Binding and Verification Tag
@@ -2333,7 +2333,7 @@ Spec block (reader and branch parity):
 - flag_delta: set silicon_origin_read_confirmed = true; no alteration to E1/E2/E3 axes
 - voice_owner: ARCHIVIST_SYSTEM_VOICE (non-sapient diagnostic prior to Act 2; contextualized archival margin note in Act 2+)
 - prose_mode: bible_and_sample_scenes
-- runtime_cut_invariant: Preserve all three enum readers (PLAYER_FULL, PLAYER_PARTIAL, PREDECESSOR_SEEDED) and epilogue slot binding EP-SLOT-03 so pruning optional logs never collapses PLAYER_PARTIAL into PREDECESSOR_SEEDED.
+- runtime_cut_invariant: Preserve all three enum readers (PLAYER_FULL, PLAYER_PARTIAL, PREDECESSOR_SEEDED) and epilogue slot binding EP-SLOT-02 (per Section 38.1) so pruning optional logs never collapses PLAYER_PARTIAL into PREDECESSOR_SEEDED.
 Reader wiring matrix:
 - Enum PLAYER_FULL: Triggers Sec 8.3 direct-discovery log variant and Sec 12.1 full-attribution epilogue line. Unlocks margin reflection from NPC_LYREN_ORLOV when trust_lyren >= 20.
 - Enum PLAYER_PARTIAL: Triggers Sec 8.3 fragmented-telemetry variant and Sec 12.1 hedged-attribution epilogue line noting incomplete bench verification under 12 Wh Dock Cold Scrub and 80 W Zone 7B tap constraints.
@@ -2384,7 +2384,6 @@ RECON-2026-12-27 Back-Link & SSOT Code Reference: Cross-lane reconciliation pass
 
 ### 38.7 Act 1 Abandoned Site Log Corpus Reconciliation
 - LOG-Z2-B linked to CAMP-04 (Era C, Weary Medic) [RECON-2026-12-27 canonical metadata: Zone 1 Early, Capsule 01, Phase C, Y-14 to Y-9; see CAMP_REGISTRY['CAMP-04'] in dormant_thread_ssot.py]: Medical log residue recording triage extraction and water-filter exhaustion.
-- EP-SLOT-06: Quiet aftermath closing image honoring player grief_debt and Act 3 cost.
 
 
 # Section 38: Depth-Audit P0 Reconciliation and bible_and_sample_scenes Prose Pack (2026-12-27, status: implemented-unverified)
@@ -2607,7 +2606,7 @@ Structural story-arc gates, branching_topology_declaration, and act_series_compo
 - branching_topology_declaration:
 - Act 1 (Zones 0 to 4, act_2_boundary_crossed == false, strictly zero-sapient): gauntlet with loop-and-grow salvage checks around 564.0 Wh nominal battery and 120.0 Wh reserve floor.
 - Act 2 (Zones 5 to 6, TOWN-01 to TOWN-07): branch-and-bottleneck with explicit merge-memory flags (merged_trust_snapshot, merged_rumor_ledger, merged_corpse_ripples) preventing state amnesia at bottlenecks.
-- Act 3 (Zone 7A/7B finale): sorting-hat resolution converging into disjoint E1/E2/E3 axes and EP-SLOT-01..06 epilogues.
+- Act 3 (Zone 7A/7B finale): sorting-hat resolution converging into disjoint E1/E2/E3/E4_HYBRID (plus SOLO_INTACT/ABORT_SCUTTLE/STALEMATE_FALLBACK) outcomes and EP-SLOT-01..06 epilogues (per Section 38.1).
 - act_series_composition_sheet:
 - Act 1 inciting pressure: Cold wake under 12 Wh Dock Cold Scrub deficit and sealed 20.0 kg seed lockbox signal.
 - Act 1 rising cost: Each survey push trades reserve Wh margin against unrecovered prior-wave telemetry.
@@ -2670,9 +2669,9 @@ Four multi-beat faction questline spines with machine-checkable storylet headers
 
 ## 37.8 PROP-STORY-03 (P1, open to implemented-unverified)
 Bidirectional Act 1 to Act 2 to Act 3 foreshadowing-to-payoff ledger (zero orphan payoffs):
-- PRM-01 (Waxed Brass Thumbprint): Setup in Zone 1 salvage crate (flag.prm01_setup = true); Progress beat in TOWN-02 kiln ledger margin (flag.prm01_prog = true); Payoff in EP-SLOT-03 origin attribution (flag.prm01_payoff = true).
+- PRM-01 (Waxed Brass Thumbprint): Setup in Zone 1 salvage crate (flag.prm01_setup = true); Progress beat in TOWN-02 kiln ledger margin (flag.prm01_prog = true); Payoff in EP-SLOT-02 origin attribution (flag.prm01_payoff = true).
 - PRM-02 (Split Copper Shunt): Setup in Zone 2 spillway switch (flag.prm02_setup = true); Progress beat in QST-FCT-KILN Beat 2 (flag.prm02_prog = true); Payoff in Zone 7B 80 W tap contactor fallback (flag.prm02_payoff = true).
-- PRM-03 (Dry Salt Margin): Setup in Zone 3 sealed lockbox gasket (flag.prm03_setup = true); Progress beat in TOWN-05 cistern inspection (flag.prm03_prog = true); Payoff in EP-SLOT-02 seed lockbox integrity readout (flag.prm03_payoff = true).
+- PRM-03 (Dry Salt Margin): Setup in Zone 3 sealed lockbox gasket (flag.prm03_setup = true); Progress beat in TOWN-05 cistern inspection (flag.prm03_prog = true); Payoff in EP-SLOT-03 seed lockbox integrity readout (flag.prm03_payoff = true).
 - PRM-04 (Blue Carbon Copy): Setup in Zone 4 relay postbox (flag.prm04_setup = true); Progress beat in STL-TOWN04-RELAY-CC handoff (flag.prm04_prog = true); Payoff in QST-FCT-TALLY Beat 4 audit fork (flag.prm04_payoff = true).
 - PRM-05 (Unlogged Footbridge Flare): Setup in Zone 4 boundary ridge (flag.prm05_setup = true); Progress beat in QST-FCT-WARDEN Beat 1 (flag.prm05_prog = true); Payoff in Act 3 convoy arrival check (flag.prm05_payoff = true).
 - PRM-06 (Pruned Voice Checksum): Setup in Act 1 ring-buffer trim warning (65,536 KB cap, flag.prm06_setup = true); Progress beat in PROP-PERC-06 companion recognition dip (flag.prm06_prog = true); Payoff in EP-SLOT-06 quiet aftermath line (flag.prm06_payoff = true).

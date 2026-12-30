@@ -1354,9 +1354,9 @@ Strict eviction order (lowest priority first):
 Compression vs. offline BA tradeoff:
 * Summarizing 100 to 250 MB/km dense metric keyframes into topological nodes (~50 to 100 nodes/km = 50 to 100 KB/km) yields [1,000:1, 2,500:1] nominal reduction (or 100:1 to 250:1 conservative upper bound when dense local patches remain attached), while permanently forfeiting offline Pod bundle-adjustment replay on discarded raw depth patches.
 End of Section 20.
-21. PROP-PERC-03: Deterministic model_shard Compatibility, INT8/W8A16 Adapter Swap Costs, and Pod Distillation Queue Latency (2026-12-27, systems_05_35, implemented-unverified)
+25. PROP-PERC-03: Deterministic model_shard Compatibility, INT8/W8A16 Adapter Swap Costs, and Pod Distillation Queue Latency (2026-12-27, systems_05_35, implemented-unverified)
 Status: implemented-unverified (pre-code specification per G-SCOPE-01; zero production code or runtime LLM APIs; offline repo validators run by extra_builder_2, 2026-12-29; manual arithmetic checked inline; awaiting independent verifier closure).
-21.1 Deterministic model_shard Compatibility Verification Contract
+25.1 Deterministic model_shard Compatibility Verification Contract
 Before activating any model_shard on Tier 1 onboard edge (HUMANOID two-arm body, Shielded COTS ARM/Linux 3.0 to 6.0 W, rad-hard MCU watchdog <= 1.5 W), the loader executes a strict, side-effect-free 7-step compatibility gate at a quiescent tick boundary (10 ms/tick, base_ticks = minutes * 6000):
 1. Schema & Struct Integrity: Validate all canonical fields from 08-SLAM-TRAINING-RSI-RECOGNITION-EXPLORATION.md Sec 3.5: shard_id (uint32), parent_backbone_hash (uint64), modality (VISION, AUDIO, MULTIMODAL, FUSION_HEAD), precision (FP16, INT8_W8A16, INT4_DISTILLED), disk_bytes (uint32), ram_working_bytes (uint32), watt_draw_mw (uint32), provenance_log_count (uint32), regression_score_q16 (int32, -1 for unverified field builds), confidence_calibration (float32), and legibility_index (float32). Reject malformed structs with ERR_SCHEMA_MISMATCH.
 2. Backbone Hash Lock: Require parent_backbone_hash to match the currently mounted frozen backbone digest exactly. Reject mismatches with ERR_BACKBONE_HASH_MISMATCH.
@@ -1365,7 +1365,7 @@ Before activating any model_shard on Tier 1 onboard edge (HUMANOID two-arm body,
 5. Regression & Field-Build Gate: Verified production swaps require regression_score_q16 >= 0. Unverified field builds (regression_score_q16 == -1) may mount only when explicitly flagged DIAGNOSTIC_ONLY inside Zone 0 Pod tether range; block autonomous field deployment with ERR_UNVERIFIED_FIELD_BUILD.
 6. Mana-Surface Compatibility Gate: Pure-electric Tier 1 mode enforces internal_mana_surface = false (Option 3 mana-inert start). Any shard requiring hybrid rune compute or mana energy pack power flags is rejected with ERR_MANA_SURFACE_LOCKED unless coupled (LANE-B Sec 23).
 7. Atomic Pointer Flip & Watchdog Rollback: Perform CRC/SHA-256 verification before flipping the active inference pointer. If the rad-hard MCU watchdog detects a missed heartbeat or voltage droop beyond 2 consecutive base ticks (20 ms), revert deterministically to the prior verified shard_id and log SWAP_ROLLBACK_WATCHDOG.
-21.2 INT8/W8A16 Adapter Swap Watt and Energy Costs (Tier 1 Edge)
+25.2 INT8/W8A16 Adapter Swap Watt and Energy Costs (Tier 1 Edge)
 Grounded in QUAD, arXiv 2603.29535 (up to 6x memory reduction and 4x latency improvement via W8A16 mixed precision: INT8 base weights, INT16 LoRA adapters and activations) and the LoRA/Quantization Breakdown (Rank-8 adapter on a 1000x1000 matrix uses 16K trainable parameters vs. 1M frozen parameters, 1.6% parameter overhead).
 Estimated Rank-8 LoRA delta footprints against Doc 08 Sec 5.1 edge backbones:
 * MobileFaceNet ArcFace (3.40M params, 12.99 MB ONNX, ~4.0 MB quantized compact): 1.6% adapter delta = 0.064 MB (64 KB).
@@ -1376,7 +1376,7 @@ Deterministic swap energy budgets (564.0 Wh nominal Li-ion; 120.0 Wh hard reserv
 * Full Quantized Backbone Swap (71.0 MB BirdNET+ LiteRT): 4.0 s (400 base ticks) at 6.0 W peak = 0.006667 Wh (6.67 mWh) gross, 0.003333 Wh (3.33 mWh) delta above idle.
 * Full Quantized Image Tower Swap (172.0 MB BioCLIP image half): 10.0 s (1,000 base ticks) at 6.0 W peak = 0.016667 Wh (16.67 mWh) gross, 0.008333 Wh (8.33 mWh) delta above idle.
 * SOC Gating Rule: At <= 25% SOC (141.0 Wh), all non-safety shard swaps are deferred until recharge above hysteresis. Zero-sapient Act 1 (Zones 0 to 4) invariance applies.
-21.3 Pod Offline Distillation Queue Latency (180 W Idle / 650 W Peak DC)
+25.3 Pod Offline Distillation Queue Latency (180 W Idle / 650 W Peak DC)
 Tier 0 Pod DC envelope: 180 W idle, 650 W peak DC (470 W marginal peak compute headroom above idle). Shared clocks: macro_world_tick = 2,160,000 (6.0 hr), faction_sim_tick = 4,320,000 (12.0 hr), LCM resync = 1,800 min (10,800,000 base ticks).
 Power-regime gating:
 * Day 0 Damaged ROSA (400 W solar, 2.5 m^2) + MMRTG Unit 1 (19.66 W conservative 35-yr electric floor; 45.35 W optimistic eMMRTG): Total daylight supply (conservative) = 419.66 W. Headroom above 180 W idle = 239.66 W. Attempting full 650 W peak DC creates a -230.34 W deficit, so distillation throttles to 380 W total (200 W marginal compute) (Day 0 damaged solar peak remains 400.0 W per CANONICAL-CONSTANTS-AND-ZONE-LOCK L53 and dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:88; 380 W is the throttled compute load ceiling defined by PowerThermalSpec.day0_throttled_compute_ceiling_w:89, not the solar peak). During the 120 s Dock Cold Scrub (360 W peak pod scrub load, 12 Wh), remaining surplus is 59.66 W, so the distillation queue pauses cleanly until scrub completion. During nighttime/eclipse (19.66 W MMRTG floor, -160.34 W below idle), offline distillation is HARD-GATED OFF.
@@ -1509,7 +1509,7 @@ Canonical 10,240 MB Pod Active Working-Set Quota (Single Authority for LANE-A, L
 * DISTILL_SCRATCH_BUFFER = 2,048 MB
 * STAGED_MODEL_SHARD_LIB = 2,048 MB
 Exact additive sum = 10,240 MB (10.0 GB). Cold provenance logs and overflow spill exclusively to the 8 TB NVMe RAID.
-Canonical Two-Tier Pod Compilation Table (Single Authority for LANE-A Sec 21.3, LANE-B Sec 24.3, LANE-M Sec 25.2):
+Canonical Two-Tier Pod Compilation Table (Single Authority for LANE-A Sec 25.3, LANE-B Sec 24.3, LANE-M Sec 25.2):
 Tier A (Fast LoRA-Only Consolidation Pass, no full distillation):
 * MobileFaceNet ArcFace: 30 s = 5.42 Wh wall (3.92 Wh incremental)
 * BirdNET+ V3.0 pruned: 120 s = 21.67 Wh wall (15.67 Wh incremental)
@@ -1531,7 +1531,7 @@ Section: REOPENED-SYSTEMS-TICKET-CLOSURE-2026-12-27 (Structured DoD & Live Spec 
 * Explicit DoD: Zero negative-energy free actions, zero quota double-allocation across LANE-A/LANE-H/LANE-M (exact sum = 10,240 MB), and zero Act 1 sapient actors (act_2_boundary_crossed == false).
 3. DT-SIM-02 (P0, systems_05_35, status implemented-unverified):
 * Live Spec Anchor: Two-tier Pod compilation energy/latency gating (Tier A fast LoRA-only 30 s / 120 s / 240 s = 5.42 / 21.67 / 43.33 Wh wall; Tier B full distillation/calibration CLASS_S/M/L = 65.0 / 260.0 / 650.0 Wh wall) coupled with NAND wear-guard trigger (nand_pe_wear >= 0.80) and Pod 8 TB NVMe RAID cold-spill boundary.
-* Explicit DoD: Exact cross-lane parity across LANE-A Sec 21.3, LANE-B Sec 24.3, and LANE-M Sec 25.2, Day 0 Damaged ROSA 380 W throttle (throttled compute load ceiling; Day 0 damaged solar peak is 400.0 W per dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:88 and CANONICAL L53) and nighttime eclipse hard-gate OFF enforced for both tiers.
+* Explicit DoD: Exact cross-lane parity across LANE-A Sec 25.3, LANE-B Sec 24.3, and LANE-M Sec 25.2, Day 0 Damaged ROSA 380 W throttle (throttled compute load ceiling; Day 0 damaged solar peak is 400.0 W per dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:88 and CANONICAL L53) and nighttime eclipse hard-gate OFF enforced for both tiers.
 4. DT-SIM-03 (P0, systems_05_35, status implemented-unverified):
 * Live Spec Anchor: Accessibility, deterministic input, and non-destructive opening-phase contracts (synced to LANE-B v5 DT-SIM-03/05/07 and slice_01_act1_opening.json canonical verb resolutions in LANE-K Section: PROP-STORY-01: V-INSPECT-POD-MANIFEST, V-PAUSE-IDLE, V-MASH-LOCKBOX 3-tap non-destructive guard, V-PATCH-POWER-BUS, V-WAIT-NIGHT, and N-A1-FAIL-BATTERY recovery edge V-EMERGENCY-ABORT-SCUTTLE).
 * Explicit DoD: Zero unspecified transitions or dead-end states in slice_01, explicit diegetic visor warning flags before irreversible energy commits, and zero runtime LLM dependencies.

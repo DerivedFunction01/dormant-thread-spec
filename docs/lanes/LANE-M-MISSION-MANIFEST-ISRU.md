@@ -802,7 +802,7 @@ Maps physical consumables and energy sinks to the 5 canonical Zone 2 to Zone 6 s
 25. PROP-PERC-03: Pod Offline Distillation Queue Manifest and Zero-Mass Shard Sync Accounting (2026-12-27, systems_05_35, implemented-unverified)
 Status: implemented-unverified (pre-code manifest specification per G-SCOPE-01; zero production code or runtime LLM APIs; offline repo validators run by extra_builder_2, 2026-12-29; manual arithmetic checked inline; awaiting independent verifier closure).
 25.1 Storage and Working-Set Quota Allocation (Tier 0 Pod)
-Pod storage remains strictly inside canonical limits: 8 TB physical NVMe RAID with a 10,240 MB (10.0 GB) active indexed runtime working-set quota. For offline distillation (mirrored from LANE-A Sec 21.3), the 10,240 MB working set is partitioned into a single canonical additive structure:
+Pod storage remains strictly inside canonical limits: 8 TB physical NVMe RAID with a 10,240 MB (10.0 GB) active indexed runtime working-set quota. For offline distillation (mirrored from LANE-A Sec 25.3), the 10,240 MB working set is partitioned into a single canonical additive structure:
 * PINNED_OS_FW_SCHEMA: 1,024 MB (immutable kernel, safety watchdog, and schema definitions).
 * PINNED_ACTIVE_ZONE_STATE: 2,048 MB (active topology, live telemetry ring pointers, and threat maps).
 * QUARANTINE_MANA_RELAY: 1,024 MB (isolated buffer for raw unverified network packets and anomaly feeds).
@@ -815,7 +815,7 @@ Pod storage remains strictly inside canonical limits: 8 TB physical NVMe RAID wi
 All distillation runs operate strictly inside the Tier 0 Pod 180 W idle / 650 W peak DC envelope (470 W marginal peak compute headroom) and yield immediately to Dock Cold Scrub (12 Wh, 120 s at 360 W peak pod scrub load):
 * Day 0 Damaged ROSA (400 W, 2.5 m^2) + MMRTG conservative floor (19.66 W, vs. 45.35 W optimistic eMMRTG) = 419.66 W total daylight supply. Throttled distillation mode caps Pod DC at 380 W (200 W marginal compute) to avoid the -230.34 W peak deficit. Nighttime/eclipse (19.66 W, -160.34 W vs. idle) hard-gates distillation OFF.
 * Intact ROSA (1,600 W nominal, 1,200 to 1,800 W band, 10 m^2) + MMRTG floor (19.66 W) = 1,219.66 W low-band supply, sustaining full 650 W peak DC distillation with 569.66 W surplus.
-Two-Tier Compilation and Distillation Table (mirrored from LANE-A Sec 21.3 and LANE-B Sec 24.3; macro_world_tick = 2,160,000 ticks = 6.0 hr):
+Two-Tier Compilation and Distillation Table (mirrored from LANE-A Sec 25.3 and LANE-B Sec 24.3; macro_world_tick = 2,160,000 ticks = 6.0 hr):
 * Tier A: Fast LoRA-Only Consolidation Passes (650 W Peak DC vs Day 0 380 W Throttled; distinct from Tier B full distillation by 12.00x to 15.00x):
    * Rank-2 Quick Patch (MobileFaceNet ArcFace): 30 s (5.42 Wh wall / 3.92 Wh marginal) at 650 W; 70.5 s (7.44 Wh wall) at 380 W throttled.
    * Rank-8 Standard Consolidation (BirdNET+ V3.0 pruned): 120 s (21.67 Wh wall / 15.67 Wh marginal) at 650 W; 282.0 s (29.77 Wh wall) at 380 W throttled.

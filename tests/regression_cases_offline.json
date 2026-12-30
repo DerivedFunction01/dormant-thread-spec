@@ -19,7 +19,7 @@
         "max_p1": 0,
         "exit_reachable": true
       },
-      "slice_sha256": "095ff93d76b496600c4795c4e1067defa48c3306e9d0e3a6bfaad3f3d91e6f30"
+      "slice_sha256": "49c52db1e4d0e527871600574d47016cc5691c1f236a9b61ab0ed07f9c365a14"
     },
     {
       "id": "RC-SLICE-05-ZERO-BATTERY",
@@ -36,7 +36,7 @@
         "max_p1": 0,
         "exit_reachable": true
       },
-      "slice_sha256": "b394df731005a1b6389f25143d99d14823bbd6df0a4ca02dcf4d4a653584716b"
+      "slice_sha256": "19eff40f93bbb6cf5066c1e0a5cc0cfd1a4dfe36bc27f8fe78f50af250911fce"
     },
     {
       "id": "RC-SLICE-01-KNOWN-GAPS",
@@ -55,7 +55,7 @@
         "exact_p2": 0
       },
       "resolution_note": "Updated 2026-12-29 by extra_builder_3 (implemented_unverified, awaiting verifier closure): live data/slices/slice_01_act1_opening.json SHA-256 recomputed directly from HEAD d8058f5 and returns PASS 0/0/0 under sim/dt_sim_validator.py (supersedes stale 4d97bc70 hash and rejects earlier mismatched 8fd09a98 hash).",
-      "slice_sha256": "7622fa4b2fffde2788dd0bf7d4fbd5ccebd6dc575d072a79988713f3ba4d62e1"
+      "slice_sha256": "681bb19d0517bd5525be83f2357a0679e5540252e6b593b41133f96620d53e2e"
     },
     {
       "id": "RC-SLICE-03-OPEN-SEAMS",
@@ -72,7 +72,7 @@
         "max_p1": 4,
         "exit_reachable": true
       },
-      "slice_sha256": "f1ed7846cfce2a5089028a24c6cd8c6e00271d32c48d0b9211e081d171b291ba"
+      "slice_sha256": "7be154f0c9bf2e892a5bebc49ab948042e4078bf6e50d7c53d229139f7261680"
     },
     {
       "id": "RC-SLICE-04-PIONEER-SEAM",
@@ -89,7 +89,7 @@
         "max_p1": 1,
         "exit_reachable": true
       },
-      "slice_sha256": "d6853453c2fb1ecc77617fb673453e1e95905ee101f13d12d058d10852d13986"
+      "slice_sha256": "51a14b99f4741ddc9c2e69a9433edb1fbbd94ebb6cf7b81c131abb4fd34e4712"
     },
     {
       "id": "RC-SCOPE-CAP-LIVE",
@@ -162,7 +162,7 @@
       "owning_skill": "verification_gate",
       "rule_anchor": "PROP-CHK-01 / GAP-PAYLOAD-01 / DT-SEAM-S6-01",
       "kind": "slice_assertion",
-      "slice_sha256": "81efdfd4c082476276e2e4305983e8c9fcf502c18eaa362c05bbcf24a4672b15",
+      "slice_sha256": "ad7f16b84a8b25a23ff04016e525d17887816858c388a908f5a68afaafaed730",
       "slice_path": "data/slices/slice_06_act3_endings_matrix_r20.json",
       "assertion": {
         "required_variables": [

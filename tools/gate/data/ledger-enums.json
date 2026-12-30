@@ -1,0 +1,32 @@
+{
+  "register": "ledger/defects.jsonl",
+  "state_status_disagreement_exemptions": [
+    {
+      "id": "FOUND-SKILLS-06",
+      "reason": "founding-baseline legacy row: the status field is a stale predecessor mirror (open) of the row's governing state (closed); state governs under ledger.py's state-first read"
+    },
+    {
+      "id": "FOUND-DET-F11",
+      "reason": "founding-baseline legacy row: the status field is a stale predecessor mirror (open) of the row's governing state (closed); state governs under ledger.py's state-first read"
+    },
+    {
+      "id": "FOUND-DET-F12",
+      "reason": "founding-baseline legacy row: the status field is a stale predecessor mirror (open) of the row's governing state (closed); state governs under ledger.py's state-first read"
+    },
+    {
+      "id": "FOUND-CODEOWNERS-GEN",
+      "reason": "founding-baseline legacy row: the status field is a stale predecessor mirror (open) of the row's governing state (closed); state governs under ledger.py's state-first read"
+    }
+  ],
+  "states": [
+    "closed",
+    "implemented_unverified",
+    "open",
+    "todo"
+  ],
+  "statuses": [
+    "closed",
+    "implemented_unverified",
+    "open"
+  ]
+}

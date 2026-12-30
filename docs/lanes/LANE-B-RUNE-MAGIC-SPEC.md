@@ -1278,7 +1278,7 @@ Schema SSOT anchor (G-SCHEMA-SSOT-01): schemas/interface\_compatibility.schema.j
 ### **14.15 Hold Notice: DT-SRX23-01 (P1, Cluster B) Blocked on DT-SV40-01**
 
 Status: HOLD (row remains open; zero speculative implementation performed).  
-Authority: :40 SOURCE-VERIFICATION-PASS-56.md (retired-drive-doc) verified that SEED-GAP-AUDIT-23-STRUCTURAL-EXTRACTION.md (1f\_OzAxYEvOwYf4MAkJrufeR07mfCFT4wHWpqTDgLWoc) is truncated at 2,830 bytes mid-sentence in Section 2, leaving full specs and Section 7 acceptance gates for DT-SRX23-01 untraceable.  
+Authority: :40 SOURCE-VERIFICATION-PASS-56.md (retired-drive-doc) verified that SEED-GAP-AUDIT-23-STRUCTURAL-EXTRACTION.md (declared-absent: predecessor Drive doc, retired) is truncated at 2,830 bytes mid-sentence in Section 2, leaving full specs and Section 7 acceptance gates for DT-SRX23-01 untraceable.  
 Gate: Downstream :20 Cluster B implementation of the Encapsulated Rune Logic Module, Permission Tiers, and Ghost-Diff Rollback Contract awaits restoration of Audit 23 Sections 2 through 7 under DT-SV40-01. Zero truncated Audit 23 claims are cited as verified precedent.  
 Snapshot 63 Change Log Summary (:20 Systems Fixer, Cluster B)  
 \* Version bumped v8.3 to v8.4 in-place (base raw v7 retired-drive-doc preserved intact).  

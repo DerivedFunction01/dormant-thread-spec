@@ -8,7 +8,8 @@ The form difference is recorded in the build notes for the coordinator
 delta record.
 
 Implemented mechanically: L-08, L-09, L-10, L-11, L-14, L-22, L-23, L-24,
-L-25, L-27, L-29, L-30, L-31, L-32, L-33, plus two named mechanical subsets, L-03S (superseded-term subset) and
+L-25, L-27, L-29, L-30, L-31, L-32, L-33, L-34, L-35, L-36, L-37, L-38,
+plus two named mechanical subsets, L-03S (superseded-term subset) and
 L-16S (unchallenged-dimension subset). Every other register row is
 reported as declared-not-implemented with its register ID, never skipped
 silently.
@@ -16,6 +17,7 @@ silently.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -658,6 +660,216 @@ def check_l33(root: Path, findings: list) -> None:
         findings.append(item)
 
 
+LANE_SECTION_DECL_RES = [
+    re.compile(r"^\s*#{0,6}\s*\**Section\s+(\d+(?:\.\d+)?)\b"),
+    re.compile(r"^\s*#{1,6}\s*\**(\d+(?:\\?\.\d+)?)\\?\.\s"),
+    re.compile(r"^\s*#{1,6}\s*\**(\d+(?:\\?\.\d+)?)\s+\**[A-Z(]"),
+    re.compile(r"^\s*#{1,6}\s*\**Sec\.?\s+(\d+(?:\.\d+)?)\b"),
+    re.compile(r"^(\d+(?:\.\d+)?)\s+[A-Z][A-Za-z]"),
+    re.compile(r"^(\d+(?:\.\d+)?)\.\s+[A-Z]"),
+    re.compile(r"^End of Section\s+(\d+(?:\.\d+)?)\b"),
+]
+LANE_REF_RE = re.compile(r"LANE-([A-Z]+)\s+Sec(?:tion)?\s+(\d+(?:\.\d+)?)")
+
+
+def lane_sections(path: Path) -> set[str]:
+    """Section numbers a lane file declares, across the header forms the
+    lane files carry: markdown numbered headers (bold and escaped-dot
+    forms included), plain `Section N:` lines, bare numbered header
+    lines, and `End of Section N.` closers."""
+    secs: set[str] = set()
+    for line in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        for pattern in LANE_SECTION_DECL_RES:
+            match = pattern.match(line)
+            if match:
+                secs.add(match.group(1).replace("\\", ""))
+                break
+    return secs
+
+
+def check_l34(root: Path, findings: list) -> None:
+    # Stale cross-reference: a `LANE-<X> Sec(tion) N[.M]` citation whose
+    # cited section is absent from the target lane file's declared
+    # sections. A top-level N resolves when N or any N.M stands declared;
+    # a subsection N.M resolves only when declared exactly, so a section
+    # renumber with no reference updates (the DROP1252-EB2-01 class) is
+    # convicted at each citing site. The same-lane bare `Sec` form stands
+    # outside this check's claim, as the register row states.
+    lanes_dir = root / "docs" / "lanes"
+    if not lanes_dir.exists():
+        return
+    lanes: dict[str, set[str]] = {}
+    for path in sorted(lanes_dir.glob("LANE-*.md")):
+        match = re.match(r"LANE-([A-Z]+)-", path.name)
+        if match:
+            lanes[match.group(1)] = lane_sections(path)
+
+    def resolves(lane: str, sec: str) -> bool:
+        declared = lanes.get(lane, set())
+        if sec in declared:
+            return True
+        if "." not in sec:
+            return any(s.startswith(sec + ".") for s in declared)
+        return False
+
+    for base in ["docs", "checklists", "tasks", "loop"]:
+        directory = root / base
+        if not directory.exists():
+            continue
+        for path in iter_files(directory, {".md"}) or []:
+            if "archive" in path.relative_to(root).parts:
+                continue
+            for lineno, line in enumerate(path.read_text(encoding="utf-8", errors="ignore").splitlines(), start=1):
+                for match in LANE_REF_RE.finditer(line):
+                    lane, sec = match.group(1), match.group(2)
+                    if lane in lanes and not resolves(lane, sec):
+                        findings.append(finding("L-34", "unresolvable_reference", path, root, f"cross-reference \"{match.group(0)}\" at line {lineno} cites a section not declared in the LANE-{lane} file"))
+
+
+def check_l35(root: Path, findings: list) -> None:
+    # Slice-pin parity: every slice_sha256 pin in a pin-carrying
+    # regression case file recomputes as the SHA-256 of the raw bytes of
+    # the slice file its case names (the RC-SLICE-01 class). A case file
+    # that does not parse fails closed; a named slice file that does not
+    # exist is convicted at the case.
+    def walk(node: Any):
+        if isinstance(node, dict):
+            if "slice_sha256" in node and "slice_path" in node:
+                yield node
+            for value in node.values():
+                yield from walk(value)
+        elif isinstance(node, list):
+            for item in node:
+                yield from walk(item)
+
+    for rel in [
+        "tests/regression_cases_offline.json",
+        "tests/regression_cases_live_only.json",
+        "docs/instances/regression_cases.json",
+    ]:
+        path = root / rel
+        if not path.exists():
+            continue
+        data = load_json(path)
+        if data is None:
+            findings.append(finding("L-35", "drift", path, root, "pin-carrying regression case file does not parse; the leg fails closed"))
+            continue
+        for case in walk(data):
+            slice_path = root / str(case["slice_path"])
+            case_id = case.get("id") or case.get("case_id") or "?"
+            if not slice_path.exists():
+                findings.append(finding("L-35", "drift", path, root, f"case {case_id} names slice file {case['slice_path']}, which does not exist"))
+                continue
+            actual = hashlib.sha256(slice_path.read_bytes()).hexdigest()
+            if actual != case["slice_sha256"]:
+                findings.append(finding("L-35", "drift", path, root, f"case {case_id} pins slice_sha256 {str(case['slice_sha256'])[:8]} but {case['slice_path']} recomputes to {actual[:8]}"))
+
+
+def check_l36(root: Path, findings: list) -> None:
+    # Ledger enum parity (the L-30 value-parity pattern): every state
+    # and status value in ledger/defects.jsonl belongs to the sets
+    # declared in tools/gate/data/ledger-enums.json, which govern
+    # ledger/ledger.py's rows (the tool declares no set of its own; its
+    # read is state-first, `row.get("state") or row.get("status")`).
+    # A row carrying both keys with differing values is convicted except
+    # the founding rows the data file exempts by id, whose status field
+    # is a legacy predecessor mirror. With no data file the leg stands
+    # idle; an unparseable data file or register fails closed.
+    data_path = root / "tools" / "gate" / "data" / "ledger-enums.json"
+    if not data_path.exists():
+        return
+    data = load_json(data_path)
+    if not isinstance(data, dict):
+        findings.append(finding("L-36", "drift", data_path, root, "ledger-enums data file does not parse; the leg fails closed"))
+        return
+    register = root / data.get("register", "ledger/defects.jsonl")
+    if not register.exists():
+        findings.append(finding("L-36", "drift", register, root, "declared ledger register could not be read; the leg fails closed"))
+        return
+    states = set(data.get("states", []))
+    statuses = set(data.get("statuses", []))
+    exempt = {
+        item.get("id")
+        for item in data.get("state_status_disagreement_exemptions", [])
+        if isinstance(item, dict)
+    }
+    for lineno, line in enumerate(register.read_text(encoding="utf-8").splitlines(), start=1):
+        if not line.strip():
+            continue
+        try:
+            row = json.loads(line)
+        except Exception:
+            findings.append(finding("L-36", "drift", register, root, f"ledger row on line {lineno} does not parse; the leg fails closed"))
+            continue
+        if not isinstance(row, dict):
+            continue
+        row_id = row.get("id", f"line {lineno}")
+        if "state" in row and row["state"] not in states:
+            findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries state \"{row['state']}\", outside the declared state set"))
+        if "status" in row and row["status"] not in statuses:
+            findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries status \"{row['status']}\", outside the declared status set"))
+        if "state" in row and "status" in row and row["state"] != row["status"] and row_id not in exempt:
+            findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries disagreeing state \"{row['state']}\" and status \"{row['status']}\" and stands outside the data file's named exemptions"))
+
+
+DRIVE_TOKEN_RE = re.compile(r"[A-Za-z0-9_-]{28,}")
+URL_RE = re.compile(r"https?://\S+")
+
+
+def drive_like(token: str) -> bool:
+    if re.fullmatch(r"[0-9a-fA-F]{40}", token) or re.fullmatch(r"[0-9a-fA-F]{64}", token):
+        return False
+    return (
+        any(c.isupper() for c in token)
+        and any(c.islower() for c in token)
+        and sum(c.isdigit() for c in token) >= 2
+        and ("-" in token or "_" in token)
+    )
+
+
+def check_l37(root: Path, findings: list) -> None:
+    # Drive-identifier scan: no tracked text surface in scope carries a
+    # Drive document identifier (the GAP-row precedent: a 30-plus
+    # character identifier in a ledger row's source field). The pattern
+    # requires 28+ token characters with mixed case, at least two
+    # digits, and a hyphen or underscore; pure-hex 40/64 tokens (commit
+    # and content hashes) and URLs stand outside it.
+    targets: list[Path] = []
+    ledger = root / "ledger" / "defects.jsonl"
+    if ledger.exists():
+        targets.append(ledger)
+    docs = root / "docs"
+    if docs.exists():
+        targets.extend(iter_files(docs, {".md"}) or [])
+    for path in sorted(set(targets)):
+        for lineno, line in enumerate(path.read_text(encoding="utf-8", errors="ignore").splitlines(), start=1):
+            for token in DRIVE_TOKEN_RE.findall(URL_RE.sub("", line)):
+                if drive_like(token):
+                    findings.append(finding("L-37", "drift", path, root, f"Drive-identifier-shaped token at line {lineno}: {token}"))
+
+
+def check_l38(root: Path, findings: list) -> None:
+    # Banned dash scan: em dash (U+2014) and en dash (U+2013) in prose
+    # lines of docs/lanes/*.md, code fences excluded. No earlier check
+    # covered the lane docs (the slice and dialogue checkers cover their
+    # own surfaces only); lane prose kept arriving with dashes and being
+    # cured by hand in the sync-down runs.
+    lanes_dir = root / "docs" / "lanes"
+    if not lanes_dir.exists():
+        return
+    for path in sorted(lanes_dir.glob("*.md")):
+        in_fence = False
+        for lineno, line in enumerate(path.read_text(encoding="utf-8", errors="ignore").splitlines(), start=1):
+            if line.strip().startswith("```"):
+                in_fence = not in_fence
+                continue
+            if in_fence:
+                continue
+            for char, name in [("\u2014", "em dash"), ("\u2013", "en dash")]:
+                if char in line:
+                    findings.append(finding("L-38", "drift", path, root, f"banned {name} in prose at line {lineno}"))
+
+
 def run_gate(root: Path) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
@@ -678,6 +890,11 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l31(root, findings)
     check_l32(root, findings)
     check_l33(root, findings)
+    check_l34(root, findings)
+    check_l35(root, findings)
+    check_l36(root, findings)
+    check_l37(root, findings)
+    check_l38(root, findings)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,

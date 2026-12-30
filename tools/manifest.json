@@ -37,6 +37,14 @@
       "version": "1.0.0"
     },
     {
+      "command": "python3 tools/instance_check.py",
+      "home": "tools/instance_check.py",
+      "name": "instance checker",
+      "note": "Generates the derived instance views at docs/instances/<skill>.extensions.md from docs/instances/<skill>.json against the skill cores under skills/; --check exits nonzero naming each stale view.",
+      "status": "implemented",
+      "version": "1.0.0"
+    },
+    {
       "command": "python3 ledger/ledger.py",
       "home": "ledger/ledger.py",
       "name": "ledger tool",

@@ -15,7 +15,7 @@
       "rule_anchor": "Headless playability contract / slice_02",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_02_act1_to_act2_transition.json",
-      "slice_sha256": "095ff93d76b496600c4795c4e1067defa48c3306e9d0e3a6bfaad3f3d91e6f30",
+      "slice_sha256": "49c52db1e4d0e527871600574d47016cc5691c1f236a9b61ab0ed07f9c365a14",
       "title": "Live slice_02 Act 1 to Act 2 transition stays green"
     },
     {
@@ -33,7 +33,7 @@
       "rule_anchor": "Fail-forward zero-battery recovery invariant",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_05_zero_battery_failure_recovery.json",
-      "slice_sha256": "b394df731005a1b6389f25143d99d14823bbd6df0a4ca02dcf4d4a653584716b",
+      "slice_sha256": "19eff40f93bbb6cf5066c1e0a5cc0cfd1a4dfe36bc27f8fe78f50af250911fce",
       "title": "Live slice_05 zero-battery failure recovery stays green (no energy inversion)"
     },
     {
@@ -53,7 +53,7 @@
       "rule_anchor": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT P0 slice_01 finding",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_01_act1_opening.json",
-      "slice_sha256": "7622fa4b2fffde2788dd0bf7d4fbd5ccebd6dc575d072a79988713f3ba4d62e1",
+      "slice_sha256": "681bb19d0517bd5525be83f2357a0679e5540252e6b593b41133f96620d53e2e",
       "title": "Live slice_01 Act 1 opening passes offline validator (0 P0, 0 P1, 0 P2; implemented_unverified)"
     },
     {
@@ -71,7 +71,7 @@
       "rule_anchor": "contradiction-sweep-before-round-close",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_03_act2_regional_loops.json",
-      "slice_sha256": "f1ed7846cfce2a5089028a24c6cd8c6e00271d32c48d0b9211e081d171b291ba",
+      "slice_sha256": "7be154f0c9bf2e892a5bebc49ab948042e4078bf6e50d7c53d229139f7261680",
       "title": "Live slice_03 Act 2 regional loops preserves 0 P0 and tracks <=4 open P1 seams"
     },
     {
@@ -89,7 +89,7 @@
       "rule_anchor": "DT-SEAM-S4-01 Pioneer origin mana/compute seam",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_04_pioneer_origin_mana_compute.json",
-      "slice_sha256": "d6853453c2fb1ecc77617fb673453e1e95905ee101f13d12d058d10852d13986",
+      "slice_sha256": "51a14b99f4741ddc9c2e69a9433edb1fbbd94ebb6cf7b81c131abb4fd34e4712",
       "title": "Live slice_04 Pioneer origin mana/compute preserves 0 P0 and <=1 open P1 seam"
     },
     {
@@ -198,7 +198,7 @@
       "rule_anchor": "PROP-CHK-01 / GAP-PAYLOAD-01 / DT-SEAM-S6-01",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_06_act3_endings_matrix_r20.json",
-      "slice_sha256": "808d2823216a91b6ca2f160f8a2281e1ea90e2a81936f72c8c84ab59683641f6",
+      "slice_sha256": "ad7f16b84a8b25a23ff04016e525d17887816858c388a908f5a68afaafaed730",
       "title": "Live slice_06 Act 3 endings matrix r20 guards teaching_balance disjointness, post_ending_return_state_mode, and open seams (0 P0, 1 P1 INV-L3, 1 P2)"
     }
   ],

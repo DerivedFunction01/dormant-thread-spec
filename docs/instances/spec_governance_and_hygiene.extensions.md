@@ -14,7 +14,7 @@ Candidate core matches: SKILL.md:19
 
 Kind: declare
 Anchor module: SKILL.md
-Anchor item: declared-absent: predecessor Drive doc, retired
+Anchor item: snapshot-id-format-and-deadline-doc
 State: current
 
 ## Dormant Thread banned separators, zero runtime LLM invariant, and pre-code scope boundary
@@ -28,20 +28,19 @@ State: current
 
 Kind: declare
 Anchor module: SKILL.md
-Anchor item: declared-absent: predecessor Drive doc, retired
+Anchor item: round-ledger-regression-parity-gates
 State: current
 
-## Dormant Thread declared-absent: predecessor Drive doc, retired covering the three locked 2026-12-26 rulings, non-lethal bypass coverage, and SLAM/RSI/hybrid-skill loop integration
+## PROP-CHK-08 locked 2026-12-26 rulings declaration re-homed to decisions/ADR-002 and assets/constants.json.
 
 Kind: declare
 Anchor module: SKILL.md
-Anchor item: declared-absent: predecessor Drive doc, retired
-State: overridden
-Candidate core matches: SKILL.md:23
+Anchor item: PROP-CHK-08-RETIRED-TO-ADR-002
+State: orphaned
 
 ## Generalizes declared-absent: predecessor Drive doc, retired into canon_parity_checks across sites, timelines, authors, currencies, factions, quotas, and units, plus draft-residue/scratchpad and mid-file EOF sentinel hygiene checks.
 
 Kind: declare
 Anchor module: SKILL.md
-Anchor item: declared-absent: predecessor Drive doc, retired
+Anchor item: canon-parity-and-eof-hygiene-checks
 State: current

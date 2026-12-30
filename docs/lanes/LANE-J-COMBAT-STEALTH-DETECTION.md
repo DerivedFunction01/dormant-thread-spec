@@ -511,4 +511,21 @@ Cluster C1 / LANE-J combat and triage slice; sibling Lanes B and K remain pendin
 * Degraded AI-Fallback Unit Continuity: Losing a human specialist does not trigger a permadeath soft-lock on critical machinery or defense frames. Control drops deterministically to AI_FALLBACK_BASELINE operating at 5,000 bps (50.0 percent) speed and efficiency so players retain degraded continuity while incentivizing specialist preservation and rescue.
 
 
+20. Fail-Forward Quiet-vs-Tension Pacing Modulation Contract (INTAKE-12-9)
+Status: implemented-unverified (extra_builder_5, 2026-12-30; awaiting independent verifier closure). Pre-code deterministic specification only; zero runtime LLM calls, zero visual or audio asset contracts (G-SCOPE-01), Act 1 zero-sapient preserved, zero banned separators.
+20.1 Deterministic Pacing State Classification (Bounded Over LANE-J Threat State)
+Every playable beat and encounter window classifies into exactly one mutually exclusive pacing state derived from the existing LANE-J Sec 5.1 integer counter threat_pts (0 to 100), Sec 16.1 alarm propagation state, and Sec 19.2 hostile intent telegraph state:
+* TENSION_ACTIVE: threat_pts >= 25, or >= 1 committed hostile intent telegraph is live (Sec 19.2), or an active alarm propagation ladder step is firing (Sec 16.1). Quiet reflective beats are hard-suppressed during this state.
+* RECOVERY_COOLDOWN: 1 <= threat_pts <= 24 with zero committed hostile intent telegraphs and zero active alarm steps. Represents the deterministic fail-forward decompression buffer after evasion, non-lethal deterrence, or hazard recovery; neither new escalation spikes nor premature quiet-beat reflections fire during cooldown.
+* QUIET_REFLECTIVE: threat_pts == 0, zero committed hostile intent telegraphs, zero active alarm steps, and continuous calm duration >= 600 ticks (6.0 s at 10 ms/tick) with active emission signature <= 35 dB @ 1 m and 0 dBm RF (matching the OPTICAL_ASSAY_PULSE recon floor in Sec 18.1). Eligible for reflective log reading, passive ecology observation (paired with LANE-G), and non-urgent planning beats.
+20.2 Mechanical Pacing-Modulation Checks (PM-01 through PM-04)
+* PM-01 (No Mid-Telegraph Reflection Collision): Reject any beat schedule or slice event flagged quiet_reflective whose entry predicate permits threat_pts > 0 or overlaps a live Sec 19.2 intent telegraph window.
+* PM-02 (Fail-Forward Decompression Floor): After any TENSION_ACTIVE encounter exits via non-lethal deterrence, stealth break, or degraded recovery, enforce a minimum RECOVERY_COOLDOWN hold of >= 600 ticks (6.0 s at 10 ms/tick) before the next TENSION_ACTIVE aggro trigger may arm unless the player explicitly re-enters an aggro radius or fires a loud verb (> 74 dB @ 1 m, Sec 18.1 WINCH_ANCHOR_BELAY ceiling).
+* PM-03 (Emission-Gated Quiet Eligibility): Loud active transit or overdrive actions (TOW_SLEIGH_COUPLE <= 82 dB @ 1 m in Sec 18.1, unassisted ROCK_SCRAMBLE 78.0 dB @ 1 m in Sec 18.2, or 72 V conduit overdrive in Sec 19.1) automatically disqualify QUIET_REFLECTIVE eligibility for their active duration plus 300 ticks (3.0 s) decay, preventing calm-state prose from firing over active industrial noise.
+* PM-04 (Anti-Spike Streak Guard): Within any contiguous 3-beat progression window, at most 2 consecutive beats may carry TENSION_ACTIVE classification unless a mandatory zone boss/core gate explicitly overrides it (ZONE_7B_CALDERA finale core). The third beat must resolve into RECOVERY_COOLDOWN or QUIET_REFLECTIVE with preserved player agency and zero forced soft-lock.
+20.3 Non-Goals and Scope Boundary
+* Strictly text-level and state-machine specification; no audio ducking curves, camera framing cues, or visual shader transitions are declared (G-SCOPE-01).
+* Zero random pacing timers or runtime LLM sentiment scoring; all transitions evaluate deterministically on integer threat_pts, tick counts, and declared verb dB/RF bounds.
+
+
 End of LANE-J-COMBAT-STEALTH-DETECTION.md.

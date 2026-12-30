@@ -2806,5 +2806,3 @@ End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.`) with a section-continuation marke
 - **Creative Skill Binding (`INTAKE-12-11`):** Narrative producers (`narrative` / `builder_narrative_lanes`) load `skills/design/narrative_architecture/SKILL.md` prior to drafting or revising beats, dialogue, lore, or scenes; independent verifiers (`verifier`) load `skills/review/creative_narrative_critic/SKILL.md` alongside `skills/design/narrative_architecture/SKILL.md` during clean-context review. Both skills are now formally registered in `skills/SKILLS-REGISTER.md`.
 
 End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.
-
-End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.

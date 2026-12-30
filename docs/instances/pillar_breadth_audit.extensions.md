@@ -29,3 +29,10 @@ Kind: declare
 Anchor module: SKILL.md
 Anchor item: CREATIVE-CRAFT-GATES-RETIRED
 State: orphaned
+
+## Per-location unique functional asset manifest pairwise duplication check amendment note (GOV-B04, Doc B R3 part 5)
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: per-location-unique-functional-asset-pairwise-check
+State: current

@@ -307,5 +307,43 @@
       "checklists/drift-checks.md",
       "docs/expansion.md"
     ]
+  },
+  {
+    "against": "31d5af1d07244211179646810120ad2a56a5c5655d4f35427eb3993a1c23fd6a",
+    "anchor": {
+      "item": "per-location-unique-functional-asset-pairwise-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET Doc B R3 part 5 (GOV-B04)",
+    "kind": "new-item",
+    "sentinel": "per_location_functional_asset_pairwise_duplication_check",
+    "summary": "Per-location unique functional asset manifest pairwise duplication check amendment note (GOV-B04, Doc B R3 part 5)",
+    "ticket_id": "GOV-B04",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "amendment_note": "Add a pairwise duplication check across every distinct settlement, ruin, and camp functional asset manifest so recycled generic kits fail pillar breadth audits.",
+      "scope_classes": [
+        "TOWN-01..07",
+        "RUIN-01..09",
+        "CAMP-01..07"
+      ],
+      "check_method": "Strip proper nouns and IDs from each location's declared functional asset set (civic services, unique tooling, hazards, trade inputs, acoustic/structural hooks), then compute pairwise Jaccard similarity across same-class sibling locations.",
+      "thresholds": {
+        "pass_max_pairwise_jaccard": 0.5,
+        "revise_range_jaccard": "0.51..0.74",
+        "reject_min_pairwise_jaccard": 0.75,
+        "min_unique_functional_assets_per_location": 2
+      },
+      "required_fields_per_location": [
+        "location_id",
+        "location_class",
+        "functional_asset_ids",
+        "unique_mechanic_hook",
+        "distinct_service_or_hazard_role"
+      ],
+      "reject_condition": "Any sibling pair whose normalized functional asset set meets or exceeds 0.75 Jaccard similarity, or any location declaring fewer than 2 unique functional assets not shared by a sibling of the same class, fails as a recycled generic kit.",
+      "paired_landing": "augmentation-depth checklist item (pending vendored-skill amendment route; this instance extension records the amendment note without editing SKILL.md).",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
   }
 ]

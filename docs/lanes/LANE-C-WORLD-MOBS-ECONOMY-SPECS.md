@@ -1262,3 +1262,24 @@ End of Section 24.
 4. **Systems Audit Status-Parity Reconciliation (`INTAKE-ADVSYS-3` / F-03):**
    - Repo-wide sweep confirms zero `UNVERIFIED_TOOL_BLOCKED` markers remain in any live lane file (`docs/lanes/LANE-A` through `LANE-M`); remaining matches sit only in `archive/CHALLENGE-LOG.md`, `ledger/defects.jsonl`, and `skills/review/adversarial_challenger/` templates/enum references.
    - Zero `PROP-CHK-*`, `PROP-PERC-*`, or `PROP-SKILL-*` rows stand falsely marked `closed` in `ledger/defects.jsonl`; `LANE-B` Sec 23/24/ADVERSARIAL-AUDIT-FIX and `LANE-C` Sec 24 remain honestly tagged `implemented-unverified` awaiting independent verifier closure (`extra_builder_4`, `2026-12-30`).
+
+## 25. Settlement Granary Capacity, Tithe Schedule & Storage Decay Registry (INTAKE-16-6)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Closes the TOWN-01..07 tithe and granary mapping gap while preserving TOWN-02's existing canonical baseline (5 SC bond, 25% tithe) and deterministic integer coinage (12 CT = 1 BM, 12 BM = 1 SC = 144 CT). All decay math runs strictly as fixed-point integer basis points (no runtime LLM, no floating-point drift).
+
+### 25.1 Per-Settlement Granary and Tithe Definitions
+- TOWN-01 (Frontier Hamlet, low-margin root cellar): granary_id = GRN-T01-01; net_capacity_kg = 1,800; baseline_tithe_bps = 1,000 (10.0% harvest tithe, payable in grain or CT equivalent); decay_bps_per_30d = 450 (4.50% / 30 days, damp earth cellar, frost-heave risk); bond_note = 0 SC (communal levy).
+- TOWN-02 (Guild City, WEIR_GUILD masonry vault): granary_id = GRN-T02-01; net_capacity_kg = 14,000; baseline_tithe_bps = 2,500 (25.0% canonical tithe preserved from Section 20); decay_bps_per_30d = 120 (1.20% / 30 days, lime-plaster elevated piers, inspected weekly); bond_note = 5 SC bond.
+- TOWN-03 (River Lock Market, timber crib loft): granary_id = GRN-T03-01; net_capacity_kg = 8,500; baseline_tithe_bps = 1,800 (18.0% lock-passage tithe); decay_bps_per_30d = 260 (2.60% / 30 days, river fog condensation and weevil pressure); bond_note = 10 SC escrow (30 d ban rule preserved).
+- TOWN-04 (Relay Enclave, cold-header dry silo): granary_id = GRN-T04-01; net_capacity_kg = 6,200; baseline_tithe_bps = 2,000 (20.0% matching +20% tariff baseline; relapses to 1,250 bps / 12.5% under relief waiver); decay_bps_per_30d = 150 (1.50% / 30 days, cold-air stack venting); bond_note = tariff bond per Section 20.
+- TOWN-05 (Cistern Terrace, lime-sealed bin bank): granary_id = GRN-T05-01; net_capacity_kg = 5,400; baseline_tithe_bps = 1,500 (15.0% water-and-grain upkeep tithe); decay_bps_per_30d = 190 (1.90% / 30 days, salt-margin gasket wear increases to 310 bps when gasket integrity < 50%); bond_note = 2 SC cistern maintenance deposit.
+- TOWN-06 (Salt-Marsh Crossing, raised reed crib): granary_id = GRN-T06-01; net_capacity_kg = 2,600; baseline_tithe_bps = 1,200 (12.0% causeway toll tithe); decay_bps_per_30d = 380 (3.80% / 30 days, brine spray and monsoon rot multiplier 1.25x during storm ticks); bond_note = 1 SC ferry pledge.
+- TOWN-07 (Upper Ridge Post, slate-capped bunker): granary_id = GRN-T07-01; net_capacity_kg = 3,200; baseline_tithe_bps = 1,400 (14.0% winter-convoy reserve tithe); decay_bps_per_30d = 110 (1.10% / 30 days, dry alpine cold storage; lowest base decay across TOWN-01..07); bond_note = 3 SC convoy surety.
+
+### 25.2 Conservation & Decay Invariants
+- Exact 30-day spoilage equation: decay_loss_kg = floor(stored_kg * decay_bps_per_30d / 10,000).
+- Exact tithe withholding equation: tithe_kg = floor(harvest_deposit_kg * baseline_tithe_bps / 10,000).
+- Mass conservation per settlement tick: stored_kg_next = stored_kg + harvest_deposit_kg - tithe_kg - decay_loss_kg - withdrawal_kg, clamped strictly inside [0, net_capacity_kg] (overflow beyond net_capacity_kg spills to trade export or immediate spoil queue, never silently deleted).
+- Non-duplication check: Every settlement TOWN-01..07 maps 1-to-1 to a unique granary_id, distinct storage structure, distinct decay_bps_per_30d, and distinct baseline_tithe_bps.
+End of Section 25.

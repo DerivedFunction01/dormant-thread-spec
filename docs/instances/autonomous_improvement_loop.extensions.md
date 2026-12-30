@@ -92,3 +92,10 @@ Kind: declare
 Anchor module: SKILL.md
 Anchor item: DECLARED-BOUNDS-CREATIVE-DRIFT-CLASSES-RETIRED
 State: orphaned
+
+## Symptom-to-pattern deficiency routing table amendment note (GOV-B21, Doc B section 1.3)
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: symptom-to-pattern-deficiency-routing-table
+State: current

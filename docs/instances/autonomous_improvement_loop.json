@@ -627,5 +627,79 @@
       "checklists/drift-checks.md",
       "tools/gate/check.py"
     ]
+  },
+  {
+    "against": "db965a58b0b0f456ba42fe0497f41ce84f3b081d1958b235f4a5d041ce393cf6",
+    "anchor": {
+      "item": "symptom-to-pattern-deficiency-routing-table",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET Doc B section 1.3 (GOV-B21)",
+    "kind": "new-item",
+    "sentinel": "symptom_to_pattern_deficiency_routing_table",
+    "summary": "Symptom-to-pattern deficiency routing table amendment note (GOV-B21, Doc B section 1.3)",
+    "ticket_id": "GOV-B21",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "routing_table": [
+        {
+          "symptom": "Multiple docs restate different values for the same constant, tally, or threshold",
+          "drift_class": "DRIFT-CONST-MISMATCH",
+          "target_pattern": "single_owner_ssot_reference",
+          "owner_route": "tools/gate/check.py + sim/dormant_thread_ssot.py",
+          "escalation_rule": "2-strike auto-escalation to mechanical gate check"
+        },
+        {
+          "symptom": "Two sibling settlements, ruins, or scenes collapse to identical text after noun stripping",
+          "drift_class": "DRIFT-BOILERPLATE-ECHO",
+          "target_pattern": "pairwise_uniqueness_and_noun_strip_check",
+          "owner_route": "tools/gate/check_anti_boilerplate.py + pillar_breadth_audit",
+          "escalation_rule": "Reject as recycled kit if Jaccard >= 0.75"
+        },
+        {
+          "symptom": "Citation resolves to a section or slice that moved, was deleted, or points to a superseded plan",
+          "drift_class": "DRIFT-DOC-STALE-REF",
+          "target_pattern": "cross_reference_and_pin_parity",
+          "owner_route": "tools/gate/check.py (L-34 stale ref, L-35 slice-pin parity)",
+          "escalation_rule": "2-strike auto-escalation to structural pin recompute"
+        },
+        {
+          "symptom": "Producer marks a ticket closed or verified citing only its own edited file",
+          "drift_class": "CV-REJ-01",
+          "target_pattern": "independent_verifier_separation",
+          "owner_route": "ledger/ledger.py + verifier role (producer_session_id != verifier_session_id)",
+          "escalation_rule": "Hard reject; revert to implemented_unverified"
+        },
+        {
+          "symptom": "Concurrent runs drift ledger counts or drop status/state parity across rows",
+          "drift_class": "DRIFT-CONCURRENT-TALLY",
+          "target_pattern": "single_writer_generated_status",
+          "owner_route": "ledger/ledger.py status + tools/gate/check.py (L-36 enum parity)",
+          "escalation_rule": "2-strike auto-escalation; regenerate STATUS.md from defects.jsonl"
+        },
+        {
+          "symptom": "Spec introduces visual, audio, shader, engine, or runtime LLM dependencies",
+          "drift_class": "G-SCOPE-01",
+          "target_pattern": "headless_deterministic_scope_quarantine",
+          "owner_route": "checklists/drift-checks.md + builder scope quarantine scan",
+          "escalation_rule": "Quarantine and strip before merge"
+        },
+        {
+          "symptom": "Adapted cast or NPC entry lacks branch, motivation, trigger hook, or boundary contract",
+          "drift_class": "form_mismatch",
+          "target_pattern": "adapted_cast_contract_check",
+          "owner_route": "assets/coverage/ + augmentation-depth checklist",
+          "escalation_rule": "Block covered promotion until all 5 contract fields declared"
+        },
+        {
+          "symptom": "Foreshadowing setup or payoff exists on only one side of an arc or breaks under runtime_cut",
+          "drift_class": "DRIFT-PROMISE-PAYOFF-UNLINKED",
+          "target_pattern": "bidirectional_setup_payoff_ledger",
+          "owner_route": "narrative_architecture + graph/validate_graph.py",
+          "escalation_rule": "Zero orphan payoffs allowed before ending verification"
+        }
+      ],
+      "vendored_skill_note": "Recorded as instance extension amendment note pending vendored-skill amendment route; zero edits to SKILL.md."
+    }
   }
 ]

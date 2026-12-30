@@ -44,3 +44,11 @@ Kind: declare
 Anchor module: SKILL.md
 Anchor item: canon-parity-and-eof-hygiene-checks
 State: current
+
+## Dormant Thread storylet QBN quality header schema extension (preconditions, qualities, cooldowns)
+
+Kind: augment-item
+Anchor module: SKILL.md
+Anchor item: storylet-qbn-header-schema
+State: overridden
+Candidate core matches: SKILL.md:15

@@ -33,7 +33,7 @@
       "rule_anchor": "Fail-forward zero-battery recovery invariant",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_05_zero_battery_failure_recovery.json",
-      "slice_sha256": "19eff40f93bbb6cf5066c1e0a5cc0cfd1a4dfe36bc27f8fe78f50af250911fce",
+      "slice_sha256": "b34cf76e98635a16692510a4e031ca1f5894ee21e468649b48b9ec3b8b75cb83",
       "title": "Live slice_05 zero-battery failure recovery stays green (no energy inversion)"
     },
     {

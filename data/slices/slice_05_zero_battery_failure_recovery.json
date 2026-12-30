@@ -57,7 +57,28 @@
       "source_ref": "assets/constants.json"
     },
     "reconciliation_note": "2026-12-27 Pass 2 SSOT remediation: bound constants to dormant_thread_ssot.py v1.1.0 (declared-absent: predecessor Drive document, retired); added battery_wh >= abs(wh_delta) preconditions on 7 unguarded Wh-consuming verbs. 2026-12-28 builder_slices-20261228-1711: added dramatized_emotional_peaks (PEAK-PRUNE-RECOG-01, PEAK-Z7B-REARGUARD-01, PEAK-QUIET-R1..R3, PEAK-BMK13-PRIOR-RUN-01) in bible_and_sample_scenes prose mode (INTAKE-15-12).",
-    "deadline_ref": "archive/DORMANT-THREAD-DEADLINE-2026-12-28.md"
+    "deadline_ref": "archive/DORMANT-THREAD-DEADLINE-2026-12-28.md",
+    "reachability_audit": {
+      "ticket_id": "STOPPAGE-SEAM-L3",
+      "producer": "extra_builder_3",
+      "status": "implemented_unverified",
+      "entry_node": "N-S5-FIELD-NOMINAL",
+      "node_count": 8,
+      "edge_count": 15,
+      "reachable_from_entry": 8,
+      "unreachable_count": 0,
+      "terminal_nodes": [
+        "N-S5-RECOVERED-POD",
+        "N-S5-FAIL-PERM-END"
+      ],
+      "chassis_wrecked_is_terminal": false,
+      "chassis_wrecked_outgoing_verbs": [
+        "V-BOOT-SPARE-BODY (spare_bodies_alive>=1 -> N-S5-RECOVERED-POD)",
+        "V-EXHAUST-SPARES-PERM-END (spare_bodies_alive==0 -> N-S5-FAIL-PERM-END)"
+      ],
+      "held_62a2ece_claim_disposition": "stood_down",
+      "note": "The held 62a2ece claim of 10/39 unreachable hardcore states does not recompute from this 8-node, 15-edge tree file. N-S5-CHASSIS-WRECKED is intentionally non-terminal to route both standard recovery and hardcore permanent save end."
+    }
   },
   "variables": {
     "current_node": {

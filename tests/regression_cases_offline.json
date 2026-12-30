@@ -36,7 +36,7 @@
         "max_p1": 0,
         "exit_reachable": true
       },
-      "slice_sha256": "19eff40f93bbb6cf5066c1e0a5cc0cfd1a4dfe36bc27f8fe78f50af250911fce"
+      "slice_sha256": "b34cf76e98635a16692510a4e031ca1f5894ee21e468649b48b9ec3b8b75cb83"
     },
     {
       "id": "RC-SLICE-01-KNOWN-GAPS",

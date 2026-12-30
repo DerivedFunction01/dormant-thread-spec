@@ -1,0 +1,46 @@
+{
+  "chains": [
+    {
+      "id": "FP-01",
+      "setup_node": "N-A1-01",
+      "payoff_node": "N-A1-08",
+      "seed_cue": "Unlogged diagnostic voltage dip on relay mast three.",
+      "payoff_delta": "Dip matches prior crew abort signature before uplink lock."
+    },
+    {
+      "id": "FP-02",
+      "setup_node": "N-A1-03",
+      "payoff_node": "N-MR-02",
+      "seed_cue": "Chalk tally scratched beneath the intake hatch frame.",
+      "payoff_delta": "Tally belongs to the witness who rerouted regional supply."
+    },
+    {
+      "id": "FP-03",
+      "setup_node": "N-A1-05",
+      "payoff_node": "N-FC-11",
+      "seed_cue": "Sealed archive partition stamped with a mismatched launch date.",
+      "payoff_delta": "Partition reveals deliberate log pruning to save compute margin."
+    },
+    {
+      "id": "FP-04",
+      "setup_node": "N-A1-06",
+      "payoff_node": "N-RR-02",
+      "seed_cue": "Empty battery sled bolted down with fresh copper shims.",
+      "payoff_delta": "Shims prove the caretaker bled reserve power to keep the beacon warm."
+    },
+    {
+      "id": "FP-05",
+      "setup_node": "N-S1-01",
+      "payoff_node": "N-S3-01",
+      "seed_cue": "Twin radio callsigns echoing four seconds out of phase.",
+      "payoff_delta": "Echo originates from the surviving onboard mirror node."
+    },
+    {
+      "id": "FP-06",
+      "setup_node": "N-S2-01",
+      "payoff_node": "N-FC-20",
+      "seed_cue": "Handwritten warning tucked inside the dry-suit liner pocket.",
+      "payoff_delta": "Warning unlocks the solo-intact seal decision without external consent."
+    }
+  ]
+}

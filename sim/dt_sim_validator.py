@@ -2245,12 +2245,13 @@ def main() -> None:
     if result["plateau_check"] is not None:
         summary["plateau_status"] = result["plateau_check"]["status"]
         summary["plateau_active"] = result["plateau_check"]["plateau_active"]
+    summary["hardcore_permadeath"] = bool(args.spare_bodies == 0 and not result["hsg"]["exit_reachable"])
     summary["strict_gates"] = bool(args.strict_gates)
     summary["strict_gates_triggered"] = sorted({x.check_id for x in all_findings if x.check_id in {"BAT-GUARD-01", "SSOT-PARITY-01", "SCHEMA-PRE-01"}})
     print(json.dumps(summary, indent=2))
     strict_gate_ids = {"BAT-GUARD-01", "SSOT-PARITY-01", "SCHEMA-PRE-01"}
     strict_hits = sorted({x.check_id for x in all_findings if x.check_id in strict_gate_ids})
-    if args.strict_gates and strict_hits:
+    if args.strict_gates and (strict_hits or verdict == "FAIL_BLOCKED_BY_SPEC_GAPS"):
         raise SystemExit(1)
     if result["regression_set"] is not None and result["regression_set"]["status"] != "PASS":
         raise SystemExit(1)

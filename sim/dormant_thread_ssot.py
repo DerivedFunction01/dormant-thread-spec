@@ -481,5 +481,26 @@ def main(argv: List[str]) -> int:
     return 0
 
 
+@dataclass(frozen=True)
+class CognitionBudgetSpec:
+    """Typed onboard-vs-Pod cognitive model and log-vs-compute pruning contract.
+
+    Anchored to N-S4-01 (Pod 10 GB working set), N-END-E3 (8 TB Mars archival
+    core), and the zero runtime LLM API invariant. Added for WT-37fcbe1ecf21.
+    """
+    pod_working_set_gb: float = 10.0
+    pod_archive_tb: float = 8.0
+    zero_runtime_llm_api: bool = True
+    onboard_mode: str = "DETERMINISTIC_COMPILED_POLICY"
+    pod_mode: str = "LOCAL_BOUNDED_REASONER"
+    pruning_tradeoff_active: bool = True
+    pruning_loss_classes: tuple[str, ...] = (
+        "COMPANION_MEMORY",
+        "ART_RECOGNITION",
+        "HISTORICAL_TRACE",
+        "AUX_DIAGNOSTIC",
+    )
+
+
 if __name__ == "__main__":
     raise SystemExit(main(sys.argv[1:]))

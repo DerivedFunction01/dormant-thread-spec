@@ -1,0 +1,39 @@
+{
+  "endings": [
+    {
+      "ending_id": "N-END-ABORT",
+      "predicate_signature": "ending_commit == 'N-END-ABORT' && arc_lock_1",
+      "emotional_epilogue": "At N-END-ABORT, the surviving ledger seals with its distinct human cost remembered by those left behind."
+    },
+    {
+      "ending_id": "N-END-E1",
+      "predicate_signature": "ending_commit == 'N-END-E1' && arc_lock_2",
+      "emotional_epilogue": "At N-END-E1, the surviving ledger seals with its distinct human cost remembered by those left behind."
+    },
+    {
+      "ending_id": "N-END-E2",
+      "predicate_signature": "ending_commit == 'N-END-E2' && arc_lock_3",
+      "emotional_epilogue": "At N-END-E2, the surviving ledger seals with its distinct human cost remembered by those left behind."
+    },
+    {
+      "ending_id": "N-END-E3",
+      "predicate_signature": "ending_commit == 'N-END-E3' && arc_lock_4",
+      "emotional_epilogue": "At N-END-E3, the surviving ledger seals with its distinct human cost remembered by those left behind."
+    },
+    {
+      "ending_id": "N-END-E4",
+      "predicate_signature": "ending_commit == 'N-END-E4' && arc_lock_5",
+      "emotional_epilogue": "At N-END-E4, the surviving ledger seals with its distinct human cost remembered by those left behind."
+    },
+    {
+      "ending_id": "N-END-SOLO",
+      "predicate_signature": "ending_commit == 'N-END-SOLO' && arc_lock_6",
+      "emotional_epilogue": "At N-END-SOLO, the surviving ledger seals with its distinct human cost remembered by those left behind."
+    },
+    {
+      "ending_id": "N-END-STALEMATE",
+      "predicate_signature": "ending_commit == 'N-END-STALEMATE' && arc_lock_7",
+      "emotional_epilogue": "At N-END-STALEMATE, the surviving ledger seals with its distinct human cost remembered by those left behind."
+    }
+  ]
+}

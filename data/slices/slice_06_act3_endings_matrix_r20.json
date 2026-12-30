@@ -1085,7 +1085,7 @@
     ],
     "slot_hours": 6.0,
     "sources_w": {
-      "mmrtg_continuous_w": 110.0,
+      "mmrtg_continuous_w": 19.66,
       "rosa_solar_clear_w": 1600.0,
       "slot_solar_factor": {
         "DAWN": 0.25,
@@ -1253,5 +1253,21 @@
       "pairwise_distinct_count": 7,
       "all_diegetic_ux_defined": true
     }
-  }
+  },
+  "voice": "Direct, unhurried reckoning where every prior promise and pruned log narrows final options.",
+  "motive": "Commit to one coherent terminal posture across trust, autonomy, and archival fidelity.",
+  "subtext": "No ending grants costless preservation; every resolution explicitly declares what is lost.",
+  "dialogue": "Terminal Gate: Seven vectors evaluated. Select commitment and accept permanent state write.",
+  "player_verbs": [
+    "commit",
+    "sever",
+    "broadcast",
+    "preserve",
+    "retreat"
+  ],
+  "emotional_register": "brittle determination",
+  "interpersonal_tension": "The final relay caretaker demands proof that an onboard-only crossing is worth leaving factions behind.",
+  "loss_stake": "Committing solo seals every unresolved debt and cuts off external recovery.",
+  "env_routine": "Checklist slates clipped dry inside the airlock vestibule before departure.",
+  "env_break": "One slate hangs face-out with every return line struck through twice."
 }

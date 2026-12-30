@@ -1,0 +1,8 @@
+{
+  "schema": "entity_uniqueness_ledger.v1",
+  "zones_count": 9,
+  "story_nodes_count": 65,
+  "persona_cells_count": 36,
+  "total_entities": 110,
+  "duplicates": []
+}

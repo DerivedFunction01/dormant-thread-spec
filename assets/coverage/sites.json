@@ -1,4 +1,275 @@
 {
   "class_id": "sites",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "site_archetype": "RUIN",
+        "occupancy_state": "ABANDONED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "RUIN",
+        "occupancy_state": "SEASONAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "RUIN",
+        "occupancy_state": "CONTESTED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "RUIN",
+        "occupancy_state": "ACTIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "RUIN",
+        "occupancy_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CAMP",
+        "occupancy_state": "ABANDONED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CAMP",
+        "occupancy_state": "SEASONAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CAMP",
+        "occupancy_state": "CONTESTED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CAMP",
+        "occupancy_state": "ACTIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CAMP",
+        "occupancy_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OUTPOST",
+        "occupancy_state": "ABANDONED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OUTPOST",
+        "occupancy_state": "SEASONAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OUTPOST",
+        "occupancy_state": "CONTESTED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OUTPOST",
+        "occupancy_state": "ACTIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OUTPOST",
+        "occupancy_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CACHE",
+        "occupancy_state": "ABANDONED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CACHE",
+        "occupancy_state": "SEASONAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CACHE",
+        "occupancy_state": "CONTESTED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CACHE",
+        "occupancy_state": "ACTIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "CACHE",
+        "occupancy_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "LANDMARK",
+        "occupancy_state": "ABANDONED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "LANDMARK",
+        "occupancy_state": "SEASONAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "LANDMARK",
+        "occupancy_state": "CONTESTED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "LANDMARK",
+        "occupancy_state": "ACTIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "LANDMARK",
+        "occupancy_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OPEN_FORM_EXT",
+        "occupancy_state": "ABANDONED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OPEN_FORM_EXT",
+        "occupancy_state": "SEASONAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OPEN_FORM_EXT",
+        "occupancy_state": "CONTESTED"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OPEN_FORM_EXT",
+        "occupancy_state": "ACTIVE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "site_archetype": "OPEN_FORM_EXT",
+        "occupancy_state": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

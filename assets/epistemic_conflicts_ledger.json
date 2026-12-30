@@ -1,0 +1,40 @@
+{
+  "conflicts": [
+    {
+      "id": "EC-01",
+      "storyline_node": "N-A1-01",
+      "claim_topic": "Cause of relay mast voltage collapse",
+      "source_a": "Official launch log cites transient storm surge.",
+      "source_b": "Wren's pocket slate records manual breaker drop before stormfront.",
+      "narrator_bias": "Launch log minimizes operator error to protect command standing.",
+      "physical_corroboration": "Manual throw latch shows bright tool scoring without arc charring."
+    },
+    {
+      "id": "EC-02",
+      "storyline_node": "N-A1-05",
+      "claim_topic": "Reason cycle fourteen archive was erased",
+      "source_a": "Corin claims corruption forced automated purge.",
+      "source_b": "Parity checksum fragment proves clean read status prior to wipe.",
+      "narrator_bias": "Corin frames censorship as mercy to preserve crew morale.",
+      "physical_corroboration": "Drive sleeve bears a sheared brass lock pin matching Corin's kit."
+    },
+    {
+      "id": "EC-03",
+      "storyline_node": "N-A1-06",
+      "claim_topic": "Reserve cell depletion prior to winter window",
+      "source_a": "Dara attributes shortfall to leaky cold-weather seals.",
+      "source_b": "Beacon meter log records sustained outbound heater draw.",
+      "narrator_bias": "Dara protects local shelter rationing from outside audit.",
+      "physical_corroboration": "Fresh copper shims bridge the beacon bus bar."
+    },
+    {
+      "id": "EC-04",
+      "storyline_node": "N-S1-01",
+      "claim_topic": "Ownership of the twin echo callsign",
+      "source_a": "Surface crew report insists echo is atmospheric bounce.",
+      "source_b": "Four-second phase lag exceeds round-trip atmospheric reflection bounds.",
+      "narrator_bias": "Surface crew rejects active-mirror hypothesis to avoid recall risk.",
+      "physical_corroboration": "Timestamped checksum salt differs from surface transmitter seed."
+    }
+  ]
+}

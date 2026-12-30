@@ -1,4 +1,437 @@
 {
   "class_id": "personas",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "disposition": "PRAGMATIC",
+        "role_archetype": "SCOUT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:PRAGMATIC:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:PRAGMATIC:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:PRAGMATIC:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "PRAGMATIC",
+        "role_archetype": "ARTISAN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:PRAGMATIC:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:PRAGMATIC:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:PRAGMATIC:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "PRAGMATIC",
+        "role_archetype": "MEDIATOR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:PRAGMATIC:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:PRAGMATIC:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:PRAGMATIC:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "PRAGMATIC",
+        "role_archetype": "STEWARD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:PRAGMATIC:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:PRAGMATIC:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:PRAGMATIC:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "PRAGMATIC",
+        "role_archetype": "SCHOLAR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:PRAGMATIC:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:PRAGMATIC:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:PRAGMATIC:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "PRAGMATIC",
+        "role_archetype": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:PRAGMATIC:OPEN_FORM_EXT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:PRAGMATIC:OPEN_FORM_EXT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:PRAGMATIC:OPEN_FORM_EXT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CAUTIOUS",
+        "role_archetype": "SCOUT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CAUTIOUS:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CAUTIOUS:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CAUTIOUS:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CAUTIOUS",
+        "role_archetype": "ARTISAN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CAUTIOUS:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CAUTIOUS:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CAUTIOUS:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CAUTIOUS",
+        "role_archetype": "MEDIATOR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CAUTIOUS:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CAUTIOUS:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CAUTIOUS:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CAUTIOUS",
+        "role_archetype": "STEWARD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CAUTIOUS:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CAUTIOUS:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CAUTIOUS:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CAUTIOUS",
+        "role_archetype": "SCHOLAR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CAUTIOUS:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CAUTIOUS:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CAUTIOUS:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CAUTIOUS",
+        "role_archetype": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CAUTIOUS:OPEN_FORM_EXT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CAUTIOUS:OPEN_FORM_EXT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CAUTIOUS:OPEN_FORM_EXT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CURIOUS",
+        "role_archetype": "SCOUT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CURIOUS:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CURIOUS:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CURIOUS:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CURIOUS",
+        "role_archetype": "ARTISAN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CURIOUS:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CURIOUS:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CURIOUS:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CURIOUS",
+        "role_archetype": "MEDIATOR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CURIOUS:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CURIOUS:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CURIOUS:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CURIOUS",
+        "role_archetype": "STEWARD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CURIOUS:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CURIOUS:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CURIOUS:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CURIOUS",
+        "role_archetype": "SCHOLAR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CURIOUS:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CURIOUS:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CURIOUS:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "CURIOUS",
+        "role_archetype": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:CURIOUS:OPEN_FORM_EXT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:CURIOUS:OPEN_FORM_EXT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:CURIOUS:OPEN_FORM_EXT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "DEFENSIVE",
+        "role_archetype": "SCOUT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:DEFENSIVE:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:DEFENSIVE:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:DEFENSIVE:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "DEFENSIVE",
+        "role_archetype": "ARTISAN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:DEFENSIVE:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:DEFENSIVE:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:DEFENSIVE:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "DEFENSIVE",
+        "role_archetype": "MEDIATOR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:DEFENSIVE:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:DEFENSIVE:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:DEFENSIVE:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "DEFENSIVE",
+        "role_archetype": "STEWARD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:DEFENSIVE:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:DEFENSIVE:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:DEFENSIVE:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "DEFENSIVE",
+        "role_archetype": "SCHOLAR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:DEFENSIVE:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:DEFENSIVE:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:DEFENSIVE:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "DEFENSIVE",
+        "role_archetype": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:DEFENSIVE:OPEN_FORM_EXT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:DEFENSIVE:OPEN_FORM_EXT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:DEFENSIVE:OPEN_FORM_EXT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPPORTUNISTIC",
+        "role_archetype": "SCOUT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPPORTUNISTIC:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPPORTUNISTIC:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPPORTUNISTIC:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPPORTUNISTIC",
+        "role_archetype": "ARTISAN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPPORTUNISTIC:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPPORTUNISTIC:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPPORTUNISTIC:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPPORTUNISTIC",
+        "role_archetype": "MEDIATOR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPPORTUNISTIC:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPPORTUNISTIC:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPPORTUNISTIC:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPPORTUNISTIC",
+        "role_archetype": "STEWARD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPPORTUNISTIC:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPPORTUNISTIC:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPPORTUNISTIC:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPPORTUNISTIC",
+        "role_archetype": "SCHOLAR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPPORTUNISTIC:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPPORTUNISTIC:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPPORTUNISTIC:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPPORTUNISTIC",
+        "role_archetype": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPPORTUNISTIC:OPEN_FORM_EXT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPPORTUNISTIC:OPEN_FORM_EXT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPPORTUNISTIC:OPEN_FORM_EXT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPEN_FORM_EXT",
+        "role_archetype": "SCOUT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPEN_FORM_EXT:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPEN_FORM_EXT:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPEN_FORM_EXT:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPEN_FORM_EXT",
+        "role_archetype": "ARTISAN"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPEN_FORM_EXT:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPEN_FORM_EXT:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPEN_FORM_EXT:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPEN_FORM_EXT",
+        "role_archetype": "MEDIATOR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPEN_FORM_EXT:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPEN_FORM_EXT:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPEN_FORM_EXT:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPEN_FORM_EXT",
+        "role_archetype": "STEWARD"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPEN_FORM_EXT:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPEN_FORM_EXT:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPEN_FORM_EXT:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPEN_FORM_EXT",
+        "role_archetype": "SCHOLAR"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPEN_FORM_EXT:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPEN_FORM_EXT:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPEN_FORM_EXT:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    },
+    {
+      "cell": {
+        "disposition": "OPEN_FORM_EXT",
+        "role_archetype": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0,
+      "offscreen_goal": "mirrored:OPEN_FORM_EXT:OPEN_FORM_EXT via docs/narrative_bible/actor_depth_profiles.md",
+      "contradiction": "mirrored:OPEN_FORM_EXT:OPEN_FORM_EXT tension rule via docs/narrative_bible/actor_depth_profiles.md",
+      "memory_pruning": "mirrored:OPEN_FORM_EXT:OPEN_FORM_EXT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+    }
+  ]
 }

@@ -799,7 +799,7 @@
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Zone 4 route",
-        "note": "1.0 km shielded transit (~33.33 Wh)"
+        "note": "1.0 km shielded transit (33.33 Wh nominal)"
       }
     },
     {

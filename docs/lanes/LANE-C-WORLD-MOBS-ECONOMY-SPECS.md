@@ -102,7 +102,7 @@ Zone 2: Fungal-Overrun Hamlet and Scrub Terraces (Act 1 Mid / First Ruin & Salva
 * Acoustic Reflection: RT60 = 0.45 s in scrub; 1.8 s inside stone cellars (echo multiplies close-range noise cues).
 * Daylight / Weather Shift: Morning fog (hours 05:00 to 09:00) cuts passive optical sightline to 14 m; light mist rain every 3rd day lowers mu by 0.10.
 * Dominant Hazard: Clogged radiator fins from fungal spores, cramped cellar ambushes by Errant Units and Copper-Mites, and falling loose lintels when hydraulic cutters vibrate masonry.
-* Resource Loop: Renewable (biogenic lubricant resin distillable into light machine oil, fibrous gasket cordage, salvageable copper-mite exoskeleton copper dust: ~15 g pure Cu equivalent per hive harvest). Finite (abandoned village forge tools, 3 brass gearboxes, 1 intact cell-separator pack, early glyph tablets).
+* Resource Loop: Renewable (biogenic lubricant resin distillable into light machine oil, fibrous gasket cordage, salvageable copper-mite exoskeleton copper dust: 15 g nominal pure Cu equivalent per hive harvest). Finite (abandoned village forge tools, 3 brass gearboxes, 1 intact cell-separator pack, early glyph tablets).
 Zone 3: Sunken Conduit Ruins and Mana-Seep Vaults (Act 1 Late / High EMI Lab)
 * Act / Gate Requirement: Act 1 Late; IP65+ seal minimum (damp stone condensation); Faraday shielding discipline mandatory.
 * Gravity and Slope Grades: 9.81 m/s^2; mean 5 deg, max 42 deg (stone stairwells and broken aqueduct shafts).
@@ -193,14 +193,14 @@ All archetypes map fantasy biology or ancient engineering directly to real-world
 Archetype 1: Copper-Mite Swarm (Litho-Electrovore Scavenger)
 * Ecological Niche (Delicious in Dungeon): Tiny metallic-shelled detritivores grazing exposed copper wiring, warm Li-ion insulation, and low-voltage trickle leaks inside basalt fissures and damp cellars.
 * Body Mass (kg): 0.18 kg per individual; typical swarm cluster 8 to 24 units (1.4 to 4.3 kg total).
-* Penetration Threshold (J and Obliquity): Chitin-copper carapace ~0.4 mm mild steel equiv; 18 J straight-on (26 J at 45 deg). Vulnerable to blunt crush or low-energy pneumatic blast.
+* Penetration Threshold (J and Obliquity): Chitin-copper carapace 0.4 mm nominal mild steel equiv; 18 J straight-on (26 J at 45 deg). Vulnerable to blunt crush or low-energy pneumatic blast.
 * Locomotion Speed / Climb: 0.9 m/s flat scurry; climbs vertical rough masonry up to 85 deg.
 * Sensory Modalities: EM/current-leak scent (12 m radius for unshielded >15 W bus), thermal (6 m for >30 C surfaces), vibration (4 m); effectively blind (optical range 0.8 m).
 * Attack Impulse (J) and Reach: 4 to 8 J mandible snip per mite (does not dent AR500/Ti-6Al-4V; strips silicone wire jackets and IP54 rubber grommets over 12 to 20 s of uninterrupted contact); reach 0.08 m.
 * Energy / Stamina Cycle: Active foraging 180 s bursts, torpor/digestion 90 s on warm stone.
 * Territorial Trigger: Drawn directly to exposed charging leads, damaged cable harnesses, or hot parked packs (>38 C) in Zones 0, 1, 2.
 * Non-Lethal Deterrence / Avoidance Verb: Faraday shutdown/sleep mode drops EM scent below threshold; deploy sacrificial 5 W decoy heater/coil 10 m away; high-frequency 40 kHz piezo chirp scatters swarm for 45 s.
-* Ecological Drop / Salvage: Scavenged swarm shells yield ~15 g copper dust per cluster (renewable across nest respawn every 5 in-game days) + 0.05 kg insulating wax.
+* Ecological Drop / Salvage: Scavenged swarm shells yield 15 g nominal copper dust per cluster (renewable across nest respawn every 5 in-game days) + 0.05 kg insulating wax.
 * Deterministic Counter-Adaptation Rule (No LLM): Track swarm_bait_count (int). After 2 consecutive piezo chirps or heater decoys in the same nest sector, swarm desensitizes (bait_threshold doubles for 48 hr) and routes a flanking group directly along ground power cables toward the base dock.
 Archetype 2: Silt-Back Beetle (Armored Detritivore)
 * Ecological Niche: Large boulder-mimicking grazer feeding on mineral algae and lichen across Zones 1 and 2; neutral until cornered or blocking narrow ledges.
@@ -351,7 +351,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 * Stage 5: Return Leg and Emergency Margin Check (1.6 km back to Zone 0, net -8 deg grade)
 
 
-   * Duration: 32 min (heavier 51.3 kg payload slows speed ~10%)
+   * Duration: 32 min (heavier 51.3 kg payload slows speed 10% nominal)
    * Energy (Wh): -74.2 Wh (eccentric legged downhill braking at C_rr_brake = 0.08 per CANONICAL-CONSTANTS-AND-ZONE-LOCK Section 2.4; 51.3 kg total chassis+load at -8 deg, v = 0.99 m/s, 1.6 km; supersedes legacy -88 Wh estimate which omitted negative-work braking dissipation. Note: 13.44 kg added cargo approaches the 14.0 kg burst overload cap and triggers 6.95x+ I^2R thermal throttle within 90 s).
    * Thermal Delta (C / W): Core stabilizes down to +38 C in open dusk air (if night drops to 0 C, pack loses 12% usable capacity margin = 496 Wh effective cap).
    * Mass / Payload (kg): Carried within locked burst cap (47.8 kg unshielded / 51.86 kg shielded max gross; 51.3 kg reference represents shielded 37.86 kg + 13.44 kg burst). (Note: towing a wrecked 60.1 kg ANYmal X chassis up 20 deg loose scree at C_rr = 0.22 requires exactly 323.5 N per CANONICAL-CONSTANTS-AND-ZONE-LOCK Section 2.2 and Lane A v3; impossible for 33.8 kg / 37.86 kg Spot without winch, subagent assist, or field disassembly.)
@@ -372,7 +372,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 * Early Act 1 (Prime Body 33.8 kg, Electric-Only Baseline, Zones 0 to 1)
 
 
-   * Energy Pool (Wh): 564 Wh pack (usable 496 Wh at 0 C); MMRTG 35-yr decayed floor 19.66 W NASA (472.0 Wh/day) / 45.35 W eMMRTG (1,088.3 Wh/day) [110 W was t = 0.0 yr BOL only] + 1x deployable solar mat (120 W peak). Sortie cap ~2.6 km round-trip safe radius.
+   * Energy Pool (Wh): 564 Wh pack (usable 496 Wh at 0 C); MMRTG 35-yr decayed floor 19.66 W NASA (472.0 Wh/day) / 45.35 W eMMRTG (1,088.3 Wh/day) [110 W was t = 0.0 yr BOL only] + 1x deployable solar mat (120 W peak). Sortie cap 2.6 km nominal round-trip safe radius.
    * Thermal Headroom (C / W): Ambient -4 C to +31 C; safe chassis limit 65 C throttle / 85 C halt; passive radiator max rejection 55 W. Compute slots (Citizen Sleeper bandwidth): 4 healthy slots/cycle (-1 slot per 8 C above 65 C or per damaged core chip).
    * Spare Actuators / Mass (kg): 8.0 kg continuous safe payload at 9.81 m/s^2 (14.0 kg short-burst overload cap; 33.8 kg unshielded / 37.86 kg shielded dry mass); starting pod bank: 1 spare hip actuator (2.8 kg), 2 spare IP54 seal kits (0.4 kg), 6 m copper wire (0.5 kg), 1x spare_bodies_alive (if standard mode; 0 in Hardcore).
    * Data / Log Storage (MB): 64 MB local disk; pod archive 10 GB (10 GB active Zone 0 Pod working archive (Day-0 boot); 8 TB deep cold-storage mission vault mounts read-only after Act 2+ power-bus restoration; see Sec 4.6); electric radio 4 kbps text-only telemetry (no imagery).
@@ -382,7 +382,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 * Late Act 1 (Upgraded Prime Body or Restored ANYmal X-class 60.1 kg, IP67, Zones 2 to 4)
 
 
-   * Energy Pool (Wh): 932.4 Wh pack (ANYmal X class) or dual-packed Spot (1,128 Wh); pod recharge upgrades to 19.66 W NASA (45.35 W eMMRTG) 35-yr decayed MMRTG + 400 W solar array (+65 W geothermal tap while anchored in Zone 4). Safe radius ~4.8 km round-trip.
+   * Energy Pool (Wh): 932.4 Wh pack (ANYmal X class) or dual-packed Spot (1,128 Wh); pod recharge upgrades to 19.66 W NASA (45.35 W eMMRTG) 35-yr decayed MMRTG + 400 W solar array (+65 W geothermal tap while anchored in Zone 4). Safe radius 4.8 km nominal round-trip.
    * Thermal Headroom (C / W): Zone 3 cool stability (+10 C) vs. Zone 4 vent spikes (+75 C to +135 C); upgraded liquid-assisted cold plate rejects 110 W; throttle threshold 68 C. Compute slots: 5 slots/cycle (drops to 3 during vent overheat or corrupted bank).
    * Spare Actuators / Mass (kg): 15 to 20 kg payload (ANYmal) or 40 kg walking payload (if B2 restored); bank must track finite copper wire, lubricants, optical glass, and cell separators.
    * Data / Log Storage (MB): 256 MB local disk; electric relay hops extend text vitals to 3.5 km (3 hops max before noise floor). First optional mana relay unlocks deep telemetry at 0.005 bit-flip/s corruption risk.
@@ -412,7 +412,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 
 
    * Pod MMRTG 35-yr decayed floor emits 19.66 W continuous NASA conservative (472.0 Wh/day) or 45.35 W eMMRTG optimistic (1,088.3 Wh/day) independent of weather, daylight, or ash storms [110 W / 2,640 Wh/day was t = 0.0 yr BOL only]. Mode A Zone 0 outpost bare-sleep watchdog rail (<= 18.0 W, heater OFF; distinct from <= 1.5 W Prime Body MCU watchdog) preserves +1.66 W margin; Mode B (36.00 to 49.25 W with 18.0 W heater) requires Zone 7B geothermal.
-   * Minimum viable Zone 0 to Zone 1 return sortie (Prime Body flat basalt, 1.0 km round-trip, C_rr = 0.14, eta = 0.52, P_av = 22 W, v = 1.1 m/s) costs 30.4 Wh unshielded (33.8 kg) / 33.3 Wh shielded (37.86 kg) (6.4% unshielded / 7.1% shielded of the 472.0 Wh/day 35-yr decayed NASA MMRTG floor; <1.3% was against obsolete 2,640 Wh/day BOL output; exact Python check supersedes prior ~62 Wh hand estimate).
+   * Minimum viable Zone 0 to Zone 1 return sortie (Prime Body flat basalt, 1.0 km round-trip, C_rr = 0.14, eta = 0.52, P_av = 22 W, v = 1.1 m/s) costs 30.4 Wh unshielded (33.8 kg) / 33.3 Wh shielded (37.86 kg) (6.4% unshielded / 7.1% shielded of the 472.0 Wh/day 35-yr decayed NASA MMRTG floor; <1.3% was against obsolete 2,640 Wh/day BOL output; exact Python check supersedes prior 62 Wh nominal hand estimate).
    * Therefore, even if solar panels break and the player returns on 1% charge with zero spare cells, resting 16.6 minutes (unshielded) or 18.2 minutes (shielded) at the pod guarantees full energy for a minimal salvage sortie. Inescapable 0 Wh soft-lock is mathematically impossible at the pod. [SUPERSEDED by Sec 4.6 / L563 (SYS-LC-P1-01, XL-02): The 16.6/18.2-minute recovery proof assumed an obsolete 0 W Pod idle draw (and historical P_av = 22 W). Reconciled Zone 0 overnight deficit uses the 35-year decayed MMRTG floor (19.66 W NASA conservative / 45.35 W eMMRTG optimistic; 110 W was t = 0.0 yr BOL only) vs 180 W Pod full-active draw, with Mode A Zone 0 outpost bare-sleep watchdog rail <= 18.0 W (+1.66 W margin on 19.66 W; distinct from <= 1.5 W Prime Body MCU watchdog) and recalibrated avionics P_av = 12.5 W (27.95 Wh/km unshielded / 30.93 Wh/km shielded); see PowerThermalSpec in dormant_thread_ssot.py.]
 
 
@@ -470,7 +470,7 @@ Archetype 9: Corruption-Thread Parasite / Harmonic Weaver (Act 3 Threat Vector)
 1. Risk C-CRIT-1 (MITIGATED in v2, awaiting :50 verification): Zone 7B sheltered geothermal tap upgraded from 40 W to 80 W continuous minimum (37 to 47 W net charge above idle+heater load) and paired with the Act 3 Emergency Abort / Scuttle beacon-eject rule (<=5% Wh) to prevent inescapable 0 Wh stranded states.
 2. Risk C-CRIT-2 (UNIT SYNCED in v2, awaiting :50 verification): All exposure units updated from ambiguous legacy mU/m^3 / mU-s to MF/m^3 / MF-s (separate from energy 1 MU = 1.0 J), distinguishing HF E-field Faraday shielding (400 MHz to 40 GHz) from LF induction coil liners (50 Hz to 1 kHz mu-metal/ferrite).
 3. Risk C-CRIT-3 (P1 Potential - Counter-Adaptation Clarity): Without runtime LLM prose, how does the player visually/diagnostically read that a Copper-Mite swarm desensitized to piezo chirps or that a Ruin Sentinel flipped from plate pattern A to B? Lane D/E must pair these deterministic counters with crisp world/diagnostic readouts.
-4. Risk C-CRIT-4 (P1 Potential - Renewable vs. Finite Balancing): Copper-mite hives respawn every 5 days yielding ~15 g copper dust per cluster; verify that smelting/refining 1 m of repaired wire (~80 to 120 g Cu) does not degenerate into tedious grind while still preventing permanent Act 1 soft-lock.
+4. Risk C-CRIT-4 (P1 Potential - Renewable vs. Finite Balancing): Copper-mite hives respawn every 5 days yielding 15 g nominal copper dust per cluster; verify that smelting/refining 1 m of repaired wire (80 to 120 g nominal Cu) does not degenerate into tedious grind while still preventing permanent Act 1 soft-lock.
 5. Risk C-CRIT-5 (P2 - Towing Edge Case on Steep Slopes): Verify exact pulley/block-and-tackle friction losses (typically 10% per sheave) when recovering a downed 60 kg ANYmal chassis from Zone 3's 42 deg granite stairs.
 4.4 Interface-Form Compatibility Tokens (DT-DISC-L03)
 To prevent universal frictionless cross-fitting of scavenged power, coolant, and gas consumables across mismatched chassis generations, every critical life-support and power consumable declares two deterministic enum tokens ([Owner Determination, DT-DISC-L03: pre-code interface constraint schema, zero runtime LLM]):
@@ -703,7 +703,7 @@ Revision Note (v7, 2026-12-25, :25 Cluster C1 Fixer Tick): Addresses DT-WORLD-SI
 8.1 Ridge Stalker Canonical Lock & Dynamic State Machine (DT-WORLD-SIM-02, P1, Ref B-09)
 Reconciles the armor penetration and warning-stage mismatch between LANE-C v6 and LANE-J v6 and replaces any static permanent boundary lock with a living-world entity state machine driven deterministically on macro_world_tick (shared non-privileged actor schema per G-LIVING-WORLD-01):
 * Canonical Armor Penetration Thresholds (3,400 kg adult):
-   * Dorsal / frontal mineralized scales (~8 mm+ AR500-equiv): E_pen_normal = 2,500 J straight-on (3,535 J at 45 deg oblique). Strictly unbreachable by single-hit Act 1 player tools (max Furukawa breaker 1,356 J).
+   * Dorsal / frontal mineralized scales (8 mm+ nominal AR500-equiv): E_pen_normal = 2,500 J straight-on (3,535 J at 45 deg oblique). Strictly unbreachable by single-hit Act 1 player tools (max Furukawa breaker 1,356 J).
    * Exposed ventral joint / eye-slit weak seam: E_pen_weak = 480 J straight-on (679 J at 45 deg oblique). Reconciles prior LANE-J 480 J figure as weak-seam rating rather than dorsal armor.
 * Canonical Warning-Stage Numbering (1-indexed across BOTH LANE-C and LANE-J):
    * Stage 1 (threat_pts 0 to 19, Signs / Baseline): distance > 110 m, claw gouges, rumble, zero pursuit.

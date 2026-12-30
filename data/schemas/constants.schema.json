@@ -187,6 +187,18 @@
         },
         "zone_7b_entry_floor_wh": {
           "type": "number"
+        },
+        "mmrtg_bol_w": {
+          "type": "number"
+        },
+        "mmrtg_35yr_nasa_floor_w": {
+          "type": "number"
+        },
+        "mmrtg_35yr_emmrtg_w": {
+          "type": "number"
+        },
+        "mode_a_bare_sleep_watchdog_max_w": {
+          "type": "number"
         }
       },
       "required": [

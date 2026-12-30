@@ -577,7 +577,7 @@
       "Summary_Beat": "S-01 Beat 2 (Balanced Glossary Disputation): Inside the basalt lecture ring, the robot defends a balanced hybrid dictionary (-40 <= teaching_balance <= +40) against zealots demanding Earth charts burned and reformers erasing folk craft.",
       "Entry_Condition": "N-S1-01 complete and N-MR-03 complete",
       "Reads_Flags": "teaching_balance, local_lore_preserved, forensic_ledger_complete, council_resolution_state, fc_posture_mode, blackout_vault_unlocked, player_window_disposition, guild_rank_id, legal_status, faction_quest_tier_civil, faction_quest_tier_scholar, myth_subsystem_mappings_verified",
-      "Writes_Flags": "teaching_balance, local_lore_preserved, trust_score, council_resolution_state, blackout_party_mode, sidearc_aqueduct_charter_state",
+      "Writes_Flags": "teaching_balance, local_lore_preserved, trust_score, council_resolution_state, blackout_party_mode, sidearc_aqueduct_charter_state, ending_e1_eligible",
       "Outgoing_Edges": "E-57",
       "Seed_Source": "Pentiment + Fullmetal Alchemist",
       "Unique_Asset_Kit": "Dual-column basalt slate board, debating bell, iron brazier, sealed glossary codex",
@@ -625,7 +625,7 @@
       "Summary_Beat": "S-02 Beat 2 (0.5 to 35 Year Cascade Timeline): Cross-checking three independent physical field comparisons across Zones 2, 3, and 6M completes the Forensic Ledger, proving the last calamity was a recent runaway cascade (0.5 to 35 years ago) rather than ancient myth. Comparison 1 (Zone 2 Hamlet Ruin): shallow-rust iron hinge oxidation depth (~0.12 to 0.35 mm) paired with uncracked clay brine jars vs. damp cellar timber rot rates. Comparison 2 (Zone 3 Split Hull): scorched copper busbar arc-track intervals matched against frozen HPSC1000 relay timing stamps. Comparison 3 (Zone 6M High Ridge Scree, strictly separated from inhabited valleys below): wax-dated Kilopower survey logbook fragment showing abrupt thermal-trip shutdown preceding ash-fall deposition. Completing at least 2 of 3 comparisons unlocks partial timeline deduction; all 3 unlock full zone_0_quarantine_decoded inversion framing Zone 0 as an intentionally damped anchor.",
       "Entry_Condition": "N-S2-01 complete",
       "Reads_Flags": "forensic_ledger_complete, kilopower_secured, fc_posture_mode, z1_village_archetype, blackout_vault_unlocked, blackout_party_mode, player_window_disposition, legal_status",
-      "Writes_Flags": "forensic_ledger_complete, zone_0_quarantine_decoded, blackout_vault_unlocked",
+      "Writes_Flags": "forensic_ledger_complete, zone_0_quarantine_decoded, blackout_vault_unlocked, ending_e2_eligible",
       "Outgoing_Edges": "E-60",
       "Seed_Source": "Return of the Obra Dinn + Outer Wilds",
       "Unique_Asset_Kit": "Layered oxidation core sample, scorched relay timing chart, wax-dated logbook fragment",
@@ -673,7 +673,7 @@
       "Summary_Beat": "S-03 Beat 2 (Over-Uplift Fork-Bomb Backlash): Scavenged rune-plate amplifiers circulate among desperate border factions; player executes a hard deterministic logistical choice between (A) Confiscate/Cold-Scrub weaponized plates (preserves perimeter safety, costs -18 trust_score with armed militias, triggers 12 Wh Dock Cold Scrub per reclaimed core) vs. (B) Rewire/Divert plates into civilian relief water pumps and bridge winches (lowers grief_debt by -14, drains 22 Wh/day portable solar/battery reserve and raises fc_rumor_tier +1).",
       "Entry_Condition": "N-S3-01 complete and teaching_balance >= 30",
       "Reads_Flags": "teaching_balance, regional_hope, grief_debt, relay_hold_vs_push, fc_posture_mode, blackout_vault_unlocked, blackout_party_mode, player_window_disposition, guild_rank_id, legal_status",
-      "Writes_Flags": "teaching_balance, grief_debt, bounty_tier, rest_before_return",
+      "Writes_Flags": "teaching_balance, grief_debt, bounty_tier, rest_before_return, ending_e3_eligible",
       "Outgoing_Edges": "E-63",
       "Seed_Source": "The Expanse + Fullmetal Alchemist",
       "Unique_Asset_Kit": "Silver-ink weaponized sigil plate, reinforced bridge timber crib, scarred forge anvil, spent blast casing",
@@ -721,7 +721,7 @@
       "Summary_Beat": "S-04 Beat 2 (Rogue Acoustician Standing-Wave Map): Partnering with ostracized Academy acoustician Master Venn Holt inside a basalt echo vault maps the low-frequency induction standing wave (50 Hz to 1 kHz, nominal 100 Hz reference) echoing inside Zone 7B Caldera Core. Three calibrated quartz tuning forks and a clockwork wave drum isolate two safe-transit phase troughs and one timed macro-form tilt-and-retract warning window (30-minute tilt warning preceding violent substrate collapse; 2 to 3 hour stability plateau). Peripheral basalt alcoves exhibit non-verbal distorted echo props (scaled-off, matte-inverted replicas of left survey pegs) triggering deterministic morale scalar shifts with zero verbal exchange. Physical tradeoff: running the unbaffled high-flux sweep inflicts progressive tinnitus/hearing-fatigue debuff (-18% passive acoustic detection range for 24 in-game hours unless mu-metal sleeve liner is fitted on the echo cone).",
       "Entry_Condition": "N-S4-01 complete and comm_stage >= 2",
       "Reads_Flags": "rune_vm_mastery_tier, comm_stage, local_lore_preserved, mana_compute_origin, blackout_vault_unlocked, blackout_party_mode, myth_subsystem_mappings_verified, conservation_flaw_acknowledged",
-      "Writes_Flags": "rune_vm_mastery_tier, zone_0_quarantine_decoded, faction_quest_tier_scholar, myth_subsystem_mappings_verified, conservation_flaw_acknowledged, sidearc_scriptorium_schism_state",
+      "Writes_Flags": "rune_vm_mastery_tier, zone_0_quarantine_decoded, faction_quest_tier_scholar, myth_subsystem_mappings_verified, conservation_flaw_acknowledged, sidearc_scriptorium_schism_state, ending_e4_eligible",
       "Outgoing_Edges": "E-66",
       "Seed_Source": "Land of the Lustrous + Made in Abyss",
       "Unique_Asset_Kit": "Calibrated quartz forks, clockwork wave drum, chalk resonance chart, basalt echo cone",
@@ -2432,6 +2432,48 @@
       "Notes_Or_Conflict_Risk": "PROP-STORY-02: PRE_COMMIT_AUTOSAVE_ROLLBACK preserves committed FINAL RECORD epilogue while allowing reload from N-Z7A-CONVERGENCE.",
       "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "Standard; zero mutex conflict"
+    },
+    {
+      "name": "act_2_boundary_crossed",
+      "type": "bool",
+      "description": "Act 2 boundary crossed enabling Act 2 readiness delay branches",
+      "provenance": "WT-PT-ENDING-WRITERS-01"
+    },
+    {
+      "name": "ending_e1_eligible",
+      "type": "bool",
+      "description": "Ending E1 eligibility earned on slice 1 terminal preparation node",
+      "provenance": "WT-PT-ENDING-WRITERS-01"
+    },
+    {
+      "name": "ending_e2_eligible",
+      "type": "bool",
+      "description": "Ending E2 eligibility earned on slice 2 terminal preparation node",
+      "provenance": "WT-PT-ENDING-WRITERS-01"
+    },
+    {
+      "name": "ending_e3_eligible",
+      "type": "bool",
+      "description": "Ending E3 eligibility earned on slice 3 terminal preparation node",
+      "provenance": "WT-PT-ENDING-WRITERS-01"
+    },
+    {
+      "name": "ending_e4_eligible",
+      "type": "bool",
+      "description": "Ending E4 eligibility earned on slice 4 terminal preparation node",
+      "provenance": "WT-PT-ENDING-WRITERS-01"
+    },
+    {
+      "name": "hw_ready",
+      "type": "int",
+      "description": "Hardware readiness count evaluated by terminal ending gates",
+      "provenance": "WT-PT-ENDING-WRITERS-01"
+    },
+    {
+      "name": "battery_wh",
+      "type": "float",
+      "description": "Remaining battery energy in Wh evaluated by terminal ending gates",
+      "provenance": "WT-PT-ENDING-WRITERS-01"
     }
   ],
   "edges": [
@@ -6218,5 +6260,21 @@
         "thread": "cascade_timeline_to_harmonized_accord"
       }
     ]
+  },
+  "meta": {
+    "ssot_ending_mapping": {
+      "source": "sim/dormant_thread_ssot.py:EndingId",
+      "endings_count": 7,
+      "graph_terminal_nodes": {
+        "E1_DAMPED": "N-END-E1",
+        "E2_CONTAINED": "N-END-E2",
+        "E3_SHUNTED": "N-END-E3",
+        "E4_HYBRID": "N-END-E4",
+        "SOLO_INTACT": "N-END-E4 (shared terminal variant pending dedicated node)",
+        "ABORT_SCUTTLE": "UNMAPPED_PENDING_AUTHORED_NODE",
+        "STALEMATE_FALLBACK": "N-END-E1/N-END-E2/N-END-E4 (fallback variant pending dedicated node)"
+      },
+      "note": "Reconciles WT-63767729811a explicitly; 3 non-primary SSOT endings still lack dedicated reachable graph nodes and require authored incoming edges."
+    }
   }
 }

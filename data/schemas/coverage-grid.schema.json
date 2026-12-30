@@ -1,65 +1,77 @@
 {
- "$schema": "https://json-schema.org/draft/2020-12/schema",
- "additionalProperties": false,
- "description": "One grid per open class, owned as assets/coverage/<class_id>.json, maintained by the World-Merger role. Cells are the cross product of the class dimension register's axes.",
- "properties": {
-  "cells": {
-   "items": {
-    "additionalProperties": false,
-    "properties": {
-     "cell": {
-      "description": "Axis value assignment naming the cell.",
-      "type": "object"
-     },
-     "last_candidate_round": {
-      "type": [
-       "integer",
-       "null"
-      ]
-     },
-     "quality_sum": {
-      "type": "number"
-     },
-     "state": {
-      "description": "Mirrors coverage_cell_state in enums/vocabularies.json, the owner.",
-      "enum": [
-       "empty",
-       "thin",
-       "covered"
-      ]
-     }
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "One grid per open class, owned as assets/coverage/<class_id>.json, maintained by the World-Merger role. Cells are the cross product of the class dimension register's axes.",
+  "properties": {
+    "cells": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "cell": {
+            "description": "Axis value assignment naming the cell.",
+            "type": "object"
+          },
+          "last_candidate_round": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "quality_sum": {
+            "type": "number"
+          },
+          "state": {
+            "description": "Mirrors coverage_cell_state in enums/vocabularies.json, the owner.",
+            "enum": [
+              "empty",
+              "thin",
+              "covered"
+            ]
+          },
+          "offscreen_goal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contradiction": {
+            "type": "string",
+            "minLength": 1
+          },
+          "memory_pruning": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "cell",
+          "state",
+          "quality_sum"
+        ],
+        "type": "object"
+      },
+      "type": "array"
     },
-    "required": [
-     "cell",
-     "state",
-     "quality_sum"
-    ],
-    "type": "object"
-   },
-   "type": "array"
+    "class_id": {
+      "type": "string"
+    }
   },
-  "class_id": {
-   "type": "string"
-  }
- },
- "required": [
-  "class_id",
-  "cells"
- ],
- "title": "Coverage grid",
- "type": "object",
- "x-completeness": {
-  "status": "derived_exhaustive",
-  "inputs": "the class dimension register"
- },
- "x-extension": {
-  "policy": "closed",
-  "anticipated": [
-   "cell state values if the quality model grows"
+  "required": [
+    "class_id",
+    "cells"
   ],
-  "reader_tolerance": "ignore_unknown_keys"
- },
- "x-owner": "World-Merger role",
- "x-joins": "Dimension registers (derived from them); round ledger (quality sums are telemetry over it)",
- "x-independent_challenge": "Coverage grid audit at the founding gate, by the Verifier"
+  "title": "Coverage grid",
+  "type": "object",
+  "x-completeness": {
+    "status": "derived_exhaustive",
+    "inputs": "the class dimension register"
+  },
+  "x-extension": {
+    "policy": "closed",
+    "anticipated": [
+      "cell state values if the quality model grows"
+    ],
+    "reader_tolerance": "ignore_unknown_keys"
+  },
+  "x-owner": "World-Merger role",
+  "x-joins": "Dimension registers (derived from them); round ledger (quality sums are telemetry over it)",
+  "x-independent_challenge": "Coverage grid audit at the founding gate, by the Verifier"
 }

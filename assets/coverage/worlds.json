@@ -1,4 +1,275 @@
 {
   "class_id": "worlds",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "climate_band": "FROZEN",
+        "habitable_index": "HOSTILE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "FROZEN",
+        "habitable_index": "MARGINAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "FROZEN",
+        "habitable_index": "WORKABLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "FROZEN",
+        "habitable_index": "RICH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "FROZEN",
+        "habitable_index": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TEMPERATE",
+        "habitable_index": "HOSTILE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TEMPERATE",
+        "habitable_index": "MARGINAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TEMPERATE",
+        "habitable_index": "WORKABLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TEMPERATE",
+        "habitable_index": "RICH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TEMPERATE",
+        "habitable_index": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "ARID",
+        "habitable_index": "HOSTILE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "ARID",
+        "habitable_index": "MARGINAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "ARID",
+        "habitable_index": "WORKABLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "ARID",
+        "habitable_index": "RICH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "ARID",
+        "habitable_index": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TROPICAL",
+        "habitable_index": "HOSTILE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TROPICAL",
+        "habitable_index": "MARGINAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TROPICAL",
+        "habitable_index": "WORKABLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TROPICAL",
+        "habitable_index": "RICH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "TROPICAL",
+        "habitable_index": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "VOLCANIC",
+        "habitable_index": "HOSTILE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "VOLCANIC",
+        "habitable_index": "MARGINAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "VOLCANIC",
+        "habitable_index": "WORKABLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "VOLCANIC",
+        "habitable_index": "RICH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "VOLCANIC",
+        "habitable_index": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "OPEN_FORM_EXT",
+        "habitable_index": "HOSTILE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "OPEN_FORM_EXT",
+        "habitable_index": "MARGINAL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "OPEN_FORM_EXT",
+        "habitable_index": "WORKABLE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "OPEN_FORM_EXT",
+        "habitable_index": "RICH"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "climate_band": "OPEN_FORM_EXT",
+        "habitable_index": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

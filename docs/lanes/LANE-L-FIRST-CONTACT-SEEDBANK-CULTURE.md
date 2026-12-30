@@ -870,10 +870,30 @@ Section: PROP-CHK-09 (Competing-Ideology Book Coverage Floor Audit and Cross-Doc
 1. Competing-Ideology Book Coverage Floor (BOOK-01..BOOK-08 across Era 0..Era 2)
 * Quantitative Floor: Across the eight canonical ideological books (BOOK-01 through BOOK-08), every historical epoch (Era 0, Era 1, and Era 2) must be represented by at least 3 contradictory ideological accounts. No single faction or orthodoxy may hold an uncontested historical narrative for any epoch.
 * Contradiction Standard: To count toward the floor of 3 accounts per epoch, entries must disagree on at least one verifiable causal dimension (origin cause, stewardship authority, ecological culpability, or technological legitimacy), not merely differ in tone or vocabulary.
-* Epoch Coverage Audit Matrix:
-   * Era 0 (Pre-Contact Baseline / Seedbank Origin): Requires >= 3 distinct books from BOOK-01..BOOK-08 presenting mutually contradictory accounts of origin, stewardship, or culpability.
-   * Era 1 (Early Weir Settlement / Divergence): Requires >= 3 distinct books from BOOK-01..BOOK-08 presenting mutually contradictory accounts of hydro governance, charter authority, or ecological disruption.
-   * Era 2 (Current Marches / Pre-Pod Touchdown Window, aligned to 0.5 to 35.0 standard years elapsed history in LANE-I): Requires >= 3 distinct books from BOOK-01..BOOK-08 presenting mutually contradictory accounts of recent abandonment, salvage rights, or Forbidden Zone 0 risk.
+* Per-Book x Per-Epoch Causal Contradiction Audit Matrix (INTAKE-ADVWORLD-1 Cure: replaces generic rule-echo lines; composition date kept distinct from referenced epoch):
+   * Era 0 (Pre-Contact Baseline / Glassed Bowl & Sky-Artifact Origin): 4 distinct contradictory books (floor >= 3: PASS):
+      * BOOK-01 (Account A, comp. Era 2 Phase B Y-21): attributes Glassed Bowl vitrification/flood to moral unplumb diversion before the Weir-Guild charter; falsified on vitrification physics by basin geometry.
+      * BOOK-03 (Account B, comp. Era 1 late Y-48, recopied Y-29): claims pre-Guild Choir scholars measured the Bowl by mirror/chord before a shattered lens catastrophe; land-claim gloss over-scraped (FP-C1, >= 18 yr back-date).
+      * BOOK-06 (Account C, comp. Era 2 Phase E Y-3): frames the Bowl as an ancestral clan graveyard desecrated by city copper-looters; mythologizes industrial/impact vitrification.
+      * BOOK-08 (Account D heretic, comp. Era 2 Phase E Y-1): names the ZONE_6M_RIDGE_SCREE artifact a benign sky-lamp ("cold to the fingers") predating the First Weir; dangerously contradicted by BOOK-04 blister logs and physical ionizing radiation dosimetry.
+   * Era 1 (Early Weir Settlement / Charter Sovereignty & Hydro Authority): 4 distinct contradictory books (floor >= 3: PASS):
+      * BOOK-01 (Account A, comp. Y-21): asserts uninterrupted Weir-Guild hydro sovereignty and 12-bit copper duty parity (1.2 kg clean copper = 1 SC) from first weir construction.
+      * BOOK-03 (Account B, comp. Y-48 / Y-29): claims Choir ownership predated the Guild's first oak piling and frames Guild copper collection as covenant theft.
+      * BOOK-05 (Account C, comp. Y-25): contests Guild labor stewardship by citing alder-plank corvee wages paid in damp salt bricks and upstream timber claims.
+      * BOOK-07 (Account D, comp. Y-14): rejects both Guild basin-peace claims and Choir literacy primacy, asserting border garrisons bought early settlement survival with spears and salt-ring tolls.
+   * Era 2 (Current Marches / Y-35 to Y-0.5 Pre-Pod Touchdown Window, aligned to LANE-I 0.5 to 35.0 yr): 7 distinct contradictory books (floor >= 3: PASS):
+      * BOOK-01 (Account A, Y-21): blames Y-26 toll discrepancy on upland sinkage; falsified by the +8 cm counterfeit uphill notch on TOWN-05 LM-Z5-TOLL_GATE (FP-C1).
+      * BOOK-02 (Account A bureaucratic, Y-11): codifies the +15% frontier haircut (1.38 kg copper/SC) as standard policy while omitting missing witness signatures (FP-C2, MS-RES-02 Sheet 7).
+      * BOOK-04 (Account B esoteric, Y-34, amended Y-19): documents three ridge expeditions and radiation-blister injuries, labeling the 10 kWe Kilopower wreck a "sacred singing core" under double wax.
+      * BOOK-05 (Account C, Y-25): exposes the counterfeit +8 cm gauge notch and wage-tally discrepancies (FP-C3, MS-RES-03) while exaggerating storm-felled cedar corvee losses.
+      * BOOK-06 (Account C folk, Y-3): records seasonal salt-brick price compression (4 BM winter vs 2 BM Deacon ride) against baseline 1 salt brick = 4 BM = 48 CT.
+      * BOOK-07 (Account D, Y-14) and BOOK-08 (Account D heretic, Y-1): dispute border-raid toll retention (FP-C4 escort check) vs outlaw rejection of copper tax and wax seals.
+* Cross-Lane Entity-Level Audit Parity Verification (zero verbatim rule-echo repetition):
+   * RUIN-01..RUIN-09 in LANE-I Sec PROP-CHK-09: 9/9 distinct entries, each with individual phase, years_elapsed within [0.5, 35.0], distinct weathering patina, distinct forensic-age counter-marker, and act1_sapients = 0.
+   * TOWN-01..TOWN-07 in LANE-I Sec PROP-CHK-09: 7/7 distinct entries, each with a unique civic/hydro/economic/archive functional asset and local monopoly/constraint (zero duplicate strings).
+   * CAMP-01..CAMP-07 in LANE-I Sec PROP-CHK-09: 7/7 distinct entries; ZONE_6M_RIDGE_SCREE locked uninhabited.
+   * BOOK-01..BOOK-08 in LANE-L Sec 3 + matrix above: 8/8 distinct entries mapped to Era 0 (4 books), Era 1 (4 books), and Era 2 (7 books across 4 ideological accounts), all with causal disagreement and physical falsification anchors.
+   * Anti-rubber-stamp ledger note: INTAKE-ADVWORLD-1 transitioned strictly to implemented_unverified (never closed); PROP-CHK-09 remains implemented-unverified pending independent verifier re-audit. Note that upstream autonomous_improvement_loop.json retired the orphaned declared_bounds_worldbuilding_audit entry under UNBLOCK-INST-02.
 2. Cross-Doc Parity Mirror (declared_bounds_worldbuilding_audit)
 * This section mirrors the quantitative bounds declared in LANE-I Section: PROP-CHK-09 and queued for single-writer patch by manager_00_30 into autonomous_improvement_loop.json (retired-drive-doc) under item "declared_bounds_worldbuilding_audit" (against hash 6f8a1b149bd517e3b1ccc4e0269e8dfaec4f2c999971d0e850230f52171d8f32):
    * book_ids_required: ["BOOK-01","BOOK-02","BOOK-03","BOOK-04","BOOK-05","BOOK-06","BOOK-07","BOOK-08"]

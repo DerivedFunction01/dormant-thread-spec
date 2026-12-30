@@ -77,10 +77,10 @@
         "battery_start_wh": "dormant_thread_ssot.py:PowerThermalSpec.battery_start_wh:78",
         "damaged_solar_peak_w": "dormant_thread_ssot.py:PowerThermalSpec.damaged_solar_peak_w:81",
         "p_avionics_nominal_w": "dormant_thread_ssot.py:PowerThermalSpec.p_avionics_nominal_w:82",
-        "mmrtg_continuous_w": "dormant_thread_ssot.py:PowerThermalSpec.mmrtg_continuous_w:85",
+        "mmrtg_continuous_w": "dormant_thread_ssot.py:PowerThermalSpec.mmrtg_continuous_w:98",
         "pod_idle_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_idle_w:86",
-        "pod_night_mild_net_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_mild_net_w:87",
-        "pod_night_cold_net_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:88",
+        "pod_night_mild_net_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_mild_net_w:100",
+        "pod_night_cold_net_w": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:101",
         "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:90",
         "transport_wh_per_km_shielded": "dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_shielded:91",
         "transport_wh_per_km_unshielded": "dormant_thread_ssot.py:PowerThermalSpec.transport_wh_per_km_unshielded:92",
@@ -552,7 +552,7 @@
       ],
       "provenance": {
         "doc_id": "sim/dormant_thread_ssot.py",
-        "location": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:86",
+        "location": "dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:101",
         "note": "Explicit player confirmation guard before committing V-WAIT-NIGHT."
       }
     },
@@ -930,7 +930,7 @@
       "from_scene": "N-A1-01",
       "to_scene": "N-A1-01",
       "slot_cost": 1,
-      "wh_delta": -528.0,
+      "wh_delta": -1070.04,
       "kg_delta": 0.0,
       "db_peak": 12.0,
       "reversible": false,
@@ -957,7 +957,7 @@
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "LANE-K Section: PROP-STORY-01",
-        "note": "SYS-VER-P2-02 clarification: 6 hr NIGHT slot net -88.0 W (-528.0 Wh) clamped strictly to [0.0, 564.0] Wh (dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:96); advances day += 1 and rolls time_slot to DAWN instead of unconditionally pinning NIGHT. Post-wait battery_wh == 0.0 deterministically routes via failure_edge = N-A1-FAIL-BATTERY; post-wait battery_wh > 0.0 stays at N-A1-01."
+        "note": "SYS-VER-P2-02 clarification: 6 hr NIGHT slot net -178.34 W (-1070.04 Wh) clamped strictly to [0.0, 564.0] Wh (dormant_thread_ssot.py:PowerThermalSpec.pod_night_cold_net_w:101); advances day += 1 and rolls time_slot to DAWN instead of unconditionally pinning NIGHT. Post-wait battery_wh == 0.0 deterministically routes via failure_edge = N-A1-FAIL-BATTERY; post-wait battery_wh > 0.0 stays at N-A1-01."
       },
       "battery_clamp_bounds_wh": [
         0.0,
@@ -1244,5 +1244,21 @@
         "diegetic_cue": "Relay mast azimuth and Forbidden Zone 0 boundary marker confirm living polities beyond the ridge with zero sapient actors inside Act 1."
       }
     ]
-  }
+  },
+  "voice": "Clinical diagnostic telemetry colliding with quiet, disoriented wonder during initial awakening.",
+  "motive": "Confirm structural integrity, locate immediate power reserve, and establish local threat posture.",
+  "subtext": "Reassuring status checks mask degraded memory partitions and an unverified mission clock.",
+  "dialogue": "Prime Core: Nominal power at landing reserve. External wind vector logged. No relay handshake detected.",
+  "player_verbs": [
+    "scan",
+    "reroute",
+    "inspect",
+    "conserve",
+    "log"
+  ],
+  "emotional_register": "guarded relief",
+  "interpersonal_tension": "Wren suspects Mira withheld relay failure logs before launch.",
+  "loss_stake": "Leaving the fractured mast unpatched risks losing the sole uplink buffer.",
+  "env_routine": "Tool clips racked left-to-right by torque size above a wiped maintenance bench.",
+  "env_break": "One snapped insulated driver sits wet beside an unsealed junction box cover."
 }

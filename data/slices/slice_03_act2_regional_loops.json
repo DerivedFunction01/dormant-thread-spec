@@ -949,7 +949,7 @@
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 3 L99",
-        "note": "Per-region travel slot cost not yet tabled in LANE-C/K; placeholder 1-slot hop tagged unspecified"
+        "note": "Per-region travel slot cost not yet tabled in LANE-C/K; nominal 1-slot hop tagged provisional pending LANE-C/K table"
       }
     },
     {

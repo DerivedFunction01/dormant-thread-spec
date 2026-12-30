@@ -1,4 +1,230 @@
 {
   "class_id": "rune_magic",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "casting_mode": "INSCRIBED",
+        "cost_channel": "MANA_POOL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "INSCRIBED",
+        "cost_channel": "COMPUTE_BUDGET"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "INSCRIBED",
+        "cost_channel": "MATERIAL_REAGENT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "INSCRIBED",
+        "cost_channel": "FATIGUE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "INSCRIBED",
+        "cost_channel": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "CHANNELED",
+        "cost_channel": "MANA_POOL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "CHANNELED",
+        "cost_channel": "COMPUTE_BUDGET"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "CHANNELED",
+        "cost_channel": "MATERIAL_REAGENT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "CHANNELED",
+        "cost_channel": "FATIGUE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "CHANNELED",
+        "cost_channel": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "AMBIENT_RESONANCE",
+        "cost_channel": "MANA_POOL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "AMBIENT_RESONANCE",
+        "cost_channel": "COMPUTE_BUDGET"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "AMBIENT_RESONANCE",
+        "cost_channel": "MATERIAL_REAGENT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "AMBIENT_RESONANCE",
+        "cost_channel": "FATIGUE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "AMBIENT_RESONANCE",
+        "cost_channel": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "STORED_GLYPH",
+        "cost_channel": "MANA_POOL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "STORED_GLYPH",
+        "cost_channel": "COMPUTE_BUDGET"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "STORED_GLYPH",
+        "cost_channel": "MATERIAL_REAGENT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "STORED_GLYPH",
+        "cost_channel": "FATIGUE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "STORED_GLYPH",
+        "cost_channel": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "OPEN_FORM_EXT",
+        "cost_channel": "MANA_POOL"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "OPEN_FORM_EXT",
+        "cost_channel": "COMPUTE_BUDGET"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "OPEN_FORM_EXT",
+        "cost_channel": "MATERIAL_REAGENT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "OPEN_FORM_EXT",
+        "cost_channel": "FATIGUE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "casting_mode": "OPEN_FORM_EXT",
+        "cost_channel": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

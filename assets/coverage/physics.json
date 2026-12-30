@@ -1,4 +1,275 @@
 {
   "class_id": "physics",
-  "cells": []
+  "cells": [
+    {
+      "cell": {
+        "constraint_domain": "THERMAL",
+        "coupling_strength": "WEAK"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "THERMAL",
+        "coupling_strength": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "THERMAL",
+        "coupling_strength": "STRONG"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "THERMAL",
+        "coupling_strength": "HARD_LIMIT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "THERMAL",
+        "coupling_strength": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "GRAVITY",
+        "coupling_strength": "WEAK"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "GRAVITY",
+        "coupling_strength": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "GRAVITY",
+        "coupling_strength": "STRONG"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "GRAVITY",
+        "coupling_strength": "HARD_LIMIT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "GRAVITY",
+        "coupling_strength": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ATMOSPHERE",
+        "coupling_strength": "WEAK"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ATMOSPHERE",
+        "coupling_strength": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ATMOSPHERE",
+        "coupling_strength": "STRONG"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ATMOSPHERE",
+        "coupling_strength": "HARD_LIMIT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ATMOSPHERE",
+        "coupling_strength": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ENERGY_CONSERVATION",
+        "coupling_strength": "WEAK"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ENERGY_CONSERVATION",
+        "coupling_strength": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ENERGY_CONSERVATION",
+        "coupling_strength": "STRONG"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ENERGY_CONSERVATION",
+        "coupling_strength": "HARD_LIMIT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "ENERGY_CONSERVATION",
+        "coupling_strength": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "MATERIAL_STRESS",
+        "coupling_strength": "WEAK"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "MATERIAL_STRESS",
+        "coupling_strength": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "MATERIAL_STRESS",
+        "coupling_strength": "STRONG"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "MATERIAL_STRESS",
+        "coupling_strength": "HARD_LIMIT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "MATERIAL_STRESS",
+        "coupling_strength": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "OPEN_FORM_EXT",
+        "coupling_strength": "WEAK"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "OPEN_FORM_EXT",
+        "coupling_strength": "MODERATE"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "OPEN_FORM_EXT",
+        "coupling_strength": "STRONG"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "OPEN_FORM_EXT",
+        "coupling_strength": "HARD_LIMIT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    },
+    {
+      "cell": {
+        "constraint_domain": "OPEN_FORM_EXT",
+        "coupling_strength": "OPEN_FORM_EXT"
+      },
+      "state": "empty",
+      "quality_sum": 0.0,
+      "last_candidate_round": 0
+    }
+  ]
 }

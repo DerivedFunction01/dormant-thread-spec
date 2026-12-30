@@ -8,7 +8,7 @@ The form difference is recorded in the build notes for the coordinator
 delta record.
 
 Implemented mechanically: L-08, L-09, L-10, L-11, L-14, L-22, L-23, L-24,
-L-25, L-27, L-29, L-30, L-31, L-32, plus two named mechanical subsets, L-03S (superseded-term subset) and
+L-25, L-27, L-29, L-30, L-31, L-32, L-33, plus two named mechanical subsets, L-03S (superseded-term subset) and
 L-16S (unchallenged-dimension subset). Every other register row is
 reported as declared-not-implemented with its register ID, never skipped
 silently.
@@ -644,6 +644,20 @@ def check_l32(root: Path, findings: list) -> None:
         findings.append(item)
 
 
+def check_l33(root: Path, findings: list) -> None:
+    # Anti-boilerplate hard reject triggers (placeholder stubs, restated criteria, formula-as-story).
+    from importlib.util import module_from_spec, spec_from_file_location
+    mod_path = Path(__file__).resolve().parent / "check_anti_boilerplate.py"
+    spec = spec_from_file_location("check_anti_boilerplate", mod_path)
+    if spec is None or spec.loader is None:
+        findings.append(finding("L-33", "placeholder_stub", mod_path, root, "check_anti_boilerplate.py failed to load; fails closed"))
+        return
+    mod = module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    for item in mod.scan_anti_boilerplate(root):
+        findings.append(item)
+
+
 def run_gate(root: Path) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
@@ -663,6 +677,7 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l30(root, findings)
     check_l31(root, findings)
     check_l32(root, findings)
+    check_l33(root, findings)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,

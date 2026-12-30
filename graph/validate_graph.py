@@ -53,6 +53,39 @@ def validate(data: Any) -> list[dict[str, Any]]:
     return findings
 
 
+def parse_flag_list(raw: Any) -> list[str]:
+    """Parse string-packed or list-valued Reads_Flags / Writes_Flags fields."""
+    if isinstance(raw, list):
+        items = [str(x).strip() for x in raw]
+    elif isinstance(raw, str):
+        items = [part.strip() for part in raw.replace(";", ",").split(",")]
+    else:
+        return []
+    return [tok for tok in items if tok and tok.lower() not in {"none", "n/a", "null", "-"}]
+
+
+def collect_node_flag_stats(data: Any) -> dict[str, int]:
+    """Count parsed Reads_Flags and Writes_Flags references across nodes."""
+    reads_total = 0
+    writes_total = 0
+    unique_flags: set[str] = set()
+    nodes = data.get("nodes", []) if isinstance(data, dict) else []
+    for node in nodes if isinstance(nodes, list) else []:
+        if not isinstance(node, dict):
+            continue
+        r_flags = parse_flag_list(node.get("Reads_Flags", node.get("reads_flags")))
+        w_flags = parse_flag_list(node.get("Writes_Flags", node.get("writes_flags")))
+        reads_total += len(r_flags)
+        writes_total += len(w_flags)
+        unique_flags.update(r_flags)
+        unique_flags.update(w_flags)
+    return {
+        "reads_flags_refs": reads_total,
+        "writes_flags_refs": writes_total,
+        "unique_node_flags": len(unique_flags),
+    }
+
+
 def _is_dead(item: dict[str, Any]) -> bool:
     # dead_by_ruling names its ruling in its value and is not flagged.
     return item.get("dead") is True or item.get("state") == "dead" or item.get("branch_state") == "dead"
@@ -72,6 +105,7 @@ def run(graph_path: Path) -> dict[str, Any]:
         "edges": len(data.get("edges", [])) if isinstance(data, dict) else 0,
         "flags": len(data.get("flags", [])) if isinstance(data, dict) else 0,
     }
+    counts.update(collect_node_flag_stats(data))
     return {"status": "ok" if not findings else "findings", "graph": str(graph_path), "findings": findings, "counts": counts}
 
 

@@ -161,7 +161,7 @@ Act 2 Civic Council Vote (3-of-4 Majority Gate for Legal Zone 7 Authorization):
 * Seat 2 (Academy Enclave, Master Lyren Orlov): Votes YES if Surveyor Trial passed OR verified non-destructive rune safety proof presented (earth_teaching_balance <= 0.75 or formal circuit audit passed).
 * Seat 3 (City Watch, Captain Darik Vance): Votes YES if zero unresolved curfew/harm flags, Faraday containment proof delivered, and defense commitment pledged for Zone 5/boundary patrols.
 * Seat 4 (Frontier Hamlets, Elder Corin Hale / Sera Venn): Votes YES if 2+ Frontier survival needs solved (water, bridge, gear, or memorial honored) and zero STRIPPED_MOURNING_UNIT outrage logged.
-3. Core Named Personas (15 Authored) and Minor Town Archetypes (8)
+3. Core Named Personas (15 Authored: 11 CORE, 4 OPT) and Minor Town Archetypes (8)
 All 15 named personas unlock strictly in Act 2+. Each carries full persona_discovery/SKILL.md depth: surface designation, evidence anchors, prevalence/falsification, 24-hour deterministic schedule, MMP cadence, primary loop, 3-class census, triggers, contract bound, and Act 2 to Act 3 arc.
 3.1 Core Named Personas
 1. Bramwell Holt (Skeptical Guild Master) [CORE]
@@ -525,27 +525,7 @@ Revision Note (v3, 2026-12-25, :30 Fixer Tick): Cleared reopened DT-CENSUS-EIJK-
 8. Literacy-Gated Valuation Inversion Matrix (DT-DISC-N03, P2, Act 2+ Only)
 > Revision Note (v4, 2026-12-25, :35 Cluster E Fixer Tick): Added Section 8 (DT-DISC-N03 literacy-gated appraisal matrix; zero unsupported ransom anecdotes per DT-VER-A14-01) and Section 9 (DT-DISC-O02 Lane E slice: deterministic Act 2+ faction policy reactions to Lane G v4 dual-horizon remediation states; zero Nausicaa factual canon claim per :40 SOURCE-VERIFY-AUDIT-15 C6). Marked strictly implemented-unverified pending independent :25/:55 verification. Zero banned separators, zero runtime LLM.
 In Act 2+ (act_2_boundary_crossed == true), local factions appraise recovered precursor archives, schematics, and illuminated fragments using a deterministic utility function:
-* SUPERSEDED by v8 Section 13 & Section 16 (DT-DRIFT-EIL-01): perceived_value = base_material_value + (w_orn * surface_ornament) + (w_util * literacy_multiplier * true_utility)
-Faction / Polity
-	literacy_tier
-	literacy_factor
-	Precursor Schematic / Raw Datasheet Appraisal
-	Ornate / Illuminated Non-Functional Fragment
-	REGION_FRONTIER_HAMLETS
-	0 (Oral / Sign)
-	0.10
-	0.33x true utility (treated as strange scrap)
-	0.54x ornament bonus (token / talisman trade)
-	REGION_GUILD_CITY (Traders)
-	1 (Ledger / Tally)
-	0.50
-	0.63x true utility (prized if tool-matched)
-	0.30x ornament bonus (collector resale)
-	REGION_ACADEMY_ENCLAVE
-	2 (Technical / Archival)
-	0.95
-	0.96x true utility (highest buyout + privilege)
-	0.03x ornament bonus (cataloged low-priority)
+* SUPERSEDED by v8 Section 13 & Section 35A (DT-DRIFT-EIL-01; formerly duplicate Section 16): perceived_value = base_material_value + (w_orn * surface_ornament) + (w_util * literacy_multiplier * true_utility). Superseded v4 duplicate valuation matrix rows collapsed here (retained in git history; canonical 4-tier table lives solely in v8 Section 13, INTAKE-ADVWORLD-10).
 	* Anti-Arbitrage Rule: Appraised buy/sell spread remains bounded by Lane C's <= 0.60x round-trip floor so players cannot farm scrip simply by hauling scrap between two settlements without genuine discovery or translation work.
 9. Act 2+ Faction Policy Reactions to Dual-Horizon Ecological Remediation (DT-DISC-O02, P2, Lane E Slice)
 Couples directly to Lane G v4 (retired-drive-doc) Section 6 three-state biome table (active_toxic_canopy, cleared_scar, remediated_substrate_age >= 180). All faction responses execute strictly via deterministic integer/float policy thresholds (zero runtime LLM):
@@ -1166,14 +1146,14 @@ End of Addendum Block v8 (DT-DISC-N03-O01-O02; LANE-E continues through line 155
 * Deterministic Rejection and Standing Ripple: Unauthorized withdrawal or dismantling triggers ERR_CUSTODY_ACCESS alongside multi-axis trust/audit penalties rather than a binary hostility flip. Zero faction may silently liquidate an active depositor box into public salvage or crafting sinks while custody remains active.
 * Staging Outbuilding Separation: Faction stevedores and caretakers keep heat-generating generators, kilns, and drying stoves inside separate staging outbuildings (staging_outbuilding_heat_w), preserving the cold passive vault core (passive_vault_temp_c_x10) so spoiled rations never become a pretext for breaking seal custody.
 * Act 1 Boundary Rule: In Act 1 (zero-sapient), custodial containers appear strictly as silent pre-collapse tagged lockers with automated mechanical seals and zero live faction actors or dialogue.
-Section 16: DT-DRIFT-EIL-01 Canonical Drift and Lock Resolution (LANE-E/I/L Parity, Snapshot 151-35c)
+Section 35A: DT-DRIFT-EIL-01 Canonical Drift and Lock Resolution (LANE-E/I/L Parity, Snapshot 151-35c; formerly duplicate Section 16, renumbered INTAKE-ADVWORLD-10)
 Status: implemented-unverified (bounded P1 drift lock, queued for :25/:55 Independent Verifier ed3eeba3; producer session :05/:35 World/Lore Continuity and Addendum Merger Specialist). Resolves all four verified cross-lane drift items across LANE-E, LANE-I (retired-drive-doc), and LANE-L (retired-drive-doc).
 * 1. LANE-E Persona Count Lock (Sec 6.2): Verified directly against all 15 numbered persona headers (1. Bramwell Holt through 15. Jarek Thorne). Canonical split is strictly 11 CORE + 4 OPT = 15 total (CORE: #1, #2, #3, #4, #5, #6, #8, #10, #11, #12, #13; OPT: #7 Oren Kelp, #9 Kaelen Dross, #14 Hester Gable, #15 Jarek Thorne). Any legacy 10+5 summary wording is retired.
 * 2. perceived_value Formula Parity Lock: Base Section line L636 legacy linear-factor formula is superseded in full by Part IV (v8 Section 13) authoritative formula: perceived_value = base_material_value + (w_orn * surface_ornament) + (w_util * literacy_multiplier * true_utility) with integer literacy_tier 0 to 3. Theft selection strictly maximizes absolute perceived_value subject to item_mass_kg <= thief_carry_cap_kg.
 * 3. TOWN-05 / RUIN-04 vs. LM-Z4-CAUSEWAY / LM-Z5-TOLL_GATE Site Cross-Map: Canonical alias lock binding ecological/settlement IDs to v8 landmark IDs: RUIN-04 maps to LM-Z4-CAUSEWAY (Act 1 zero-sapient Zone 4 pass approach trace); TOWN-05 maps to LM-Z5-TOLL_GATE (Act 2+ frontier checkpoint south of the crossing, strictly gated behind act_2_boundary_crossed == true). Both remain physically separated from uninhabited ZONE_6M_RIDGE_SCREE (Kilopower 10 kWe wreck).
 * 4. RISK-E4 Toma Reed Canon and Age Lock: Resolves the legacy [UNRESOLVED-GAP] on persona #5 Toma Reed (CORE). Canonical age band is locked to young apprentice (14 to 16 years old, default 15) in OUTER_FREEHOLDS / Frontier Hamlets, starting at literacy_tier = 0 on Act 2 entry and advancing deterministically 0 to 3 via player teaching. Strictly Act 2+ (zero live appearance in Act 1).
-End of Section 16 (DT-DRIFT-EIL-01).
-Section 17: DT-WLD-LAW-01 (P2, Iterative Pass 1, Snapshot 155-35): Regional Law, Crime Tiers, Contraband, Bounties, Trials, and Sanction Grammar
+End of Section 35A (DT-DRIFT-EIL-01).
+Section 17 (Post-v8 Law Block; distinct from v8 Section 17 Signal-Intent Mismatch; legacy Section 17.2.D anchor retained for LANE-L refs, INTAKE-ADVWORLD-10): DT-WLD-LAW-01 (P2, Iterative Pass 1, Snapshot 155-35): Regional Law, Crime Tiers, Contraband, Bounties, Trials, and Sanction Grammar
 Status: implemented-unverified
 DoD Check: dod_checked=true
 Scope Boundary: Pre-code design only. Zero production code, zero visual/audio assets, zero runtime LLM. Strictly Act 2+ (act_2_boundary_crossed == true); Act 1 (Zones 0 to 4) contains zero sapient courts, watch patrols, or live bounties. Coinage and lag align verbatim to LANE-L DT-WLD-GEO-01 / DT-WLD-KNOW-01 (12 CT = 1 BM, 12 BM = 1 SC = 144 CT, 1.2 kg clean copper = 1 SC; warrant_propagation_lag_days = 2 d mounted / 4 d unmounted).

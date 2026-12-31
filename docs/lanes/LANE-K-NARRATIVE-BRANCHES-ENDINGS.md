@@ -2889,7 +2889,9 @@ Prevents historical tickets carrying bare legacy baseline evidence strings from 
 ### Verifier Check
 - Any report claiming story or worldbuilding completeness over `LANE-K` must separate `legacy_unverified` counts from `independently_verified` rows.
 
-## 41.1 Loop 1: TOWN-01 / RUIN-02 Aqueduct Flood-Crest & Dry-Basin Toll Dispute (`STL-REG-AQUEDUCT-01`)
+## Section 45: Settlement Registry Loops (STL-REG)
+
+## 45.1 Loop 1: TOWN-01 / RUIN-02 Aqueduct Flood-Crest & Dry-Basin Toll Dispute (`STL-REG-AQUEDUCT-01`)
 - loop_id: `STL-REG-AQUEDUCT-01`
 - region: `TOWN-01` and `RUIN-02`
 - act_gate: `flag.act_2_boundary_crossed == true`
@@ -2915,7 +2917,7 @@ Prevents historical tickets carrying bare legacy baseline evidence strings from 
     - `DIVERSION_BREACH`: `set reg_aq_loop_state = "RESOLVED_BREACHED"; set town01_water_fairness = -3; set ruin02_lower_channel_open = true; set regional_heat_delta = +1`
   - failure_fallback: if `wallet_bm < 4` when selecting `SHARED_SILT_DRAW`, branch stays in `TERMS_STATED` with deterministic refusal prompt; zero soft-lock.
 
-## 41.2 Loop 2: TOWN-07 Day-61 Caravan Bell-Weighing & Alkali-Margin Salvage Dispute (`STL-REG-DAY61-02`)
+## 45.2 Loop 2: TOWN-07 Day-61 Caravan Bell-Weighing & Alkali-Margin Salvage Dispute (`STL-REG-DAY61-02`)
 - loop_id: `STL-REG-DAY61-02`
 - region: `TOWN-07`
 - act_gate: `flag.act_2_boundary_crossed == true AND world_day >= 61`

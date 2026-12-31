@@ -318,5 +318,23 @@
       "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_b12-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET (GOV-B12)",
+    "kind": "new-item",
+    "sentinel": "gov_b12_check",
+    "summary": "Adapted cast entries carry no contract: branch ID, role tier, deterministic motivation, schedule and trigger hooks, and relationship boundary declarations are unchecked (Doc B R11); proposed landing: augmentation-depth item for passes addin",
+    "ticket_id": "GOV-B12",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "form_mismatch",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
   }
 ]

@@ -1283,3 +1283,24 @@ Scope: Closes the TOWN-01..07 tithe and granary mapping gap while preserving TOW
 - Mass conservation per settlement tick: stored_kg_next = stored_kg + harvest_deposit_kg - tithe_kg - decay_loss_kg - withdrawal_kg, clamped strictly inside [0, net_capacity_kg] (overflow beyond net_capacity_kg spills to trade export or immediate spoil queue, never silently deleted).
 - Non-duplication check: Every settlement TOWN-01..07 maps 1-to-1 to a unique granary_id, distinct storage structure, distinct decay_bps_per_30d, and distinct baseline_tithe_bps.
 End of Section 25.
+
+## 26. Settlement Population Counts & Carrying-Capacity Registry (INTAKE-16-3)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Resolves the UNRESOLVED-GAP population placeholder across TOWN-01..07 with deterministic integer headcounts, household counts, active labor shares, and 90-day winter grain demand floors (at 0.45 kg dry grain equivalent per person per macro day). Total baseline regional population = 1,860 residents across 465 households (average 4.0 residents per household).
+
+### 26.1 Per-Settlement Population Table
+- TOWN-01 (Frontier Hamlet): population = 64 residents; households = 16; working_age_residents = 38; winter_90d_grain_floor_kg = 2,592 (64 * 0.45 * 90); peak_refuge_cap = 88.
+- TOWN-02 (Guild City): population = 680 residents; households = 170; working_age_residents = 428; winter_90d_grain_floor_kg = 27,540 (680 * 0.45 * 90); peak_refuge_cap = 850.
+- TOWN-03 (River Lock Market): population = 412 residents; households = 103; working_age_residents = 255; winter_90d_grain_floor_kg = 16,686 (412 * 0.45 * 90); peak_refuge_cap = 520.
+- TOWN-04 (Relay Enclave): population = 248 residents; households = 62; working_age_residents = 161; winter_90d_grain_floor_kg = 10,044 (248 * 0.45 * 90); peak_refuge_cap = 320.
+- TOWN-05 (Cistern Terrace): population = 204 residents; households = 51; working_age_residents = 126; winter_90d_grain_floor_kg = 8,262 (204 * 0.45 * 90); peak_refuge_cap = 260.
+- TOWN-06 (Salt-Marsh Crossing): population = 112 residents; households = 28; working_age_residents = 68; winter_90d_grain_floor_kg = 4,536 (112 * 0.45 * 90); peak_refuge_cap = 150.
+- TOWN-07 (Upper Ridge Post): population = 140 residents; households = 35; working_age_residents = 92; winter_90d_grain_floor_kg = 5,670 (140 * 0.45 * 90); peak_refuge_cap = 190.
+
+### 26.2 Reconciliation Invariants
+- Regional headcount sum check: 64 + 680 + 412 + 248 + 204 + 112 + 140 = 1,860 residents.
+- Regional household sum check: 16 + 170 + 103 + 62 + 51 + 28 + 35 = 465 households.
+- Regional 90-day winter grain floor: 2,592 + 27,540 + 16,686 + 10,044 + 8,262 + 4,536 + 5,670 = 75,330 kg dry grain equivalent.
+- Note for downstream settlement audits: Any town whose on-hand reserve falls below 1.0x winter_90d_grain_floor_kg enters rationing tier 1; below 0.5x triggers outbound migration toward higher-stock neighbors without silent NPC deletion.
+End of Section 26.

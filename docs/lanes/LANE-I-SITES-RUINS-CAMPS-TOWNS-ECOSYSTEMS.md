@@ -1357,3 +1357,22 @@ Wires four concrete, deterministic seasonal civic and religious observances to t
 - All 4 observance windows fall strictly within days 1 to 120 with zero overlapping ranges.
 - Uses canonical `CT`/`BM`/`SC` coinage and `Collegiate Archive of Oren-Keld` naming verbatim.
 - Zero Drive IDs, zero banned separators, and status stays strictly `implemented_unverified` pending independent verifier closure.
+
+## Section 37: Act 1 Log-to-Site and Era Timestamp Reconciliation (INTAKE-15-7)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Anchors all six authored Act 1 prior-wave survivor log IDs (`LOG-Z1-A` through `LOG-Z3-B`) to concrete `LANE-I` site records (`RUIN-01..09`, `CAMP-01..07`), Zone/Act placements, and canonical Phase A-E timestamps (`A: Y-35..Y-24`, `B: Y-24..Y-14`, `C: Y-14..Y-9`, `D: Y-9..Y-3`, `E: Y-3..Y-0.5`). Authored verbatim log prose remains single-owned in [[ref:docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md#section_38_7]] and is never restated here. All entries remain strictly zero-sapient (historical abandoned artifacts only; Act 1 living human contact remains forbidden).
+
+| Log ID | Voice Archetype (ref `LANE-K`) | Site Anchor (`LANE-I`) | Zone / Act | Log Era & Timestamp | Site Phase (`LANE-I` Sec 9.2) | Physical Housing / Reconciliation Note |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `LOG-Z1-A` | Terse Quartermaster | `RUIN-02` (Sealed Aqueduct Vault) | Zone 2 (Act 1) | Era A (`Y-35 to Y-24`) | Phase A (`Y-35 to Y-24`) | Oilcloth-wrapped tally slip wedged inside the limestone sluice gate recess; exact Phase A parity. |
+| `LOG-Z1-B` | Homesick Apprentice | `CAMP-01` (Abandoned Scout Bivouac) | Zone 1-2 corridor (Act 1) | Era B (`Y-24 to Y-14`) | Phase A (`Y-35 to Y-24`) | Charcoal sketch-note tucked under the shale lean-to eave; site built in Phase A, transient apprentice log deposited during Phase B reuse. |
+| `LOG-Z2-A` | Skeptical Hydrologist | `RUIN-05` (Quarantine and Boundary Watchpost) | Zone 4 (Act 1) | Era B (`Y-24 to Y-14`) | Phase B (`Y-24 to Y-14`) | Field-book leaf nailed beside the rusted windlass housing; tracks sluice-wheel resonance strictly as wet timber against iron. |
+| `LOG-Z2-B` | Weary Medic | `CAMP-04` (Damaged Precursor Drop-Camp, Capsule 01) | Zone 1 Early (Act 1 Early) | Era C (`Y-14 to Y-9`) | Phase C (`Y-14 to Y-9`) | Moisture-spotted linen inventory note inside the manual hatch bay; exact Phase C parity with `LANE-K` Sec 38.7 metadata. |
+| `LOG-Z3-A` | Methodical Machinist | `RUIN-07` (Multi-Room Buried Cistern-Keep) | Zone 3 Late (Act 1 Late) | Era A (`Y-35 to Y-24`) | Phase C (`Y-14 to Y-9`) | Brass-rimmed maintenance card wired to the filtration manifold; Phase A early-construction shim note retained inside the vault through Phase C lockdown. |
+| `LOG-Z3-B` | Quiet Archivist | `CAMP-06` (Roadside Winch and Repair Depot) | Zone 2-3 scree slope (Act 1 OPT) | Era C (`Y-14 to Y-9`) | Phase C (`Y-14 to Y-9`) | Wax-sealed timber box cached beneath the third stair tread clear of drip-line runoff. |
+
+### 37.1 Verification Criteria
+- All 6 log IDs (`LOG-Z1-A`, `LOG-Z1-B`, `LOG-Z2-A`, `LOG-Z2-B`, `LOG-Z3-A`, `LOG-Z3-B`) resolve 1-to-1 to unique canonical `LANE-I` site IDs (`RUIN-02`, `CAMP-01`, `RUIN-05`, `CAMP-04`, `RUIN-07`, `CAMP-06`).
+- Every entry carries an explicit `Y-XX` range drawn solely from the canonical Phase A-E timeline (`LANE-I` Sec 9.2/10.1).
+- Reconciles the two cross-phase depositions (`LOG-Z1-B` at `CAMP-01` and `LOG-Z3-A` at `RUIN-07`) without altering cooldown-locked `LANE-K`.
+- Zero restated log prose, zero Drive IDs, zero banned separators (`U+2014`, `U+2013`, `U+00B7`), and ledger status set strictly to `implemented_unverified`.

@@ -857,3 +857,13 @@ Names the quarantine check keeping engine-specific locks, camera rigs, shader mo
 
 ### Verifier Check
 - Scan normative core-spine edits for `ENG-Q-01..03` violations and reject closure if an engine-bound specification enters `docs/lanes/`, `assets/`, or `data/slices/`.
+
+## Post-Closure Scope Check and Anti-Proxy Rules (INTAKE-11-11 / PROP-CHK-10)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Replaces dispatch-share proxy metrics with structural post-closure scope checks verifying that closed tickets actually changed their named target artifact within authorized lane boundaries.
+
+| Check ID | Rejected Proxy Metric | Required Structural Post-Closure Check | Failure Outcome |
+| :--- | :--- | :--- | :--- |
+| `PCS-01` | Ticket dispatch share or wake count | Non-empty diff touching the ticket's declared target path | Reopen ticket as unfulfilled |
+| `PCS-02` | Raw commit or line count | Change lands strictly inside authorized role lane scope | Flag cross-lane scope drift |
+| `PCS-03` | Producer self-declared pass string | Matching verifier verdict anchor plus validator exit code 0 | Hold at `implemented_unverified` |

@@ -426,5 +426,59 @@
       "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_a04-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "10-SELF-IMPROVEMENT-CONTRACTS-AND-CHECKLIST-2026-12-26 (GOV-A04)",
+    "kind": "new-item",
+    "sentinel": "gov_a04_check",
+    "summary": "Persona voice, allegiance, and schedule parity has bar text but no per-persona detector (Doc A T3-CAST-01); proposed landing: pillar_breadth_audit cast parity leg, blocked on vendored-skill amendment route",
+    "ticket_id": "GOV-A04",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "unchallenged_dimension",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_a21-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "10-SELF-IMPROVEMENT-CONTRACTS-AND-CHECKLIST-2026-12-26 (GOV-A21)",
+    "kind": "new-item",
+    "sentinel": "gov_a21_check",
+    "summary": "No check that the skill-to-role wiring matrix itself is complete: every registered skill with a named owner role and a running gate (Doc A section 5); proposed landing: completeness_audit procedure step, blocked on vendored-skill amendment ",
+    "ticket_id": "GOV-A21",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "drift",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "intake_09_1-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md (INTAKE-09-1)",
+    "kind": "new-item",
+    "sentinel": "intake_09_1_check",
+    "summary": "Closure count overstates story completeness: 295 of 309 closed-verified with core story and world iterative depth stopped at pass 1 to 2",
+    "ticket_id": "INTAKE-09-1",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "self_grading",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
   }
 ]

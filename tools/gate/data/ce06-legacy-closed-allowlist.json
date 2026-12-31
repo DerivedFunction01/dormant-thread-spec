@@ -1,0 +1,28 @@
+{
+  "description": "Legacy pre-cutover closed ledger row IDs grandfathered from CE-06 producer_session_id/verifier_session_id requirement. No new IDs may be added without an ADR in docs/decisions/.",
+  "cutover_base": "pre-ce06-cutover",
+  "grandfathered_ids": [
+    "ACTIVE-01",
+    "ACTIVE-02",
+    "ACTIVE-03",
+    "ACTIVE62-01",
+    "ACTIVE74D-01",
+    "ACTIVED805-01",
+    "ACTIVEDD60-01",
+    "ACTIVEE687-01",
+    "FOUND-CODEOWNERS-GEN",
+    "FOUND-DET-F11",
+    "FOUND-DET-F12",
+    "FOUND-SKILLS-06",
+    "INSTANCE-CHECK-2026-12-28",
+    "MERGE-04",
+    "MERGE-05",
+    "PIN-BUMP-2026-12-28",
+    "PIN-NOTICE-2026-12-28",
+    "RE-STAMP-REHEARSAL-2026-12-28",
+    "RE-STAMP-REHEARSAL-2026-12-28-CORRECTION",
+    "SYNC3-02",
+    "SYNC3-04",
+    "UNBLOCK-DISCHARGE-2026-12-28"
+  ]
+}

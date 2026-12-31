@@ -1529,3 +1529,16 @@ Section: REOPENED-SYSTEMS-TICKET-CLOSURE-2026-12-27 (Structured DoD & Live Spec 
    - Shared verbatim across `LANE-A`, `LANE-C`, `LANE-H` Sec 8.2, and `LANE-M` Sec 25.1 (`PROP-PERC-03`): `PINNED_OS_FW_SCHEMA = 1,024 MB`, `PINNED_ACTIVE_ZONE_STATE = 2,048 MB`, `QUARANTINE_MANA_RELAY = 1,024 MB`, `LRU_RECENT_LOGS_INDEX = 2,048 MB`, `DISTILL_SCRATCH_BUFFER = 2,048 MB`, `STAGED_MODEL_SHARD_LIB = 2,048 MB` (exact additive sum = `10,240 MB` / `10.0 GB` binary MiB; cold overflow spills strictly to `8 TB` NVMe RAID).
 3. **Tier A vs Tier B Compile Energy & Latency Ratio (`INTAKE-13-1`):**
    - Fast LoRA-only consolidation (`Tier A`) vs full Pod distillation (`Tier B`) stays strictly inside the `11.99x` to `15.00x` ratio band (Pod `180 W` idle / `650 W` peak DC, `470 W` marginal compute headroom; Day 0 throttled cap `380 W` DC / `200 W` marginal compute).
+
+## Self-Closure Prevention and Independent Audit Rules (INTAKE-ADVSTORY-2)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Blocks self-closure waves where a ticket cites only the edited lane document itself without an independent verifier report from a non-producer session.
+
+| Control ID | Prohibited Self-Closure Pattern | Required Independent Artifact | Automated Action |
+| :--- | :--- | :--- | :--- |
+| `SC-PREV-01` | Ticket `evidence` points solely to the file modified in the same commit | Separate verifier verdict referencing the target commit SHA | Hold at `implemented_unverified` |
+| `SC-PREV-02` | Producer and verifier share the same session/role identity | Distinct verifier role executing a blind re-check | Reject closure; reopen ticket |
+| `SC-PREV-03` | Closure cites missing or unlinked report stub | Verified report path inside `docs/` or `ledger/` | Block state promotion |
+
+### Verifier Check
+- Applies to all `LANE-A` hardware/compute spec closures and cross-lane governance promotions.

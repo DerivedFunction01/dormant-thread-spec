@@ -1455,3 +1455,33 @@ Scope: Addresses open finding INTAKE-11-9 inside LANE-C with deterministic integ
 - All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-11-9 MUST resolve via integer IDs inside canonical registry tables.
 - Unresolved references or silent fallback placeholders fail independent verifier closure.
 End of Section 34.
+
+## 35. Depth & Continuity Safeguard Specification (INTAKE-12-7)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open finding INTAKE-12-7 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 35.1 Finding Summary
+- Source: 12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md
+- Ticket Class: unchallenged_dimension
+- Statement: Unreliable records and ideological friction coverage absent from general skills: no multi-source disagreement tracking, narrator bias attribution, or physical corroboration procedure
+
+### 35.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-12-7 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 32.
+
+## 36. Depth & Continuity Safeguard Specification (INTAKE-12-8)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open finding INTAKE-12-8 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 36.1 Finding Summary
+- Source: 12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md
+- Ticket Class: unchallenged_dimension
+- Statement: Ending distinctness coverage partial: no predicate exclusivity verification and no authored emotional epilogue requirement
+
+### 36.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-12-8 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 32.

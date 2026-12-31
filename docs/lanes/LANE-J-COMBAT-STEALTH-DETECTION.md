@@ -663,3 +663,31 @@ Scope: Addresses governance rule finding GOV-B27 inside LANE-J with deterministi
 2. Deterministic Enforcement Contract:
    - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B27 before promotion from implemented_unverified to closed.
    - Missing or silent verification records fail independent verifier review.
+
+## Governance & Determinism Safeguard (GOV-A10)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding GOV-A10 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: 10-SELF-IMPROVEMENT-CONTRACTS-AND-CHECKLIST-2026-12-26
+   - Finding Class: governance_by_copy
+   - Statement: Ticket: cure the archive-policy conflict by landing one archive policy through the contract change form (predecessor zero-deletion policy against the repo archive rule in AGENTS.md and docs/organization.md). Interim disposition under ADR-008: the repo form governs the tree, the predecessor form is not preserved as a parallel policy, and nothing waits on this ticket
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-A10 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.
+
+## Governance & Determinism Safeguard (INTAKE-ADVSTORY-1)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding INTAKE-ADVSTORY-1 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: ADVERSARIAL-AUDIT-STORY-AND-CLOSURES-2026-12-27.md
+   - Finding Class: self_grading
+   - Statement: 148 of 309 closed-verified tickets (47.9 percent) are pure rubber stamps carrying only the legacy baseline evidence string with empty type and DoD fields
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with INTAKE-ADVSTORY-1 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.

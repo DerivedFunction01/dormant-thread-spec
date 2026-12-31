@@ -1420,3 +1420,13 @@ Splits the rotation grid's narrative and world axis into explicit story-depth su
 ### 39.1 Freeze Eligibility Rule
 - **Quota Isolation:** Formula, ledger, and schema passes count strictly toward `SYS-SCHEMA` and contribute `0` credit toward `SD-PROSE`, `SD-PLACE`, `SD-ARC`, or `SD-VOICE`.
 - **No Premature `CONVERGED_CAP`:** A narrative or worldbuilding ticket may enter `CONVERGED_CAP` only after independent verification passes at least one `SD-*` sub-axis in two consecutive non-formula rounds.
+
+## Verifier Anti-Rubber-Stamp Creative Critic Rubric (INTAKE-12-10)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Defines non-downgradable rejection criteria for independent verifier review of site, ruin, camp, settlement, and ecosystem content inside `LANE-I`.
+
+| Gate ID | Creative Quality Surface | Non-Downgradable Reject Condition | Required Evidence to Pass |
+| :--- | :--- | :--- | :--- |
+| `CRT-VR-01` | Site identity & silhouette | Generic interchangeable ruin/camp prose without biome tie | Distinct sensory landmark plus ecological/historical anchor |
+| `CRT-VR-02` | Systemic affordance | Decorative lore with zero playable interaction or risk/reward | At least one concrete mechanic, hazard, or resource hook |
+| `CRT-VR-03` | Internal continuity | Contradicts `LANE-I` site taxonomy or ecosystem dependencies | Verified cross-reference to parent region and resource cycle |

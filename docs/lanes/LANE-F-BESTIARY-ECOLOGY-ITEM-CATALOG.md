@@ -1526,3 +1526,16 @@ Ensures every ecology, fauna, and item-origin clue in `LANE-F` links directly to
 
 ### Verifier Evidence Check
 - Verify every newly added `LANE-F` discovery beat cites an observable sign, at least two entry paths, and a non-soft-locking fallback state.
+
+## Distinct Per-Site Audit Proof Rules (INTAKE-ADVWORLD-1 / PROP-CHK-09)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Prohibits closing multiple worldbuilding or ecology records with identical repeated rule strings and requires unique per-record structural evidence.
+
+| Control ID | Prohibited Closure Pattern | Required Per-Record Evidence | Action on Violation |
+| :--- | :--- | :--- | :--- |
+| `UNIQ-AUD-01` | Identical audit string reused across >= 2 tickets | Site- or species-specific observation citing unique section/field | Revert duplicate closures to `open` |
+| `UNIQ-AUD-02` | Generic checklist label standing in for structural proof | Exact repo-relative file path plus anchor and measured delta | Hold at `implemented_unverified` |
+| `UNIQ-AUD-03` | Batch closure without per-entry failure-mode test | Individual pass/fail line per named entry | Reject batch promotion |
+
+### Verifier Check
+- Reject any `PROP-CHK-09` closure set where normalized evidence strings collide across two or more distinct ticket IDs.

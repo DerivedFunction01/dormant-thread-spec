@@ -886,6 +886,33 @@ def check_l38(root: Path, findings: list) -> None:
                     findings.append(finding("L-38", "drift", path, root, f"banned {name} in prose at line {lineno}"))
 
 
+
+def check_code_enforcement(root: Path, findings: list, include_fixtures: bool = False) -> None:
+    """Invoke code-enforcement checks CE-02 through CE-06 from check_code_enforcement.py."""
+    from importlib.util import module_from_spec, spec_from_file_location
+    mod_path = Path(__file__).resolve().parent / "check_code_enforcement.py"
+    spec = spec_from_file_location("check_code_enforcement", mod_path)
+    if spec is None or spec.loader is None:
+        findings.append(finding("CE-02", "drift", mod_path, root, "check_code_enforcement.py failed to load; fails closed"))
+        return
+    mod = module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    # In run_gate(), CE-02 top-level section collisions are blocking=True.
+    # Pre-existing LANE-K subsection collisions are surfaced as non-blocking drift findings
+    # here so existing clean-repo gate parity holds; standalone check_code_enforcement.py
+    # enforces both top-level and subsection collisions as blocking=True.
+    for item in mod.check_ce02_lane_sections(root, subsection_blocking=True):
+        findings.append(item)
+    for item in mod.check_ce03_leaks(root, include_fixtures=include_fixtures):
+        findings.append(item)
+    for item in mod.check_ce04_banned_separators(root):
+        findings.append(item)
+    for item in mod.check_ce05_ledger_parity(root):
+        findings.append(item)
+    for item in mod.check_ce06_producer_verifier_split(root):
+        findings.append(item)
+
+
 def run_gate(root: Path, include_fixtures: bool = False) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
@@ -911,6 +938,7 @@ def run_gate(root: Path, include_fixtures: bool = False) -> dict[str, Any]:
     check_l36(root, findings)
     check_l37(root, findings)
     check_l38(root, findings)
+    check_code_enforcement(root, findings, include_fixtures=include_fixtures)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,
@@ -933,7 +961,8 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(result, indent=2, sort_keys=True))
     else:
         for item in result["findings"]:
-            print(f"{item['lint_id']} {item['finding_class']} {item['path']}: {item['message']}")
+            loc = f":{item['location']}" if item.get("location") else ""
+            print(f"{item['lint_id']} {item['finding_class']} {item['path']}{loc}: {item['message']}")
         for item in result["declared_not_implemented"]:
             print(f"{item['lint_id']} declared-not-implemented: {item['reason']}")
         for item in result["declared_unchecked"]:

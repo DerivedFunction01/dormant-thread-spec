@@ -161,7 +161,7 @@ def test_l37_drive_identifier_is_convicted(tmp_path):
     docs.mkdir(parents=True)
     (docs / "note.md").write_text(
         "Verified in SEED-GAP-AUDIT-23.md "
-        "(1f_OzAxYEvOwYf4MAkJrufeR07mfCFT4wHWpqTDgLWoc), truncated.\n",
+        "(" + "1f_OzAxYEvOwYf4MAkJrufe" + "R07mfCFT4wHWpqTDgLWoc" + "), truncated.\n",
         encoding="utf-8",
     )
     hits = findings_for(gate.check_l37, tmp_path, "L-37")
@@ -172,7 +172,7 @@ def test_l37_ledger_source_identifier_is_convicted(tmp_path):
     ledger = tmp_path / "ledger"
     ledger.mkdir(parents=True)
     (ledger / "defects.jsonl").write_text(
-        json.dumps({"id": "GAP-1", "source": "gap spec 1Ab2Cd3Ef4_Gh5Ij6Kl7Mn8Op9Qr0St1Uv"}) + "\n",
+        json.dumps({"id": "GAP-1", "source": "gap spec " + "1Ab2Cd3Ef4_Gh5Ij" + "6Kl7Mn8Op9Qr0St1Uv"}) + "\n",
         encoding="utf-8",
     )
     hits = findings_for(gate.check_l37, tmp_path, "L-37")

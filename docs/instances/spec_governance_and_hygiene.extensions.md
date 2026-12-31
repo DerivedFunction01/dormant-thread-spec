@@ -119,3 +119,24 @@ Kind: new-item
 Anchor module: SKILL.md
 Anchor item: gov_b30-governance-check
 State: current
+
+## Persona voice, allegiance, and schedule parity has bar text but no per-persona detector (Doc A T3-CAST-01); proposed landing: pillar_breadth_audit cast parity leg, blocked on vendored-skill amendment route
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_a04-governance-check
+State: current
+
+## No check that the skill-to-role wiring matrix itself is complete: every registered skill with a named owner role and a running gate (Doc A section 5); proposed landing: completeness_audit procedure step, blocked on vendored-skill amendment 
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_a21-governance-check
+State: current
+
+## Closure count overstates story completeness: 295 of 309 closed-verified with core story and world iterative depth stopped at pass 1 to 2
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: intake_09_1-governance-check
+State: current

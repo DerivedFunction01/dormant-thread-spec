@@ -1565,3 +1565,16 @@ Codifies hard evidence requirements for ticket closures so legacy baseline strin
 ### Applicability
 - Applies to all `LANE-E` human persona, faction, and voice-register tickets alongside repo-wide closure audits.
 - Existing `implemented_unverified` tickets remain queued until verified against `EVD-01..03`.
+
+## Lane-Ledger Status Parity Rules (INTAKE-ADVWORLD-3 / P0-03)
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Blocks ledger promotion to `closed-verified` whenever the cited live lane document still declares `implemented_unverified` or lacks the matching verification anchor.
+
+| Parity Rule | Mismatch Condition | Required Gate Outcome | Remediation |
+| :--- | :--- | :--- | :--- |
+| `PAR-ST-01` | Ledger row `closed-verified` while target lane section declares `implemented_unverified` | Block promotion; flag status drift | Verifier updates both doc banner and ledger atomically |
+| `PAR-ST-02` | Ledger `evidence` anchor does not resolve inside target lane doc | Reject closure claim | Fix section anchor or attach valid proof path |
+| `PAR-ST-03` | Producer edits lane status line to `verified` without verifier report | Hold at `implemented_unverified` | Restore producer banner pending blind verifier check |
+
+### Verifier Check
+- Applies to all worldbuilding lane closures across `LANE-E` and sibling lanes before counting a ticket toward completion metrics.

@@ -46,8 +46,26 @@ def append_row(path: Path, row: dict[str, Any]) -> dict[str, Any]:
     return row
 
 
+def _load_ce_module():
+    from importlib.util import module_from_spec, spec_from_file_location
+    ce_path = HERE.parent / "tools" / "gate" / "check_code_enforcement.py"
+    spec = spec_from_file_location("check_code_enforcement", ce_path)
+    if spec is None or spec.loader is None:
+        return None
+    mod = module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
 def transition_row(
-    path: Path, row_id: str, state: str | None, title: str | None
+    path: Path,
+    row_id: str,
+    state: str | None,
+    title: str | None,
+    *,
+    role: str = "producer",
+    producer_session_id: str | None = None,
+    verifier_session_id: str | None = None,
 ) -> dict[str, Any]:
     rows = read_rows(path)
     matches = [row for row in rows if row.get("id") == row_id]
@@ -57,6 +75,28 @@ def transition_row(
         )
     row = matches[0]
     if state is not None:
+        ce_mod = _load_ce_module()
+        if ce_mod is not None:
+            enums_path = HERE.parent / "tools" / "gate" / "data" / "ledger-enums.json"
+            if enums_path.exists():
+                allowed = set(json.loads(enums_path.read_text(encoding="utf-8")).get("states", []))
+                tr_findings = ce_mod.validate_ledger_transition(state, allowed, actor_role=role)
+                if tr_findings:
+                    msg = "; ".join(ce_mod.format_finding(f) for f in tr_findings)
+                    raise SystemExit(msg)
+            if state == "closed":
+                pv_findings = ce_mod.validate_closure_actor(
+                    row_id=row_id,
+                    producer_session_id=producer_session_id or row.get("producer_session_id"),
+                    verifier_session_id=verifier_session_id,
+                    closing_role=role,
+                )
+                if pv_findings:
+                    msg = "; ".join(ce_mod.format_finding(f) for f in pv_findings)
+                    raise SystemExit(msg)
+                row["producer_session_id"] = producer_session_id or row.get("producer_session_id")
+                row["verifier_session_id"] = verifier_session_id
+                row["closed_by_role"] = role
         row["state"] = state
     if title is not None:
         row["title"] = title
@@ -306,6 +346,9 @@ def main(argv: list[str] | None = None) -> int:
     transition_parser.add_argument("--id", dest="row_id", required=True)
     transition_parser.add_argument("--state")
     transition_parser.add_argument("--title")
+    transition_parser.add_argument("--role", default="producer")
+    transition_parser.add_argument("--producer-session-id", default=None)
+    transition_parser.add_argument("--verifier-session-id", default=None)
     sub.add_parser("list")
     sub.add_parser("tally")
     propose_parser = sub.add_parser("propose", help="Append worker-branch ticket with content-addressed ID and no seq")
@@ -324,6 +367,11 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="Loop config path (default: loop/config.json beside the ledger's repo root)",
     )
+    audit_parser = sub.add_parser("audit-builder-diff", help="CE-08 audit of builder commit diff")
+    audit_parser.add_argument("--base", required=True)
+    audit_parser.add_argument("--head", default="HEAD")
+    audit_parser.add_argument("--is-rollup", action="store_true")
+    audit_parser.add_argument("--cooldown-reason", default=None)
     args = parser.parse_args(argv)
 
     if args.command == "append":
@@ -342,7 +390,15 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "transition":
         if args.state is None and args.title is None:
             raise SystemExit("transition: pass at least one of --state or --title")
-        row = transition_row(args.ledger, args.row_id, args.state, args.title)
+        row = transition_row(
+            args.ledger,
+            args.row_id,
+            args.state,
+            args.title,
+            role=args.role,
+            producer_session_id=args.producer_session_id,
+            verifier_session_id=args.verifier_session_id,
+        )
         print(json.dumps(row, sort_keys=True))
         return 0
     rows = read_rows(args.ledger)
@@ -373,6 +429,22 @@ def main(argv: list[str] | None = None) -> int:
         config = load_config(config_path)
         print(json.dumps(ready_rows(rows, args.owner, config), indent=2, sort_keys=True))
         return 0
+    if args.command == "audit-builder-diff":
+        ce_mod = _load_ce_module()
+        if ce_mod is None:
+            print("error: check_code_enforcement.py unavailable", file=sys.stderr)
+            return 2
+        repo_root = args.ledger.resolve().parent.parent
+        ce_findings = ce_mod.check_ce08_one_ticket_per_builder(
+            repo_root,
+            args.base,
+            args.head,
+            is_rollup=args.is_rollup,
+            cooldown_exception_reason=args.cooldown_reason,
+        )
+        for item in ce_findings:
+            print(ce_mod.format_finding(item))
+        return 1 if ce_findings else 0
     return 2
 
 

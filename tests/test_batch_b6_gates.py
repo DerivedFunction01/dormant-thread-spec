@@ -184,3 +184,10 @@ def test_lane_l_retired_alias_echo_scrubbed():
     assert "retired Conflict Triangle" not in lines[747]
     assert "Hearth-Singer Nera Veld" in lines[951]
     assert "retired Conflict Triangle" not in lines[951]
+
+
+def test_botw_weather_stack_cap_live_check():
+    from sim import dt_sim_validator
+    res = dt_sim_validator.check_botw_mushoku_invariants(str(ROOT))
+    assert "botw_weather_stack_cap" in res["checks"]
+    assert res["checks"]["botw_weather_stack_cap"] is True

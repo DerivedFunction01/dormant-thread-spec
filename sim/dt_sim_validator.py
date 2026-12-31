@@ -2338,7 +2338,7 @@ def check_botw_mushoku_invariants(root: Any = None) -> Dict[str, Any]:
     lane_b_path = os.path.join(base, "docs", "lanes", "LANE-B-RUNE-MAGIC-SPEC.md")
     if os.path.isfile(lane_b_path):
         lane_b_txt = open(lane_b_path, "r", encoding="utf-8", errors="ignore").read()
-        m_mult = re.search(r"total_mult\s*\\?=\s*min\(\s*([0-9]+(?:\.[0-9]+)?)", lane_b_txt)
+        m_mult = re.search(r"total\\?_mult\s*\\?=\s*min\(\s*([0-9]+(?:\.[0-9]+)?)", lane_b_txt)
         if m_mult:
             cap = float(m_mult.group(1))
             mult_ok = 1.0 <= cap <= 3.0

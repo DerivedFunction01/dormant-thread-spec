@@ -72,7 +72,8 @@
         "round": 2,
         "decision": "refused",
         "draw_reason": null,
-        "no_draw_reason": "remainder_covers_cell"
+        "no_draw_reason": "remainder_covers_cell",
+        "provenance_class": "external"
       }
     ],
     "provenance_class": "external",

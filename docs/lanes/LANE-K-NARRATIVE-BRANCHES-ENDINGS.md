@@ -2888,3 +2888,57 @@ Prevents historical tickets carrying bare legacy baseline evidence strings from 
 
 ### Verifier Check
 - Any report claiming story or worldbuilding completeness over `LANE-K` must separate `legacy_unverified` counts from `independently_verified` rows.
+
+## 41.1 Loop 1: TOWN-01 / RUIN-02 Aqueduct Flood-Crest & Dry-Basin Toll Dispute (`STL-REG-AQUEDUCT-01`)
+- loop_id: `STL-REG-AQUEDUCT-01`
+- region: `TOWN-01` and `RUIN-02`
+- act_gate: `flag.act_2_boundary_crossed == true`
+- schouw_plot_dependency: `NONE`
+- storylet_1: `STL-REG-AQ-01A` (Gauge Inspection at `RUIN-02`)
+  - entry_state: `flag.act_2_boundary_crossed == true AND flag.reg_aq_loop_state == "UNSTARTED"`
+  - exit_state: `flag.reg_aq_loop_state == "GAUGE_READ"`
+  - flag_delta: `set reg_aq_loop_state = "GAUGE_READ"; set reg_aq_silt_depth_cm = (basin_season == "DRY" ? 42 : 118); no runtime LLM call permitted`
+  - voice_owner: `INTERNAL_RIG_VOICE`
+  - sample_prose: "Chalk tide-marks climb three courses above the iron collar at RUIN-02. Downstream fields in TOWN-01 are counting inches they do not have yet, while the upstream weir ring already shows a green salt crust."
+- storylet_2: `STL-REG-AQ-01B` (Weir-Gate Negotiation in `TOWN-01`)
+  - entry_state: `flag.reg_aq_loop_state == "GAUGE_READ"`
+  - exit_state: `flag.reg_aq_loop_state == "TERMS_STATED"`
+  - flag_delta: `set reg_aq_loop_state = "TERMS_STATED"; offer choices {SHARED_SILT_DRAW, PRIVATE_TOLL_LEASE, DIVERSION_BREACH}; no runtime LLM call permitted`
+  - voice_owner: `NPC_REGIONAL_WEIR_KEEPER`
+  - sample_prose: "Two ditch wardens spread a folded linen tally across the cistern lip. One asks for 4 BM to clear the silt box by lantern light; the other offers 18 CT a cart to lock the upper sluice until frost."
+- storylet_3: `STL-REG-AQ-01C` (Resolution & Regional Water State)
+  - entry_state: `flag.reg_aq_loop_state == "TERMS_STATED"`
+  - exit_state: `flag.reg_aq_loop_state IN {"RESOLVED_SHARED", "RESOLVED_LEASED", "RESOLVED_BREACHED"}`
+  - flag_delta:
+    - `SHARED_SILT_DRAW`: `set reg_aq_loop_state = "RESOLVED_SHARED"; wallet_delta_bm = -4; set town01_water_fairness = +2; set ruin02_silt_cleared = true`
+    - `PRIVATE_TOLL_LEASE`: `set reg_aq_loop_state = "RESOLVED_LEASED"; wallet_delta_ct = +18; set town01_water_fairness = -2; set town01_toll_active = true`
+    - `DIVERSION_BREACH`: `set reg_aq_loop_state = "RESOLVED_BREACHED"; set town01_water_fairness = -3; set ruin02_lower_channel_open = true; set regional_heat_delta = +1`
+  - failure_fallback: if `wallet_bm < 4` when selecting `SHARED_SILT_DRAW`, branch stays in `TERMS_STATED` with deterministic refusal prompt; zero soft-lock.
+
+## 41.2 Loop 2: TOWN-07 Day-61 Caravan Bell-Weighing & Alkali-Margin Salvage Dispute (`STL-REG-DAY61-02`)
+- loop_id: `STL-REG-DAY61-02`
+- region: `TOWN-07`
+- act_gate: `flag.act_2_boundary_crossed == true AND world_day >= 61`
+- schouw_plot_dependency: `NONE`
+- storylet_1: `STL-REG-D61-02A` (Scale-House Assay at `TOWN-07`)
+  - entry_state: `flag.act_2_boundary_crossed == true AND world_day >= 61 AND flag.reg_d61_loop_state == "UNSTARTED"`
+  - exit_state: `flag.reg_d61_loop_state == "ASSAY_LOGGED"`
+  - flag_delta: `set reg_d61_loop_state = "ASSAY_LOGGED"; set reg_d61_weight_delta_kg = 24; no runtime LLM call permitted`
+  - voice_owner: `INTERNAL_RIG_VOICE`
+  - sample_prose: "The caravan bell hangs crooked on its iron pin beside the TOWN-07 scale-house. When the lead dray rolls clear of the alkali pan, the brass counterweight sits 24 kg lighter than the dispatch ticket stamped at dawn."
+- storylet_2: `STL-REG-D61-02B` (Disputed Salvage Claim)
+  - entry_state: `flag.reg_d61_loop_state == "ASSAY_LOGGED"`
+  - exit_state: `flag.reg_d61_loop_state == "CLAIM_OPEN"`
+  - flag_delta: `set reg_d61_loop_state = "CLAIM_OPEN"; offer choices {SPLIT_ASSAY_REBATE, BONDED_ESCROW_HOLD, PUBLIC_GUILD_TALLY}; no runtime LLM call permitted`
+  - voice_owner: `NPC_DAY61_CARAVAN_CLERK`
+  - sample_prose: "Neither driver wants the missing crust pinned to their axle. One pushes a damp rag of alkali salt across the counter and asks to split a 12 CT rebate; the clerk taps a wax seal and demands a 2 SC escrow bond until the next bell."
+- storylet_3: `STL-REG-D61-02C` (Resolution & Standing Trade Ledger)
+  - entry_state: `flag.reg_d61_loop_state == "CLAIM_OPEN"`
+  - exit_state: `flag.reg_d61_loop_state IN {"RESOLVED_REBATE", "RESOLVED_ESCROW", "RESOLVED_TALLY"}`
+  - flag_delta:
+    - `SPLIT_ASSAY_REBATE`: `set reg_d61_loop_state = "RESOLVED_REBATE"; wallet_delta_ct = -12; set town07_caravan_trust = +2; set town07_dispute_sealed = true`
+    - `BONDED_ESCROW_HOLD`: `set reg_d61_loop_state = "RESOLVED_ESCROW"; wallet_delta_sc = -2; set town07_escrow_active = true; set town07_caravan_trust = +1`
+    - `PUBLIC_GUILD_TALLY`: `set reg_d61_loop_state = "RESOLVED_TALLY"; set town07_caravan_trust = -1; set town07_public_audit_logged = true; set town07_alkali_tariff_bp = 250`
+  - failure_fallback: if `wallet_ct < 12` or `wallet_sc < 2` for a coin-backed branch, branch stays in `CLAIM_OPEN` and highlights `PUBLIC_GUILD_TALLY` as the zero-coin deterministic exit; zero soft-lock.
+
+End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.

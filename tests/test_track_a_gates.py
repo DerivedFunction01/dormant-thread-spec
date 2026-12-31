@@ -256,10 +256,10 @@ def test_ce04_detects_escaped_dashes_in_json_only(tmp_path: Path):
     assert all(f["path"].endswith("s1.json") for f in findings)
 
 
-def test_ce04_negative_real_slice05_escaped_dashes_flagged():
+def test_ce04_real_slice05_clean_after_track_b():
     findings = ce.check_ce04_banned_separators(ROOT)
     slice05_hits = [f for f in findings if "slice_05" in f["path"] and "escaped" in f["message"]]
-    assert len(slice05_hits) >= 1
+    assert len(slice05_hits) == 0
 
 
 # --- 5. check_quest_web_positive strict PascalCase --------------------------

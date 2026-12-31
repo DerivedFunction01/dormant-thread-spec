@@ -667,6 +667,82 @@
         "location": "Section: PROP-STORY-04 (L2258-L2271)",
         "note": "5-rung deterministic Act 1 isolation-to-contact emotional pacing ladder (zero runtime LLM, strictly zero-sapient)."
       }
+    },
+    "clue_pair_01_resolved": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progress_stat",
+      "initial_value": false,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "GAP-BOTW-02"
+      ],
+      "provenance": {
+        "doc_id": "graph/storyline.json",
+        "location": "clue_graph.clue_pairs[CLUE-PAIR-01]",
+        "note": "Non-linear Act 1 clue pair 01 resolution flag (resets_on_loop)."
+      }
+    },
+    "clue_pair_02_resolved": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progress_stat",
+      "initial_value": false,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "GAP-BOTW-02"
+      ],
+      "provenance": {
+        "doc_id": "graph/storyline.json",
+        "location": "clue_graph.clue_pairs[CLUE-PAIR-02]",
+        "note": "Non-linear Act 1 clue pair 02 resolution flag (resets_on_loop)."
+      }
+    },
+    "clue_pair_03_resolved": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progress_stat",
+      "initial_value": false,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "GAP-BOTW-02"
+      ],
+      "provenance": {
+        "doc_id": "graph/storyline.json",
+        "location": "clue_graph.clue_pairs[CLUE-PAIR-03]",
+        "note": "Non-linear Act 1 clue pair 03 resolution flag (resets_on_loop)."
+      }
+    },
+    "clue_pair_04_resolved": {
+      "region": "R4_narrative_flags",
+      "type": "bool",
+      "domain": [
+        false,
+        true
+      ],
+      "category": "progress_stat",
+      "initial_value": false,
+      "status": "canonical",
+      "linked_dt_ids": [
+        "GAP-BOTW-02"
+      ],
+      "provenance": {
+        "doc_id": "graph/storyline.json",
+        "location": "clue_graph.clue_pairs[CLUE-PAIR-04]",
+        "note": "Non-linear Act 1 clue pair 04 resolution flag (resets_on_loop)."
+      }
     }
   },
   "scenes_and_nodes": {
@@ -1265,5 +1341,157 @@
   "interpersonal_tension": "Pre-launch archival log entry: Wren suspects Mira withheld relay failure logs before launch (historical text artifact only; zero living Act 1 sapients).",
   "loss_stake": "Leaving the fractured mast unpatched risks losing the sole uplink buffer.",
   "env_routine": "Tool clips racked left-to-right by torque size above a wiped maintenance bench.",
-  "env_break": "One snapped insulated driver sits wet beside an unsealed junction box cover."
+  "env_break": "One snapped insulated driver sits wet beside an unsealed junction box cover.",
+  "clue_graph": {
+    "schema_version": "1.0.0",
+    "act1_zero_sapient": true,
+    "exit_threshold_pairs": 2,
+    "full_bonus_pairs": 4,
+    "epistemic_bonus_channel": "DIRECT_SENSOR",
+    "ruins": [
+      {
+        "ruin_id": "RUIN-01",
+        "zone": "ZONE_0_CRATER",
+        "channel": "direct_observation",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-01"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-02",
+        "zone": "ZONE_0_CRATER",
+        "channel": "archival_log",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-01"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-03",
+        "zone": "ZONE_1_OUTPOST",
+        "channel": "physical_trace",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-02"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-04",
+        "zone": "ZONE_1_OUTPOST",
+        "channel": "archival_log",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-02"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-05",
+        "zone": "ZONE_2_HAMLET_RUIN",
+        "channel": "physical_trace",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-03"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-06",
+        "zone": "ZONE_2_HAMLET_RUIN",
+        "channel": "direct_observation",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-03"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-07",
+        "zone": "ZONE_3_SPLIT_HULL",
+        "channel": "archival_log",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-04"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-08",
+        "zone": "ZONE_3_SPLIT_HULL",
+        "channel": "direct_observation",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-04"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-09",
+        "zone": "ZONE_4_PASS",
+        "channel": "physical_trace",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-01",
+          "CLUE-PAIR-02",
+          "CLUE-PAIR-03",
+          "CLUE-PAIR-04"
+        ]
+      }
+    ],
+    "clue_pairs": [
+      {
+        "clue_pair_id": "CLUE-PAIR-01",
+        "flag_name": "clue_pair_01_resolved",
+        "writer_node": "N-A1-02",
+        "reader_gate_node": "N-A1-08",
+        "ruin_ids": [
+          "RUIN-01",
+          "RUIN-02",
+          "RUIN-09"
+        ],
+        "channels": [
+          "direct_observation",
+          "archival_log",
+          "physical_trace"
+        ],
+        "contradiction_summary": "Pod cold-storage log vs 2.84 Wh/day salt-ring residue"
+      },
+      {
+        "clue_pair_id": "CLUE-PAIR-02",
+        "flag_name": "clue_pair_02_resolved",
+        "writer_node": "N-A1-04",
+        "reader_gate_node": "N-A1-08",
+        "ruin_ids": [
+          "RUIN-03",
+          "RUIN-04",
+          "RUIN-09"
+        ],
+        "channels": [
+          "physical_trace",
+          "archival_log"
+        ],
+        "contradiction_summary": "dry slate tag vs wet scour flash-flood residue"
+      },
+      {
+        "clue_pair_id": "CLUE-PAIR-03",
+        "flag_name": "clue_pair_03_resolved",
+        "writer_node": "N-A1-04",
+        "reader_gate_node": "N-A1-08",
+        "ruin_ids": [
+          "RUIN-05",
+          "RUIN-06",
+          "RUIN-09"
+        ],
+        "channels": [
+          "physical_trace",
+          "direct_observation"
+        ],
+        "contradiction_summary": "calm-sky ration jar vs undisturbed hearth/0.2 mm rust"
+      },
+      {
+        "clue_pair_id": "CLUE-PAIR-04",
+        "flag_name": "clue_pair_04_resolved",
+        "writer_node": "N-A1-06",
+        "reader_gate_node": "N-A1-08",
+        "ruin_ids": [
+          "RUIN-07",
+          "RUIN-08",
+          "RUIN-09"
+        ],
+        "channels": [
+          "archival_log",
+          "direct_observation",
+          "physical_trace"
+        ],
+        "contradiction_summary": "clean shutdown log vs active 100 Hz arc-scorch"
+      }
+    ]
+  }
 }

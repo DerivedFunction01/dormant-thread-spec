@@ -53,7 +53,7 @@
       "rule_anchor": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT P0 slice_01 finding",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_01_act1_opening.json",
-      "slice_sha256": "6cb49d5992dc23854a9abcbf613dce44b97c949442688c941a8a7b968b06ea30",
+      "slice_sha256": "1efc159cfa78660cb9f398a02cf3c3319d8cb20edc3064c70d525bf1fc44e8d3",
       "title": "Live slice_01 Act 1 opening passes offline validator (0 P0, 0 P1, 0 P2; implemented_unverified)"
     },
     {
@@ -198,7 +198,7 @@
       "rule_anchor": "PROP-CHK-01 / GAP-PAYLOAD-01 / DT-SEAM-S6-01",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_06_act3_endings_matrix_r20.json",
-      "slice_sha256": "8b75c5e6c3315781b2706a25bb8356ea5e16f890c54d7e186420e92053cce314",
+      "slice_sha256": "6a28a86fc164b5a86912c1cdeb5d6511bc2549e62aae1e84929d2c7807caa0f4",
       "title": "Live slice_06 Act 3 endings matrix r20 guards teaching_balance disjointness, post_ending_return_state_mode, and open seams (0 P0, 1 P1 INV-L3, 1 P2)"
     }
   ],

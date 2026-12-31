@@ -1,10 +1,10 @@
 {
   "counts": {
     "edges": 101,
-    "flags": 130,
+    "flags": 135,
     "nodes": 65
   },
-  "fingerprint": "a86e44acc58d19fa9984d1d8e2cfc2ef973a9c77b5d3916e7af2166167c63b36",
+  "fingerprint": "259dbe7660019d5843f8e050378e23d57064c0d9d878a24d293b8e153b0fc0bf",
   "nodes": [
     {
       "act_phase": "ACT_1",
@@ -33,7 +33,7 @@
       ],
       "reads_flags": "fc_chassis_wear",
       "region_zone": "ZONE_0_CRATER",
-      "writes_flags": "forensic_ledger_complete, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, epistemic_provenance_tag"
+      "writes_flags": "forensic_ledger_complete, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, epistemic_provenance_tag, clue_pair_01_resolved"
     },
     {
       "act_phase": "ACT_1",
@@ -66,7 +66,7 @@
       ],
       "reads_flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, z1_village_archetype, deduction_gate_status",
       "region_zone": "ZONE_2_HAMLET_RUIN",
-      "writes_flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, deduction_gate_status, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, ecological_taboo_violation_count, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged"
+      "writes_flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, deduction_gate_status, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, ecological_taboo_violation_count, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_02_resolved, clue_pair_03_resolved"
     },
     {
       "act_phase": "ACT_1",
@@ -99,7 +99,7 @@
       ],
       "reads_flags": "rune_vm_mastery_tier, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known",
       "region_zone": "ZONE_3_SPLIT_HULL",
-      "writes_flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged"
+      "writes_flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_04_resolved"
     },
     {
       "act_phase": "ACT_1",
@@ -138,7 +138,7 @@
         "E-77",
         "E-78"
       ],
-      "reads_flags": "forensic_ledger_complete, rune_vm_mastery_tier, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated",
+      "reads_flags": "forensic_ledger_complete, rune_vm_mastery_tier, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, clue_pair_01_resolved, clue_pair_02_resolved, clue_pair_03_resolved, clue_pair_04_resolved",
       "region_zone": "ZONE_4_PASS",
       "writes_flags": "zone_0_quarantine_decoded, act_2_boundary_crossed, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, fc_posture_mode, blackout_vault_unlocked, dry_fit_verified, check_outcome_audit_state, act1_log_breadcrumbs_read, abandonment_timeline_reconstructed, relig_schism_exposure_tier, arch_stratigraphy_traces_logged"
     },

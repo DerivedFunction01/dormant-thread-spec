@@ -13,7 +13,7 @@
   },
   "counts": {
     "nodes": 65,
-    "flags": 130,
+    "flags": 135,
     "edges": 101
   },
   "d7_reconciliations": [
@@ -49,7 +49,7 @@
       "Summary_Beat": "The robot runs initial empirical assay on rainwater, wind dust, and its dormant starter seed vial in the dark cold-storage canister, logging impossible biological viability outside thin CO2 assumptions.",
       "Entry_Condition": "N-A1-01 complete",
       "Reads_Flags": "fc_chassis_wear",
-      "Writes_Flags": "forensic_ledger_complete, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, epistemic_provenance_tag",
+      "Writes_Flags": "forensic_ledger_complete, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, epistemic_provenance_tag, clue_pair_01_resolved",
       "Outgoing_Edges": "E-03",
       "Seed_Source": "Stationeers + ISS Veggie",
       "Unique_Asset_Kit": "Canister thermal latch, pH test strips, condensation tray, quartz sensor mast",
@@ -81,7 +81,7 @@
       "Summary_Beat": "Inside a silent abandoned hamlet, hearth charcoal resists wind scatter, iron door hinges show shallow surface oxidation, and clay recipe jars remain uncracked, cracking open the central mystery that these people vanished only 0.5 to 35 years ago.",
       "Entry_Condition": "N-A1-03 complete",
       "Reads_Flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, z1_village_archetype, deduction_gate_status",
-      "Writes_Flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, deduction_gate_status, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, ecological_taboo_violation_count, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged",
+      "Writes_Flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, deduction_gate_status, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, ecological_taboo_violation_count, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_02_resolved, clue_pair_03_resolved",
       "Outgoing_Edges": "E-06, E-07",
       "Seed_Source": "Return of the Obra Dinn",
       "Unique_Asset_Kit": "Intact hearth ashbed, shallow-rust iron hinges, sealed clay brine jars, wooden drying frames",
@@ -113,7 +113,7 @@
       "Summary_Beat": "A split Mars-mission conduit hull sits half-buried beside scorched relay trenches; unshielded mana leaks induce deterministic telemetry glitches until the player pairs Faraday screening with bounded Rune VM test loops.",
       "Entry_Condition": "N-A1-04 complete",
       "Reads_Flags": "rune_vm_mastery_tier, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known",
-      "Writes_Flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged",
+      "Writes_Flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_04_resolved",
       "Outgoing_Edges": "E-09, E-10",
       "Seed_Source": "Noita + CMU SubT",
       "Unique_Asset_Kit": "Split titanium hull ribs, scorched copper busbars, copper-mesh Faraday baffle, humming relay ring",
@@ -144,7 +144,7 @@
       "Pacing_Depth": "DEEP",
       "Summary_Beat": "A territorial guardian blocks the mountain pass until cascading resonance shifts displace its patrol; reading ink-age dates on a discarded courier satchel completes the Act 1 timeline proof right before crossing into inhabited lands.",
       "Entry_Condition": "N-A1-06 complete",
-      "Reads_Flags": "forensic_ledger_complete, rune_vm_mastery_tier, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated",
+      "Reads_Flags": "forensic_ledger_complete, rune_vm_mastery_tier, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, clue_pair_01_resolved, clue_pair_02_resolved, clue_pair_03_resolved, clue_pair_04_resolved",
       "Writes_Flags": "zone_0_quarantine_decoded, act_2_boundary_crossed, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, fc_posture_mode, blackout_vault_unlocked, dry_fit_verified, check_outcome_audit_state, act1_log_breadcrumbs_read, abandonment_timeline_reconstructed, relig_schism_exposure_tier, arch_stratigraphy_traces_logged",
       "Outgoing_Edges": "E-12, E-13, E-14, E-15, E-16, E-17, E-74, E-75, E-76, E-77, E-78",
       "Seed_Source": "Outer Wilds + Tunic",
@@ -2497,6 +2497,61 @@
       "Readers_Count": "4",
       "Notes_Or_Conflict_Risk": "WT-PT-ENDING-WRITERS-01: Remaining battery energy in Wh evaluated by terminal ending gates.",
       "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict"
+    },
+    {
+      "Flag_Name": "clue_pair_01_resolved",
+      "Type": "bool",
+      "Domain": "TRUE / FALSE",
+      "Default_Value": "False",
+      "Writers_Count": "1",
+      "Readers_Count": "1",
+      "Notes_Or_Conflict_Risk": "GAP-BOTW-02 non-linear Act 1 clue pair 01 (Pod cold-storage log vs 2.84 Wh/day salt-ring residue).",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict"
+    },
+    {
+      "Flag_Name": "clue_pair_02_resolved",
+      "Type": "bool",
+      "Domain": "TRUE / FALSE",
+      "Default_Value": "False",
+      "Writers_Count": "1",
+      "Readers_Count": "1",
+      "Notes_Or_Conflict_Risk": "GAP-BOTW-02 non-linear Act 1 clue pair 02 (dry slate tag vs wet scour flash-flood residue).",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict"
+    },
+    {
+      "Flag_Name": "clue_pair_03_resolved",
+      "Type": "bool",
+      "Domain": "TRUE / FALSE",
+      "Default_Value": "False",
+      "Writers_Count": "1",
+      "Readers_Count": "1",
+      "Notes_Or_Conflict_Risk": "GAP-BOTW-02 non-linear Act 1 clue pair 03 (calm-sky ration jar vs undisturbed hearth/0.2 mm rust).",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict"
+    },
+    {
+      "Flag_Name": "clue_pair_04_resolved",
+      "Type": "bool",
+      "Domain": "TRUE / FALSE",
+      "Default_Value": "False",
+      "Writers_Count": "1",
+      "Readers_Count": "1",
+      "Notes_Or_Conflict_Risk": "GAP-BOTW-02 non-linear Act 1 clue pair 04 (clean shutdown log vs active 100 Hz arc-scorch).",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict"
+    },
+    {
+      "Flag_Name": "has_schematic_blueprint",
+      "Type": "bool",
+      "Domain": "TRUE / FALSE",
+      "Default_Value": "False",
+      "Writers_Count": "0",
+      "Readers_Count": "0",
+      "Notes_Or_Conflict_Risk": "GAP-SUBN-06 flag tracking LANE-H closed-loop tech_tree_graph blueprint unlock state.",
+      "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "Standard; zero mutex conflict"
     }
   ],
@@ -6300,5 +6355,302 @@
       },
       "note": "Reconciles WT-63767729811a explicitly; 3 non-primary SSOT endings still lack dedicated reachable graph nodes and require authored incoming edges."
     }
+  },
+  "clue_graph": {
+    "schema_version": "1.0.0",
+    "act1_zero_sapient": true,
+    "exit_threshold_pairs": 2,
+    "full_bonus_pairs": 4,
+    "epistemic_bonus_channel": "DIRECT_SENSOR",
+    "ruins": [
+      {
+        "ruin_id": "RUIN-01",
+        "zone": "ZONE_0_CRATER",
+        "channel": "direct_observation",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-01"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-02",
+        "zone": "ZONE_0_CRATER",
+        "channel": "archival_log",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-01"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-03",
+        "zone": "ZONE_1_OUTPOST",
+        "channel": "physical_trace",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-02"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-04",
+        "zone": "ZONE_1_OUTPOST",
+        "channel": "archival_log",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-02"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-05",
+        "zone": "ZONE_2_HAMLET_RUIN",
+        "channel": "physical_trace",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-03"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-06",
+        "zone": "ZONE_2_HAMLET_RUIN",
+        "channel": "direct_observation",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-03"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-07",
+        "zone": "ZONE_3_SPLIT_HULL",
+        "channel": "archival_log",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-04"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-08",
+        "zone": "ZONE_3_SPLIT_HULL",
+        "channel": "direct_observation",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-04"
+        ]
+      },
+      {
+        "ruin_id": "RUIN-09",
+        "zone": "ZONE_4_PASS",
+        "channel": "physical_trace",
+        "linked_clue_pairs": [
+          "CLUE-PAIR-01",
+          "CLUE-PAIR-02",
+          "CLUE-PAIR-03",
+          "CLUE-PAIR-04"
+        ]
+      }
+    ],
+    "clue_pairs": [
+      {
+        "clue_pair_id": "CLUE-PAIR-01",
+        "flag_name": "clue_pair_01_resolved",
+        "writer_node": "N-A1-02",
+        "reader_gate_node": "N-A1-08",
+        "ruin_ids": [
+          "RUIN-01",
+          "RUIN-02",
+          "RUIN-09"
+        ],
+        "channels": [
+          "direct_observation",
+          "archival_log",
+          "physical_trace"
+        ],
+        "contradiction_summary": "Pod cold-storage log vs 2.84 Wh/day salt-ring residue"
+      },
+      {
+        "clue_pair_id": "CLUE-PAIR-02",
+        "flag_name": "clue_pair_02_resolved",
+        "writer_node": "N-A1-04",
+        "reader_gate_node": "N-A1-08",
+        "ruin_ids": [
+          "RUIN-03",
+          "RUIN-04",
+          "RUIN-09"
+        ],
+        "channels": [
+          "physical_trace",
+          "archival_log"
+        ],
+        "contradiction_summary": "dry slate tag vs wet scour flash-flood residue"
+      },
+      {
+        "clue_pair_id": "CLUE-PAIR-03",
+        "flag_name": "clue_pair_03_resolved",
+        "writer_node": "N-A1-04",
+        "reader_gate_node": "N-A1-08",
+        "ruin_ids": [
+          "RUIN-05",
+          "RUIN-06",
+          "RUIN-09"
+        ],
+        "channels": [
+          "physical_trace",
+          "direct_observation"
+        ],
+        "contradiction_summary": "calm-sky ration jar vs undisturbed hearth/0.2 mm rust"
+      },
+      {
+        "clue_pair_id": "CLUE-PAIR-04",
+        "flag_name": "clue_pair_04_resolved",
+        "writer_node": "N-A1-06",
+        "reader_gate_node": "N-A1-08",
+        "ruin_ids": [
+          "RUIN-07",
+          "RUIN-08",
+          "RUIN-09"
+        ],
+        "channels": [
+          "archival_log",
+          "direct_observation",
+          "physical_trace"
+        ],
+        "contradiction_summary": "clean shutdown log vs active 100 Hz arc-scorch"
+      }
+    ]
+  },
+  "sequence_independence_invariants": {
+    "INV-SEQ-CLUE-01": {
+      "id": "INV-SEQ-CLUE-01",
+      "scope": "Act 1 non-linear clue graph",
+      "clue_pair_ids": [
+        "CLUE-PAIR-01",
+        "CLUE-PAIR-02",
+        "CLUE-PAIR-03",
+        "CLUE-PAIR-04"
+      ],
+      "exit_threshold_pairs": 2,
+      "full_bonus_pairs": 4,
+      "bonus_channel": "DIRECT_SENSOR",
+      "commutes_over_permutations": true,
+      "permutation_count": 24,
+      "statement": "All 4! = 24 discovery orderings of CLUE-PAIR-01..04 commute on resolved flag set, exit trigger, and DIRECT_SENSOR bonus."
+    },
+    "INV-SEQ-MEM-01": {
+      "id": "INV-SEQ-MEM-01",
+      "scope": "Non-linear memory epistemic payoff and Act 1 sapient guard",
+      "guard_flag": "act_2_boundary_crossed",
+      "blocked_callback_prefixes_when_false": [
+        "PROM",
+        "ALLY"
+      ],
+      "blocks_when_false": true,
+      "statement": "When act_2_boundary_crossed == false, all PROM and ALLY callbacks are strictly blocked regardless of memory discovery order."
+    }
+  },
+  "tech_tree_graph": {
+    "schema_version": "1.0.0",
+    "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md",
+    "checksum_recovery_mode": "DETERMINISTIC_REHASH_OR_REFABRICATE",
+    "ip_seal_gate": "LANE_H_BENCH_SEAL_REQUIRED",
+    "closed_loop_invariant": "LANE-H closed-loop DAG: every schematic blueprint is reachable from a root node via 1..3 fragment scans with zero orphan blueprints and acyclic prerequisites.",
+    "nodes": [
+      {
+        "node_id": "BP-FARADAY-BAFFLE",
+        "label": "Copper-Mesh Faraday Baffle",
+        "tier": 0,
+        "is_root": true,
+        "blueprint_flag": "has_schematic_blueprint",
+        "fragment_scans_required": 1,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "node_id": "BP-SEAL-PATCH",
+        "label": "Chassis Joint Seal Patch",
+        "tier": 0,
+        "is_root": true,
+        "blueprint_flag": "has_schematic_blueprint",
+        "fragment_scans_required": 1,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "node_id": "BP-RELAY-COIL",
+        "label": "Shielded Relay Winding Coil",
+        "tier": 1,
+        "is_root": false,
+        "blueprint_flag": "has_schematic_blueprint",
+        "fragment_scans_required": 2,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "node_id": "BP-THERM-SHUNT",
+        "label": "Thermal Bus Equalization Shunt",
+        "tier": 1,
+        "is_root": false,
+        "blueprint_flag": "has_schematic_blueprint",
+        "fragment_scans_required": 2,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "node_id": "BP-RUNE-PROBE",
+        "label": "Bounded Rune VM Test Probe",
+        "tier": 2,
+        "is_root": false,
+        "blueprint_flag": "has_schematic_blueprint",
+        "fragment_scans_required": 3,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "node_id": "BP-MU-METAL-ARCH",
+        "label": "Mu-Metal Attenuation Arch",
+        "tier": 2,
+        "is_root": false,
+        "blueprint_flag": "has_schematic_blueprint",
+        "fragment_scans_required": 3,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "node_id": "BP-DAMPER-RING",
+        "label": "Caldera Standing-Wave Damper Ring",
+        "tier": 3,
+        "is_root": false,
+        "blueprint_flag": "has_schematic_blueprint",
+        "fragment_scans_required": 3,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      }
+    ],
+    "edges": [
+      {
+        "from": "BP-FARADAY-BAFFLE",
+        "to": "BP-RELAY-COIL",
+        "fragment_scans_required": 2,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "from": "BP-SEAL-PATCH",
+        "to": "BP-THERM-SHUNT",
+        "fragment_scans_required": 2,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "from": "BP-RELAY-COIL",
+        "to": "BP-RUNE-PROBE",
+        "fragment_scans_required": 3,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "from": "BP-FARADAY-BAFFLE",
+        "to": "BP-MU-METAL-ARCH",
+        "fragment_scans_required": 3,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "from": "BP-THERM-SHUNT",
+        "to": "BP-MU-METAL-ARCH",
+        "fragment_scans_required": 2,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "from": "BP-RUNE-PROBE",
+        "to": "BP-DAMPER-RING",
+        "fragment_scans_required": 3,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      },
+      {
+        "from": "BP-MU-METAL-ARCH",
+        "to": "BP-DAMPER-RING",
+        "fragment_scans_required": 3,
+        "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+      }
+    ]
   }
 }

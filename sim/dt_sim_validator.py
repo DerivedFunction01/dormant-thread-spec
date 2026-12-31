@@ -2576,5 +2576,318 @@ def main() -> None:
         raise SystemExit(1)
 
 
+def check_sequence_independence(graph_data: dict[str, Any]) -> dict[str, Any]:
+    """GAP-BOTW-09: Verify 4! = 24 clue-pair permutation commutativity and Act 1 sapient callback guard."""
+    import itertools
+
+    errors: list[str] = []
+    clue_graph = graph_data.get("clue_graph")
+    invariants = graph_data.get("sequence_independence_invariants")
+
+    if not isinstance(clue_graph, dict):
+        return {
+            "ok": False,
+            "permutations_checked": 0,
+            "inv_seq_clue_01": False,
+            "inv_seq_mem_01": False,
+            "errors": ["Missing clue_graph in graph_data"],
+        }
+    if not isinstance(invariants, dict):
+        return {
+            "ok": False,
+            "permutations_checked": 0,
+            "inv_seq_clue_01": False,
+            "inv_seq_mem_01": False,
+            "errors": ["Missing sequence_independence_invariants in graph_data"],
+        }
+
+    inv_clue = invariants.get("INV-SEQ-CLUE-01")
+    inv_mem = invariants.get("INV-SEQ-MEM-01")
+    inv_clue_ok = isinstance(inv_clue, dict) and bool(inv_clue.get("commutes_over_permutations"))
+    inv_mem_ok = isinstance(inv_mem, dict) and bool(inv_mem.get("blocks_when_false"))
+
+    if not inv_clue_ok:
+        errors.append("INV-SEQ-CLUE-01 missing or commutes_over_permutations is not true")
+    if not inv_mem_ok:
+        errors.append("INV-SEQ-MEM-01 missing or blocks_when_false is not true")
+
+    clue_pairs = clue_graph.get("clue_pairs", [])
+    if len(clue_pairs) != 4:
+        errors.append(f"Expected 4 clue pairs for 4!=24 permutation check, found {len(clue_pairs)}")
+        return {
+            "ok": False,
+            "permutations_checked": 0,
+            "inv_seq_clue_01": inv_clue_ok,
+            "inv_seq_mem_01": inv_mem_ok,
+            "errors": errors,
+        }
+
+    exit_threshold = int(clue_graph.get("exit_threshold_pairs", 2))
+    full_bonus = int(clue_graph.get("full_bonus_pairs", 4))
+    bonus_channel = clue_graph.get("epistemic_bonus_channel")
+    if bonus_channel != "DIRECT_SENSOR":
+        errors.append(f"Expected epistemic_bonus_channel DIRECT_SENSOR, got {bonus_channel!r}")
+
+    flag_map = {cp.get("clue_pair_id"): cp.get("flag_name") for cp in clue_pairs}
+    cp_ids = list(flag_map.keys())
+    if len(set(flag_map.values())) != 4 or any(not v for v in flag_map.values()):
+        errors.append("Each clue pair must map to a unique non-empty flag_name")
+
+    expected_flags = frozenset(flag_map.values())
+    expected_exit = len(expected_flags) >= exit_threshold
+    expected_bonus = (bonus_channel == "DIRECT_SENSOR") and (len(expected_flags) >= full_bonus)
+
+    # Also validate mid-sequence threshold invariance on all 24 permutations
+    def _eval_order(order: tuple[str, ...]) -> tuple[frozenset[str], bool, bool]:
+        resolved: set[str] = set()
+        exit_triggered = False
+        bonus_triggered = False
+        for cid in order:
+            fname = flag_map[cid]
+            resolved.add(fname)
+            if len(resolved) >= exit_threshold:
+                exit_triggered = True
+            if bonus_channel == "DIRECT_SENSOR" and len(resolved) >= full_bonus:
+                bonus_triggered = True
+        return frozenset(resolved), exit_triggered, bonus_triggered
+
+    perms = list(itertools.permutations(cp_ids))
+    baseline = (expected_flags, expected_exit, expected_bonus)
+    for perm in perms:
+        outcome = _eval_order(perm)
+        if outcome != baseline:
+            errors.append(f"Order {perm} did not commute to {baseline}: got {outcome}")
+            break
+
+    # Verify INV-SEQ-MEM-01 blocks PROM/ALLY callbacks when act_2_boundary_crossed is false
+    if isinstance(inv_mem, dict):
+        blocked = set(inv_mem.get("blocked_callback_prefixes_when_false", []))
+        for req in ("PROM", "ALLY"):
+            if req not in blocked:
+                errors.append(f"INV-SEQ-MEM-01 must block {req} callbacks when act_2_boundary_crossed == false")
+        if inv_mem.get("guard_flag") != "act_2_boundary_crossed":
+            errors.append("INV-SEQ-MEM-01 guard_flag must be act_2_boundary_crossed")
+
+    return {
+        "ok": len(errors) == 0,
+        "permutations_checked": len(perms),
+        "inv_seq_clue_01": inv_clue_ok,
+        "inv_seq_mem_01": inv_mem_ok,
+        "errors": errors,
+    }
+
+
+def _edge_tb_matches(edge: dict[str, Any], tb: int) -> bool:
+    clauses = edge.get("condition_ast", {}).get("clauses", [])
+    tb_clauses = [c for c in clauses if c.get("flag") == "teaching_balance"]
+    if not tb_clauses:
+        return False
+    for c in tb_clauses:
+        cmp_op = c.get("cmp")
+        val_num = c.get("value")
+        if cmp_op == ">=":
+            if not (tb >= val_num):
+                return False
+        elif cmp_op == "<=":
+            if not (tb <= val_num):
+                return False
+        elif cmp_op == "==":
+            if not (tb == val_num):
+                return False
+        elif cmp_op == ">":
+            if not (tb > val_num):
+                return False
+        elif cmp_op == "<":
+            if not (tb < val_num):
+                return False
+        else:
+            return False
+    return True
+
+
+def check_ending_band_disjointness(graph_data: dict[str, Any], slice_06_data: dict[str, Any]) -> dict[str, Any]:
+    """GAP-SUBN-05: Sweep teaching_balance in [-100, 100] verifying disjoint bands and E-58/E-61/E-64 parity."""
+    errors: list[str] = []
+    overlaps: list[int] = []
+    gaps: list[int] = []
+    edge_mismatches: list[str] = []
+
+    pec = slice_06_data.get("post_ending_contract", {})
+    bands = pec.get("teaching_balance_bands")
+    if not isinstance(bands, dict):
+        return {
+            "ok": False,
+            "points_checked": 0,
+            "overlaps": [],
+            "gaps": [],
+            "edge_mismatches": [],
+            "errors": ["Missing post_ending_contract.teaching_balance_bands in slice_06"],
+        }
+
+    required_keys = ("E1", "E2", "E3")
+    for k in required_keys:
+        rng = bands.get(k)
+        if not (isinstance(rng, list) and len(rng) == 2 and isinstance(rng[0], int) and isinstance(rng[1], int)):
+            errors.append(f"Invalid teaching_balance_bands[{k!r}]: {rng!r}")
+            return {
+                "ok": False,
+                "points_checked": 0,
+                "overlaps": [],
+                "gaps": [],
+                "edge_mismatches": [],
+                "errors": errors,
+            }
+
+    edge_map = {e.get("Edge_ID"): e for e in graph_data.get("edges", []) if e.get("Edge_ID")}
+    ending_to_edge = {"E1": "E-58", "E2": "E-61", "E3": "E-64"}
+    for end_key, edge_id in ending_to_edge.items():
+        if edge_id not in edge_map:
+            errors.append(f"Missing required ending edge {edge_id} in graph_data")
+
+    points_checked = 0
+    for tb in range(-100, 101):
+        points_checked += 1
+        matched = [k for k in required_keys if bands[k][0] <= tb <= bands[k][1]]
+        if len(matched) == 0:
+            gaps.append(tb)
+        elif len(matched) > 1:
+            overlaps.append(tb)
+
+        for end_key, edge_id in ending_to_edge.items():
+            edge = edge_map.get(edge_id)
+            if edge is None:
+                continue
+            in_band = end_key in matched
+            in_edge = _edge_tb_matches(edge, tb)
+            if in_band != in_edge:
+                edge_mismatches.append(f"tb={tb} {end_key}/{edge_id}: band={in_band} edge={in_edge}")
+
+    if gaps:
+        errors.append(f"Gaps in teaching_balance_bands: {gaps[:10]}")
+    if overlaps:
+        errors.append(f"Overlaps in teaching_balance_bands: {overlaps[:10]}")
+    if edge_mismatches:
+        errors.append(f"Edge parity mismatches: {edge_mismatches[:5]}")
+
+    return {
+        "ok": len(errors) == 0,
+        "points_checked": points_checked,
+        "overlaps": overlaps,
+        "gaps": gaps,
+        "edge_mismatches": edge_mismatches,
+        "errors": errors,
+    }
+
+
+def check_tech_tree_graph(graph_data: dict[str, Any]) -> dict[str, Any]:
+    """GAP-SUBN-06: Validate tech_tree_graph integrity, DAG acyclicity, scan bounds [1,3], zero orphans, source_ref."""
+    from collections import deque
+
+    errors: list[str] = []
+    ttg = graph_data.get("tech_tree_graph")
+    if not isinstance(ttg, dict):
+        return {
+            "ok": False,
+            "node_count": 0,
+            "edge_count": 0,
+            "acyclic": False,
+            "orphans": [],
+            "errors": ["Missing tech_tree_graph in graph_data"],
+        }
+
+    top_ref = ttg.get("source_ref")
+    if not isinstance(top_ref, str) or not top_ref.strip():
+        errors.append("tech_tree_graph missing non-empty source_ref")
+
+    for req_field in ("checksum_recovery_mode", "ip_seal_gate", "closed_loop_invariant"):
+        val_str = ttg.get(req_field)
+        if not isinstance(val_str, str) or not val_str.strip():
+            errors.append(f"tech_tree_graph missing non-empty {req_field}")
+    cli = str(ttg.get("closed_loop_invariant", ""))
+    if "LANE-H" not in cli:
+        errors.append("closed_loop_invariant must reference LANE-H")
+
+    nodes = ttg.get("nodes", [])
+    edges = ttg.get("edges", [])
+    if not isinstance(nodes, list) or len(nodes) == 0:
+        errors.append("tech_tree_graph.nodes must be a non-empty list")
+        return {
+            "ok": False,
+            "node_count": 0,
+            "edge_count": len(edges) if isinstance(edges, list) else 0,
+            "acyclic": False,
+            "orphans": [],
+            "errors": errors,
+        }
+
+    node_ids: set[str] = set()
+    root_ids: set[str] = set()
+    for n in nodes:
+        nid = n.get("node_id")
+        if not isinstance(nid, str) or not nid.strip():
+            errors.append(f"Node missing valid node_id: {n!r}")
+            continue
+        if nid in node_ids:
+            errors.append(f"Duplicate node_id in tech_tree_graph: {nid}")
+        node_ids.add(nid)
+        if n.get("is_root"):
+            root_ids.add(nid)
+        scans = n.get("fragment_scans_required")
+        if not (isinstance(scans, int) and not isinstance(scans, bool) and 1 <= scans <= 3):
+            errors.append(f"Node {nid} fragment_scans_required out of [1, 3]: {scans!r}")
+        nref = n.get("source_ref")
+        if not isinstance(nref, str) or not nref.strip():
+            errors.append(f"Node {nid} missing non-empty source_ref")
+
+    adj: dict[str, list[str]] = {nid: [] for nid in node_ids}
+    indeg: dict[str, int] = {nid: 0 for nid in node_ids}
+
+    for idx, e in enumerate(edges):
+        src_id = e.get("from")
+        dst_id = e.get("to")
+        if src_id not in node_ids:
+            errors.append(f"Edge {idx} references unknown from node: {src_id!r}")
+            continue
+        if dst_id not in node_ids:
+            errors.append(f"Edge {idx} references unknown to node: {dst_id!r}")
+            continue
+        scans = e.get("fragment_scans_required")
+        if not (isinstance(scans, int) and not isinstance(scans, bool) and 1 <= scans <= 3):
+            errors.append(f"Edge {idx} ({src_id}->{dst_id}) fragment_scans_required out of [1, 3]: {scans!r}")
+        eref = e.get("source_ref")
+        if not isinstance(eref, str) or not eref.strip():
+            errors.append(f"Edge {idx} ({src_id}->{dst_id}) missing non-empty source_ref")
+        adj[src_id].append(dst_id)
+        indeg[dst_id] += 1
+
+    # Zero orphan blueprints: every non-root node must have indeg >= 1
+    orphans = sorted(nid for nid in node_ids if nid not in root_ids and indeg[nid] == 0)
+    if orphans:
+        errors.append(f"Orphan blueprints detected: {orphans}")
+
+    # DAG acyclicity via Kahn's algorithm
+    q = deque(nid for nid in node_ids if indeg[nid] == 0)
+    visited = 0
+    while q:
+        cur = q.popleft()
+        visited += 1
+        for nxt in adj[cur]:
+            indeg[nxt] -= 1
+            if indeg[nxt] == 0:
+                q.append(nxt)
+    acyclic = visited == len(node_ids)
+    if not acyclic:
+        errors.append("Cycle detected in tech_tree_graph DAG")
+
+    return {
+        "ok": len(errors) == 0,
+        "node_count": len(node_ids),
+        "edge_count": len(edges),
+        "acyclic": acyclic,
+        "orphans": orphans,
+        "errors": errors,
+    }
+
+
 if __name__ == "__main__":
     main()

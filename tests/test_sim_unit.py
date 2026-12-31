@@ -307,3 +307,121 @@ def test_apply_effect_clamp_and_fail_closed() -> None:
     ):
         with pytest.raises(ValueError, match="EFFECT-PARSE-01"):
             val.apply_effect(bad, dict(state))
+
+
+def _load_repo_json(rel_path: str) -> dict:
+    import json
+
+    return json.loads((REPO_ROOT / rel_path).read_text(encoding="utf-8"))
+
+
+def test_check_sequence_independence_positive() -> None:
+    """GAP-BOTW-09: Real graph/storyline.json passes all 4! = 24 clue permutations and Act 1 callback guard."""
+    graph_data = _load_repo_json("graph/storyline.json")
+    res = val.check_sequence_independence(graph_data)
+    assert res["ok"] is True, res["errors"]
+    assert res["permutations_checked"] == 24
+    assert res["inv_seq_clue_01"] is True
+    assert res["inv_seq_mem_01"] is True
+
+
+def test_check_sequence_independence_negative() -> None:
+    """GAP-BOTW-09: Missing PROM/ALLY guard or non-DIRECT_SENSOR channel fails closed."""
+    import copy
+
+    graph_data = _load_repo_json("graph/storyline.json")
+    bad_mem = copy.deepcopy(graph_data)
+    bad_mem["sequence_independence_invariants"]["INV-SEQ-MEM-01"]["blocked_callback_prefixes_when_false"] = ["PROM"]
+    res_mem = val.check_sequence_independence(bad_mem)
+    assert res_mem["ok"] is False
+    assert any("ALLY" in e for e in res_mem["errors"])
+
+    bad_chan = copy.deepcopy(graph_data)
+    bad_chan["clue_graph"]["epistemic_bonus_channel"] = "HEARSAY"
+    res_chan = val.check_sequence_independence(bad_chan)
+    assert res_chan["ok"] is False
+    assert any("DIRECT_SENSOR" in e for e in res_chan["errors"])
+
+
+def test_check_ending_band_disjointness_positive() -> None:
+    """GAP-SUBN-05: Real teaching_balance_bands partition [-100, 100] with exact E-58/E-61/E-64 parity."""
+    graph_data = _load_repo_json("graph/storyline.json")
+    s6_data = _load_repo_json("data/slices/slice_06_act3_endings_matrix_r20.json")
+    res = val.check_ending_band_disjointness(graph_data, s6_data)
+    assert res["ok"] is True, res["errors"]
+    assert res["points_checked"] == 201
+    assert res["overlaps"] == []
+    assert res["gaps"] == []
+    assert res["edge_mismatches"] == []
+
+
+def test_check_ending_band_disjointness_negative() -> None:
+    """GAP-SUBN-05: Overlapping bands or gaps in [-100, 100] are caught."""
+    import copy
+
+    graph_data = _load_repo_json("graph/storyline.json")
+    s6_data = _load_repo_json("data/slices/slice_06_act3_endings_matrix_r20.json")
+
+    bad_overlap = copy.deepcopy(s6_data)
+    bad_overlap["post_ending_contract"]["teaching_balance_bands"]["E1"] = [-40, 39]
+    res_ov = val.check_ending_band_disjointness(graph_data, bad_overlap)
+    assert res_ov["ok"] is False
+    assert -40 in res_ov["overlaps"]
+
+    bad_gap = copy.deepcopy(s6_data)
+    bad_gap["post_ending_contract"]["teaching_balance_bands"]["E3"] = [41, 100]
+    res_gap = val.check_ending_band_disjointness(graph_data, bad_gap)
+    assert res_gap["ok"] is False
+    assert 40 in res_gap["gaps"]
+
+
+def test_check_tech_tree_graph_positive() -> None:
+    """GAP-SUBN-06: Real tech_tree_graph is acyclic, bounded [1, 3], zero orphans, LANE-H referenced."""
+    graph_data = _load_repo_json("graph/storyline.json")
+    res = val.check_tech_tree_graph(graph_data)
+    assert res["ok"] is True, res["errors"]
+    assert res["acyclic"] is True
+    assert res["orphans"] == []
+    assert res["node_count"] >= 7
+    assert res["edge_count"] >= 7
+
+
+def test_check_tech_tree_graph_negative() -> None:
+    """GAP-SUBN-06: Cycles, out-of-range scan counts, orphan blueprints, and missing source_ref fail."""
+    import copy
+
+    graph_data = _load_repo_json("graph/storyline.json")
+
+    bad_cycle = copy.deepcopy(graph_data)
+    bad_cycle["tech_tree_graph"]["edges"].append(
+        {
+            "from": "BP-DAMPER-RING",
+            "to": "BP-FARADAY-BAFFLE",
+            "fragment_scans_required": 1,
+            "source_ref": "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md",
+        }
+    )
+    res_cyc = val.check_tech_tree_graph(bad_cycle)
+    assert res_cyc["ok"] is False
+    assert res_cyc["acyclic"] is False
+
+    bad_scan = copy.deepcopy(graph_data)
+    bad_scan["tech_tree_graph"]["nodes"][0]["fragment_scans_required"] = 5
+    res_scan = val.check_tech_tree_graph(bad_scan)
+    assert res_scan["ok"] is False
+
+    bad_orphan = copy.deepcopy(graph_data)
+    bad_orphan["tech_tree_graph"]["nodes"].append(
+        {
+            "node_id": "BP-ORPHAN",
+            "tier": 1,
+            "is_root": False,
+            "blueprint_flag": "has_schematic_blueprint",
+            "fragment_scans_required": 2,
+            "source_ref": "",
+        }
+    )
+    res_orp = val.check_tech_tree_graph(bad_orphan)
+    assert res_orp["ok"] is False
+    assert "BP-ORPHAN" in res_orp["orphans"]
+    assert any("source_ref" in e for e in res_orp["errors"])

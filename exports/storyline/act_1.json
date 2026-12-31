@@ -365,7 +365,7 @@
       "to": "N-A1-08"
     }
   ],
-  "fingerprint": "a86e44acc58d19fa9984d1d8e2cfc2ef973a9c77b5d3916e7af2166167c63b36",
+  "fingerprint": "259dbe7660019d5843f8e050378e23d57064c0d9d878a24d293b8e153b0fc0bf",
   "flags": [
     {
       "Default_Value": "False",
@@ -465,6 +465,50 @@
       "Readers_Count": "2.0",
       "Type": "int",
       "Writers_Count": "4.0"
+    },
+    {
+      "Default_Value": "False",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "clue_pair_01_resolved",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "GAP-BOTW-02 non-linear Act 1 clue pair 01 (Pod cold-storage log vs 2.84 Wh/day salt-ring residue).",
+      "Readers_Count": "1",
+      "Type": "bool",
+      "Writers_Count": "1"
+    },
+    {
+      "Default_Value": "False",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "clue_pair_02_resolved",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "GAP-BOTW-02 non-linear Act 1 clue pair 02 (dry slate tag vs wet scour flash-flood residue).",
+      "Readers_Count": "1",
+      "Type": "bool",
+      "Writers_Count": "1"
+    },
+    {
+      "Default_Value": "False",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "clue_pair_03_resolved",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "GAP-BOTW-02 non-linear Act 1 clue pair 03 (calm-sky ration jar vs undisturbed hearth/0.2 mm rust).",
+      "Readers_Count": "1",
+      "Type": "bool",
+      "Writers_Count": "1"
+    },
+    {
+      "Default_Value": "False",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "clue_pair_04_resolved",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "GAP-BOTW-02 non-linear Act 1 clue pair 04 (clean shutdown log vs active 100 Hz arc-scorch).",
+      "Readers_Count": "1",
+      "Type": "bool",
+      "Writers_Count": "1"
     },
     {
       "Default_Value": "False",
@@ -838,7 +882,7 @@
       "Seed_Source": "Stationeers + ISS Veggie",
       "Summary_Beat": "The robot runs initial empirical assay on rainwater, wind dust, and its dormant starter seed vial in the dark cold-storage canister, logging impossible biological viability outside thin CO2 assumptions.",
       "Unique_Asset_Kit": "Canister thermal latch, pH test strips, condensation tray, quartz sensor mast",
-      "Writes_Flags": "forensic_ledger_complete, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, epistemic_provenance_tag",
+      "Writes_Flags": "forensic_ledger_complete, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, epistemic_provenance_tag, clue_pair_01_resolved",
       "id": "N-A1-02"
     },
     {
@@ -870,7 +914,7 @@
       "Seed_Source": "Return of the Obra Dinn",
       "Summary_Beat": "Inside a silent abandoned hamlet, hearth charcoal resists wind scatter, iron door hinges show shallow surface oxidation, and clay recipe jars remain uncracked, cracking open the central mystery that these people vanished only 0.5 to 35 years ago.",
       "Unique_Asset_Kit": "Intact hearth ashbed, shallow-rust iron hinges, sealed clay brine jars, wooden drying frames",
-      "Writes_Flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, deduction_gate_status, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, ecological_taboo_violation_count, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged",
+      "Writes_Flags": "forensic_ledger_complete, has_unresolved_critical_entry, lexicon_entry_state, deduction_gate_status, check_outcome_audit_state, clue_contradiction_pairs_logged, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, ecological_taboo_violation_count, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_02_resolved, clue_pair_03_resolved",
       "id": "N-A1-04"
     },
     {
@@ -902,7 +946,7 @@
       "Seed_Source": "Noita + CMU SubT",
       "Summary_Beat": "A split Mars-mission conduit hull sits half-buried beside scorched relay trenches; unshielded mana leaks induce deterministic telemetry glitches until the player pairs Faraday screening with bounded Rune VM test loops.",
       "Unique_Asset_Kit": "Split titanium hull ribs, scorched copper busbars, copper-mesh Faraday baffle, humming relay ring",
-      "Writes_Flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged",
+      "Writes_Flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_04_resolved",
       "id": "N-A1-06"
     },
     {
@@ -929,7 +973,7 @@
       "Node_Type": "BOTTLENECK",
       "Outgoing_Edges": "E-12, E-13, E-14, E-15, E-16, E-17, E-74, E-75, E-76, E-77, E-78",
       "Pacing_Depth": "DEEP",
-      "Reads_Flags": "forensic_ledger_complete, rune_vm_mastery_tier, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated",
+      "Reads_Flags": "forensic_ledger_complete, rune_vm_mastery_tier, has_unresolved_critical_entry, lexicon_entry_state, quarantine_exit_state, act1_log_breadcrumbs_read, act1_log_contradictions_resolved, act1_red_herring_eliminated, clue_pair_01_resolved, clue_pair_02_resolved, clue_pair_03_resolved, clue_pair_04_resolved",
       "Region_Zone": "ZONE_4_PASS",
       "Seed_Source": "Outer Wilds + Tunic",
       "Summary_Beat": "A territorial guardian blocks the mountain pass until cascading resonance shifts displace its patrol; reading ink-age dates on a discarded courier satchel completes the Act 1 timeline proof right before crossing into inhabited lands.",

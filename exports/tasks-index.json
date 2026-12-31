@@ -4,47 +4,12 @@
     {
       "folder": "builder-arbitrator",
       "description": "Scale and assign the Dormant Thread extra builder pool",
-      "sha256": "99c6a8e019735d6d18f1c975822ef48f471114fdad6fa5a46eb3a6eef2426838"
+      "sha256": "bc3e535f4165fb81aeeace8f3d2f080b2429a6b0d6bd3d48ab2d00c0573c6bd2"
     },
     {
-      "folder": "extra-builder-1",
-      "description": "Execute Dormant Thread overflow tickets as extra builder 1",
-      "sha256": "75e90567bb0a78827be6148ce0f140bb17ea32194e4f07fc9614b4d01ed1a09d"
-    },
-    {
-      "folder": "extra-builder-2",
-      "description": "Execute Dormant Thread overflow tickets as extra builder 2",
-      "sha256": "3f3c1769cb339536e26f851940f15fc69d4e0a5682b3c227c27f37875d2b1623"
-    },
-    {
-      "folder": "extra-builder-3",
-      "description": "Execute Dormant Thread overflow tickets as extra builder 3",
-      "sha256": "39697dec8ba55a7c53e9d34f44a3590bd195002e45ca12cce045a13eea7eee42"
-    },
-    {
-      "folder": "extra-builder-4",
-      "description": "Execute Dormant Thread overflow tickets as extra builder 4",
-      "sha256": "5ab9ecc9355489ff892cf3bc339e51853b13f2a681da96971616cb40f9d27b00"
-    },
-    {
-      "folder": "extra-builder-5",
-      "description": "Execute Dormant Thread overflow tickets as extra builder 5",
-      "sha256": "5b5a5c79d9683e2f51a5f3d4f96b46b0a688b8cb6b54a043ee814e375a43affe"
-    },
-    {
-      "folder": "extra-builder-6",
-      "description": "Execute Dormant Thread overflow tickets as extra builder 6",
-      "sha256": "f2682ec6d3eff674667c9abcba7cf2ec5e7b73644556c563fb10e9304fd1a162"
-    },
-    {
-      "folder": "extra-builder-7",
-      "description": "Execute Dormant Thread overflow tickets as extra builder 7",
-      "sha256": "2f34e3cd5d2d62b79d3999ade4d0b280418936cba4ee8ebbaac88abc1d0bdab9"
-    },
-    {
-      "folder": "extra-builder-8",
-      "description": "Execute Dormant Thread overflow tickets as extra builder 8",
-      "sha256": "d7ef75fee10f6d643745cd20864ff0dc6cb4b7464cb452d5b06fb8fa8cb8ecb2"
+      "folder": "extra-builder",
+      "description": "Execute Dormant Thread overflow tickets as an extra builder",
+      "sha256": "8901f92b9dc00b7f7a7345051d9ca7e7b23f23291663ed970d8fdb8b6a2e90d6"
     },
     {
       "folder": "manager",

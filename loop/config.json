@@ -85,37 +85,14 @@
         "max_scale_step_per_tick": 2
       }
     },
-    "extra_builder_1": {
+    "extra_builder": {
       "cadence": "every_1h",
-      "layer": "generation_execution"
-    },
-    "extra_builder_2": {
-      "cadence": "every_1h",
-      "layer": "generation_execution"
-    },
-    "extra_builder_3": {
-      "cadence": "every_1h",
-      "layer": "generation_execution"
-    },
-    "extra_builder_4": {
-      "cadence": "every_1h",
-      "layer": "generation_execution"
-    },
-    "extra_builder_5": {
-      "cadence": "every_1h",
-      "layer": "generation_execution"
-    },
-    "extra_builder_6": {
-      "cadence": "every_1h",
-      "layer": "generation_execution"
-    },
-    "extra_builder_7": {
-      "cadence": "every_1h",
-      "layer": "generation_execution"
-    },
-    "extra_builder_8": {
-      "cadence": "every_1h",
-      "layer": "generation_execution"
+      "layer": "generation_execution",
+      "instances": {
+        "count": 8,
+        "floor": 3,
+        "cap": 14
+      }
     }
   },
   "balance": {

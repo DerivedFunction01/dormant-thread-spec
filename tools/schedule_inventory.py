@@ -90,6 +90,9 @@ def render_inventory(
         if not cadence:
             raise ValueError(f"role {role!r} is missing cadence")
         rate = parse_wakes_per_hour(cadence)
+        instances = meta.get("instances")
+        if isinstance(instances, dict):
+            rate *= int(instances.get("count", 1))
         role_rates[role] = rate
         total_wakes += rate
         if meta.get("layer") == "review_coordination":
@@ -114,8 +117,15 @@ def render_inventory(
         "",
     ]
     for role, meta in roles.items():
+        instances = meta.get("instances")
+        inst_note = ""
+        if isinstance(instances, dict):
+            inst_note = (
+                f", instances: {instances.get('count')} "
+                f"(floor {instances.get('floor')}, cap {instances.get('cap')})"
+            )
         lines.append(
-            f"- `{role}`: cadence `{meta['cadence']}`, "
+            f"- `{role}`: cadence `{meta['cadence']}`{inst_note}, "
             f"task file `{role_task_path(role)}`"
         )
 

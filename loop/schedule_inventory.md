@@ -2,7 +2,7 @@
 
 Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Schedule status is not repo content and stands in no inventory: its single home is the harness's own task surface.
 
-Input fingerprint: 28b6a460212201a431533f4f97a9ab8319ffa7e4a397671c6f1e0e545f5df4d4
+Input fingerprint: 5a0a470fc357fdc280e626c72e048a41d426e9be657e0698dcd246aad5c062c5
 
 ## Role Cadences
 
@@ -15,14 +15,7 @@ Input fingerprint: 28b6a460212201a431533f4f97a9ab8319ffa7e4a397671c6f1e0e545f5df
 - `sim_harness`: cadence `every_2h_at_32`, task file `tasks/sim-harness/TASK.md`
 - `meta_audit`: cadence `every_2h`, task file `tasks/meta-audit/TASK.md`
 - `builder_arbitrator`: cadence `every_4h`, task file `tasks/builder-arbitrator/TASK.md`
-- `extra_builder_1`: cadence `every_1h`, task file `tasks/extra-builder-1/TASK.md`
-- `extra_builder_2`: cadence `every_1h`, task file `tasks/extra-builder-2/TASK.md`
-- `extra_builder_3`: cadence `every_1h`, task file `tasks/extra-builder-3/TASK.md`
-- `extra_builder_4`: cadence `every_1h`, task file `tasks/extra-builder-4/TASK.md`
-- `extra_builder_5`: cadence `every_1h`, task file `tasks/extra-builder-5/TASK.md`
-- `extra_builder_6`: cadence `every_1h`, task file `tasks/extra-builder-6/TASK.md`
-- `extra_builder_7`: cadence `every_1h`, task file `tasks/extra-builder-7/TASK.md`
-- `extra_builder_8`: cadence `every_1h`, task file `tasks/extra-builder-8/TASK.md`
+- `extra_builder`: cadence `every_1h`, instances: 8 (floor 3, cap 14), task file `tasks/extra-builder/TASK.md`
 
 ## Dispatch Precedence and Bounds
 
@@ -46,14 +39,7 @@ Layer declarations and the budget stand in `loop/config.json` (the roles' `layer
 - `world_merger`: layer generation/execution, 2 wakes per hour
 - `playthrough`: layer generation/execution, 0.5 wakes per hour; span: storyline graph and all slices per wake
 - `sim_harness`: layer generation/execution, 0.5 wakes per hour
-- `extra_builder_1`: layer generation/execution, 1 wake per hour
-- `extra_builder_2`: layer generation/execution, 1 wake per hour
-- `extra_builder_3`: layer generation/execution, 1 wake per hour
-- `extra_builder_4`: layer generation/execution, 1 wake per hour
-- `extra_builder_5`: layer generation/execution, 1 wake per hour
-- `extra_builder_6`: layer generation/execution, 1 wake per hour
-- `extra_builder_7`: layer generation/execution, 1 wake per hour
-- `extra_builder_8`: layer generation/execution, 1 wake per hour
+- `extra_builder`: layer generation/execution, 8 wakes per hour
 - Total declared wakes: 17.25 per hour; review-layer wakes: 2.25 per hour; review share 13.0 percent, at or under the declared cap of 20 percent
 - Exception/sampling lane for the review stream: `verifier` (declared in the loop config balance block)
 

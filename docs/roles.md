@@ -76,8 +76,8 @@ Charge: Scale and assign the Dormant Thread extra builder pool.
 
 ## Extra Builders
 
-Charge: Execute Dormant Thread overflow tickets, one focused ticket per builder per tick.
+Charge: Execute Dormant Thread overflow tickets, one focused ticket per builder instance per tick.
 
 - Skills: the pulled ticket's owning lane form (its task body and the skills it cites)
 - Checklists: `checklists/founding-gate.md`
-- Task: `tasks/extra-builder-1/` through `tasks/extra-builder-8/`; loop form: the eight task folders are the pool's home (loop config keys `roles.extra_builder_1` through `roles.extra_builder_8` point at them); assignments stand in the Builder-Arbitrator's ledger records
+- Task: `tasks/extra-builder/`; loop form: one task folder for the single Extra Builder role (loop config key `roles.extra_builder` points at it); the instance count is a sizing parameter in that config entry, bounded by the Builder-Arbitrator's declared bounds; assignments stand in the Builder-Arbitrator's ledger records

@@ -311,7 +311,7 @@ Applies the exact same zero-LLM classical conditioning engine to Zone 0/1/2 nuis
 * Act 3 (Zone 7 Caldera):
    * Primary: Dual-pack B2/Warthog + Pre-staged Electric Relay Chain + Faraday Crawl (zero RF). Draft animals are severely penalized by Zone 7 ash gales, sulfur toxicity, and lack of forage/water (only viable up to Zone 6/7 border staging depot!).
 5.2 Core vs. Optional Feature Tags
-* [CORE]: Foot/quadruped energy curves, Piton/Winch/Ziplines, Road Grading States 0 to 2, Husky/Warthog rovers, Towed Cargo Sled/Trailer, Electric vs. Mana Thread-Transfer (Valheim rule), Act 2+ Draft Animal Pull/Upkeep & Habituation Loop, Justified Exclusions.
+* [CORE]: Bipedal/auxiliary-quadruped energy curves, Piton/Winch/Ziplines, Road Grading States 0 to 2, Husky/Warthog rovers, Towed Cargo Sled/Trailer, Electric vs. Mana Thread-Transfer (Valheim rule), Act 2+ Draft Animal Pull/Upkeep & Habituation Loop, Justified Exclusions.
 * [OPT]: Tracked Hauler conversion, River Barge/Skiff & Tethered ROV, FlyCart 30 heavy UAV, State 3 Paved Road, Non-mount Scavenger Redirection feeders.
 * [DEFER]: Seasonal ice-road sled dynamic friction curves beyond basic winter snow C_rr = 0.030 swap.
 5.3 Seed-Provenance Matrix (Lane D)
@@ -695,9 +695,9 @@ Status: implemented-unverified (Cluster C1 / Lane D, Snapshot 119; 60x tick-scal
 18. Tier-Gated Mobility Traction, Braking Margins, and Shortcut Transit Parity (v16, Snapshot 127)
 Status: implemented-unverified (Cluster C1 / Lane D Sibling Slices, zero double-count; synced to LANE-B v8.10 Sec 14.27). Pre-code deterministic specification only; zero runtime LLM, zero visuals/audio (G-SCOPE-01), Act 1 zero-sapient, zero hardcoded stop dates (DORMANT-THREAD-DEADLINE sole authority).
 18.1 DT-PROG-05 Chassis Traction, Energy, and Verb Physics (IQ-02; g_local = 9.81 m/s^2, mu = 0.72, C_rr = 0.14, eta_drive = 0.52, P_avionics = 12.5 W, v_ground = 1.1 m/s)
-* TIER_0_SPOT_PRIME Unshielded (33.80 kg): F_max = 238.7 N, E_flat = 27.95 Wh/km.
-* TIER_0_SPOT_PRIME Shielded (37.86 kg): F_max = 267.4 N, E_flat = 30.93 Wh/km.
-* TIER_0_SPOT_PRIME Max Continuous Payload (37.86 + 8.0 = 45.86 kg): F_max = 323.9 N, E_flat = 36.80 Wh/km.
+* TIER_0_PRIME_HUMANOID Unshielded (33.80 kg): F_max = 238.7 N, E_flat = 27.95 Wh/km.
+* TIER_0_PRIME_HUMANOID Shielded (37.86 kg): F_max = 267.4 N, E_flat = 30.93 Wh/km.
+* TIER_0_PRIME_HUMANOID Max Continuous Payload (37.86 + 8.0 = 45.86 kg): F_max = 323.9 N, E_flat = 36.80 Wh/km.
 * TIER_1_ANYMAL_X (60.10 kg): F_max = 424.5 N, E_flat = 47.25 Wh/km. Downed 60.1 kg ANYmal X on 20 deg dry basalt slope exerts F_grav_down = 201.6 N vs Prime shielded F_max = 267.4 N (static margin = +65.8 N; requires WINCH_ANCHOR_BELAY for wet/loose regolith recovery).
 * TIER_2_WARTHOG_110 Hauling HEAVY_COMMS_TOWER_6M (110.0 + 28.0 = 138.00 kg): F_max = 974.7 N, E_flat = 104.40 Wh/km. Requires TOW_SLEIGH_COUPLE (exceeds Prime 14.0 kg burst cap).
 * TIER_3_UAV_SWARM_PAIR (ISA rho_0 = 1.225 kg/m^3): RELAY_AERIAL_DROP consumes 85.0 W for 90 s (9,000 ticks = 2.125 Wh <= 10.0 Wh cap); aborts to RTB above wind envelope.

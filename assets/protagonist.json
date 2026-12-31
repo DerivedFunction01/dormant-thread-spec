@@ -24,6 +24,11 @@
     "height_m": 1.72,
     "degrees_of_freedom_per_arm": 6
   },
+  "arm_slots": {
+    "slot_left": "empty",
+    "slot_right": "empty",
+    "handedness": "1H"
+  },
   "starting_state": {
     "zone": "ZONE_0_CRATER",
     "act": "ACT_1",
@@ -106,32 +111,5 @@
       "last_prune_loss_class": "NONE",
       "last_prune_loss_bps": 0
     }
-  },
-  "superseded_pairs": [
-    {
-      "superseded_term": "quadruped",
-      "scope": "prime_body",
-      "canonical_term": "bipedal humanoid"
-    },
-    {
-      "superseded_term": "Spot-class quadruped",
-      "scope": "prime_body",
-      "canonical_term": "bipedal humanoid"
-    },
-    {
-      "superseded_term": "9.42 m/s^2",
-      "scope": "planetary_gravity",
-      "canonical_term": "9.81 m/s^2"
-    },
-    {
-      "superseded_term": "1.18 kg/m^3",
-      "scope": "sea_level_air_density",
-      "canonical_term": "1.225 kg/m^3"
-    },
-    {
-      "superseded_term": "20.43 kg",
-      "scope": "prime_body_continuous_payload",
-      "canonical_term": "8.0 kg"
-    }
-  ]
+  }
 }

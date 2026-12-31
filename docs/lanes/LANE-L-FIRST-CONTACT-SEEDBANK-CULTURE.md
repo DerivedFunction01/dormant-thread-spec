@@ -131,7 +131,7 @@ lexicon_entry_state: UNKNOWN -> PROVISIONAL -> CONFIRMED (>= 2 corroborating con
 Caretakers follow Section 20.1 T0..T3 ladder; T0/T1 attempting sealed Seed-Bank Origin Slate access hit ERR_CLEARANCE_INSUFFICIENT (12 d / 4 d hold preserved).
 29. Snapshot 129 Cluster E Slices (DT-PROG-08, DT-PROG-05, DT-PROG-06, DT-REQ-09)
 * 29.1 DT-PROG-08 (P3): PAIR_UNVERIFIED -> PAIR_CORROBORATED duplicate scan epistemic tagging.
-* 29.2 DT-PROG-05 (P2): Chassis tier posture mapping (TIER_0_SPOT_PRIME >= 15 m, TIER_1_ANYMAL_X, TIER_2_B2_WARTHOG, TIER_3_UAV_SWARM_PAIR).
+* 29.2 DT-PROG-05 (P2): Chassis tier posture mapping (TIER_0_PRIME_HUMANOID >= 15 m, TIER_1_ANYMAL_X, TIER_2_B2_WARTHOG, TIER_3_UAV_SWARM_PAIR).
 * 29.3 DT-PROG-06 (P2): 5 Zone 2 to 6 shortcuts (3500 bps mastered-route haul floor, 10-cycle 6.0 Wh maintenance sink).
 * 29.4 DT-REQ-09 (P3): Hygiene, living-doc MIME, SSOT pointer routing via README-INDEX.
 End of Core LANE-L Snapshot 150-35 Block (document continues through line 935 below; premature mid-file EOF sentinel updated by extra_builder_1, implemented_unverified).

@@ -1004,7 +1004,7 @@ Status: implemented-unverified (Cluster C1 / Lane C Slice, awaiting independent 
 17. Tier-Gated Verb Economy, Anti-Grind Shortcut Corridors, and Hygiene Sync (v16, Snapshot 127)
 Status: implemented-unverified (Cluster C1 / Lane C Sibling Slices, zero double-count; synced to LANE-B v8.10 Sec 14.27). Pre-code deterministic specification only; zero runtime LLM, zero visuals/audio (G-SCOPE-01), Act 1 zero-sapient, zero hardcoded stop dates (DORMANT-THREAD-DEADLINE sole authority).
 17.1 DT-PROG-05 Tier-Gated Verb Economy & Threat Scaling (IQ-02)
-* Synced to chassis_tier_id enum in LANE-B v8.10 Sec 14.27.1 (TIER_0_SPOT_PRIME -> TIER_1_ANYMAL_X -> TIER_2_B2_WARTHOG -> TIER_3_UAV_SWARM_PAIR).
+* Synced to chassis_tier_id enum in LANE-B v8.10 Sec 14.27.1 (TIER_0_PRIME_HUMANOID -> TIER_1_ANYMAL_X -> TIER_2_B2_WARTHOG -> TIER_3_UAV_SWARM_PAIR).
 * Each tier adds an explicit economic/world-interaction verb rather than flat stat inflation: OPTICAL_ASSAY_PULSE unlocks non-destructive salvage grading (zero scrap loss); WINCH_ANCHOR_BELAY unlocks steep-slope recovery caches (Zones 2 to 4); TOW_SLEIGH_COUPLE unlocks heavy tower/module haul contracts (HEAVY_COMMS_TOWER_6M 28.0 kg, HM10 24.0 kg); RELAY_AERIAL_DROP unlocks crevasse-span relay deployment (Zones 4/7A).
 * Threat escalation counter-pressure: higher-tier acoustic/power signatures attract proportional zone fauna patrol checks (no consequence-free power creep).
 17.2 DT-PROG-06 Anti-Grind Shortcut & Mastered-Route Haul Economy (IQ-07)

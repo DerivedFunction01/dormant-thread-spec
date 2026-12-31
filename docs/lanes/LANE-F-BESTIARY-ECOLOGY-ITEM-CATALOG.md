@@ -1341,7 +1341,7 @@ Section 26: Cluster C2 Sibling Slices for DT-PROG-05, DT-PROG-06, and DT-REQ-09 
 * Compliance: Pre-code deterministic specification only, zero runtime LLM, visuals/audio out of scope (G-SCOPE-01), Act 1 strictly zero-sapient.
 26.1 DT-PROG-05 (P2, IQ-02, Lane F Sibling Slice): Bestiary Response Parity for Chassis Tiers
 * Synced to LANE-B v8.10 Sec 14.27.1 and LANE-C/D/J v16:
-* TIER_0_SPOT_PRIME (OPTICAL_ASSAY_PULSE): Baseline acoustic/thermal threat signature; 0.0% added aggro radius beyond nominal mob profile.
+* TIER_0_PRIME_HUMANOID (OPTICAL_ASSAY_PULSE): Baseline acoustic/thermal threat signature; 0.0% added aggro radius beyond nominal mob profile.
 * TIER_1_ANYMAL_X (WINCH_ANCHOR_BELAY): Anchor bolts rated >= 2,200 N resist MOB-SCRUB-01 45.0 kg sweep drag inside Zone 3 and Zone 7A corridors.
 * TIER_2_B2_WARTHOG (TOW_SLEIGH_COUPLE): Heavy tow silhouette raises B-09 Stage 2 notice check cadence if moving unshielded; zero instant aggro override.
 * TIER_3_UAV_SWARM_PAIR (RELAY_AERIAL_DROP): Airborne rotor pass triggers MOB-GLIDER-01 airspace alert during CLEAR/BUILDING bands; remains safe while MOB-GLIDER-01 roosts during SEVERE storm bands (18 m detection radius).

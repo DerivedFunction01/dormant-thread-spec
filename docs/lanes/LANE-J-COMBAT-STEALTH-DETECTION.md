@@ -154,10 +154,10 @@ Combat is explicitly grounded in Pillar 1 ("You don't get stronger than the worl
 4. Localized Limb, Joint, Seal, and Armor Damage Tree [CORE]
 Closes Audit 2 (Kenshi/RimWorld) localized trauma gap. Eliminates single-scalar "HP bar" abstraction on the player robot and subagents.
 4.1 Sub-Assembly Hit Zones (Prime Body & Predecessors)
-1. Left/Right Fore-Legs & Rear-Legs (4 independent assemblies):
+1. Bipedal Locomotion & Articulated Manipulators (left_leg, right_leg; left_arm, right_arm, 6-DOF each; ADR-002):
    * >= 70% integrity: Nominal gait (1.1 m/s, C_rr = 0.14).
    * 35% to 69% (Worn / Spalled Bearing): Backlash widens (+/-0.05 mm -> +/-2.0 mm), acoustic noise +6 dB, speed -20%.
-   * 1% to 34% (Crippled / Bent Linkage): Limping 3-leg gait (0.45 m/s, +40% Wh/km draw, 18.34x bearing wear accelerates).
+   * 1% to 34% (Crippled / Bent Linkage): Limping 1-leg gait (0.45 m/s, +40% Wh/km draw, 18.34x bearing wear accelerates); 1-arm damaged (left_arm or right_arm < 35% integrity) restricts tools/items to 1H and blocks 2H winch hauling unless tethered to an auxiliary bot.
    * 0% (Sheared / Severed, DT-SEAM-S5-02, Snapshot 152-35d, implemented-unverified): Shear-bolt pops cleanly to save chassis frame; chassis drags on remaining limbs (0.18 m/s, +85 percent Wh/km draw or 1.85x nominal gait energy, loud 72 dB scrape, monotonic across 1.00x / 1.15x / 1.40x / 1.85x tiers) until field-splinted or towed (zero soft-lock recovery).
 2. Torso Shell & Faraday Enclosure (>85 dB E-field seal):
    * Integrity loss above 20% opens narrow seam cracks: IP rating drops one tier (IP67 -> IP65 -> IP54), allowing rain/mud short risk in Zone 5 and lowering high-frequency E-field attenuation (>85 dB -> 35 dB -> 12 dB).
@@ -484,7 +484,7 @@ Status: implemented-unverified (Cluster C1 / Lane J Slice, awaiting independent 
 18. Tier-Gated Verb Signatures, Shortcut Stealth Tradeoffs, and Hygiene Sync (v16, Snapshot 127)
 Status: implemented-unverified (Cluster C1 / Lane J Sibling Slices, zero double-count; synced to LANE-B v8.10 Sec 14.27). Pre-code deterministic specification only; zero runtime LLM, zero visuals/audio (G-SCOPE-01), Act 1 zero-sapient, zero hardcoded stop dates (DORMANT-THREAD-DEADLINE sole authority).
 18.1 DT-PROG-05 Tier-Gated Verb Acoustic & EM Signatures (IQ-02)
-* OPTICAL_ASSAY_PULSE (TIER_0_SPOT_PRIME): passive optical burst, <= 35 dB @ 1 m, 0 dBm RF (stealth-safe recon verb).
+* OPTICAL_ASSAY_PULSE (TIER_0_PRIME_HUMANOID): passive optical burst, <= 35 dB @ 1 m, 0 dBm RF (stealth-safe recon verb).
 * WINCH_ANCHOR_BELAY (TIER_1_ANYMAL_X): motorized winch tension, <= 74 dB @ 1 m, local wired abort immune to >85 dB Faraday HF E-field blackouts.
 * TOW_SLEIGH_COUPLE (TIER_2_B2_WARTHOG): heavy coupler latch and drag rumble, <= 82 dB @ 1 m, triggers high-radius territorial pack checks unless masked by storm wind band.
 * RELAY_AERIAL_DROP (TIER_3_UAV_SWARM_PAIR): brief rotor hover/drop signature in 1.225 kg/m^3 air; aborts to RTB on wind-shear envelope trip.

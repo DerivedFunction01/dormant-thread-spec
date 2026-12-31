@@ -955,7 +955,7 @@ Section 26: Cluster C2 Sibling Slices for DT-PROG-05, DT-PROG-06, and DT-REQ-09 
 * Compliance: Pre-code deterministic specification only, zero runtime LLM, visuals/audio out of scope (G-SCOPE-01), Act 1 strictly zero-sapient.
 26.1 DT-PROG-05 (P2, IQ-02, Lane G Sibling Slice): Flora Sampling and Anchor Coupling for Chassis Tiers
 * Synced to LANE-B v8.10 Sec 14.27.1 and LANE-F v9.7 Sec 26.1:
-* TIER_0_SPOT_PRIME (OPTICAL_ASSAY_PULSE): Non-destructive assay reads ECO-Z2-01, ECO-Z3-01, and ECO-Z5-01 functional service states prior to harvest with 0.0% biomass disturbance.
+* TIER_0_PRIME_HUMANOID (OPTICAL_ASSAY_PULSE): Non-destructive assay reads ECO-Z2-01, ECO-Z3-01, and ECO-Z5-01 functional service states prior to harvest with 0.0% biomass disturbance.
 * TIER_1_ANYMAL_X (WINCH_ANCHOR_BELAY): Anchor lines avoid crushing soft Species 07/12 root holdfasts when routed onto bedrock anchors; prevents unintended shunt-loss spikes.
 * TIER_2_B2_WARTHOG (TOW_SLEIGH_COUPLE): Heavy sleigh loads respect ECO-Z5-01 silt filtration lane caps (<= 30% cut, turbidity <= 32.0 mg/L).
 * TIER_3_UAV_SWARM_PAIR (RELAY_AERIAL_DROP): Aerial drops bypass ground acid-root mats (Species 14) with 0.0% soil compaction.
@@ -1409,7 +1409,7 @@ Species ID / Act / Zone
 	0.65 / 0.06 vs 0.72 / 0.12 (Suppressed)
 	Abrasive silica phytoliths add +2.8%/km bearing/seal wear and dull mild steel shears in 3 cuts
 	40.3 Botanical Acquisition Loop and Offline Verification Assertions (PYTHON_VERIFIED_EXIT_0)
-- Non-Destructive Assay Integration: TIER_0_SPOT_PRIME (OPTICAL_ASSAY_PULSE, Section 26.1) reads ECO-Z2-01, ECO-Z3-01, and ECO-Z5-01 functional service states with 0.0% biomass disturbance before clearing or sampling an UNKNOWN_NATIVE_SPECIMEN.
+- Non-Destructive Assay Integration: TIER_0_PRIME_HUMANOID (OPTICAL_ASSAY_PULSE, Section 26.1) reads ECO-Z2-01, ECO-Z3-01, and ECO-Z5-01 functional service states with 0.0% biomass disturbance before clearing or sampling an UNKNOWN_NATIVE_SPECIMEN.
 - Smoke and Spore Sensor Cross-Link: Active burn smoke (Beer-Lambert tau_EO < 0.35) and Species 08 spore clouds trigger the +0.12 SEVERE vision penalty deterministically, preventing false botanical matches inside obscured corridors.
 - Offline Assertions (PYTHON_VERIFIED_EXIT_0, 2026-12-29; note: LANE-F/LANE-L portions of INTAKE-ADVWORLD-11 remain outside LANE-G owner scope): verify every row in Section 40.2 fails the EARTH_PRIOR_ONLY gate (returning FALSE_EARTH_COUSIN_SUPPRESSED), verify threshold ceiling <= 0.92, and verify exact numeric parity with LANE-F Section 27.2.
 Schema Promotion Anchor (G-SCHEMA-SSOT-01): schemas/ecological_coupling_edges.schema.json and schemas/perception_ood.schema.json.

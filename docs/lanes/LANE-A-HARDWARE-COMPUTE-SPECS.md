@@ -483,7 +483,7 @@ Pre-code engineering specification only (zero runtime LLM); all math Python-veri
    * Stage 0 (t = 0 to 10 s): Bus precharge + BMS watchdog self-test (<= 8 W, soft-start resistor limits capacitive spike < 1.5 A).
    * Stage 1 (t = 10 to 45 s): Battery thermal conditioning (18 W heater active if cell temp < 0 C; motor relays locked open).
    * Stage 2 (t = 45 to 90 s): Flight compute + inertial/acoustic sensors online (+15 to 25 W; radios held silent).
-   * Stage 3 (t = 90 to 120 s): Actuator bus close and staggered servo homing (<= 60 W peak staggered across 4 legs; simultaneous 4-leg stall blocked by firmware latch).
+   * Stage 3 (t = 90 to 120 s): Actuator bus close and staggered servo homing (<= 60 W peak staggered across 2 legs + 2 arms; simultaneous 4-limb stall blocked by firmware latch).
    * Failure Mode: Attempting simultaneous Stage 1 + Stage 3 boot bypass triggers BMS overcurrent trip (120 s thermal lockout).
 5.2 Fixed-Slot Corridor Abort Energy & Tiered Maintenance Outage Buckets (DT-DISC-H01)
 * Closed Abort-Reserve Calculation (Shielded Prime Body):
@@ -1071,7 +1071,7 @@ Source Anchors:
 * Coupled Cost and Sink Rule: Overdrive trades brief throughput gain against permanent insulation wear and dielectric sleeve consumables; dual-trunk installation trades upfront recovery mass (3.80 kg kit, see LANE-M v22 Sec 24.1) and return sorties against outage resilience.
 22.2 DT-PROG-05 (P2, IQ-02, Hardware Slice): Canonical chassis_tier_id Capability Matrix
 Synchronizes hardware power, mass, and payload envelopes with Cluster B (LANE-B v8.10 Sec 14.27.1), Cluster C1 (LANE-C/D/J v16), and Cluster C2 (LANE-F/G v9.7). Each tier unlocks at least 1 genuinely new physical verb with explicit operating cost and hard limit:
-* TIER_0_SPOT_PRIME: Shielded baseline bipedal humanoid Prime Body (ADR-002; 37.86 kg dry mass, 8.0 kg continuous / 14.0 kg burst payload, 22.0 W idle/cruise baseline). Unlocks OPTICAL_ASSAY_PULSE (short-range optical assay and diagnostic tagging). Hard limit: cannot haul heavy multi-crate sleds up 20 deg scree without anchor assist.
+* TIER_0_PRIME_HUMANOID: Shielded baseline bipedal humanoid Prime Body (ADR-002; 37.86 kg dry mass, 8.0 kg continuous / 14.0 kg burst payload, 22.0 W idle/cruise baseline). Unlocks OPTICAL_ASSAY_PULSE (short-range optical assay and diagnostic tagging). Hard limit: cannot haul heavy multi-crate sleds up 20 deg scree without anchor assist.
 * TIER_1_ANYMAL_X: Ruggedized industrial inspection quadruped. Unlocks WINCH_ANCHOR_BELAY (steep-slope tensioned lowering/haul using the 1,350 N slip / 1,800 N snap brake contract). Operating cost: added mechanical drag and anchor-bolt wear per belay cycle.
 * TIER_2_B2_WARTHOG: Heavy amphibious/traction carrier platform. Unlocks TOW_SLEIGH_COUPLE (bulk sled towing and multi-node relay/salvage kit haulage beyond Prime Body 8.0 kg limit). Operating cost: higher baseline locomotion draw and stricter corridor clearance constraints.
 * TIER_3_UAV_SWARM_PAIR: Coupled aerial relay/recon pair. Unlocks aerial relay line-of-sight bridging over chasms and flooded basins to extend DTN/RF coverage without full ground mast runs. Hard limit: severe wind/storm duty-cycle cutoffs and battery thermal sag at sub-zero temperatures.

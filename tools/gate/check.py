@@ -888,7 +888,7 @@ def check_l38(root: Path, findings: list) -> None:
 
 
 def check_code_enforcement(root: Path, findings: list, include_fixtures: bool = False) -> None:
-    """Invoke code-enforcement checks CE-02 through CE-06 from check_code_enforcement.py."""
+    """Invoke code-enforcement checks CE-02 through CE-06 and CE-09 from check_code_enforcement.py."""
     from importlib.util import module_from_spec, spec_from_file_location
     mod_path = Path(__file__).resolve().parent / "check_code_enforcement.py"
     spec = spec_from_file_location("check_code_enforcement", mod_path)
@@ -910,6 +910,8 @@ def check_code_enforcement(root: Path, findings: list, include_fixtures: bool = 
     for item in mod.check_ce05_ledger_parity(root):
         findings.append(item)
     for item in mod.check_ce06_producer_verifier_split(root):
+        findings.append(item)
+    for item in mod.check_ce09_morphology(root, include_fixtures=include_fixtures):
         findings.append(item)
 
 

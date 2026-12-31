@@ -664,3 +664,89 @@ def test_ce08_runs_cooldown_by_default_without_reason(tmp_path: Path):
     lane.write_text(lane.read_text(encoding="utf-8") + "Fix with ref.\n", encoding="utf-8")
     head2 = _commit_all(repo, "fix failing CE-02")
     assert ce.check_ce08_one_ticket_per_builder(repo, head, head2) == []
+
+
+# --- CE-09 tests ---
+
+
+def _write_valid_protagonist(root: Path, *, arms=2, dof=6, form_factor="bipedal humanoid", arm_slots=None):
+    (root / "assets").mkdir(parents=True, exist_ok=True)
+    (root / "data" / "schemas").mkdir(parents=True, exist_ok=True)
+    schema_src = ROOT / "data" / "schemas" / "protagonist.schema.json"
+    (root / "data" / "schemas" / "protagonist.schema.json").write_text(
+        schema_src.read_text(encoding="utf-8"), encoding="utf-8"
+    )
+    if arm_slots is None:
+        arm_slots = {"slot_left": "empty", "slot_right": "empty", "handedness": "1H"}
+    data = {
+        "form_factor": form_factor,
+        "dimensions": {
+            "articulated_arms": arms,
+            "degrees_of_freedom_per_arm": dof,
+        },
+        "arm_slots": arm_slots,
+    }
+    (root / "assets" / "protagonist.json").write_text(
+        json.dumps(data, indent=2), encoding="utf-8"
+    )
+
+
+def test_ce09_flags_all_banned_patterns(tmp_path: Path):
+    _write_valid_protagonist(tmp_path)
+    docs = tmp_path / "docs"
+    docs.mkdir()
+    cases = [
+        ("tier0.md", "Baseline chassis is TIER_0_SPOT_PRIME here.\n"),
+        ("spot.md", "Derated Spot-class walker.\n"),
+        ("quad.md", "The quadruped Prime Body climbs the ridge.\n"),
+        ("fourleg.md", "Servo homing across 4-leg assembly.\n"),
+        ("threeleg.md", "Limping 3-leg gait activates.\n"),
+        ("foreleg.md", "Damaged fore-leg actuator.\n"),
+        ("rearleg.md", "Damaged rear-leg joint.\n"),
+    ]
+    for fname, content in cases:
+        sub = tmp_path / fname.replace(".md", "")
+        sub.mkdir()
+        _write_valid_protagonist(sub)
+        (sub / "docs").mkdir()
+        (sub / "docs" / fname).write_text(content, encoding="utf-8")
+        findings = ce.check_ce09_morphology(sub)
+        assert any(f["rule_id"] == "CE-09" and f["blocking"] for f in findings), f"Expected CE-09 hit for {fname}"
+
+
+def test_ce09_allows_aux_bot_and_flags_superseded_pairs_echo(tmp_path: Path):
+    _write_valid_protagonist(tmp_path)
+    docs = tmp_path / "docs"
+    docs.mkdir()
+    (docs / "aux_ok.md").write_text(
+        "Cargo haul is assisted by an auxiliary quadruped haul-bot drone.\n"
+        "A companion quadruped mule carries spare batteries.\n",
+        encoding="utf-8",
+    )
+    findings = ce.check_ce09_morphology(tmp_path)
+    assert findings == []
+
+    # Echoing banned terms inside superseded_pairs in live assets MUST fail CE-09
+    bad_echo = tmp_path / "echo_case"
+    bad_echo.mkdir()
+    _write_valid_protagonist(bad_echo)
+    prot_file = bad_echo / "assets" / "protagonist.json"
+    pdata = json.loads(prot_file.read_text(encoding="utf-8"))
+    pdata["superseded_pairs"] = [
+        {"superseded_term": "Spot-class quadruped", "scope": "prime_body", "canonical_term": "bipedal humanoid"}
+    ]
+    prot_file.write_text(json.dumps(pdata, indent=2), encoding="utf-8")
+    echo_findings = ce.check_ce09_morphology(bad_echo)
+    assert any(f["rule_id"] == "CE-09" and f["blocking"] for f in echo_findings)
+
+
+def test_ce09_fails_on_wrong_or_missing_articulated_arms(tmp_path: Path):
+    _write_valid_protagonist(tmp_path, arms=4)
+    findings = ce.check_ce09_morphology(tmp_path)
+    assert any("articulated_arms" in f["message"] for f in findings)
+
+    bad_dir = tmp_path / "missing_arm_slots"
+    bad_dir.mkdir()
+    _write_valid_protagonist(bad_dir, arm_slots={"slot_left": "empty", "slot_right": "empty", "handedness": "3H"})
+    findings2 = ce.check_ce09_morphology(bad_dir)
+    assert any("handedness" in f["message"] for f in findings2)

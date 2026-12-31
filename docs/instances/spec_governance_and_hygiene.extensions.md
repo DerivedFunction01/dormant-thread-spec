@@ -59,3 +59,10 @@ Kind: new-item
 Anchor module: SKILL.md
 Anchor item: storylet-qbn-quality-header-schema-extension
 State: current
+
+## Programme-level hard stop with halt act and closeout form is not carried as a design declaration (Doc B R1); proposed landing: loop_design hard-stop field, blocked on vendored-skill amendment route
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_b01-governance-check
+State: current

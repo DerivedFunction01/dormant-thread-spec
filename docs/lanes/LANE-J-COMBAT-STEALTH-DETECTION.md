@@ -560,31 +560,23 @@ Scope: Adds the three missing timed forms of branch discipline inside LANE-J com
    - Single-path assertions may only replace side-by-side evaluation after the decision_point_tick has locked.
 
 End of LANE-J-COMBAT-STEALTH-DETECTION.md.
-## Governance & Determinism Safeguard (GOV-B04)
+## Governance & Determinism Safeguard (GOV-B04, GOV-B09)
 
 Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
-Scope: Addresses governance rule finding GOV-B04 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+Scope: Addresses governance rule findings GOV-B04 and GOV-B09 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
 
-1. Source & Finding Class:
+1. Source & Finding Class (GOV-B04):
    - Source: META-ANALYSIS-CHECKLIST-RULESET
    - Finding Class: shallow_work
    - Statement: Per-location unique functional asset manifest has no pairwise duplication check; a recycled generic settlement kit passes every current detector (Doc B R3 part 5); proposed landing: augmentation-depth item plus pillar_breadth_audit amendment note
 
-2. Deterministic Enforcement Contract:
-   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B04 before promotion from implemented_unverified to closed.
-   - Missing or silent verification records fail independent verifier review.
-
-End of LANE-J-COMBAT-STEALTH-DETECTION.md.
-## Governance & Determinism Safeguard (GOV-B09)
-
-Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
-Scope: Addresses governance rule finding GOV-B09 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
-
-1. Source & Finding Class:
+2. Source & Finding Class (GOV-B09):
    - Source: META-ANALYSIS-CHECKLIST-RULESET
    - Finding Class: form_mismatch
    - Statement: Raw MIME storage form for uploaded governance files is a Drive-side carriage rule with no repo landing; recorded so the gap is a decision, not an oversight (Doc B R8)
 
-2. Deterministic Enforcement Contract:
-   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B09 before promotion from implemented_unverified to closed.
+3. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B04 and GOV-B09 before promotion from implemented_unverified to closed.
    - Missing or silent verification records fail independent verifier review.
+
+End of LANE-J-COMBAT-STEALTH-DETECTION.md.

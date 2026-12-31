@@ -1304,3 +1304,31 @@ Scope: Resolves the UNRESOLVED-GAP population placeholder across TOWN-01..07 wit
 - Regional 90-day winter grain floor: 2,592 + 27,540 + 16,686 + 10,044 + 8,262 + 4,536 + 5,670 = 75,330 kg dry grain equivalent.
 - Note for downstream settlement audits: Any town whose on-hand reserve falls below 1.0x winter_90d_grain_floor_kg enters rationing tier 1; below 0.5x triggers outbound migration toward higher-stock neighbors without silent NPC deletion.
 End of Section 26.
+
+## 27. Named Civic Leads, Fine Tables & Tax Schedules for TOWN-01, TOWN-06, and TOWN-07 (INTAKE-16-2)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Eliminates ghost-shell status for TOWN-01, TOWN-06, and TOWN-07 by establishing resident named civic leads, local hearing venues, fine schedules, and annual household tax levies denominated in grain-equivalent kilograms (kg-eq) and brass tallies (BT).
+
+### 27.1 TOWN-01 (Frontier Hamlet, pop. 64)
+- Resident Civic Leads: NPC_HARLOW_PIKE (Timber Reeve & Hearth Arbitrator); NPC_NORA_BENT (Weigh-Shed Clerk & Ration Keeper).
+- Hearing Venue: Timber-yard ledger bench at dusk before curfew bell (3-witness quorum).
+- Tax Schedule: 12 kg-eq grain levy per household annually (192 kg-eq village total); salvage tithe = 5% of cut-beam or iron-scrap loads traded at gate.
+- Fine Table: Unlogged fire after wind-bell = 6 BT or 2 work-shifts on ditch clearing; short-weight bundle = 2x shortfall restitution plus 3 BT; gate bar left unpinned = 4 BT.
+
+### 27.2 TOWN-06 (Salt-Marsh Crossing, pop. 112)
+- Resident Civic Leads: NPC_OSRIC_FEN (Dike Warden & Tide Arbiter); NPC_SABLE_KETT (Brine-Pan Factor & Causeway Toll Clerk).
+- Hearing Venue: North Causeway tollhouse porch during slack tide (public slate tally).
+- Tax Schedule: 16 kg-eq grain-equivalent or 8 kg cured salt per household annually (448 kg-eq equivalent); barge toll = 2 BT per laden pole-boat crossing.
+- Fine Table: Sluice tamper = 25 BT plus mandatory dike repair shifts (4); unlicensed reed harvest inside silt-buffer = 5 BT; fouled drinking-cistern rope = 8 BT plus 2 water-haul shifts.
+
+### 27.3 TOWN-07 (Upper Ridge Post, pop. 140)
+- Resident Civic Leads: NPC_KELL_DROVE (Watch Captain & Quarry Magistrate); NPC_VERA_CLINE (Relay Bell-Keeper & Winter Fuel Steward).
+- Hearing Venue: Watch-stone awning above switchback stair (sunrise docket every 10th macro day).
+- Tax Schedule: 18 kg-eq grain levy plus 1 dry-cord woodshare per household annually; pack-mule spur toll = 1 BT per loaded animal.
+- Fine Table: Unshuttered beacon lantern during fog warning = 10 BT; loose scree dump over mule path = 7 BT plus 2 clearing shifts; short-measure charcoal sack = 2x restitution plus 4 BT.
+
+### 27.4 Reconciliation Note
+- Appeals beyond local civic leads escalate to TOWN-02 (Guild City) quarterly circuit bench.
+- Zero runtime LLM dependency: fines and tax obligations resolve deterministically from integer tallies in macro_world_tick cycles.
+End of Section 27.

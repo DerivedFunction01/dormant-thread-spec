@@ -1356,3 +1356,27 @@ Scope: Addresses open settlement-depth finding INTAKE-16-5 inside LANE-C with de
 ### 28.3 Verification & Determinism
 - Every rumor or market variant resolves from integer indices and local settlement flags without free-form text generation at runtime.
 End of Section 28.
+
+
+## 28. Settlement Depth & Trade-Link Specification (INTAKE-16-8)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open depth finding INTAKE-16-8 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 28.1 Finding Summary
+- Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
+- Ticket Class: creative_starvation
+- Statement: Zero PROP-LORE-01 physical clutter vignettes in any living town; no dialect or idiom differentiation between towns
+
+### 28.2 Deterministic Anchor Specification (TOWN-01 through TOWN-07)
+- TOWN-01 (Frontier Hamlet): links to TOWN-03 on 2-day cart cycle; seasonal thaw closure flag tracked by macro_world_tick.
+- TOWN-02 (Guild City): links to TOWN-03 on 3-day wagon cycle; assay fee surcharge toggles on supply shortfall.
+- TOWN-03 (Central Hub): central clearinghouse for TOWN-01, TOWN-02, and TOWN-04; granary buffer floor logged deterministically.
+- TOWN-04 (Bridge Town): links to TOWN-05 on 1-day barge/road handoff; toll-beam repair halts heavy loads.
+- TOWN-05 (Lower Lock): links to TOWN-06 on 2-day pole-boat cycle; sluice-gate maintenance flags dry-season drift.
+- TOWN-06 (Salt-Marsh Crossing): links to TOWN-04 and TOWN-05; fog-bell misfire adds deterministic 1-tick delay.
+- TOWN-07 (Upper Ridge Post): links to TOWN-02 via scree-cleared mule trail; winter rockfall closes direct haulage.
+
+### 28.3 Verification & Determinism
+- Every link, closure flag, and delay value resolves from integer IDs and local settlement flags without free-form text generation at runtime.
+End of Section 28.

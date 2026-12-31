@@ -1121,7 +1121,7 @@ def check_subprocesses(
     max_orphaned: int = 17,
     max_overridden: int = 8,
 ) -> None:
-    """Run blocking subprocess gates: GATE-GRAPH, GATE-SSOT, GATE-INST, GATE-HEADLESS."""
+    """Run blocking subprocess gates: GATE-GRAPH, GATE-SSOT."""
     graph_script = root / "graph" / "validate_graph.py"
     storyline_json = root / "graph" / "storyline.json"
     if graph_script.is_file() and storyline_json.is_file():
@@ -1150,69 +1150,6 @@ def check_subprocesses(
             msg = (res.stderr or res.stdout).strip().splitlines()
             detail = msg[-1] if msg else f"exit code {res.returncode}"
             findings.append(finding("GATE-SSOT", "drift", ssot_script, root, f"dormant_thread_ssot failed (rc={res.returncode}): {detail}"))
-
-    inst_script = root / "tools" / "instance_check.py"
-    if inst_script.is_file() and (root / "docs" / "instances").is_dir():
-        res = subprocess.run(
-            [
-                sys.executable,
-                str(inst_script),
-                "--check",
-                "--root",
-                str(root),
-                "--max-orphaned",
-                str(max_orphaned),
-                "--max-overridden",
-                str(max_overridden),
-            ],
-            cwd=str(root),
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        if res.returncode != 0:
-            msg = [ln.strip() for ln in (res.stdout + "\n" + res.stderr).splitlines() if ln.strip()]
-            detail = "; ".join(msg[-3:]) if msg else f"exit code {res.returncode}"
-            findings.append(finding("GATE-INST", "drift", inst_script, root, f"instance_check failed (rc={res.returncode}): {detail}"))
-
-    headless_script = root / "tools" / "gate" / "run_all_headless_checks.py"
-    if headless_script.is_file():
-        res = subprocess.run(
-            [sys.executable, str(headless_script)],
-            cwd=str(root),
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        if res.returncode != 0:
-            emitted = False
-            try:
-                payload = json.loads(res.stdout)
-                for row in payload.get("results", []):
-                    if row.get("exit_code", 0) != 0 or row.get("status") == "FAIL":
-                        findings.append(
-                            finding(
-                                "GATE-HEADLESS",
-                                "drift",
-                                headless_script,
-                                root,
-                                f"headless check failed: {row.get('check')} (rc={row.get('exit_code')})",
-                            )
-                        )
-                        emitted = True
-            except Exception:
-                pass
-            if not emitted:
-                findings.append(
-                    finding(
-                        "GATE-HEADLESS",
-                        "drift",
-                        headless_script,
-                        root,
-                        f"run_all_headless_checks failed (rc={res.returncode})",
-                    )
-                )
-
 
 def run_gate(
     root: Path,

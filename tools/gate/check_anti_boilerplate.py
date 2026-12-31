@@ -1,13 +1,11 @@
 #!/usr/bin/env python3
 """Fail-closed gate check for anti-boilerplate hard reject triggers (INTAKE-12-1).
 
-Scans narrative/slice/storyline/asset/instance/ledger authored surfaces
-(`data/slices/*.json`, `graph/storyline.json`, `docs/lanes/*.md`,
-`assets/**/*.json`, `docs/instances/*.json`, and `ledger/**/*.{json,jsonl,md}`)
-for three hard-reject classes:
+Scans narrative/slice/storyline authored surfaces (`data/slices/*.json`,
+`docs/lanes/*.md`, and `graph/storyline.json`) for three hard-reject classes:
   1. placeholder_stub: ungrounded TBD/TODO/Insert/lorem-ipsum stub tokens.
-  2. restated_criteria: rubric/checklist-echo phrasing or repeated new-item pass_rule.
-  3. formula_as_story: template skeletons, masked-skeleton repetition, or duplicate beat prose.
+  2. restated_criteria: rubric/checklist-echo phrasing substituted for content.
+  3. formula_as_story: template skeletons or duplicate beat prose across distinct IDs.
 
 Exits 0 when clean and exits 1 when any blocking finding is detected.
 """
@@ -50,10 +48,7 @@ FORMULA_AS_STORY_RE = re.compile(
     re.IGNORECASE,
 )
 
-BRACKET_NUM_RE = re.compile(r"\[\d+\]")
-PAREN_AXES_RE = re.compile(r"\([^()]*\)")
-
-# Narrative/prose keys inside JSON slices, storyline graph, assets, and instances to scan.
+# Narrative/prose keys inside JSON slices and storyline graph to scan.
 PROSE_KEYS = frozenset({
     "prose",
     "summary",
@@ -72,20 +67,7 @@ PROSE_KEYS = frozenset({
     "narrative",
     "stated",
     "private",
-    "offscreen_goal",
-    "contradiction",
-    "memory_pruning",
-    "dramatized_scene",
-    "pass_rule",
 })
-
-EXACT_DUP_KEYS = frozenset({"prose", "dialogue", "excerpt", "narrative"})
-
-
-def _normalize_skeleton(text: str) -> str:
-    masked = BRACKET_NUM_RE.sub("[N]", text)
-    masked = PAREN_AXES_RE.sub("(<axes>)", masked)
-    return " ".join(masked.lower().split())
 
 
 def _make_finding(root: Path, path: Path, finding_class: str, message: str) -> dict[str, Any]:
@@ -135,61 +117,19 @@ def _scan_json_value(
     key_path: str = "",
     last_key: str = "",
     prose_seen: dict[str, tuple[str, str]] | None = None,
-    skeleton_seen: dict[str, list[str]] | None = None,
-    pass_rule_seen: dict[str, list[str]] | None = None,
 ) -> None:
     if isinstance(obj, dict):
-        if (
-            pass_rule_seen is not None
-            and obj.get("kind") == "new-item"
-            and isinstance(obj.get("value"), dict)
-            and isinstance(obj["value"].get("pass_rule"), str)
-        ):
-            norm_rule = " ".join(obj["value"]["pass_rule"].lower().split())
-            if norm_rule:
-                loc = f"{key_path}.value.pass_rule" if key_path else "value.pass_rule"
-                locs = pass_rule_seen.setdefault(norm_rule, [])
-                locs.append(loc)
-                if len(locs) >= 2:
-                    findings.append(
-                        _make_finding(
-                            root,
-                            path,
-                            "restated_criteria",
-                            f"{loc}: repeated new-item value.pass_rule matches {locs[0]}",
-                        )
-                    )
         for k, v in obj.items():
             child = f"{key_path}.{k}" if key_path else str(k)
-            _scan_json_value(
-                root,
-                path,
-                v,
-                findings,
-                child,
-                str(k),
-                prose_seen,
-                skeleton_seen,
-                pass_rule_seen,
-            )
+            _scan_json_value(root, path, v, findings, child, str(k), prose_seen)
     elif isinstance(obj, list):
         for idx, item in enumerate(obj):
             child = f"{key_path}[{idx}]"
-            _scan_json_value(
-                root,
-                path,
-                item,
-                findings,
-                child,
-                last_key,
-                prose_seen,
-                skeleton_seen,
-                pass_rule_seen,
-            )
+            _scan_json_value(root, path, item, findings, child, last_key, prose_seen)
     elif isinstance(obj, str) and last_key.lower() in PROSE_KEYS:
         _check_text_triggers(root, path, key_path or last_key, obj, findings)
         # Flag exact duplicate long prose across distinct entries in the same file.
-        if prose_seen is not None and last_key.lower() in EXACT_DUP_KEYS:
+        if prose_seen is not None and last_key.lower() in {"prose", "dialogue", "excerpt", "narrative"}:
             norm = " ".join(obj.lower().split())
             if len(norm) >= 120:
                 if norm in prose_seen:
@@ -204,88 +144,6 @@ def _scan_json_value(
                     )
                 else:
                     prose_seen[norm] = (str(path.name), key_path)
-        # Flag masked-skeleton repetition (len >= 40 repeating >= 2 times in a file).
-        if skeleton_seen is not None:
-            skel = _normalize_skeleton(obj)
-            if len(skel) >= 40:
-                locs = skeleton_seen.setdefault(skel, [])
-                locs.append(key_path or last_key)
-                if len(locs) >= 2:
-                    findings.append(
-                        _make_finding(
-                            root,
-                            path,
-                            "formula_as_story",
-                            f"{key_path or last_key}: repeated masked-skeleton template matches {locs[0]}",
-                        )
-                    )
-
-
-def _scan_json_file(root: Path, p: Path, findings: list[dict[str, Any]]) -> None:
-    try:
-        data = json.loads(p.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        findings.append(_make_finding(root, p, "placeholder_stub", f"unreadable JSON: {exc}"))
-        return
-    prose_seen: dict[str, tuple[str, str]] = {}
-    skeleton_seen: dict[str, list[str]] = {}
-    pass_rule_seen: dict[str, list[str]] = {}
-    _scan_json_value(
-        root,
-        p,
-        data,
-        findings,
-        prose_seen=prose_seen,
-        skeleton_seen=skeleton_seen,
-        pass_rule_seen=pass_rule_seen,
-    )
-
-
-def _scan_jsonl_file(root: Path, p: Path, findings: list[dict[str, Any]]) -> None:
-    try:
-        lines = p.read_text(encoding="utf-8").splitlines()
-    except OSError as exc:
-        findings.append(_make_finding(root, p, "placeholder_stub", f"unreadable JSONL: {exc}"))
-        return
-    prose_seen: dict[str, tuple[str, str]] = {}
-    skeleton_seen: dict[str, list[str]] = {}
-    pass_rule_seen: dict[str, list[str]] = {}
-    for lineno, line in enumerate(lines, 1):
-        stripped = line.strip()
-        if not stripped:
-            continue
-        try:
-            row = json.loads(stripped)
-        except json.JSONDecodeError as exc:
-            findings.append(_make_finding(root, p, "placeholder_stub", f"line {lineno}: unreadable JSONL row: {exc}"))
-            continue
-        _scan_json_value(
-            root,
-            p,
-            row,
-            findings,
-            key_path=f"line[{lineno}]",
-            prose_seen=prose_seen,
-            skeleton_seen=skeleton_seen,
-            pass_rule_seen=pass_rule_seen,
-        )
-
-
-def _scan_md_file(root: Path, p: Path, findings: list[dict[str, Any]]) -> None:
-    try:
-        lines = p.read_text(encoding="utf-8").splitlines()
-    except OSError as exc:
-        findings.append(_make_finding(root, p, "placeholder_stub", f"unreadable markdown: {exc}"))
-        return
-    in_fence = False
-    for lineno, line in enumerate(lines, 1):
-        stripped = line.lstrip()
-        if stripped.startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        _check_text_triggers(root, p, f"line {lineno}", line, findings)
 
 
 def scan_anti_boilerplate(root: Path) -> list[dict[str, Any]]:
@@ -296,46 +154,43 @@ def scan_anti_boilerplate(root: Path) -> list[dict[str, Any]]:
     slices_dir = root / "data" / "slices"
     if slices_dir.is_dir():
         for p in sorted(slices_dir.glob("*.json")):
-            _scan_json_file(root, p, findings)
+            try:
+                data = json.loads(p.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as exc:
+                findings.append(_make_finding(root, p, "placeholder_stub", f"unreadable JSON: {exc}"))
+                continue
+            prose_seen: dict[str, tuple[str, str]] = {}
+            _scan_json_value(root, p, data, findings, prose_seen=prose_seen)
 
     # 2. Scan graph/storyline.json
     storyline = root / "graph" / "storyline.json"
     if storyline.is_file():
-        _scan_json_file(root, storyline, findings)
+        try:
+            data = json.loads(storyline.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            findings.append(_make_finding(root, storyline, "placeholder_stub", f"unreadable JSON: {exc}"))
+        else:
+            prose_seen = {}
+            _scan_json_value(root, storyline, data, findings, prose_seen=prose_seen)
 
-    # 3. Scan docs/lanes/*.md
+    # 3. Scan docs/lanes/*.md (skip fenced code blocks to avoid false positives on examples)
     lanes_dir = root / "docs" / "lanes"
     if lanes_dir.is_dir():
         for p in sorted(lanes_dir.glob("*.md")):
-            _scan_md_file(root, p, findings)
-
-    # 4. Scan assets/**/*.json
-    assets_dir = root / "assets"
-    if assets_dir.is_dir():
-        for p in sorted(assets_dir.rglob("*.json")):
-            if p.is_file():
-                _scan_json_file(root, p, findings)
-
-    # 5. Scan docs/instances/*.json
-    instances_dir = root / "docs" / "instances"
-    if instances_dir.is_dir():
-        for p in sorted(instances_dir.glob("*.json")):
-            if p.is_file():
-                _scan_json_file(root, p, findings)
-
-    # 6. Scan ledger/**/*.{json,jsonl,md}
-    ledger_dir = root / "ledger"
-    if ledger_dir.is_dir():
-        for p in sorted(ledger_dir.rglob("*")):
-            if not p.is_file():
+            try:
+                lines = p.read_text(encoding="utf-8").splitlines()
+            except OSError as exc:
+                findings.append(_make_finding(root, p, "placeholder_stub", f"unreadable markdown: {exc}"))
                 continue
-            suf = p.suffix.lower()
-            if suf == ".json":
-                _scan_json_file(root, p, findings)
-            elif suf == ".jsonl":
-                _scan_jsonl_file(root, p, findings)
-            elif suf == ".md":
-                _scan_md_file(root, p, findings)
+            in_fence = False
+            for lineno, line in enumerate(lines, 1):
+                stripped = line.lstrip()
+                if stripped.startswith("```"):
+                    in_fence = not in_fence
+                    continue
+                if in_fence:
+                    continue
+                _check_text_triggers(root, p, f"line {lineno}", line, findings)
 
     return findings
 

@@ -1433,3 +1433,14 @@ Every finale sequence anchored in ZONE_7B_CALDERA and resolving into EndingId mu
 42.2 Disqualification Rules
 * Fails closed if a finale spec relies solely on generic wave defense, introduces an unpracticed single-use finale verb, or declares a costless reversible ending state.
 * Cross-lane pairing: links directly to assets/zones.jsonl (ZONE_0_CRATER and ZONE_7B_CALDERA) and LANE-J Sec 19.2 deterministic intent telegraphing.
+## Orphan-Log Era and Site Anchor Scan (GOV-A15, Doc A T3-LORE-01)
+
+Status: implemented_unverified (extra_builder_5 producer audit; awaiting independent verifier closure).
+Scope: Mechanical scan for in-world log IDs lacking an era (Era 0..N, Y-*) or site (Zone N, Z*, RUIN-01..09, CAMP-01..07, TOWN-01..07) anchor on the same line across extra_builder_5 owned lanes.
+
+Results:
+- docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md (1424 lines): 4 log/site marker lines scanned, 0 unanchored orphan log lines.
+- docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md (514 lines): 0 log/site marker lines scanned, 0 unanchored orphan log lines.
+- assets/zones.jsonl (9 lines): 0 log/site marker lines scanned, 0 unanchored orphan log lines.
+Total unanchored orphan log lines across owned lanes: 0.
+Proposed companion repo-wide check: promote this anchor scan regex check into checklists/drift-checks.md under the owning governance lane.

@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [02] (biome_affinity ALPINE, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [02] (biome_affinity ALPINE, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [02] (biome_affinity ALPINE, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [03] (biome_affinity ARID, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [03] (biome_affinity ARID, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [03] (biome_affinity ARID, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [05] (biome_affinity WETLAND, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [05] (biome_affinity WETLAND, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [05] (biome_affinity WETLAND, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [06] (biome_affinity OPEN_FORM_EXT, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [06] (biome_affinity OPEN_FORM_EXT, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [06] (biome_affinity OPEN_FORM_EXT, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [12] (biome_affinity OPEN_FORM_EXT, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [12] (biome_affinity OPEN_FORM_EXT, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [12] (biome_affinity OPEN_FORM_EXT, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [15] (biome_affinity ARID, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [15] (biome_affinity ARID, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [15] (biome_affinity ARID, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [18] (biome_affinity OPEN_FORM_EXT, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [18] (biome_affinity OPEN_FORM_EXT, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [18] (biome_affinity OPEN_FORM_EXT, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [19] (biome_affinity TEMPERATE, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [19] (biome_affinity TEMPERATE, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [19] (biome_affinity TEMPERATE, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [20] (biome_affinity ALPINE, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [20] (biome_affinity ALPINE, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [20] (biome_affinity ALPINE, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [21] (biome_affinity ARID, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [21] (biome_affinity ARID, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [21] (biome_affinity ARID, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [23] (biome_affinity WETLAND, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [23] (biome_affinity WETLAND, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [23] (biome_affinity WETLAND, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [24] (biome_affinity OPEN_FORM_EXT, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [24] (biome_affinity OPEN_FORM_EXT, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [24] (biome_affinity OPEN_FORM_EXT, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [25] (biome_affinity TEMPERATE, threat_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [25] (biome_affinity TEMPERATE, threat_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [25] (biome_affinity TEMPERATE, threat_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -233,7 +308,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [26] (biome_affinity ALPINE, threat_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [26] (biome_affinity ALPINE, threat_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [26] (biome_affinity ALPINE, threat_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -242,7 +320,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [27] (biome_affinity ARID, threat_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [27] (biome_affinity ARID, threat_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [27] (biome_affinity ARID, threat_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -251,7 +332,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [28] (biome_affinity SUBTERRANEAN, threat_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [28] (biome_affinity SUBTERRANEAN, threat_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [28] (biome_affinity SUBTERRANEAN, threat_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -260,7 +344,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [29] (biome_affinity WETLAND, threat_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [29] (biome_affinity WETLAND, threat_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [29] (biome_affinity WETLAND, threat_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -269,7 +356,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Bestiary entry [30] (biome_affinity OPEN_FORM_EXT, threat_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Bestiary friction [30] (biome_affinity OPEN_FORM_EXT, threat_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Bestiary pruning note [30] (biome_affinity OPEN_FORM_EXT, threat_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     }
   ]
 }

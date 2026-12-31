@@ -52,3 +52,10 @@ Anchor module: SKILL.md
 Anchor item: storylet-qbn-header-schema
 State: overridden
 Candidate core matches: SKILL.md:15
+
+## Storylet QBN quality header schema extension (preconditions, qualities, cooldowns) for storylet header lint (GOV-B16, Doc B R15)
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: storylet-qbn-quality-header-schema-extension
+State: current

@@ -67,6 +67,12 @@
             "assets/dimensions/exploration.json"
           ]
         }
+      },
+      {
+        "round": 2,
+        "decision": "refused",
+        "draw_reason": null,
+        "no_draw_reason": "remainder_covers_cell"
       }
     ],
     "provenance_class": "external",
@@ -382,7 +388,13 @@
       "breadcrumb starvation quit mechanism: when story breadcrumbs stop, players feel stranded with no clear next objective; transfer limit: forum postmortem pattern, not telemetry",
       "hauling loop quit mechanism: cramped inventory paired with expensive crafting forces exhausting back-and-forth hauling trips; transfer limit: loadout guessing penalties compound the same loop"
     ],
-    "extracted": [],
+    "extracted": [
+      {
+        "what": "Breadcrumb-starvation and hauling-loop quit-trigger contract mapped to exploration discovery_state, missions objective_kind, and interactions axes for B-4 extraction tracking (ticket GAP-SUBN-01; companion SEED-SUBNAUTICA-DATABANK at index 1 unchanged)",
+        "into": "assets/dimensions/exploration.json; assets/dimensions/missions.json; assets/dimensions/interactions.json; docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md",
+        "round": 2
+      }
+    ],
     "remainder": [
       "tools or upgrades that feel useless or strictly worse than core staples",
       "separate situational suits and gear eating scarce bag space",
@@ -393,8 +405,31 @@
       "missions",
       "interactions"
     ],
-    "draw_events": [],
-    "provenance_class": "external"
+    "draw_events": [
+      {
+        "round": 2,
+        "decision": "drawn",
+        "draw_reason": "empty_cell_no_remainder",
+        "no_draw_reason": null,
+        "provenance_class": "external",
+        "yield": {
+          "new_dimensions": [],
+          "new_properties": [],
+          "new_relations": [
+            "SEED-SUBNAUTICA-QUIT-TRIGGERS->exploration.discovery_state",
+            "SEED-SUBNAUTICA-QUIT-TRIGGERS->missions.objective_kind"
+          ],
+          "connectivity_links": [
+            "assets/dimensions/exploration.json",
+            "assets/dimensions/missions.json",
+            "assets/dimensions/interactions.json",
+            "docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md"
+          ]
+        }
+      }
+    ],
+    "provenance_class": "external",
+    "remainder_staleness_date": "2027-01-14"
   },
   {
     "seed_id": "SEED-OUTER-WILDS-QUIT-TRIGGERS",
@@ -522,7 +557,13 @@
       "unmetered breakage hoarding mechanism: consumable breakage with no clear wear meter or repair path destroys attachment and makes players hoard best gear instead of using it; transfer limit: applies to any degradable signature mechanic",
       "resource grind interruption mechanism: farming a resource to use signature mechanics forces players to stop exploring; transfer limit: menu switching and device-timeout chores compound the same interruption"
     ],
-    "extracted": [],
+    "extracted": [
+      {
+        "what": "Durability hoarding and flow-interruption quit-trigger contract anchored to crafting failure_mode, interactions channel, and exploration traversal axes (ticket GAP-BOTW-11); remainder menu-switching and device-timeout items preserved for follow-on lane work",
+        "into": "assets/dimensions/crafting.json; assets/dimensions/interactions.json; assets/dimensions/exploration.json; docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md",
+        "round": 2
+      }
+    ],
     "remainder": [
       "frequent menu switching interrupting exploration flow",
       "device-timeout chores interrupting exploration flow"
@@ -532,8 +573,31 @@
       "crafting",
       "exploration"
     ],
-    "draw_events": [],
-    "provenance_class": "external"
+    "draw_events": [
+      {
+        "round": 2,
+        "decision": "drawn",
+        "draw_reason": "empty_cell_no_remainder",
+        "no_draw_reason": null,
+        "provenance_class": "external",
+        "yield": {
+          "new_dimensions": [],
+          "new_properties": [],
+          "new_relations": [
+            "SEED-BOTW-TOTK-DURABILITY-QUIT-TRIGGERS->crafting.failure_mode",
+            "SEED-BOTW-TOTK-DURABILITY-QUIT-TRIGGERS->interactions.interaction_channel"
+          ],
+          "connectivity_links": [
+            "assets/dimensions/crafting.json",
+            "assets/dimensions/interactions.json",
+            "assets/dimensions/exploration.json",
+            "docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md"
+          ]
+        }
+      }
+    ],
+    "provenance_class": "external",
+    "remainder_staleness_date": "2027-01-14"
   },
   {
     "seed_id": "SEED-SOULS-CORPSE-RUN-QUIT-TRIGGERS",
@@ -2317,6 +2381,11 @@
         "what": "Registered in PROP-CHK-02 7-seed orthogonal core active_orthogonal_core list",
         "into": "docs/instances/pillar_breadth_audit.json",
         "round": 0
+      },
+      {
+        "what": "Round-2 draw paired with existing pillar_breadth_audit.json record and LANE-K narrative branches cross-reference while keeping source.kind as canonical enum value other (ticket GAP-FRIR-04); PROP-CHK-02 ADR restoration remains out of scope for B-4",
+        "into": "docs/instances/pillar_breadth_audit.json; docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md",
+        "round": 2
       }
     ],
     "remainder": [
@@ -2327,8 +2396,29 @@
       "npc_backstory",
       "storyline_spine"
     ],
-    "draw_events": [],
-    "provenance_class": "external"
+    "draw_events": [
+      {
+        "round": 2,
+        "decision": "drawn",
+        "draw_reason": "empty_cell_no_remainder",
+        "no_draw_reason": null,
+        "provenance_class": "external",
+        "yield": {
+          "new_dimensions": [],
+          "new_properties": [],
+          "new_relations": [
+            "SEED-FRIEREN-CORE->docs/instances/pillar_breadth_audit.json",
+            "SEED-FRIEREN-CORE->docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md"
+          ],
+          "connectivity_links": [
+            "docs/instances/pillar_breadth_audit.json",
+            "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md"
+          ]
+        }
+      }
+    ],
+    "provenance_class": "external",
+    "remainder_staleness_date": "2027-01-14"
   },
   {
     "seed_id": "SEED-MUSHOKU-TENSEI-CORE",

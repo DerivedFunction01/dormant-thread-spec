@@ -35,6 +35,24 @@ def test_gate_convicts_unchallenged_dimension_fixture():
     assert any("dimension_challenge_fixture" in f["path"] for f in hits)
 
 
+def test_gate_repo_wide_excludes_negative_fixtures():
+    result = gate.run_gate(ROOT)
+    fixture_hits = [
+        f for f in result["findings"]
+        if f["path"].startswith("tests/fixtures/") and f["lint_id"] in {"L-03S", "L-16S"}
+    ]
+    assert fixture_hits == [], fixture_hits
+    assert result["blocking_count"] == 0, result["findings"]
+
+
+def test_gate_include_fixtures_convicts_l03s_and_l16s():
+    result = gate.run_gate(ROOT, include_fixtures=True)
+    l03_hits = [f for f in result["findings"] if f["lint_id"] == "L-03S" and f["path"] == "tests/fixtures/drift_lane_fixture.md"]
+    l16_hits = [f for f in result["findings"] if f["lint_id"] == "L-16S" and f["path"] == "tests/fixtures/dimension_challenge_fixture.json"]
+    assert len(l03_hits) == 1, result["findings"]
+    assert len(l16_hits) == 1, result["findings"]
+
+
 def test_gate_declares_not_implemented_rows():
     result = gate.run_gate(FIXTURES)
     declared = {item["lint_id"] for item in result["declared_not_implemented"]}

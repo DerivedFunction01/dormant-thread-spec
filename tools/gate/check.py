@@ -82,6 +82,17 @@ JSONL_SCHEMA_MAP = {
     "routes.jsonl": "routes.schema.json",
 }
 
+# Negative synthetic fixtures excluded from repo-wide L-03S / L-16S scans.
+# Both checks remain active on all real repo files and still convict these
+# fixtures when run with include_fixtures=True or rooted at tests/fixtures.
+NEGATIVE_FIXTURE_PREFIXES = (
+    ("tests", "fixtures"),
+)
+
+
+def is_negative_fixture_path(rel: Path) -> bool:
+    return any(rel.parts[:len(prefix)] == prefix for prefix in NEGATIVE_FIXTURE_PREFIXES)
+
 
 def finding(lint_id: str, finding_class: str, path: Path, root: Path, message: str, blocking: bool = True) -> dict[str, Any]:
     try:
@@ -412,7 +423,7 @@ def check_l27(root: Path, findings: list) -> None:
                 findings.append(finding("L-27", "drift", path, root, message))
 
 
-def check_l03s(root: Path, findings: list) -> None:
+def check_l03s(root: Path, findings: list, include_fixtures: bool = False) -> None:
     aux_terms = ("auxiliary", "bot", "drone", "fauna", "predecessor", "superseded_term", "superseded-term", "never as the prime body", "negated", "negative test")
     prime_patterns = [
         re.compile(r"Prime Body is a quadruped", re.IGNORECASE),
@@ -431,6 +442,8 @@ def check_l03s(root: Path, findings: list) -> None:
     }
     for path in iter_files(root, {".md", ".txt", ".json"}) or []:
         rel = path.relative_to(root)
+        if not include_fixtures and is_negative_fixture_path(rel):
+            continue
         if rel.parts[:2] == ("docs", "decisions") or rel in skip_files:
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
@@ -455,12 +468,15 @@ def check_l03s(root: Path, findings: list) -> None:
             findings.append(finding("L-03S", "superseded_value_present", path, root, reason))
 
 
-def check_l16s(root: Path, findings: list) -> None:
+def check_l16s(root: Path, findings: list, include_fixtures: bool = False) -> None:
     candidates: list[Path] = []
     dims = root / "assets" / "dimensions"
     if dims.exists():
         candidates.extend(sorted(dims.glob("*.json")))
     for path in iter_files(root, {".json"}) or []:
+        rel = path.relative_to(root)
+        if not include_fixtures and is_negative_fixture_path(rel):
+            continue
         if "fixture" in path.name and "dimension" in path.name:
             candidates.append(path)
     for path in sorted(set(candidates)):
@@ -870,7 +886,7 @@ def check_l38(root: Path, findings: list) -> None:
                     findings.append(finding("L-38", "drift", path, root, f"banned {name} in prose at line {lineno}"))
 
 
-def run_gate(root: Path) -> dict[str, Any]:
+def run_gate(root: Path, include_fixtures: bool = False) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
     unchecked: list[str] = []
@@ -882,8 +898,8 @@ def run_gate(root: Path) -> dict[str, Any]:
     check_l23(root, findings)
     check_l24(root, findings)
     check_l25(root, findings)
-    check_l03s(root, findings)
-    check_l16s(root, findings)
+    check_l03s(root, findings, include_fixtures=include_fixtures)
+    check_l16s(root, findings, include_fixtures=include_fixtures)
     check_l27(root, findings)
     check_l29(root, findings)
     check_l30(root, findings)
@@ -910,8 +926,9 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Gate runner")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("--json", action="store_true")
+    parser.add_argument("--include-fixtures", action="store_true", help="Include negative fixtures under tests/fixtures in L-03S and L-16S scans")
     args = parser.parse_args(argv)
-    result = run_gate(args.root)
+    result = run_gate(args.root, include_fixtures=args.include_fixtures)
     if args.json:
         print(json.dumps(result, indent=2, sort_keys=True))
     else:

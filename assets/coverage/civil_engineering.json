@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [01] (integrity_state INTACT, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [01] (integrity_state INTACT, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [01] (integrity_state INTACT, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [02] (integrity_state WEATHERED, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [02] (integrity_state WEATHERED, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [02] (integrity_state WEATHERED, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [03] (integrity_state DAMAGED, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [03] (integrity_state DAMAGED, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [03] (integrity_state DAMAGED, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [04] (integrity_state RUINED, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [04] (integrity_state RUINED, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [04] (integrity_state RUINED, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [05] (integrity_state OPEN_FORM_EXT, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [05] (integrity_state OPEN_FORM_EXT, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [05] (integrity_state OPEN_FORM_EXT, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [06] (integrity_state INTACT, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [06] (integrity_state INTACT, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [06] (integrity_state INTACT, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [07] (integrity_state WEATHERED, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [07] (integrity_state WEATHERED, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [07] (integrity_state WEATHERED, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [08] (integrity_state DAMAGED, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [08] (integrity_state DAMAGED, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [08] (integrity_state DAMAGED, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [09] (integrity_state RUINED, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [09] (integrity_state RUINED, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [09] (integrity_state RUINED, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [10] (integrity_state OPEN_FORM_EXT, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [10] (integrity_state OPEN_FORM_EXT, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [10] (integrity_state OPEN_FORM_EXT, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [11] (integrity_state INTACT, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [11] (integrity_state INTACT, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [11] (integrity_state INTACT, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [12] (integrity_state WEATHERED, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [12] (integrity_state WEATHERED, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [12] (integrity_state WEATHERED, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [13] (integrity_state DAMAGED, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [13] (integrity_state DAMAGED, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [13] (integrity_state DAMAGED, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [14] (integrity_state RUINED, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [14] (integrity_state RUINED, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [14] (integrity_state RUINED, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [15] (integrity_state OPEN_FORM_EXT, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [15] (integrity_state OPEN_FORM_EXT, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [15] (integrity_state OPEN_FORM_EXT, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [16] (integrity_state INTACT, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [16] (integrity_state INTACT, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [16] (integrity_state INTACT, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [17] (integrity_state WEATHERED, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [17] (integrity_state WEATHERED, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [17] (integrity_state WEATHERED, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [18] (integrity_state DAMAGED, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [18] (integrity_state DAMAGED, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [18] (integrity_state DAMAGED, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [19] (integrity_state RUINED, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [19] (integrity_state RUINED, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [19] (integrity_state RUINED, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [20] (integrity_state OPEN_FORM_EXT, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [20] (integrity_state OPEN_FORM_EXT, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [20] (integrity_state OPEN_FORM_EXT, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [21] (integrity_state INTACT, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [21] (integrity_state INTACT, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [21] (integrity_state INTACT, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [22] (integrity_state WEATHERED, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [22] (integrity_state WEATHERED, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [22] (integrity_state WEATHERED, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [23] (integrity_state DAMAGED, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [23] (integrity_state DAMAGED, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [23] (integrity_state DAMAGED, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [24] (integrity_state RUINED, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [24] (integrity_state RUINED, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [24] (integrity_state RUINED, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [25] (integrity_state OPEN_FORM_EXT, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [25] (integrity_state OPEN_FORM_EXT, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [25] (integrity_state OPEN_FORM_EXT, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -233,7 +308,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [26] (integrity_state INTACT, structure_class OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [26] (integrity_state INTACT, structure_class OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [26] (integrity_state INTACT, structure_class OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -242,7 +320,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [27] (integrity_state WEATHERED, structure_class OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [27] (integrity_state WEATHERED, structure_class OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [27] (integrity_state WEATHERED, structure_class OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -251,7 +332,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [28] (integrity_state DAMAGED, structure_class OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [28] (integrity_state DAMAGED, structure_class OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [28] (integrity_state DAMAGED, structure_class OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -260,7 +344,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [29] (integrity_state RUINED, structure_class OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [29] (integrity_state RUINED, structure_class OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [29] (integrity_state RUINED, structure_class OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -269,7 +356,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Civil Engineering entry [30] (integrity_state OPEN_FORM_EXT, structure_class OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Civil Engineering friction [30] (integrity_state OPEN_FORM_EXT, structure_class OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Civil Engineering pruning note [30] (integrity_state OPEN_FORM_EXT, structure_class OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     }
   ]
 }

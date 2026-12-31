@@ -300,5 +300,23 @@
       "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_b05-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET (GOV-B05)",
+    "kind": "new-item",
+    "sentinel": "gov_b05_check",
+    "summary": "Per-seed strengths and blind-spot matrix is not recorded at draw or extraction time (Doc B R4); proposed landing: augmentation-depth seed rows item extension",
+    "ticket_id": "GOV-B05",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "unchallenged_dimension",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
   }
 ]

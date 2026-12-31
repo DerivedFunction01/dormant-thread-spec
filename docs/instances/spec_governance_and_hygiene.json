@@ -24,6 +24,8 @@
     },
     "basis": "DORMANT-THREAD-DEADLINE and Manager schedule 58f8a922",
     "kind": "declare",
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "repaired_by_ticket": "UNBLOCK-INST-06",
     "sentinel": "**Collision-free snapshot identifiers.**",
     "summary": "Dormant Thread <N>-<MM> snapshot identifier format and single authoritative deadline doc",
     "value": {
@@ -31,9 +33,7 @@
       "example": "153-00",
       "format": "<N>-<MM>",
       "timezone": "America/New_York"
-    },
-    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
-    "repaired_by_ticket": "UNBLOCK-INST-06"
+    }
   },
   {
     "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
@@ -71,6 +71,8 @@
     },
     "basis": "declared-absent: predecessor Drive doc, retired.md and declared-absent: predecessor Drive doc, retired wiring pass 2026-12-26",
     "kind": "declare",
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "repaired_by_ticket": "UNBLOCK-INST-06",
     "sentinel": "**Queueing stability and explicit out-of-scope pruning.**",
     "summary": "Dormant Thread round_ledger.jsonl, live regression replay, cross-lane entity parity, and anti-false-convergence gate declarations",
     "value": {
@@ -83,9 +85,7 @@
       "regression_cases_file": "regression_cases.json",
       "require_live_file_bindings_in_regression_cases": true,
       "round_ledger_file": "round_ledger.jsonl"
-    },
-    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
-    "repaired_by_ticket": "UNBLOCK-INST-06"
+    }
   },
   {
     "against": "b02163ada42e6326d8317e34020c122db67fd09a6b7671c54c377aa18dd740e8",
@@ -94,8 +94,15 @@
       "module": "SKILL.md"
     },
     "basis": "declared-absent: predecessor Drive doc, retired.md PROP-CHK-08 and declared-absent: predecessor Drive doc, retired",
+    "canonical_home": [
+      "decisions/ADR-002",
+      "assets/constants.json"
+    ],
     "kind": "declare",
+    "retired_by_ticket": "UNBLOCK-INST-05",
+    "retired_reason": "Mis-anchored against queueing-stability sentinel; substance consists of content rulings canonically homed in decisions/ADR-002 and assets/constants.json. Retired from active spec_governance_and_hygiene instance grading without altering entry [0] (addenda-merge-ceiling).",
     "sentinel": "RETIRED: see canonical_home (decisions/ADR-002, assets/constants.json)",
+    "status": "retired",
     "summary": "RETIRED (UNBLOCK-INST-05): PROP-CHK-08 locked 2026-12-26 rulings declaration re-homed to decisions/ADR-002 and assets/constants.json.",
     "value": {
       "asymmetric_combat_and_non_lethal_bypass": {
@@ -169,14 +176,7 @@
       ],
       "status": "implemented-unverified",
       "ticket_id": "PROP-CHK-08"
-    },
-    "status": "retired",
-    "retired_by_ticket": "UNBLOCK-INST-05",
-    "retired_reason": "Mis-anchored against queueing-stability sentinel; substance consists of content rulings canonically homed in decisions/ADR-002 and assets/constants.json. Retired from active spec_governance_and_hygiene instance grading without altering entry [0] (addenda-merge-ceiling).",
-    "canonical_home": [
-      "decisions/ADR-002",
-      "assets/constants.json"
-    ]
+    }
   },
   {
     "against": "0df42b9a0f5f3343711908221c4a30046dcd5cb14e9eb845ca7651c354a0df11",
@@ -186,6 +186,8 @@
     },
     "basis": "declared-absent: predecessor Drive doc, retired.md",
     "kind": "declare",
+    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
+    "repaired_by_ticket": "UNBLOCK-INST-06",
     "sentinel": "**Queueing stability and explicit out-of-scope pruning.**",
     "summary": "Generalizes declared-absent: predecessor Drive doc, retired into canon_parity_checks across sites, timelines, authors, currencies, factions, quotas, and units, plus draft-residue/scratchpad and mid-file EOF sentinel hygiene checks.",
     "value": {
@@ -219,9 +221,7 @@
       ],
       "require_single_source_of_truth_per_domain": true,
       "source_audit_doc_id": "declared-absent: predecessor Drive doc, retired"
-    },
-    "prior_anchor_item": "declared-absent: predecessor Drive doc, retired",
-    "repaired_by_ticket": "UNBLOCK-INST-06"
+    }
   },
   {
     "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
@@ -234,11 +234,6 @@
     "sentinel": "**Typed single source of truth (SSOT).**",
     "summary": "Dormant Thread storylet QBN quality header schema extension (preconditions, qualities, cooldowns)",
     "value": {
-      "required_qbn_fields": [
-        "preconditions",
-        "qualities",
-        "cooldowns"
-      ],
       "base_storylet_fields": [
         "entry_state",
         "exit_state",
@@ -247,6 +242,11 @@
         "prose_mode"
       ],
       "enforcement": "fail_if_missing_qbn_field_on_checked_storylet_headers",
+      "required_qbn_fields": [
+        "preconditions",
+        "qualities",
+        "cooldowns"
+      ],
       "ticket_id": "GOV-B16"
     }
   },
@@ -271,15 +271,33 @@
         "prose_mode"
       ],
       "qbn_extension_fields": {
+        "cooldowns": "Non-negative integer tick/macro-day cooldown preventing immediate re-fire loops; 0 means repeatable without delay.",
         "preconditions": "List of deterministic boolean/range predicates evaluated before firing (zero runtime LLM).",
-        "qualities": "Map of quality_id to integer threshold or band delta governing storylet eligibility and weight.",
-        "cooldowns": "Non-negative integer tick/macro-day cooldown preventing immediate re-fire loops; 0 means repeatable without delay."
+        "qualities": "Map of quality_id to integer threshold or band delta governing storylet eligibility and weight."
       },
+      "skill_edit_policy": "zero edits to SKILL.md",
       "validation_rules": [
         "Every precondition references a declared flag or quality symbol.",
         "Every quality delta uses integer or fixed-point units (no ungrounded floats or RNG caps).",
         "Cooldown must be an integer >= 0 with explicit unit (ticks or macro_days)."
-      ],
+      ]
+    }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_b01-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET (GOV-B01)",
+    "kind": "new-item",
+    "sentinel": "gov_b01_check",
+    "summary": "Programme-level hard stop with halt act and closeout form is not carried as a design declaration (Doc B R1); proposed landing: loop_design hard-stop field, blocked on vendored-skill amendment route",
+    "ticket_id": "GOV-B01",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "unchallenged_dimension",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   }

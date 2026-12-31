@@ -2863,3 +2863,54 @@ These two standalone regional story loops operate entirely outside the `TOWN-02`
   - failure_fallback: if `wallet_ct < 12` or `wallet_sc < 2` for a coin-backed branch, branch stays in `CLAIM_OPEN` and highlights `PUBLIC_GUILD_TALLY` as the zero-coin deterministic exit; zero soft-lock.
 
 End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.
+
+## Section 42: Deterministic Rumor-to-Quest Bridge and Expiry Decay (INTAKE-09-17 / PROP-QUEST-03)
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Binds every Act 2+ town rumor template (`rumor_id`) to a handcrafted side quest or faction beat with deterministic trigger flags, expiry decay window, and miss/fail-forward fallback so rumor boards never emit dead-end prose.
+
+| Rumor ID | Origin Town | Linked Quest / Beat | Trigger Flag | Expiry Window (days) | Decay / Expiry Outcome |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `RM-T01-SLUICE` | `TOWN-01` | `QST-FCT-TALLY` Beat 1 | `flag.rumor_t01_sluice_heard` | `12` | Lock fee rises `+1 CT/100 kg`; alternate hook opens via `TOWN-02` quay board. |
+| `RM-T02-ASSAY` | `TOWN-02` | `QST-FCT-TALLY` Beat 2 | `flag.rumor_t02_assay_heard` | `10` | `copper_dump_this_week` inspection penalty escalates; direct witness hook remains. |
+| `RM-T03-VELLUM` | `TOWN-03` | `QST-FCT-ARCHIVE` Beat 1 | `flag.rumor_t03_vellum_heard` | `14` | Hygrometer bezel tamper moves to archive backlog; `NPC_VERENA_COIL` docket opens. |
+| `RM-T04-CONVOY` | `TOWN-04` | `QST-FCT-WARDEN` Beat 1 | `flag.rumor_t04_convoy_heard` | `9` | Tariff wedge shifts `+5% -> +12.5%`; `STL-TOWN04-RELAY-CC` preserves carbon-copy proof. |
+| `RM-T05-NOTCH` | `TOWN-05` | `QST-FCT-KILN` Beat 2 | `flag.rumor_t05_notch_heard` | `11` | Abutment tally resets; dual-polity inspection witness still reachable at mid-span. |
+| `RM-T06-CRATE` | `TOWN-06` | `QST-FCT-KILN` Beat 3 | `flag.rumor_t06_crate_heard` | `8` | Cracked condenser lot triggers quarantine surcharge; `TOWN-02` replacement route opens. |
+| `RM-T07-CISTERN` | `TOWN-07` | `QST-FCT-WARDEN` Beat 3 | `flag.rumor_t07_cistern_heard` | `15` | Dry-season escrow closes until next cycle; cup-only water notice retains lore clue. |
+
+### 42.1 Deterministic Bridge Rules
+- **No Unlinked Rumors:** Every rumor emitted in `TOWN-01..TOWN-07` resolves to exactly one handcrafted quest/beat ID above while `act_2_boundary_crossed == true`.
+- **Single Expiry Decay Step:** Rumors transition `ACTIVE -> STALE (days_remaining <= 3, -50% bonus reward) -> EXPIRED (days_remaining == 0, triggers fallback column)`.
+- **Zero Soft-Lock Guarantee:** Expiring a rumor never locks a main-arc or faction-spine ending; every expired row exposes either a direct NPC witness or physical-artifact substitute.
+
+## Section 43: Creative Critic Rubric and Non-Downgradable Reject Codes (INTAKE-12-10)
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Separates schema-complete prose from creatively strong authored work using non-downgradable reject codes so independent verifiers never rubber-stamp formulaic or placeholder text.
+
+| Reject Code | Severity | Hard Reject Trigger | Required Remediation |
+| :--- | :--- | :--- | :--- |
+| `CRIT-REJ-01` | `P0` | Placeholder or restated ticket-criteria prose standing in for scene, log, or dialogue copy | Replace with grounded in-world text citing concrete props, stakes, and character actions. |
+| `CRIT-REJ-02` | `P0` | Proper-noun-swap boilerplate across 2+ towns, ruins, camps, or faction loops | Differentiate physical setting, local economy/constraint, and sensory texture per entity. |
+| `CRIT-REJ-03` | `P0` | Formula, ledger, or schema-only output substituting for required narrative or worldbuilding depth | Add concrete playable beats, choice consequences, and witness hooks alongside structured tables. |
+| `CRIT-REJ-04` | `P1` | Flattened voice register (2+ named speakers or survivor logs indistinguishable with names stripped) | Rewrite using each owner's syntactic cadence, lexical habits, and social concern. |
+| `CRIT-REJ-05` | `P1` | Tension-only pacing with zero quiet reflective or aftermath breathers across an arc segment | Insert a quiet decompression beat with environmental or relational payoff before escalating. |
+
+### 43.1 Non-Downgradable Verifier Protocol
+- **No Waiver by Schema Pass:** A green JSON/lint/gate check never waives or downgrades any `CRIT-REJ-01..05` code.
+- **Required Verifier Evidence:** Independent verifiers must record explicit per-code `PASS` or `FAIL` with at least one verbatim line citation when closing narrative or worldbuilding tickets.
+- **Self-Closure Ban:** Producer sessions may only mark tickets `implemented_unverified`; closure requires a separate verifier session citing concrete prose inspection.
+
+## Section 44: Post-Closure Scope Guard and Structural Closure Rules (INTAKE-11-11 / PROP-CHK-10)
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Replaces dispatch-share proxy metrics with structural closure checks and defines a hard post-closure scope guard preventing false `CONVERGED_CAP` transitions.
+
+| Guard ID | Check Type | Failure / Reopen Condition | Required Structural Proof |
+| :--- | :--- | :--- | :--- |
+| `PCSG-01` | Proxy Metric Ban | Ticket cites wake count, dispatch share, or commit count as closure evidence | Replace with diff-scoped artifact, test, or line-range citation |
+| `PCSG-02` | Producer-Verifier Split | `owner` equals verifier session or evidence cites only edited lane header | Independent verifier report with separate session ID |
+| `PCSG-03` | Scope Completeness | Ticket closes while any enumerated child ID or acceptance criterion remains absent | Explicit per-item checklist confirming `N/N` coverage |
+| `PCSG-04` | `CONVERGED_CAP` Lock | Narrative or world ticket enters `CONVERGED_CAP` with zero `SD-*` sub-axis passes | Two consecutive non-formula verified `SD-*` passes |
+
+### 44.1 Post-Closure Reopen Trigger
+- Any closed ticket failing `PCSG-01..04` during audit must be reopened to `open` (never waived by historical pass count).
+- Dispatch-share percentages are retained strictly as scheduling diagnostics and carry `0` closure authority.

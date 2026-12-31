@@ -829,3 +829,31 @@ End of Section 8 (PROP-SKILL-02).
 Section: ADVERSARIAL-AUDIT-FIX-2026-12-27
 Status: implemented-unverified (pending verifier_25_55 review).
 Audit Items Applied: F-01 (Section 8.2 Pod 10,240 MB quota reconciled to canonical additive partition mirrored from LANE-A), F-06 (Section 7.1 and 8.1 BirdNET+ W8A16 LoRA delta aligned to 64-byte block exact 1,191,168 B, 1,191,232 B total), and F-07 (Section 8.1 storage expansion break-even thresholds and unified deterministic lift_bps formula applied). Pre-code specification scope preserved, zero banned separators.
+
+## Bidirectional Cross-Lane Entity Parity Rules (GOV-A03 / T1-ENTITY-01)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Defines the bidirectional reconciliation contract for shared entity IDs referenced across `docs/lanes/`, `assets/`, and `data/slices/` so neither forward references nor reverse orphan entries drift silently.
+
+| Parity Direction | Source Set | Target Set | Failure Condition |
+| :--- | :--- | :--- | :--- |
+| `ENT-FWD-01` | Crafting/item references in `LANE-H` | Canonical ID definitions in `LANE-F` / `assets/` | Referenced item, reagent, or station ID lacks a defining record |
+| `ENT-REV-01` | Normative item/station records in `LANE-F` | Recipe, loot, or site usage in `LANE-H` / `LANE-I` | Defined ID has zero downstream usage and zero `reserved` tag |
+| `ENT-UNIT-01` | Recipe mass, energy, and time units | Canonical unit table in `assets/constants.json` | Unit mismatch or unscaled conversion between lanes |
+
+### Verifier Reconciliation Contract
+- Run both `ENT-FWD-01` and `ENT-REV-01` on every cross-lane ticket closure; one-way existence checks never satisfy `T1-ENTITY-01`.
+- Flag orphan definitions for explicit `reserved` tagging or removal rather than silent carry-over.
+
+
+## Engine-Question Quarantine Rules (GOV-B08)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Names the quarantine check keeping engine-specific locks, camera rigs, shader models, and mesh topology out of the engine-agnostic core spine (`docs/lanes/`, `assets/`, `data/slices/`).
+
+| Quarantine ID | Prohibited Core-Spine Spec | Allowed Location | Remediation |
+| :--- | :--- | :--- | :--- |
+| `ENG-Q-01` | Engine lock (named runtime, plugin API, or proprietary save format) | Adapter or prototype notes outside core spine | Replace with abstract data contract |
+| `ENG-Q-02` | Camera rig or FoV/projection parameters | Presentation/UX reference docs | Strip numeric camera lock from rule tables |
+| `ENG-Q-03` | Shader graph, render pass, or mesh LOD/polycount budget | Visual benchmark appendix | Express requirement as material/visibility intent only |
+
+### Verifier Check
+- Scan normative core-spine edits for `ENG-Q-01..03` violations and reject closure if an engine-bound specification enters `docs/lanes/`, `assets/`, or `data/slices/`.

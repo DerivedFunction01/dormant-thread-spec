@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [01] (resource_posture EXPANSIONIST, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [01] (resource_posture EXPANSIONIST, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [01] (resource_posture EXPANSIONIST, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [02] (resource_posture DEFENSIVE, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [02] (resource_posture DEFENSIVE, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [02] (resource_posture DEFENSIVE, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [03] (resource_posture SCAVENGER, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [03] (resource_posture SCAVENGER, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [03] (resource_posture SCAVENGER, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [04] (resource_posture ISOLATIONIST, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [04] (resource_posture ISOLATIONIST, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [04] (resource_posture ISOLATIONIST, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [05] (resource_posture OPEN_FORM_EXT, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [05] (resource_posture OPEN_FORM_EXT, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [05] (resource_posture OPEN_FORM_EXT, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [06] (resource_posture EXPANSIONIST, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [06] (resource_posture EXPANSIONIST, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [06] (resource_posture EXPANSIONIST, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [07] (resource_posture DEFENSIVE, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [07] (resource_posture DEFENSIVE, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [07] (resource_posture DEFENSIVE, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [08] (resource_posture SCAVENGER, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [08] (resource_posture SCAVENGER, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [08] (resource_posture SCAVENGER, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [09] (resource_posture ISOLATIONIST, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [09] (resource_posture ISOLATIONIST, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [09] (resource_posture ISOLATIONIST, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [10] (resource_posture OPEN_FORM_EXT, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [10] (resource_posture OPEN_FORM_EXT, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [10] (resource_posture OPEN_FORM_EXT, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [11] (resource_posture EXPANSIONIST, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [11] (resource_posture EXPANSIONIST, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [11] (resource_posture EXPANSIONIST, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [12] (resource_posture DEFENSIVE, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [12] (resource_posture DEFENSIVE, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [12] (resource_posture DEFENSIVE, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [13] (resource_posture SCAVENGER, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [13] (resource_posture SCAVENGER, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [13] (resource_posture SCAVENGER, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [14] (resource_posture ISOLATIONIST, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [14] (resource_posture ISOLATIONIST, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [14] (resource_posture ISOLATIONIST, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [15] (resource_posture OPEN_FORM_EXT, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [15] (resource_posture OPEN_FORM_EXT, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [15] (resource_posture OPEN_FORM_EXT, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [16] (resource_posture EXPANSIONIST, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [16] (resource_posture EXPANSIONIST, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [16] (resource_posture EXPANSIONIST, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [17] (resource_posture DEFENSIVE, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [17] (resource_posture DEFENSIVE, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [17] (resource_posture DEFENSIVE, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [18] (resource_posture SCAVENGER, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [18] (resource_posture SCAVENGER, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [18] (resource_posture SCAVENGER, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Factions entry [19] (resource_posture ISOLATIONIST, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [19] (resource_posture ISOLATIONIST, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [19] (resource_posture ISOLATIONIST, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [20] (resource_posture OPEN_FORM_EXT, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [20] (resource_posture OPEN_FORM_EXT, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [20] (resource_posture OPEN_FORM_EXT, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [21] (resource_posture EXPANSIONIST, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [21] (resource_posture EXPANSIONIST, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [21] (resource_posture EXPANSIONIST, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [22] (resource_posture DEFENSIVE, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [22] (resource_posture DEFENSIVE, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [22] (resource_posture DEFENSIVE, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [23] (resource_posture SCAVENGER, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [23] (resource_posture SCAVENGER, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [23] (resource_posture SCAVENGER, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [24] (resource_posture ISOLATIONIST, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [24] (resource_posture ISOLATIONIST, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [24] (resource_posture ISOLATIONIST, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [25] (resource_posture OPEN_FORM_EXT, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [25] (resource_posture OPEN_FORM_EXT, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [25] (resource_posture OPEN_FORM_EXT, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -233,7 +308,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [26] (resource_posture EXPANSIONIST, stance_toward_player OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [26] (resource_posture EXPANSIONIST, stance_toward_player OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [26] (resource_posture EXPANSIONIST, stance_toward_player OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -242,7 +320,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [27] (resource_posture DEFENSIVE, stance_toward_player OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [27] (resource_posture DEFENSIVE, stance_toward_player OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [27] (resource_posture DEFENSIVE, stance_toward_player OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -251,7 +332,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [28] (resource_posture SCAVENGER, stance_toward_player OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [28] (resource_posture SCAVENGER, stance_toward_player OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [28] (resource_posture SCAVENGER, stance_toward_player OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -260,7 +344,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [29] (resource_posture ISOLATIONIST, stance_toward_player OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [29] (resource_posture ISOLATIONIST, stance_toward_player OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [29] (resource_posture ISOLATIONIST, stance_toward_player OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -269,7 +356,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": null,
+      "offscreen_goal": "Factions entry [30] (resource_posture OPEN_FORM_EXT, stance_toward_player OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Factions friction [30] (resource_posture OPEN_FORM_EXT, stance_toward_player OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Factions pruning note [30] (resource_posture OPEN_FORM_EXT, stance_toward_player OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     }
   ]
 }

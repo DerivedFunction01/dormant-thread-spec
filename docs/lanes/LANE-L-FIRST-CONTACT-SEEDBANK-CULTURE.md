@@ -953,3 +953,16 @@ Cross-lane parity verified between `LANE-L` and `LANE-I` (producer session `buil
 - **Settlement Preservation:** All 7 living settlements (`TOWN-01..07`) retained with zero erasure.
 - **Canonical Coinage Lock:** `CT` (Copper Tally), `BM` (Brass Mark = 12 CT), `SC` (Silver Charter = 12 BM = 144 CT; 1.2 kg clean copper = 1 SC); zero unanchored generic coin prices remain in `LANE-L` or `LANE-I` (`INTAKE-16-4`).
 - **Canonical Archive Lock:** `Collegiate Archive of Oren-Keld` (`COLLEGIATE_ARCHIVE`) is the sole archive name; `Reed Archive Circle` is strictly its Act 2 quest-order alias.
+
+## Seedbank First-Contact Voice and Cultural Consequence Rules (INTAKE-ADVSTORY-4)
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Ensures first-contact and seedbank-culture beats in `LANE-L` preserve distinct cultural registers, measurable trade-offs, and non-homogenized NPC responses rather than neutral lore paraphrase.
+
+| Rule ID | Cultural Surface | Disqualified Pattern | Required Narrative Proof |
+| :--- | :--- | :--- | :--- |
+| `FC-CULT-01` | First-contact greeting | Instant universal comprehension with zero friction | Explicit gesture, token, or mistranslation beat with retry path |
+| `FC-CULT-02` | Seedbank custody dispute | Uniform neutral narrator summary | Divergent faction stakes voiced by two distinct registers |
+| `FC-CULT-03` | Cultural exchange payoff | Zero-cost lore dump with no state change | Persistent faction trust/suspicion flag plus downstream dialogue delta |
+
+### Verifier Check
+- Confirm newly authored `LANE-L` encounters pass stripped-name speaker distinguishability and record a reversible or fail-forward consequence flag.

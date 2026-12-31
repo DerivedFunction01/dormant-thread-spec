@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [01] (discovery_state UNKNOWN, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [01] (discovery_state UNKNOWN, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [01] (discovery_state UNKNOWN, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [02] (discovery_state UNKNOWN, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [02] (discovery_state UNKNOWN, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [02] (discovery_state UNKNOWN, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [03] (discovery_state UNKNOWN, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [03] (discovery_state UNKNOWN, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [03] (discovery_state UNKNOWN, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [04] (discovery_state UNKNOWN, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [04] (discovery_state UNKNOWN, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [04] (discovery_state UNKNOWN, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [05] (discovery_state UNKNOWN, traversal_risk OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [05] (discovery_state UNKNOWN, traversal_risk OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [05] (discovery_state UNKNOWN, traversal_risk OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [06] (discovery_state RUMORED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [06] (discovery_state RUMORED, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [06] (discovery_state RUMORED, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [07] (discovery_state RUMORED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [07] (discovery_state RUMORED, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [07] (discovery_state RUMORED, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [08] (discovery_state RUMORED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [08] (discovery_state RUMORED, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [08] (discovery_state RUMORED, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [09] (discovery_state RUMORED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [09] (discovery_state RUMORED, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [09] (discovery_state RUMORED, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [10] (discovery_state RUMORED, traversal_risk OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [10] (discovery_state RUMORED, traversal_risk OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [10] (discovery_state RUMORED, traversal_risk OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [11] (discovery_state SCOUTED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [11] (discovery_state SCOUTED, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [11] (discovery_state SCOUTED, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [12] (discovery_state SCOUTED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [12] (discovery_state SCOUTED, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [12] (discovery_state SCOUTED, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [13] (discovery_state SCOUTED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [13] (discovery_state SCOUTED, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [13] (discovery_state SCOUTED, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [14] (discovery_state SCOUTED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [14] (discovery_state SCOUTED, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [14] (discovery_state SCOUTED, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [15] (discovery_state SCOUTED, traversal_risk OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [15] (discovery_state SCOUTED, traversal_risk OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [15] (discovery_state SCOUTED, traversal_risk OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [16] (discovery_state MAPPED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [16] (discovery_state MAPPED, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [16] (discovery_state MAPPED, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [17] (discovery_state MAPPED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [17] (discovery_state MAPPED, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [17] (discovery_state MAPPED, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [18] (discovery_state MAPPED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [18] (discovery_state MAPPED, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [18] (discovery_state MAPPED, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [19] (discovery_state MAPPED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [19] (discovery_state MAPPED, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [19] (discovery_state MAPPED, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [20] (discovery_state MAPPED, traversal_risk OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [20] (discovery_state MAPPED, traversal_risk OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [20] (discovery_state MAPPED, traversal_risk OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [21] (discovery_state EXHAUSTED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [21] (discovery_state EXHAUSTED, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [21] (discovery_state EXHAUSTED, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [22] (discovery_state EXHAUSTED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [22] (discovery_state EXHAUSTED, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [22] (discovery_state EXHAUSTED, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [23] (discovery_state EXHAUSTED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [23] (discovery_state EXHAUSTED, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [23] (discovery_state EXHAUSTED, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [24] (discovery_state EXHAUSTED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [24] (discovery_state EXHAUSTED, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [24] (discovery_state EXHAUSTED, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [25] (discovery_state EXHAUSTED, traversal_risk OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [25] (discovery_state EXHAUSTED, traversal_risk OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [25] (discovery_state EXHAUSTED, traversal_risk OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -233,7 +308,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [26] (discovery_state OPEN_FORM_EXT, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [26] (discovery_state OPEN_FORM_EXT, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [26] (discovery_state OPEN_FORM_EXT, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -242,7 +320,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [27] (discovery_state OPEN_FORM_EXT, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [27] (discovery_state OPEN_FORM_EXT, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [27] (discovery_state OPEN_FORM_EXT, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -251,7 +332,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [28] (discovery_state OPEN_FORM_EXT, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [28] (discovery_state OPEN_FORM_EXT, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [28] (discovery_state OPEN_FORM_EXT, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -260,7 +344,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [29] (discovery_state OPEN_FORM_EXT, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [29] (discovery_state OPEN_FORM_EXT, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [29] (discovery_state OPEN_FORM_EXT, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -269,7 +356,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Exploration entry [30] (discovery_state OPEN_FORM_EXT, traversal_risk OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Exploration friction [30] (discovery_state OPEN_FORM_EXT, traversal_risk OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Exploration pruning note [30] (discovery_state OPEN_FORM_EXT, traversal_risk OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     }
   ]
 }

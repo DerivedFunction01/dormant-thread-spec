@@ -580,3 +580,86 @@ Scope: Addresses governance rule findings GOV-B04 and GOV-B09 inside LANE-J with
    - Missing or silent verification records fail independent verifier review.
 
 End of LANE-J-COMBAT-STEALTH-DETECTION.md.
+
+## Governance & Determinism Safeguard (GOV-B14)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding GOV-B14 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: META-ANALYSIS-CHECKLIST-RULESET
+   - Finding Class: unchallenged_dimension
+   - Statement: Per-branch one-page story grid lacks required fields: value shift, falsifiable core mystery question, climax stakes bound to a named resource (Doc B R13); proposed landing: pillar_breadth_audit instance material or per-branch dimension-challenge item
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B14 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.
+## Governance & Determinism Safeguard (GOV-B18)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding GOV-B18 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: META-ANALYSIS-CHECKLIST-RULESET
+   - Finding Class: unchallenged_dimension
+   - Statement: Systemic interaction check lacks the N-by-N pair completeness form and the named economy role mapping (sources, drains, converters, traders, feedback loops, deadlocks, dominant zero-cost strategies) (Doc B R17); economy half routes to the absent systemic_balance_and_limits skill
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B18 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.
+
+## Governance & Determinism Safeguard (GOV-B31)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding GOV-B31 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: META-ANALYSIS-CHECKLIST-RULESET
+   - Finding Class: unchallenged_dimension
+   - Statement: No standing missing-perspectives register revisited and expanded per pass; gap records attach to claims and components, not to perspectives never adopted (Doc B section 4); proposed landing: pillar_breadth_audit coverage matrix section
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B31 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.
+
+## Governance & Determinism Safeguard (GOV-B29)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding GOV-B29 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: META-ANALYSIS-CHECKLIST-RULESET
+   - Finding Class: unchallenged_dimension
+   - Statement: No recurring branch scorecard: active branches are not scored per cohesion axis at periodic passes as the merge decision record (Doc B section 5.2); proposed landing: combination_pricing branch scorecard record form
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B29 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.
+
+## Governance & Determinism Safeguard (GOV-B33)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding GOV-B33 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: META-ANALYSIS-CHECKLIST-RULESET
+   - Finding Class: semantic_drift
+   - Statement: Superseded-target pointer case is undetected: a citation that resolves cleanly but to a superseded plan is read by neither the pin recompute nor the out-of-repo scan (Doc B MP-11); the F12 referent-swap test (map row D8) covers the class at judgment level, no mechanical scan names superseded targets
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B33 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.
+
+## Governance & Determinism Safeguard (GOV-B27)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding GOV-B27 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: META-ANALYSIS-CHECKLIST-RULESET
+   - Finding Class: unchallenged_dimension
+   - Statement: Six-perspective cohesion matrix with per-perspective side-by-side branch comparison is not a pass form (Doc B section 3); proposed landing: pillar_breadth_audit perspective matrix amendment, blocked on vendored-skill amendment route
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B27 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.

@@ -336,5 +336,95 @@
       "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_b19-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET (GOV-B19)",
+    "kind": "new-item",
+    "sentinel": "gov_b19_check",
+    "summary": "No per-feature player-experience check: MDA chain, Schell lenses, 3Cs, and core loop triad are named by no skill or checklist (Doc B R18); proposed landing: dimension_challenge per-feature challenge form",
+    "ticket_id": "GOV-B19",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "unchallenged_dimension",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_b08-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET (GOV-B08)",
+    "kind": "new-item",
+    "sentinel": "gov_b08_check",
+    "summary": "Engine-question quarantine (no engine lock, camera, shader, or mesh specification in the core spine) has no named check (Doc B R7); proposed landing: drift-checks item family or representation_audit amendment",
+    "ticket_id": "GOV-B08",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "form_mismatch",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_b27-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET (GOV-B27)",
+    "kind": "new-item",
+    "sentinel": "gov_b27_check",
+    "summary": "Six-perspective cohesion matrix with per-perspective side-by-side branch comparison is not a pass form (Doc B section 3); proposed landing: pillar_breadth_audit perspective matrix amendment, blocked on vendored-skill amendment route",
+    "ticket_id": "GOV-B27",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "unchallenged_dimension",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_a03-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "10-SELF-IMPROVEMENT-CONTRACTS-AND-CHECKLIST-2026-12-26 (GOV-A03)",
+    "kind": "new-item",
+    "sentinel": "gov_a03_check",
+    "summary": "Cross-lane entity parity stands declared in instance data with no running bidirectional reconciliation detector (Doc A T1-ENTITY-01); proposed landing: round-checks item, Verifier per round",
+    "ticket_id": "GOV-A03",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "drift",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "gov_b30-governance-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET (GOV-B30)",
+    "kind": "new-item",
+    "sentinel": "gov_b30_check",
+    "summary": "No niche-fitness profile rule: dimensions may be averaged into one score, hiding a fatal dimension inside a passing mean, and no per-dimension floor carries a remediation owner (Doc B section 5.3); proposed landing: combination_pricing nich",
+    "ticket_id": "GOV-B30",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "finding_class": "unchallenged_dimension",
+      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
   }
 ]

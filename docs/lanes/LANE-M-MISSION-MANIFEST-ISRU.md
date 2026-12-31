@@ -836,3 +836,17 @@ Status: implemented-unverified (queued for verifier_25_55; board.json not edited
 * Sec 5.4 Open Question Resolution (Act 2+ Human Copper-Salvage Crews): After the Act 2 boundary is crossed, WEIR_GUILD and independent OUTER_FREEHOLDS salvage runners (ARCH_SALVAGE_RUNNER) deploy bounded 2-person strip crews into outer Zone 3 and Zone 4 wrecks on a deterministic 10-day cycle, removing at most 0.6 kg clean Cu per crew-day (0.5 SC/crew-day) ONLY from unsealed wrecks where player_claim_stake == false. Wrecks carrying a player claim stake cannot be stripped silently; encroachment fires a formal dispute routed to TOWN-02 (WG-Y26-14B) or TOWN-05 (Well-Bench) mediation. Act 1 remains strictly zero sapients.
 * Power, Reserve, and Transport Calibration Note (SSOT Sync): Clarifies that 74.49 Wh is the historical corridor abort floor while 120.0 Wh (PowerThermalSpec.zone_7b_entry_floor_wh in dormant_thread_ssot.py) is the canonical Zone 7B entry reserve floor. Recalibrated transport energy rates at P_avionics = 12.5 W (PowerThermalSpec.p_avionics_nominal_w in dormant_thread_ssot.py) are 30.93 Wh/km shielded and 27.95 Wh/km unshielded.
 * SSOT Code Reference (dormant_thread_ssot.py): All canonical constants, locations, enums, and NPC registries are anchored in typed Python classes inside dormant_thread_ssot.py (PowerThermalSpec, CAMP_REGISTRY['CAMP-04'], STARTER_SEED_LOCKBOX, RETIRED_NPC_NAMES, EndingId, HwReadyGate, EP_SLOTS). Living docs reference these code symbols rather than duplicating bare constant values. Preserves the RECON-2026-12-27 reconciliation status tag (implemented-unverified, zero deletions, immutable v0.1/v0.2 checkpoints untouched).
+
+## Skill-to-Role Wiring Completeness Rules (GOV-A21 / Doc A Sec 5)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Specifies the completeness check verifying that every registered skill carries both a named owner role and a running gate reference (noting any vendored-skill amendment requirement separately without modifying `SKILL.md`).
+
+| Check ID | Matrix Surface | Failure Condition | Required Remediation |
+| :--- | :--- | :--- | :--- |
+| `SWR-01` | Registered skill row | Skill registered in repo lacks a named owner role | Assign explicit owner role in payload/manifest |
+| `SWR-02` | Gate binding | Skill owner row lacks an active gate or declared-not-implemented reason | Bind running gate check or record explicit deferred reason |
+| `SWR-03` | Orphan role reference | Role references a skill name absent from the registered skill set | Remove stale reference or restore missing skill row |
+
+### Amendment Boundary
+- Read-only audit contract: never modifies any `SKILL.md` file directly.
+- Proposed vendored-skill edits route through `meta_audit` approval before landing.

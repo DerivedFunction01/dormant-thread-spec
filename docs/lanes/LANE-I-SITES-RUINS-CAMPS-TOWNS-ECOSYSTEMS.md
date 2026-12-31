@@ -1391,3 +1391,32 @@ Reconciles `Sec 34.2` (`DT-SRX20-01` storage-decay multipliers) with `Sec 35.1` 
 | **`TOWN-05`** | Canyon Bridgehead Masonry Toll-Loft | `> 60%` | `1.00x` | Flat pontage toll (`4 CT` foot / `10 CT` mule / `24 CT` wagon) | `>= 1,350 kg/pier` ice overload cap |
 | **`TOWN-06`** | Thermal-Rim Dry Rack & Apothecary Cellar | `45 to 60%` | `0.50x` | `8.0%` distillate stall fee | `0%` exemption on patient medicines |
 | **`TOWN-07`** | Lime-Plastered Adobe Seasonal Vault | `<= 40%` | `0.25x` | `10.0%` vault/corral commission + `4.0%` Route R6 transit | Sealed 90 days/yr; cup-only off-season |
+
+## Section 38: Superseded-Target Pointer Check Rules (GOV-B33 / Doc B MP-11)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Closes the undetected superseded-target citation class where a link or section pointer resolves cleanly on disk yet targets a retired, archived, or superseded revision instead of the active canonical record.
+
+| Check ID | Target Class | Detection Rule | Required Cure |
+| :--- | :--- | :--- | :--- |
+| `STP-01` | Archived path ref | Normative lane or asset points to `archive/` without `historical` or `non-normative` label | Retarget to active canonical file or tag explicitly historical |
+| `STP-02` | Retired section stub | Cross-lane citation resolves to a heading tagged `DEPRECATED`, `SUPERSEDED`, or `MOVED` | Update pointer to the named replacement section |
+| `STP-03` | Superseded plan ID | Active rule or ticket cites an older plan revision when a newer active version exists | Re-pin citation to the current governing revision and re-verify |
+
+### 38.1 Scan Boundary
+- Applies to all normative files under `docs/lanes/`, `assets/`, and `data/slices/`.
+- Complements the F12 referent-swap judgment test (map row D8) by naming a mechanical check surface for superseded targets.
+
+## Section 39: Story-Depth Sub-Axis and Anti-Premature-Freeze Rules (INTAKE-09-2)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Splits the rotation grid's narrative and world axis into explicit story-depth sub-axes so formula, schema, or ledger slices can never satisfy narrative quotas or trigger premature `CONVERGED_CAP` freezes.
+
+| Sub-Axis ID | Required Content Type | Disqualified Substitutes | Minimum Verifier Evidence |
+| :--- | :--- | :--- | :--- |
+| `SD-PROSE` | Authored scene, dialogue, or verbatim in-world log text | Restated ticket criteria, 1-sentence index summaries, template stubs | Verbatim line-range citation + speaker/prop check |
+| `SD-PLACE` | Entity-specific site/town setting, physical clutter, local constraint | Proper-noun-swap upkeep or drainage ledger templates | Cross-entity differentiation delta across 2+ sites |
+| `SD-ARC` | Clue-to-payoff links, regional loop forks, fail-forward consequences | Unlinked rumor bullets, formula tables without playable beats | Trigger flag + fallback path + zero-soft-lock proof |
+| `SD-VOICE` | Distinct syntactic cadence, idiom, and social concern per speaker | Uniform neutral prose or unnamed narrator paraphrase | Side-by-side stripped-name distinguishability check |
+
+### 39.1 Freeze Eligibility Rule
+- **Quota Isolation:** Formula, ledger, and schema passes count strictly toward `SYS-SCHEMA` and contribute `0` credit toward `SD-PROSE`, `SD-PLACE`, `SD-ARC`, or `SD-VOICE`.
+- **No Premature `CONVERGED_CAP`:** A narrative or worldbuilding ticket may enter `CONVERGED_CAP` only after independent verification passes at least one `SD-*` sub-axis in two consecutive non-formula rounds.

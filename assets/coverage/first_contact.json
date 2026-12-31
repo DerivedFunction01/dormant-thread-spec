@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [01] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [01] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [01] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [02] (catalyst BOTCHED_RAID_HEIST, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [02] (catalyst BOTCHED_RAID_HEIST, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [02] (catalyst BOTCHED_RAID_HEIST, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [03] (catalyst BOTCHED_RAID_HEIST, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [03] (catalyst BOTCHED_RAID_HEIST, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [03] (catalyst BOTCHED_RAID_HEIST, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [04] (catalyst BOTCHED_RAID_HEIST, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [04] (catalyst BOTCHED_RAID_HEIST, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [04] (catalyst BOTCHED_RAID_HEIST, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [05] (catalyst BOTCHED_RAID_HEIST, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [05] (catalyst BOTCHED_RAID_HEIST, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [05] (catalyst BOTCHED_RAID_HEIST, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [06] (catalyst BOTCHED_RAID_HEIST, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [06] (catalyst BOTCHED_RAID_HEIST, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [06] (catalyst BOTCHED_RAID_HEIST, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [07] (catalyst BOTCHED_RAID_HEIST, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [07] (catalyst BOTCHED_RAID_HEIST, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [07] (catalyst BOTCHED_RAID_HEIST, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [08] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [08] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [08] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [09] (catalyst BOTCHED_RAID_HEIST, return_state OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [09] (catalyst BOTCHED_RAID_HEIST, return_state OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [09] (catalyst BOTCHED_RAID_HEIST, return_state OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [10] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [10] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [10] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [11] (catalyst WEATHER_WRECK_STRANDED, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [11] (catalyst WEATHER_WRECK_STRANDED, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [11] (catalyst WEATHER_WRECK_STRANDED, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [12] (catalyst WEATHER_WRECK_STRANDED, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [12] (catalyst WEATHER_WRECK_STRANDED, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [12] (catalyst WEATHER_WRECK_STRANDED, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [13] (catalyst WEATHER_WRECK_STRANDED, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [13] (catalyst WEATHER_WRECK_STRANDED, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [13] (catalyst WEATHER_WRECK_STRANDED, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [14] (catalyst WEATHER_WRECK_STRANDED, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [14] (catalyst WEATHER_WRECK_STRANDED, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [14] (catalyst WEATHER_WRECK_STRANDED, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [15] (catalyst WEATHER_WRECK_STRANDED, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [15] (catalyst WEATHER_WRECK_STRANDED, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [15] (catalyst WEATHER_WRECK_STRANDED, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [16] (catalyst WEATHER_WRECK_STRANDED, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [16] (catalyst WEATHER_WRECK_STRANDED, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [16] (catalyst WEATHER_WRECK_STRANDED, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [17] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [17] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [17] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [18] (catalyst WEATHER_WRECK_STRANDED, return_state OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [18] (catalyst WEATHER_WRECK_STRANDED, return_state OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [18] (catalyst WEATHER_WRECK_STRANDED, return_state OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [19] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [19] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [19] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [20] (catalyst FRACTURED_EXPEDITION, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [20] (catalyst FRACTURED_EXPEDITION, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [20] (catalyst FRACTURED_EXPEDITION, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [21] (catalyst FRACTURED_EXPEDITION, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [21] (catalyst FRACTURED_EXPEDITION, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [21] (catalyst FRACTURED_EXPEDITION, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [22] (catalyst FRACTURED_EXPEDITION, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [22] (catalyst FRACTURED_EXPEDITION, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [22] (catalyst FRACTURED_EXPEDITION, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [23] (catalyst FRACTURED_EXPEDITION, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [23] (catalyst FRACTURED_EXPEDITION, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [23] (catalyst FRACTURED_EXPEDITION, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [24] (catalyst FRACTURED_EXPEDITION, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [24] (catalyst FRACTURED_EXPEDITION, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [24] (catalyst FRACTURED_EXPEDITION, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [25] (catalyst FRACTURED_EXPEDITION, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [25] (catalyst FRACTURED_EXPEDITION, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [25] (catalyst FRACTURED_EXPEDITION, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -233,7 +308,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [26] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [26] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [26] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -242,7 +320,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [27] (catalyst FRACTURED_EXPEDITION, return_state OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [27] (catalyst FRACTURED_EXPEDITION, return_state OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [27] (catalyst FRACTURED_EXPEDITION, return_state OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -251,7 +332,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [28] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [28] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [28] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -260,7 +344,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [29] (catalyst DELIBERATE_EXILE_DUMP, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [29] (catalyst DELIBERATE_EXILE_DUMP, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [29] (catalyst DELIBERATE_EXILE_DUMP, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -269,7 +356,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [30] (catalyst DELIBERATE_EXILE_DUMP, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [30] (catalyst DELIBERATE_EXILE_DUMP, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [30] (catalyst DELIBERATE_EXILE_DUMP, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -278,7 +368,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [31] (catalyst DELIBERATE_EXILE_DUMP, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [31] (catalyst DELIBERATE_EXILE_DUMP, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [31] (catalyst DELIBERATE_EXILE_DUMP, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -287,7 +380,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [32] (catalyst DELIBERATE_EXILE_DUMP, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [32] (catalyst DELIBERATE_EXILE_DUMP, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [32] (catalyst DELIBERATE_EXILE_DUMP, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -296,7 +392,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [33] (catalyst DELIBERATE_EXILE_DUMP, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [33] (catalyst DELIBERATE_EXILE_DUMP, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [33] (catalyst DELIBERATE_EXILE_DUMP, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -305,7 +404,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [34] (catalyst DELIBERATE_EXILE_DUMP, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [34] (catalyst DELIBERATE_EXILE_DUMP, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [34] (catalyst DELIBERATE_EXILE_DUMP, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -314,7 +416,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [35] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [35] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [35] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -323,7 +428,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [36] (catalyst DELIBERATE_EXILE_DUMP, return_state OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [36] (catalyst DELIBERATE_EXILE_DUMP, return_state OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [36] (catalyst DELIBERATE_EXILE_DUMP, return_state OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -332,7 +440,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [37] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [37] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [37] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -341,7 +452,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [38] (catalyst MUTUAL_TRESPASS, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [38] (catalyst MUTUAL_TRESPASS, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [38] (catalyst MUTUAL_TRESPASS, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -350,7 +464,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [39] (catalyst MUTUAL_TRESPASS, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [39] (catalyst MUTUAL_TRESPASS, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [39] (catalyst MUTUAL_TRESPASS, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -359,7 +476,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [40] (catalyst MUTUAL_TRESPASS, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [40] (catalyst MUTUAL_TRESPASS, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [40] (catalyst MUTUAL_TRESPASS, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -368,7 +488,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [41] (catalyst MUTUAL_TRESPASS, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [41] (catalyst MUTUAL_TRESPASS, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [41] (catalyst MUTUAL_TRESPASS, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -377,7 +500,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [42] (catalyst MUTUAL_TRESPASS, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [42] (catalyst MUTUAL_TRESPASS, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [42] (catalyst MUTUAL_TRESPASS, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -386,7 +512,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [43] (catalyst MUTUAL_TRESPASS, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [43] (catalyst MUTUAL_TRESPASS, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [43] (catalyst MUTUAL_TRESPASS, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -395,7 +524,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [44] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [44] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [44] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -404,7 +536,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [45] (catalyst MUTUAL_TRESPASS, return_state OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [45] (catalyst MUTUAL_TRESPASS, return_state OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [45] (catalyst MUTUAL_TRESPASS, return_state OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -413,7 +548,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [46] (catalyst ROUTINE_CROSSING, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [46] (catalyst ROUTINE_CROSSING, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [46] (catalyst ROUTINE_CROSSING, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -422,7 +560,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [47] (catalyst ROUTINE_CROSSING, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [47] (catalyst ROUTINE_CROSSING, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [47] (catalyst ROUTINE_CROSSING, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -431,7 +572,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [48] (catalyst ROUTINE_CROSSING, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [48] (catalyst ROUTINE_CROSSING, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [48] (catalyst ROUTINE_CROSSING, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -440,7 +584,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [49] (catalyst ROUTINE_CROSSING, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [49] (catalyst ROUTINE_CROSSING, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [49] (catalyst ROUTINE_CROSSING, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -449,7 +596,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [50] (catalyst ROUTINE_CROSSING, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [50] (catalyst ROUTINE_CROSSING, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [50] (catalyst ROUTINE_CROSSING, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -458,7 +608,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [51] (catalyst ROUTINE_CROSSING, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [51] (catalyst ROUTINE_CROSSING, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [51] (catalyst ROUTINE_CROSSING, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -467,7 +620,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [52] (catalyst ROUTINE_CROSSING, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [52] (catalyst ROUTINE_CROSSING, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [52] (catalyst ROUTINE_CROSSING, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -476,7 +632,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [53] (catalyst ROUTINE_CROSSING, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [53] (catalyst ROUTINE_CROSSING, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [53] (catalyst ROUTINE_CROSSING, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -485,7 +644,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [54] (catalyst ROUTINE_CROSSING, return_state OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [54] (catalyst ROUTINE_CROSSING, return_state OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [54] (catalyst ROUTINE_CROSSING, return_state OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -494,7 +656,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [55] (catalyst OPEN_FORM_EXT, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [55] (catalyst OPEN_FORM_EXT, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [55] (catalyst OPEN_FORM_EXT, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -503,7 +668,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [56] (catalyst OPEN_FORM_EXT, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [56] (catalyst OPEN_FORM_EXT, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [56] (catalyst OPEN_FORM_EXT, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -512,7 +680,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [57] (catalyst OPEN_FORM_EXT, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [57] (catalyst OPEN_FORM_EXT, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [57] (catalyst OPEN_FORM_EXT, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -521,7 +692,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [58] (catalyst OPEN_FORM_EXT, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [58] (catalyst OPEN_FORM_EXT, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [58] (catalyst OPEN_FORM_EXT, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -530,7 +704,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [59] (catalyst OPEN_FORM_EXT, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [59] (catalyst OPEN_FORM_EXT, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [59] (catalyst OPEN_FORM_EXT, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -539,7 +716,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [60] (catalyst OPEN_FORM_EXT, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [60] (catalyst OPEN_FORM_EXT, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [60] (catalyst OPEN_FORM_EXT, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -548,7 +728,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [61] (catalyst OPEN_FORM_EXT, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [61] (catalyst OPEN_FORM_EXT, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [61] (catalyst OPEN_FORM_EXT, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -557,7 +740,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [62] (catalyst OPEN_FORM_EXT, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [62] (catalyst OPEN_FORM_EXT, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [62] (catalyst OPEN_FORM_EXT, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -566,7 +752,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "First Contact entry [63] (catalyst OPEN_FORM_EXT, return_state OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "First Contact friction [63] (catalyst OPEN_FORM_EXT, return_state OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "First Contact pruning note [63] (catalyst OPEN_FORM_EXT, return_state OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     }
   ]
 }

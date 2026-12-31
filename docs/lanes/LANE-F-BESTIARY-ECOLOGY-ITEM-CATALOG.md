@@ -1498,3 +1498,31 @@ Schema Promotion Anchor (G-SCHEMA-SSOT-01): schemas/bestiary_catalog.schema.json
 End of Section 27.
 ## Hygiene Pass Note (INTAKE-13-2, implemented-unverified)
 Normalized 18 approximate hedge lines (`~<num>`, `roughly`, `approx`) in `LANE-F` (outside lines 1265-1365) to explicit nominal/exact spec values without altering locked numeric figures. Status stays strictly `implemented_unverified` pending independent verifier review.
+
+## Engine-Question Quarantine Check Rules (GOV-B08 / Doc B R7)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Names the headless drift-check family enforcing Doc B R7 so engine-specific locks, camera rigs, shaders, and mesh pipelines stay quarantined outside the core design spine.
+
+| Check ID | Quarantined Surface | Trigger Patterns (Core Spine) | Disposition |
+| :--- | :--- | :--- | :--- |
+| `EQ-01` | Engine lock | `Unity`, `Unreal`, `Godot`, `Bevy` binding statements in normative rules | Move to optional implementation notes or fail check |
+| `EQ-02` | Camera rig | Fixed FOV, spring-arm length, orbital damping, or screen-space framing specs | Keep abstract sightline/perception contracts only |
+| `EQ-03` | Shader & render | HLSL/GLSL snippets, PBR roughness maps, post-process bloom/LUT targets | Exclude from headless spec gates and cron budgets |
+| `EQ-04` | Mesh & rig | Polygon budgets, LOD counts, skeleton bone names, FBX/GLTF export steps | Quarantine outside `docs/lanes/` core spine |
+
+### Verification Scope
+- Applies to all normative files under `docs/lanes/` and `assets/` core contracts.
+- Non-normative `archive/` history and explicit engine-adapter notes remain exempt when labeled `non-normative`.
+
+## Ecological Clue and Fail-Forward Discovery Contract (INTAKE-ADVSTORY-3)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Ensures every ecology, fauna, and item-origin clue in `LANE-F` links directly to a playable discovery beat with zero dead-end locks or mandatory single-tool gates.
+
+| Contract ID | Discovery Requirement | Failure Mode Prevented | Required Playable Fallback |
+| :--- | :--- | :--- | :--- |
+| `ECO-ARC-01` | Each habitat clue links to an observable field sign (track, molt, scat, residue) | Unanchored encyclopedia text dump | Direct visual/physical inspection works without rare gear |
+| `ECO-ARC-02` | Regional loop entry clues expose >= 2 independent sensory/item pathways | Single-item progression bottleneck | Alternate scavenger/site trace unlocks the same flag |
+| `ECO-ARC-03` | Depleted or hostile encounter outcomes still preserve lore progression | Soft-lock on fleeing or missed harvest | Post-encounter remnant log or camp witness supplies clue |
+
+### Verifier Evidence Check
+- Verify every newly added `LANE-F` discovery beat cites an observable sign, at least two entry paths, and a non-soft-locking fallback state.

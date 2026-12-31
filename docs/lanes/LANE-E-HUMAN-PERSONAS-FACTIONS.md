@@ -688,7 +688,7 @@ Live Sibling ID Registry: Route all cross-lane Drive IDs exclusively via README-
 Base File Preserved Intact: LANE-E-HUMAN-PERSONAS-FACTIONS.md v5 (retired-drive-doc) and LANE-E-V6-ADDENDUM-DT-SRX18-02-ANCHOR-CAST.md (retired-drive-doc). Separate addendum delivered because execute_bash is blocked by VM policy, preventing safe programmatic splice of the 103,594-byte base raw .md file.
 Scope Guardrails: Pre-code deterministic design specification only. Zero runtime LLM. Zero visuals/audio (Rule G-SCOPE-01). Act 1 remains strictly zero-sapient.
 Section 11: Act 2+ Functional Hazard-Containment Commons (DT-SRX19-01, Lane E Slice)
-Source Alignment: SEED-GAP-AUDIT-19-STRUCTURAL-EXTRACTION.md Card S19-1 and SOURCE-VERIFY-AUDIT-19-2026-12-25.md (Claims C1, C2, C3 supported at secondary peer-reviewed/encyclopedia tier). Precision note from C2: historical consolidation ran from 3,500 boards (historical estimate, 1850) to 37 (2004) to 25 (2011), and 21 current Dutch water boards since 2018 (corroborated by Wikipedia, NORD/LB 2025, and ARL International). All gameplay thresholds below are tagged Owner Determination, DT-SRX19-01.
+Source Alignment: SEED-GAP-AUDIT-19-STRUCTURAL-EXTRACTION.md Card S19-1 and SOURCE-VERIFY-AUDIT-19-2026-12-25.md (Claims C1, C2, C3 supported at secondary peer-reviewed/encyclopedia tier). Precision note from C2: historical consolidation ran from roughly 3,500 boards (1850) to 37 (2004) to 25 (2011), and 21 current Dutch water boards since 2018 (corroborated by Wikipedia, NORD/LB 2025, and ARL International). All gameplay thresholds below are tagged Owner Determination, DT-SRX19-01.
 Act Gate: Strictly Act 2+ (act_2_boundary_crossed == true, Zones 5 to 6+ settlements). Zero living water boards, councils, or levies exist in Act 1 (Zones 0 to 4).
 11.1 Governance Principle: Unity of Pay, Say, and Interest
 Each Act 2+ basin containing shared flood sluices, sulfur-drainage dikes, or mana-dampening perimeter berms operates a functional commons board distinct from general municipal politics. Every stakeholder seat maps deterministically to exposure weight:
@@ -1551,3 +1551,17 @@ Binds the four canonical Act 2+ polities (`WEIR_GUILD`, `COLLEGIATE_ARCHIVE`, `O
 - **Tier 3 (`T3_LOCKOUT`, standing delta `<= -60` or `HARD_EXCL` trigger):** Permanent bilateral exclusion flag for the affected faction pair; mutually excludes the partner's Tier 3 spine reward.
 - **Act 3 Anti-Soft-Lock Guarantee:** Even if all four polities reach `T3_LOCKOUT`, `BANNED_ANOMALY` retains the illicit Frontier smuggling ingress into Zone 7 (`RISK-E3`), keeping main-arc completion structurally reachable without save reload.
 - **Verification Criteria:** Exact 4x4 matrix covering all 16 cells (`4` diagonal `SELF` + `12` directional off-diagonal cells), canonical polity IDs and coinage (`CT`/`BM`/`SC`), zero banned separators (`U+2014`, `U+2013`, `U+00B7`), zero Drive IDs, and status strictly `implemented_unverified`.
+
+## Verification Evidence and Independent Report Rules (INTAKE-13-3)
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Codifies hard evidence requirements for ticket closures so legacy baseline strings and producer self-citations can never certify faction, persona, or narrative changes.
+
+| Evidence Rule | Prohibited Closure Form | Required Verifier Form | Disposition on Violation |
+| :--- | :--- | :--- | :--- |
+| `EVD-01` | Bare legacy baseline string with empty `type` or `DoD` fields | Structured record naming `type`, `DoD`, and exact artifact path | Reject closure; revert ticket to `open` |
+| `EVD-02` | Evidence citing only the edited lane document itself | Separate independent verifier report from a non-producer session | Block transition out of `implemented_unverified` |
+| `EVD-03` | Producer session ID matching verifier session ID | Distinct producer and verifier session attribution | Auto-flag as self-closure defect |
+
+### Applicability
+- Applies to all `LANE-E` human persona, faction, and voice-register tickets alongside repo-wide closure audits.
+- Existing `implemented_unverified` tickets remain queued until verified against `EVD-01..03`.

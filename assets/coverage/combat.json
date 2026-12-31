@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [01] (detection_state UNSEEN, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [01] (detection_state UNSEEN, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [01] (detection_state UNSEEN, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [02] (detection_state SUSPICIOUS, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [02] (detection_state SUSPICIOUS, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [02] (detection_state SUSPICIOUS, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [03] (detection_state ALERTED, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [03] (detection_state ALERTED, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [03] (detection_state ALERTED, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [04] (detection_state COMMITTED, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [04] (detection_state COMMITTED, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [04] (detection_state COMMITTED, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [05] (detection_state OPEN_FORM_EXT, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [05] (detection_state OPEN_FORM_EXT, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [05] (detection_state OPEN_FORM_EXT, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [06] (detection_state UNSEEN, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [06] (detection_state UNSEEN, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [06] (detection_state UNSEEN, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [07] (detection_state SUSPICIOUS, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [07] (detection_state SUSPICIOUS, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [07] (detection_state SUSPICIOUS, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [08] (detection_state ALERTED, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [08] (detection_state ALERTED, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [08] (detection_state ALERTED, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [09] (detection_state COMMITTED, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [09] (detection_state COMMITTED, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [09] (detection_state COMMITTED, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [10] (detection_state OPEN_FORM_EXT, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [10] (detection_state OPEN_FORM_EXT, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [10] (detection_state OPEN_FORM_EXT, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [11] (detection_state UNSEEN, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [11] (detection_state UNSEEN, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [11] (detection_state UNSEEN, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [12] (detection_state SUSPICIOUS, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [12] (detection_state SUSPICIOUS, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [12] (detection_state SUSPICIOUS, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [13] (detection_state ALERTED, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [13] (detection_state ALERTED, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [13] (detection_state ALERTED, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [14] (detection_state COMMITTED, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [14] (detection_state COMMITTED, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [14] (detection_state COMMITTED, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [15] (detection_state OPEN_FORM_EXT, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [15] (detection_state OPEN_FORM_EXT, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [15] (detection_state OPEN_FORM_EXT, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [16] (detection_state UNSEEN, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [16] (detection_state UNSEEN, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [16] (detection_state UNSEEN, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [17] (detection_state SUSPICIOUS, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [17] (detection_state SUSPICIOUS, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [17] (detection_state SUSPICIOUS, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [18] (detection_state ALERTED, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [18] (detection_state ALERTED, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [18] (detection_state ALERTED, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [19] (detection_state COMMITTED, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [19] (detection_state COMMITTED, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [19] (detection_state COMMITTED, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [20] (detection_state OPEN_FORM_EXT, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [20] (detection_state OPEN_FORM_EXT, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [20] (detection_state OPEN_FORM_EXT, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [21] (detection_state UNSEEN, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [21] (detection_state UNSEEN, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [21] (detection_state UNSEEN, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [22] (detection_state SUSPICIOUS, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [22] (detection_state SUSPICIOUS, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [22] (detection_state SUSPICIOUS, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [23] (detection_state ALERTED, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [23] (detection_state ALERTED, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [23] (detection_state ALERTED, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [24] (detection_state COMMITTED, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [24] (detection_state COMMITTED, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [24] (detection_state COMMITTED, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [25] (detection_state OPEN_FORM_EXT, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [25] (detection_state OPEN_FORM_EXT, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [25] (detection_state OPEN_FORM_EXT, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -233,7 +308,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [26] (detection_state UNSEEN, engagement_mode OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [26] (detection_state UNSEEN, engagement_mode OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [26] (detection_state UNSEEN, engagement_mode OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -242,7 +320,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [27] (detection_state SUSPICIOUS, engagement_mode OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [27] (detection_state SUSPICIOUS, engagement_mode OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [27] (detection_state SUSPICIOUS, engagement_mode OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -251,7 +332,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [28] (detection_state ALERTED, engagement_mode OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [28] (detection_state ALERTED, engagement_mode OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [28] (detection_state ALERTED, engagement_mode OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -260,7 +344,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [29] (detection_state COMMITTED, engagement_mode OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [29] (detection_state COMMITTED, engagement_mode OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [29] (detection_state COMMITTED, engagement_mode OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -269,7 +356,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Combat entry [30] (detection_state OPEN_FORM_EXT, engagement_mode OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Combat friction [30] (detection_state OPEN_FORM_EXT, engagement_mode OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Combat pruning note [30] (detection_state OPEN_FORM_EXT, engagement_mode OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     }
   ]
 }

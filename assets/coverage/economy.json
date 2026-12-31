@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [01] (exchange_mode BARTER, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [01] (exchange_mode BARTER, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [01] (exchange_mode BARTER, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [02] (exchange_mode BARTER, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [02] (exchange_mode BARTER, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [02] (exchange_mode BARTER, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [03] (exchange_mode BARTER, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [03] (exchange_mode BARTER, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [03] (exchange_mode BARTER, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [04] (exchange_mode BARTER, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [04] (exchange_mode BARTER, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [04] (exchange_mode BARTER, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [05] (exchange_mode BARTER, scarcity_band OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [05] (exchange_mode BARTER, scarcity_band OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [05] (exchange_mode BARTER, scarcity_band OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [07] (exchange_mode SCRIP, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [07] (exchange_mode SCRIP, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [07] (exchange_mode SCRIP, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [08] (exchange_mode SCRIP, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [08] (exchange_mode SCRIP, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [08] (exchange_mode SCRIP, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [09] (exchange_mode SCRIP, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [09] (exchange_mode SCRIP, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [09] (exchange_mode SCRIP, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [10] (exchange_mode SCRIP, scarcity_band OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [10] (exchange_mode SCRIP, scarcity_band OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [10] (exchange_mode SCRIP, scarcity_band OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [15] (exchange_mode CREDIT_LEDGER, scarcity_band OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [15] (exchange_mode CREDIT_LEDGER, scarcity_band OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [15] (exchange_mode CREDIT_LEDGER, scarcity_band OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [20] (exchange_mode FAVOR_DEBT, scarcity_band OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [20] (exchange_mode FAVOR_DEBT, scarcity_band OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [20] (exchange_mode FAVOR_DEBT, scarcity_band OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [21] (exchange_mode OPEN_FORM_EXT, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [21] (exchange_mode OPEN_FORM_EXT, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [21] (exchange_mode OPEN_FORM_EXT, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [22] (exchange_mode OPEN_FORM_EXT, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [22] (exchange_mode OPEN_FORM_EXT, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [22] (exchange_mode OPEN_FORM_EXT, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [23] (exchange_mode OPEN_FORM_EXT, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [23] (exchange_mode OPEN_FORM_EXT, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [23] (exchange_mode OPEN_FORM_EXT, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [24] (exchange_mode OPEN_FORM_EXT, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [24] (exchange_mode OPEN_FORM_EXT, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [24] (exchange_mode OPEN_FORM_EXT, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Economy entry [25] (exchange_mode OPEN_FORM_EXT, scarcity_band OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Economy friction [25] (exchange_mode OPEN_FORM_EXT, scarcity_band OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Economy pruning note [25] (exchange_mode OPEN_FORM_EXT, scarcity_band OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     }
   ]
 }

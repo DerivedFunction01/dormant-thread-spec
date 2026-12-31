@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [01] (failure_mode SAFE_WASTE, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [01] (failure_mode SAFE_WASTE, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [01] (failure_mode SAFE_WASTE, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [02] (failure_mode DEGRADED_OUTPUT, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [02] (failure_mode DEGRADED_OUTPUT, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [02] (failure_mode DEGRADED_OUTPUT, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [03] (failure_mode HAZARD_RELEASE, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [03] (failure_mode HAZARD_RELEASE, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [03] (failure_mode HAZARD_RELEASE, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [04] (failure_mode PARTIAL_DISCOVERY, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [04] (failure_mode PARTIAL_DISCOVERY, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [04] (failure_mode PARTIAL_DISCOVERY, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [05] (failure_mode OPEN_FORM_EXT, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [05] (failure_mode OPEN_FORM_EXT, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [05] (failure_mode OPEN_FORM_EXT, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [06] (failure_mode SAFE_WASTE, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [06] (failure_mode SAFE_WASTE, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [06] (failure_mode SAFE_WASTE, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [07] (failure_mode DEGRADED_OUTPUT, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [07] (failure_mode DEGRADED_OUTPUT, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [07] (failure_mode DEGRADED_OUTPUT, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [08] (failure_mode HAZARD_RELEASE, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [08] (failure_mode HAZARD_RELEASE, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [08] (failure_mode HAZARD_RELEASE, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [09] (failure_mode PARTIAL_DISCOVERY, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [09] (failure_mode PARTIAL_DISCOVERY, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [09] (failure_mode PARTIAL_DISCOVERY, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [10] (failure_mode OPEN_FORM_EXT, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [10] (failure_mode OPEN_FORM_EXT, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [10] (failure_mode OPEN_FORM_EXT, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [11] (failure_mode SAFE_WASTE, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [11] (failure_mode SAFE_WASTE, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [11] (failure_mode SAFE_WASTE, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [12] (failure_mode DEGRADED_OUTPUT, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [12] (failure_mode DEGRADED_OUTPUT, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [12] (failure_mode DEGRADED_OUTPUT, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [13] (failure_mode HAZARD_RELEASE, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [13] (failure_mode HAZARD_RELEASE, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [13] (failure_mode HAZARD_RELEASE, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [14] (failure_mode PARTIAL_DISCOVERY, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [14] (failure_mode PARTIAL_DISCOVERY, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [14] (failure_mode PARTIAL_DISCOVERY, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [15] (failure_mode OPEN_FORM_EXT, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [15] (failure_mode OPEN_FORM_EXT, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [15] (failure_mode OPEN_FORM_EXT, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [16] (failure_mode SAFE_WASTE, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [16] (failure_mode SAFE_WASTE, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [16] (failure_mode SAFE_WASTE, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [17] (failure_mode DEGRADED_OUTPUT, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [17] (failure_mode DEGRADED_OUTPUT, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [17] (failure_mode DEGRADED_OUTPUT, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [18] (failure_mode HAZARD_RELEASE, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [18] (failure_mode HAZARD_RELEASE, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [18] (failure_mode HAZARD_RELEASE, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [19] (failure_mode PARTIAL_DISCOVERY, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [19] (failure_mode PARTIAL_DISCOVERY, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [19] (failure_mode PARTIAL_DISCOVERY, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [20] (failure_mode OPEN_FORM_EXT, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [20] (failure_mode OPEN_FORM_EXT, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [20] (failure_mode OPEN_FORM_EXT, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [21] (failure_mode SAFE_WASTE, recipe_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [21] (failure_mode SAFE_WASTE, recipe_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [21] (failure_mode SAFE_WASTE, recipe_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [22] (failure_mode DEGRADED_OUTPUT, recipe_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [22] (failure_mode DEGRADED_OUTPUT, recipe_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [22] (failure_mode DEGRADED_OUTPUT, recipe_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [23] (failure_mode HAZARD_RELEASE, recipe_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [23] (failure_mode HAZARD_RELEASE, recipe_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [23] (failure_mode HAZARD_RELEASE, recipe_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [24] (failure_mode PARTIAL_DISCOVERY, recipe_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [24] (failure_mode PARTIAL_DISCOVERY, recipe_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [24] (failure_mode PARTIAL_DISCOVERY, recipe_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Crafting entry [25] (failure_mode OPEN_FORM_EXT, recipe_tier OPEN_FORM_EXT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "contradiction": "Crafting friction [25] (failure_mode OPEN_FORM_EXT, recipe_tier OPEN_FORM_EXT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
+      "memory_pruning": "Crafting pruning note [25] (failure_mode OPEN_FORM_EXT, recipe_tier OPEN_FORM_EXT): removing this marker strips the causal link between field state and settlement rumor propagation."
     }
   ]
 }

@@ -1380,3 +1380,78 @@ Scope: Addresses open depth finding INTAKE-16-8 inside LANE-C with deterministic
 ### 29.3 Verification & Determinism
 - Every link, closure flag, and delay value resolves from integer IDs and local settlement flags without free-form text generation at runtime.
 End of Section 29.
+
+## 30. Depth & Continuity Safeguard Specification (INTAKE-16-12)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open depth finding INTAKE-16-12 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 30.1 Finding Summary
+- Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
+- Ticket Class: unchallenged_dimension
+- Statement: Civic infrastructure basics missing across virtually every town: sanitation, heating and fuel supply, clinics, schools and literacy, burial practice, perimeter watch
+
+### 30.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-16-12 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 30.
+
+## 31. Depth & Continuity Safeguard Specification (INTAKE-16-14)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open depth finding INTAKE-16-14 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 31.1 Finding Summary
+- Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
+- Ticket Class: form_mismatch
+- Statement: Legacy town, camp, and ruin sections lack separated machine-checkable storylet headers (entry_state, exit_state, flag_delta, voice_owner, prose_mode)
+
+### 31.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-16-14 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 31.
+
+## 32. Depth & Continuity Safeguard Specification (INTAKE-09-2)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open finding INTAKE-09-2 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 32.1 Finding Summary
+- Source: 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md
+- Ticket Class: drift
+- Statement: Loop rotation grid has no story-depth sub-axis, so formula and ledger slices satisfy the narrative and world axis quota and freeze tickets at CONVERGED_CAP on local pass count
+
+### 32.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-09-2 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 32.
+
+## 33. Depth & Continuity Safeguard Specification (INTAKE-12-2)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open finding INTAKE-12-2 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 33.1 Finding Summary
+- Source: 12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md
+- Ticket Class: unchallenged_dimension
+- Statement: Distinct entity identity coverage absent for general worldbuilding: no reusable per-entity uniqueness ledger or cross-lane canon table beyond a project-specific persona check
+
+### 33.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-12-2 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 33.
+
+## 34. Depth & Continuity Safeguard Specification (INTAKE-11-9)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open finding INTAKE-11-9 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 34.1 Finding Summary
+- Source: 11-SEED-X-CHECKLIST-CHALLENGE-2026-12-26.md
+- Ticket Class: unchallenged_dimension
+- Statement: PROP-CHK-08: no locked-rulings compliance check for the humanoid two-arm body, Option 3 mana immunity, mana pack trade-off, non-lethal bypass, or SLAM/RSI loops
+
+### 34.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-11-9 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 34.

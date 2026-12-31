@@ -15,21 +15,24 @@ Candidate core matches: SKILL.md:19
 Kind: declare
 Anchor module: SKILL.md
 Anchor item: snapshot-id-format-and-deadline-doc
-State: current
+State: overridden
+Candidate core matches: SKILL.md:20
 
 ## Dormant Thread banned separators, zero runtime LLM invariant, and pre-code scope boundary
 
 Kind: augment-item
 Anchor module: SKILL.md
 Anchor item: scope-and-format-hygiene
-State: current
+State: overridden
+Candidate core matches: SKILL.md:24
 
 ## Dormant Thread round_ledger.jsonl, live regression replay, cross-lane entity parity, and anti-false-convergence gate declarations
 
 Kind: declare
 Anchor module: SKILL.md
 Anchor item: round-ledger-regression-parity-gates
-State: current
+State: overridden
+Candidate core matches: SKILL.md:24
 
 ## PROP-CHK-08 locked 2026-12-26 rulings declaration re-homed to decisions/ADR-002 and assets/constants.json.
 
@@ -43,7 +46,8 @@ State: orphaned
 Kind: declare
 Anchor module: SKILL.md
 Anchor item: canon-parity-and-eof-hygiene-checks
-State: current
+State: overridden
+Candidate core matches: SKILL.md:24
 
 ## Dormant Thread storylet QBN quality header schema extension (preconditions, qualities, cooldowns)
 
@@ -79,4 +83,39 @@ State: current
 Kind: new-item
 Anchor module: SKILL.md
 Anchor item: gov_b12-governance-check
+State: current
+
+## No per-feature player-experience check: MDA chain, Schell lenses, 3Cs, and core loop triad are named by no skill or checklist (Doc B R18); proposed landing: dimension_challenge per-feature challenge form
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_b19-governance-check
+State: current
+
+## Engine-question quarantine (no engine lock, camera, shader, or mesh specification in the core spine) has no named check (Doc B R7); proposed landing: drift-checks item family or representation_audit amendment
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_b08-governance-check
+State: current
+
+## Six-perspective cohesion matrix with per-perspective side-by-side branch comparison is not a pass form (Doc B section 3); proposed landing: pillar_breadth_audit perspective matrix amendment, blocked on vendored-skill amendment route
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_b27-governance-check
+State: current
+
+## Cross-lane entity parity stands declared in instance data with no running bidirectional reconciliation detector (Doc A T1-ENTITY-01); proposed landing: round-checks item, Verifier per round
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_a03-governance-check
+State: current
+
+## No niche-fitness profile rule: dimensions may be averaged into one score, hiding a fatal dimension inside a passing mean, and no per-dimension floor carries a remediation owner (Doc B section 5.3); proposed landing: combination_pricing nich
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_b30-governance-check
 State: current

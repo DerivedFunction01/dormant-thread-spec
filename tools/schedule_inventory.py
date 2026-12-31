@@ -5,7 +5,12 @@ Reads loop/config.json and the grouped skills/ tree (ADR-012) and writes
 loop/schedule_inventory.md. The inventory carries cadences and role
 structure only: schedule status is not repo content (its single home is
 the harness's own task surface), so no status stands in the config or in
-this inventory. Never restates dispatch.precedence inline (L-23).
+this inventory. A role whose config entry declares no cadence (the
+overlay roles, ADR-016) carries its hours on the harness's schedule
+surface: the inventory prints the pointer for such a role, and its wakes
+stand outside the balance figures, which recompute from the cadence
+declarations standing in the config. Never restates
+dispatch.precedence inline (L-23).
 """
 from __future__ import annotations
 
@@ -85,10 +90,12 @@ def render_inventory(
     total_wakes = 0.0
     review_wakes = 0.0
     role_rates: dict[str, float] = {}
+    pointer_roles: list[str] = []
     for role, meta in roles.items():
         cadence = meta.get("cadence")
         if not cadence:
-            raise ValueError(f"role {role!r} is missing cadence")
+            pointer_roles.append(role)
+            continue
         rate = parse_wakes_per_hour(cadence)
         instances = meta.get("instances")
         if isinstance(instances, dict):
@@ -124,10 +131,17 @@ def render_inventory(
                 f", instances: {instances.get('count')} "
                 f"(floor {instances.get('floor')}, cap {instances.get('cap')})"
             )
-        lines.append(
-            f"- `{role}`: cadence `{meta['cadence']}`{inst_note}, "
-            f"task file `{role_task_path(role)}`"
-        )
+        if role in pointer_roles:
+            lines.append(
+                f"- `{role}`: cadence stands on the harness's schedule surface "
+                f"(not repo content; ADR-016){inst_note}, "
+                f"task file `{role_task_path(role)}`"
+            )
+        else:
+            lines.append(
+                f"- `{role}`: cadence `{meta['cadence']}`{inst_note}, "
+                f"task file `{role_task_path(role)}`"
+            )
 
     lines.extend([
         "",
@@ -143,7 +157,9 @@ def render_inventory(
         "## Balance (review-and-generation budget)",
         "",
         "Layer declarations and the budget stand in `loop/config.json` (the roles' `layer` fields "
-        "and the `balance` block); the figures below recompute from the cadence and layer declarations above.",
+        "and the `balance` block); the figures below recompute from the cadence and layer declarations above. "
+        "Roles whose cadence stands on the harness's schedule surface declare no cadence in the config; "
+        "their wakes stand outside these figures.",
         "",
     ])
 
@@ -154,7 +170,10 @@ def render_inventory(
         layer_label = "review/coordination" if meta.get("layer") == "review_coordination" else "generation/execution"
         span = meta.get("span")
         span_note = f"; span: {span.replace('_', ' ')}" if span else ""
-        lines.append(f"- `{role}`: layer {layer_label}, {format_wake_rate(role_rates[role])}{span_note}")
+        if role in pointer_roles:
+            lines.append(f"- `{role}`: layer {layer_label}, cadence on the harness's schedule surface (wakes outside these figures){span_note}")
+        else:
+            lines.append(f"- `{role}`: layer {layer_label}, {format_wake_rate(role_rates[role])}{span_note}")
 
     lines.extend([
         f"- Total declared wakes: {total_wakes:g} per hour; review-layer wakes: {review_wakes:g} per hour; "

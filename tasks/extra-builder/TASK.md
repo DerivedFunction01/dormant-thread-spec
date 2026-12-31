@@ -1,6 +1,6 @@
 Execute Dormant Thread overflow tickets as an extra builder
 
-Trigger: every hour
+Trigger: the role's hours stand on the harness's schedule surface (not repo content); the charge below states the role's work
 Inputs: ledger/defects.jsonl through ledger/ledger.py; loop/config.json; the pulled ticket's owning lane surfaces; checklists/founding-gate.md
 Outputs: content changes in the pulled ticket's canonical target surfaces; ticket transitions in ledger/defects.jsonl
 

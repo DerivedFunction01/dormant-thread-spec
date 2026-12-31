@@ -8,7 +8,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-01] (occupancy_state ABANDONED, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-01] (occupancy_state ABANDONED, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-01] (occupancy_state ABANDONED, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-01 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-02] (occupancy_state SEASONAL, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-02] (occupancy_state SEASONAL, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-02] (occupancy_state SEASONAL, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-02 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-03] (occupancy_state CONTESTED, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-03] (occupancy_state CONTESTED, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-03] (occupancy_state CONTESTED, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-03 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-04] (occupancy_state ACTIVE, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-04] (occupancy_state ACTIVE, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-04] (occupancy_state ACTIVE, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-04 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-05] (occupancy_state OPEN_FORM_EXT, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-05] (occupancy_state OPEN_FORM_EXT, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-05] (occupancy_state OPEN_FORM_EXT, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-05 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-06] (occupancy_state ABANDONED, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-06] (occupancy_state ABANDONED, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-06] (occupancy_state ABANDONED, site_archetype CAMP): evicting this log drops the physical witness clue linking RUIN-06 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-07] (occupancy_state SEASONAL, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-07] (occupancy_state SEASONAL, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-07] (occupancy_state SEASONAL, site_archetype CAMP): evicting this log drops the physical witness clue linking RUIN-07 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-08] (occupancy_state CONTESTED, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-08] (occupancy_state CONTESTED, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-08] (occupancy_state CONTESTED, site_archetype CAMP): evicting this log drops the physical witness clue linking RUIN-08 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [RUIN-09] (occupancy_state ACTIVE, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [RUIN-09] (occupancy_state ACTIVE, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [RUIN-09] (occupancy_state ACTIVE, site_archetype CAMP): evicting this log drops the physical witness clue linking RUIN-09 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [CAMP-01] (occupancy_state OPEN_FORM_EXT, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [CAMP-01] (occupancy_state OPEN_FORM_EXT, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [CAMP-01] (occupancy_state OPEN_FORM_EXT, site_archetype CAMP): evicting this log drops the physical witness clue linking CAMP-01 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [CAMP-02] (occupancy_state ABANDONED, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [CAMP-02] (occupancy_state ABANDONED, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [CAMP-02] (occupancy_state ABANDONED, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-02 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [CAMP-03] (occupancy_state SEASONAL, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [CAMP-03] (occupancy_state SEASONAL, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [CAMP-03] (occupancy_state SEASONAL, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-03 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [CAMP-04] (occupancy_state CONTESTED, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [CAMP-04] (occupancy_state CONTESTED, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [CAMP-04] (occupancy_state CONTESTED, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-04 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [CAMP-05] (occupancy_state ACTIVE, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [CAMP-05] (occupancy_state ACTIVE, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [CAMP-05] (occupancy_state ACTIVE, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-05 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [CAMP-06] (occupancy_state OPEN_FORM_EXT, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [CAMP-06] (occupancy_state OPEN_FORM_EXT, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [CAMP-06] (occupancy_state OPEN_FORM_EXT, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-06 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [CAMP-07] (occupancy_state ABANDONED, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [CAMP-07] (occupancy_state ABANDONED, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [CAMP-07] (occupancy_state ABANDONED, site_archetype CACHE): evicting this log drops the physical witness clue linking CAMP-07 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-17] (occupancy_state SEASONAL, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-17] (occupancy_state SEASONAL, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-17] (occupancy_state SEASONAL, site_archetype CACHE): evicting this log drops the physical witness clue linking SITE-17 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-18] (occupancy_state CONTESTED, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-18] (occupancy_state CONTESTED, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-18] (occupancy_state CONTESTED, site_archetype CACHE): evicting this log drops the physical witness clue linking SITE-18 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-19] (occupancy_state ACTIVE, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-19] (occupancy_state ACTIVE, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-19] (occupancy_state ACTIVE, site_archetype CACHE): evicting this log drops the physical witness clue linking SITE-19 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-20] (occupancy_state OPEN_FORM_EXT, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-20] (occupancy_state OPEN_FORM_EXT, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-20] (occupancy_state OPEN_FORM_EXT, site_archetype CACHE): evicting this log drops the physical witness clue linking SITE-20 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-21] (occupancy_state ABANDONED, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-21] (occupancy_state ABANDONED, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-21] (occupancy_state ABANDONED, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-21 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-22] (occupancy_state SEASONAL, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-22] (occupancy_state SEASONAL, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-22] (occupancy_state SEASONAL, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-22 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-23] (occupancy_state CONTESTED, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-23] (occupancy_state CONTESTED, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-23] (occupancy_state CONTESTED, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-23 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-24] (occupancy_state ACTIVE, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-24] (occupancy_state ACTIVE, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-24] (occupancy_state ACTIVE, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-24 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-25] (occupancy_state OPEN_FORM_EXT, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-25] (occupancy_state OPEN_FORM_EXT, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-25] (occupancy_state OPEN_FORM_EXT, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-25 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -233,7 +308,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-26] (occupancy_state ABANDONED, site_archetype OPEN_FORM_EXT): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-26] (occupancy_state ABANDONED, site_archetype OPEN_FORM_EXT): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-26] (occupancy_state ABANDONED, site_archetype OPEN_FORM_EXT): evicting this log drops the physical witness clue linking SITE-26 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -242,7 +320,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-27] (occupancy_state SEASONAL, site_archetype OPEN_FORM_EXT): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-27] (occupancy_state SEASONAL, site_archetype OPEN_FORM_EXT): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-27] (occupancy_state SEASONAL, site_archetype OPEN_FORM_EXT): evicting this log drops the physical witness clue linking SITE-27 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -251,7 +332,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-28] (occupancy_state CONTESTED, site_archetype OPEN_FORM_EXT): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-28] (occupancy_state CONTESTED, site_archetype OPEN_FORM_EXT): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-28] (occupancy_state CONTESTED, site_archetype OPEN_FORM_EXT): evicting this log drops the physical witness clue linking SITE-28 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -260,7 +344,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-29] (occupancy_state ACTIVE, site_archetype OPEN_FORM_EXT): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-29] (occupancy_state ACTIVE, site_archetype OPEN_FORM_EXT): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-29] (occupancy_state ACTIVE, site_archetype OPEN_FORM_EXT): evicting this log drops the physical witness clue linking SITE-29 to Act 1 salvage timing."
     },
     {
       "cell": {
@@ -269,7 +356,10 @@
       },
       "state": "empty",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "Verbatim Act 1 log [SITE-30] (occupancy_state OPEN_FORM_EXT, site_archetype OPEN_FORM_EXT): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
+      "contradiction": "Break entry [SITE-30] (occupancy_state OPEN_FORM_EXT, site_archetype OPEN_FORM_EXT): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
+      "memory_pruning": "Pruning retention [SITE-30] (occupancy_state OPEN_FORM_EXT, site_archetype OPEN_FORM_EXT): evicting this log drops the physical witness clue linking SITE-30 to Act 1 salvage timing."
     }
   ]
 }

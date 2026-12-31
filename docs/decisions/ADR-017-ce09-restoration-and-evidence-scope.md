@@ -16,4 +16,4 @@ Gemini's pre-unpause check run against master 71ab3b0 reported the CE-09 tests f
 
 - A future removal of a gate leg without a decision record naming it is a defect against this record; the leg's tests standing while its function is gone is the detection form.
 - Dated records under `ledger/verification/` are evidence class for every morphology scan, present and future; a scan that convicts a quoted finding inside one is mis-scoped, and the cure is the scope, never an edit to the record.
-- The two lane documents' sync lines now carry the canonical tier token; any surface reintroducing TIER_0_SPOT_PRIME outside a deprecation context convicts under CE-09 as restored.
+- The two lane documents' sync lines now carry the canonical tier token; any surface reintroducing TIER_0_SPOT_PRIME outside a deprecated context convicts under CE-09 as restored.

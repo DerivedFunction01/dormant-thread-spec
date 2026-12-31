@@ -79,6 +79,13 @@
    ],
    "type": "object"
   },
+  "spatial_hazard_owner": {
+   "description": "SSOT owner pointer for per-route spatial friction, slope, ingress protection, RF attenuation, and hazard gate limits (see GAP-BOTW-01).",
+   "enum": [
+    "assets/routes.jsonl"
+   ],
+   "type": "string"
+  },
   "terrain": {
    "type": "string"
   },
@@ -89,7 +96,8 @@
  },
  "required": [
   "zone_id",
-  "provenance"
+  "provenance",
+  "spatial_hazard_owner"
  ],
  "title": "Zone record (one line of assets/zones.jsonl)",
  "type": "object",

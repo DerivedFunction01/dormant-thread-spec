@@ -19,6 +19,9 @@ Items named by the completeness map that run per round, by role. Each item state
 - [ ] Blocked aging: every blocked item carries its cited basis and age; blocked items past the declared bound are escalated in the round record (F6).
 - [ ] Operating cost computed for the round against the measure declared in loop config (F9).
 - [ ] Per-slice exit reachability gate (T2-SLICE-01 / GOV-A12): run `python3 sim/dt_sim_validator.py --check-exit-reachability-dir data/slices` and confirm `status == PASS` across every slice JSON (0 unreachable slices). Evidence: command JSON output.
+- [ ] Ending axis independence & EP-SLOT-01..06 gate (INTAKE-11-5): run `python3 tools/gate/check_ending_axis_independence.py` and confirm exit `0` (`status == OK`, 0 identical pairs, 0 core-disjoint overlaps, 0 precedence-masked endings, and structured JSON parity for `EP-SLOT-01..06` across `slice_06_act3_endings_matrix_r20.json` and `assets/constants.json`). Evidence: command JSON output.
+- [ ] Foreshadowing-to-payoff ledger gate (INTAKE-12-5): run `python3 tools/gate/check_foreshadowing_payoff.py` against `assets/foreshadowing_payoff_ledger.json` and confirm exit `0` (`status == PASS`, 0 orphaned setups). Evidence: command JSON output.
+- [ ] Environmental storytelling routine-plus-break gate (INTAKE-12-6): run `python3 tools/gate/check_env_storytelling.py` and confirm exit `0` (`status == PASS`, non-empty `env_routine` and `env_break` on every `data/slices/slice_*.json`). Evidence: command JSON output.
 
 ## Verifier, per round
 

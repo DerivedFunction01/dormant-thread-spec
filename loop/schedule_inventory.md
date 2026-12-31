@@ -1,18 +1,21 @@
 # Schedule Inventory
 
-Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Pause state is authoritative in this inventory: all 7 Dormant Thread schedules remain **PAUSED** awaiting owner sign-off.
+Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Schedule status is not repo content and stands in no inventory: its single home is the harness's own task surface.
 
-Input fingerprint: f1d858c535a57365461985e217a7d87aac0e1d379eb71e4566f1dd1adb410be8
+Input fingerprint: 819084f981ec8e44a243ae667166bd12cc8354e415e41d9839f2d23fa7e2463e
 
-## Role Cadences and Status
+## Role Cadences
 
-- `manager`: cadence `every_1h_at_00`, status `STATUS_PAUSED`, task file `tasks/manager/TASK.md`
-- `narrative`: cadence `every_30m_at_15_45`, status `STATUS_PAUSED`, task file `tasks/narrative/TASK.md`
-- `systems`: cadence `every_30m_at_05_35`, status `STATUS_PAUSED`, task file `tasks/systems/TASK.md`
-- `world_merger`: cadence `every_30m_at_05_35`, status `STATUS_PAUSED`, task file `tasks/world-merger/TASK.md`
-- `verifier`: cadence `every_2h_at_25`, status `STATUS_PAUSED`, task file `tasks/verifier/TASK.md`
-- `playthrough`: cadence `every_2h_at_02`, status `STATUS_PAUSED`, task file `tasks/playthrough/TASK.md`
-- `sim_harness`: cadence `every_2h_at_32`, status `STATUS_PAUSED`, task file `tasks/sim-harness/TASK.md`
+- `manager`: cadence `every_1h_at_00`, task file `tasks/manager/TASK.md`
+- `narrative`: cadence `every_30m_at_15_45`, task file `tasks/narrative/TASK.md`
+- `systems`: cadence `every_30m_at_05_35`, task file `tasks/systems/TASK.md`
+- `world_merger`: cadence `every_30m_at_05_35`, task file `tasks/world-merger/TASK.md`
+- `verifier`: cadence `every_2h_at_25`, task file `tasks/verifier/TASK.md`
+- `playthrough`: cadence `every_2h_at_02`, task file `tasks/playthrough/TASK.md`
+- `sim_harness`: cadence `every_2h_at_32`, task file `tasks/sim-harness/TASK.md`
+- `meta_audit`: cadence stands on the harness's schedule surface (not repo content; ADR-016), task file `tasks/meta-audit/TASK.md`
+- `builder_arbitrator`: cadence stands on the harness's schedule surface (not repo content; ADR-016), task file `tasks/builder-arbitrator/TASK.md`
+- `extra_builder`: cadence stands on the harness's schedule surface (not repo content; ADR-016), instances: 8 (floor 3, cap 14), task file `tasks/extra-builder/TASK.md`
 
 ## Dispatch Precedence and Bounds
 
@@ -25,15 +28,18 @@ Input fingerprint: f1d858c535a57365461985e217a7d87aac0e1d379eb71e4566f1dd1adb410
 
 ## Balance (review-and-generation budget)
 
-Layer declarations and the budget stand in `loop/config.json` (the roles' `layer` fields and the `balance` block); the figures below recompute from the cadence and layer declarations above.
+Layer declarations and the budget stand in `loop/config.json` (the roles' `layer` fields and the `balance` block); the figures below recompute from the cadence and layer declarations above. Roles whose cadence stands on the harness's schedule surface declare no cadence in the config; their wakes stand outside these figures.
 
 - `manager`: layer review/coordination, 1 wake per hour
 - `verifier`: layer review/coordination, 0.5 wakes per hour
+- `meta_audit`: layer review/coordination, cadence on the harness's schedule surface (wakes outside these figures)
+- `builder_arbitrator`: layer review/coordination, cadence on the harness's schedule surface (wakes outside these figures)
 - `narrative`: layer generation/execution, 2 wakes per hour
 - `systems`: layer generation/execution, 2 wakes per hour
 - `world_merger`: layer generation/execution, 2 wakes per hour
 - `playthrough`: layer generation/execution, 0.5 wakes per hour; span: storyline graph and all slices per wake
 - `sim_harness`: layer generation/execution, 0.5 wakes per hour
+- `extra_builder`: layer generation/execution, cadence on the harness's schedule surface (wakes outside these figures)
 - Total declared wakes: 8.5 per hour; review-layer wakes: 1.5 per hour; review share 17.6 percent, at or under the declared cap of 20 percent
 - Exception/sampling lane for the review stream: `verifier` (declared in the loop config balance block)
 

@@ -57,3 +57,27 @@ Charge: Evolve Dormant Thread sim harness.
 - Skills: `skills/review/correction_loop/` (regression discipline)
 - Checklists: `checklists/founding-gate.md` (rehearsal items), `checklists/round-checks.md` (harness items)
 - Task: `tasks/sim-harness/`; loop form: the task folder `tasks/sim-harness/` is the loop form's home (loop config key `roles.sim_harness` points at it); regression set at `docs/instances/regression_cases.json`
+
+## Meta-Audit
+
+Charge: Steer Dormant Thread dispatch against starvation and aged blockers.
+
+- Skills: `skills/research/meta_analysis/`, `skills/review/pillar_breadth_audit/`, `skills/review/component_gap_detection/`, `skills/completeness_audit/`
+- Checklists: `checklists/founding-gate.md`
+- Task: `tasks/meta-audit/`; loop form: the task folder `tasks/meta-audit/` is the loop form's home (loop config key `roles.meta_audit` points at it); steering leaves the role as directives in the ledger for the Manager's intake, and closure stands with the Verifier alone
+
+## Builder-Arbitrator
+
+Charge: Scale and assign the Dormant Thread extra builder pool.
+
+- Skills: `skills/review/autonomous_improvement_loop/`, `skills/combination_pricing/`
+- Checklists: `checklists/founding-gate.md`
+- Task: `tasks/builder-arbitrator/`; loop form: the task folder `tasks/builder-arbitrator/` is the loop form's home (loop config key `roles.builder_arbitrator` points at it); pool bounds in the role's entry in `loop/config.json`
+
+## Extra Builders
+
+Charge: Execute Dormant Thread overflow tickets, one focused ticket per builder instance per tick.
+
+- Skills: the pulled ticket's owning lane form (its task body and the skills it cites)
+- Checklists: `checklists/founding-gate.md`
+- Task: `tasks/extra-builder/`; loop form: one task folder for the single Extra Builder role (loop config key `roles.extra_builder` points at it); the instance count is a sizing parameter in that config entry, bounded by the Builder-Arbitrator's declared bounds; assignments stand in the Builder-Arbitrator's ledger records

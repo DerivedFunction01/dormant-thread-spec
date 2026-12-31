@@ -357,7 +357,7 @@ def test_ce06_rejects_empty_verifier_session():
 
 
 def test_ce06_rejects_builder_roles():
-    for role in ("narrative", "systems", "world_merger", "extra_builder_1"):
+    for role in ("narrative", "systems", "world_merger", "extra_builder"):
         findings = ce.validate_closure_actor("T-1", "sess-1", "sess-2", role)
         assert any("must be 'verifier'" in f["message"] for f in findings)
 

@@ -5,11 +5,10 @@
     {
       "task_folder": "manager",
       "description": "Manage Dormant Thread dispatch board",
-      "status": "paused",
       "trigger": "every hour",
       "inputs": "ledger/defects.jsonl through ledger/ledger.py; assets/seeds.json; assets/classes.json; docs/identifiers.md; loop/config.json; checklists/founding-gate.md",
       "outputs": "dispatch and round records in ledger/; regenerated ledger/STATUS.md and exports/",
-      "body": "Execute the Manager role for Dormant Thread strictly from the git repository (pull-only remote, zero Drive doc dependencies). Keep immutable archives, repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; retire superseded artifacts through git history or archive/ records.\n\nStep 1 (Gate Check & Inputs): Read checklists/founding-gate.md, loop/config.json, loop/schedule_inventory.md, and checklists/completeness-map.md. Stay strictly paused while any founding gate item remains open (including BEGIN-05, BEGIN-03, and FOUND-REHEARSAL-07). Read skills/review/autonomous_improvement_loop/SKILL.md, skills/review/correction_loop/SKILL.md, skills/review/spec_governance_and_hygiene/SKILL.md, skills/review/pillar_breadth_audit/SKILL.md, skills/research/meta_analysis/SKILL.md, skills/seed_draw/SKILL.md, skills/combination_pricing/SKILL.md, skills/review/component_gap_detection/SKILL.md, and docs/instances/*.json.\nStep 2 (Ledger Sync & Governance): Inspect ledger/defects.jsonl solely through the ledger tool (ledger/ledger.py); pull the round's routed work through ledger/ledger.py ready --owner manager, which selects in the dispatch precedence declared in loop/config.json; regenerate ledger/STATUS.md after any transition. Reconcile landed producer and verifier records, enforce single-owner edges in graph/repo_graph.json and CODEOWNERS, and never edit archive/CHALLENGE-LOG.md. Do not mark any ticket closed; verification closure belongs solely to isolated tasks/verifier/.\nStep 3 (Convergence & Anti-No-Op): Enforce convergence order and pass caps from loop/config.json and docs/instances/autonomous_improvement_loop.json. Prioritize open P0/P1 bounded blockers by severity before hygiene work. Reject circular ticket preconditions and flag blockers aging past declared bounds. When zero eligible open items remain after the founding gate closes, continue down the dispatch precedence declared in loop/config.json through the same pull (ledger/ledger.py ready --owner manager), whose fallback tiers end in the discovery cadence and the idle draw; under them, run rotation and exhaustion reads on the derived yield-figure vector (per-pass and per-draw yield figures, the depth gate, grid movement, and the gain curve over rounds) and log uncovered findings as structured ledger tickets. On the discovery cadence declared in loop/config.json, run the seed draw under skills/seed_draw/SKILL.md against assets/seeds.json, recording each draw or refusal as a draw event in the seed register, and originate candidate items from the draw through ledger/ledger.py propose, integrating them as the single integrator under tasks/SHARED-CONTRACT.md. The coverage grids in assets/coverage/ stand at zero cells (the one populated grid's cells are unverified content cells) and carry no measure until they are built out; no rotation, exhaustion, or coverage claim reads from grid cells meanwhile.\nStep 4 (Validate & Publish): Run tools/gate/check.py, graph/validate_graph.py, sim/dormant_thread_ssot.py, and ledger/ledger.py status. Record exact commit SHA, validator exit codes, and changed repo-relative paths in the round handoff (zero Drive IDs, zero banned separators). Record skills_applied: [...] in the role's bundle .meta.json or ledger entry.\n\nShared contract: follow `tasks/SHARED-CONTRACT.md` for all transport, governance, and hardened flat intake rules (single-owner source; do not duplicate inline).",
+      "body": "Execute the Manager role for Dormant Thread strictly from the git repository (pull-only remote, zero Drive doc dependencies). Keep immutable archives, repo bundles, and all non-Dormant-Thread projects untouched. Zero deletions; retire superseded artifacts through git history or archive/ records.\n\nStep 1 (Gate Check & Inputs): Read checklists/founding-gate.md, loop/config.json, loop/schedule_inventory.md, and checklists/completeness-map.md. Stay strictly paused while any founding gate item remains open (including BEGIN-05, BEGIN-03, and FOUND-REHEARSAL-07). Read skills/review/autonomous_improvement_loop/SKILL.md, skills/review/correction_loop/SKILL.md, skills/review/spec_governance_and_hygiene/SKILL.md, skills/review/pillar_breadth_audit/SKILL.md, skills/research/meta_analysis/SKILL.md, skills/seed_draw/SKILL.md, skills/combination_pricing/SKILL.md, skills/review/component_gap_detection/SKILL.md, and docs/instances/*.json.\nStep 2 (Ledger Sync & Governance): Inspect ledger/defects.jsonl solely through the ledger tool (ledger/ledger.py); pull the round's routed work through ledger/ledger.py ready --owner manager, which selects in the dispatch precedence declared in loop/config.json; regenerate ledger/STATUS.md after any transition. Consume standing steering directives as priority inside those tiers (ADR-016): a directive is a ledger record routed to this role carrying a directive object (target, act, basis), recorded by tasks/meta-audit/, which ranks first on the steering axis and whose input the config's dispatch.steering block declares; a directed ticket is dispatched before undirected tickets of the same tier, and a directive moves no ticket across tiers and makes no ineligible ticket eligible. When this role does not dispatch a directed ticket first within its tier, record the deviation in the ledger in the same act, naming the directive, the directed ticket, and the reason. A directive actuates only when dispatch runs; while any founding-gate item stands open (Step 1), no directive actuates. Reconcile landed producer and verifier records, enforce single-owner edges in graph/repo_graph.json and CODEOWNERS, and never edit archive/CHALLENGE-LOG.md. Do not mark any ticket closed; verification closure belongs solely to isolated tasks/verifier/.\nStep 3 (Convergence & Anti-No-Op): Enforce convergence order and pass caps from loop/config.json and docs/instances/autonomous_improvement_loop.json. Prioritize open P0/P1 bounded blockers by severity before hygiene work. Reject circular ticket preconditions and flag blockers aging past declared bounds. When zero eligible open items remain after the founding gate closes, continue down the dispatch precedence declared in loop/config.json through the same pull (ledger/ledger.py ready --owner manager), whose fallback tiers end in the discovery cadence and the idle draw; under them, run rotation and exhaustion reads on the derived yield-figure vector (per-pass and per-draw yield figures, the depth gate, grid movement, and the gain curve over rounds) and log uncovered findings as structured ledger tickets. On the discovery cadence declared in loop/config.json, run the seed draw under skills/seed_draw/SKILL.md against assets/seeds.json, recording each draw or refusal as a draw event in the seed register, and originate candidate items from the draw through ledger/ledger.py propose, integrating them as the single integrator under tasks/SHARED-CONTRACT.md. The coverage grids in assets/coverage/ stand at zero cells (the one populated grid's cells are unverified content cells) and carry no measure until they are built out; no rotation, exhaustion, or coverage claim reads from grid cells meanwhile.\nStep 4 (Validate & Publish): Run tools/gate/check.py, graph/validate_graph.py, sim/dormant_thread_ssot.py, and ledger/ledger.py status. Record exact commit SHA, validator exit codes, and changed repo-relative paths in the round handoff (zero Drive IDs, zero banned separators). Record skills_applied: [...] in the role's bundle .meta.json or ledger entry.\n\nShared contract: follow `tasks/SHARED-CONTRACT.md` for all transport, governance, and hardened flat intake rules (single-owner source; do not duplicate inline).",
       "schedule_id": "58f8a922-fee7-4c88-965f-cde0d3b4e9f8",
       "payload_role": "manager",
       "cadence": {
@@ -21,13 +20,11 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/manager/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.manager.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "schedule_status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_e38e7aafe4b20ce1"
     },
     {
       "task_folder": "narrative",
       "description": "Execute Dormant Thread narrative tickets",
-      "status": "paused",
       "trigger": "every 30 minutes",
       "inputs": "assets/seeds.json; assets/classes.json; docs/lanes/; graph/storyline.json; data/slices/; docs/identifiers.md",
       "outputs": "narrative content in docs/lanes/, graph/storyline.json, and data/slices/; findings in ledger/defects.jsonl",
@@ -44,13 +41,11 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/narrative/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.narrative.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "schedule_status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_e38e7aafe4b20ce1"
     },
     {
       "task_folder": "playthrough",
       "description": "Run Dormant Thread simulated playthrough",
-      "status": "paused",
       "trigger": "every 2 hours",
       "inputs": "graph/storyline.json; data/slices/; sim/dormant_thread_ssot.py; sim/dt_sim_validator.py; docs/identifiers.md",
       "outputs": "playthrough findings in ledger/defects.jsonl",
@@ -66,13 +61,11 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/playthrough/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.playthrough.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_a7115f7ccc9324a2",
-      "schedule_status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_a7115f7ccc9324a2"
     },
     {
       "task_folder": "sim-harness",
       "description": "Evolve Dormant Thread sim harness",
-      "status": "paused",
       "trigger": "every 2 hours",
       "inputs": "sim/; tests/; docs/instances/regression_cases.json; tools/gate/check.py; docs/identifiers.md",
       "outputs": "sim checks in sim/ and tools/gate/; regression findings in ledger/defects.jsonl",
@@ -88,13 +81,11 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/sim-harness/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.sim_harness.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_a7115f7ccc9324a2",
-      "schedule_status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_a7115f7ccc9324a2"
     },
     {
       "task_folder": "systems",
       "description": "Execute Dormant Thread systems tickets",
-      "status": "paused",
       "trigger": "every 30 minutes",
       "inputs": "assets/; docs/canonical-form.md; docs/instances/; data/schemas/; sim/dormant_thread_ssot.py; docs/identifiers.md",
       "outputs": "corrected canonical files in assets/, docs/, and data/; findings in ledger/defects.jsonl",
@@ -111,13 +102,11 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/systems/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.systems.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "schedule_status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_e38e7aafe4b20ce1"
     },
     {
       "task_folder": "verifier",
       "description": "Verify Dormant Thread tickets independently",
-      "status": "paused",
       "trigger": "every 2 hours",
       "inputs": "producer output across assets/, docs/, data/, graph/, and sim/; checklists/completeness-map.md; docs/identifiers.md",
       "outputs": "verdict records and findings in ledger/defects.jsonl",
@@ -133,13 +122,11 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/verifier/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.verifier.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_5680c7837f485249",
-      "schedule_status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_5680c7837f485249"
     },
     {
       "task_folder": "world-merger",
       "description": "Merge addenda and world tickets",
-      "status": "paused",
       "trigger": "every 30 minutes",
       "inputs": "assets/classes.json; assets/dimensions/; assets/coverage/; assets/zones.jsonl; docs/identifiers.md",
       "outputs": "dimension registers in assets/dimensions/; coverage grids in assets/coverage/; merged findings in ledger/defects.jsonl",
@@ -156,8 +143,7 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/world-merger/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.world_merger.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "schedule_status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_e38e7aafe4b20ce1"
     }
   ],
   "inactive_inventory": [

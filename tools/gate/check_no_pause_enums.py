@@ -22,9 +22,10 @@ Scope distinctions, stated on this checker's face:
   schedule pauses stand under the owner's approval class. The founding-gate
   pause direction, PAUSED_AWAITING_FOUNDING_GATE, names the schedules' pause
   awaiting the founding gate: it is a schedule pause, not a manufactured
-  wait, and it is never a conviction, on any surface. The schedules'
-  STATUS_PAUSED values in the binding config are the same class and stand
-  outside this check's surfaces in any case.
+  wait, and it is never a conviction, on any surface. Schedule status
+  itself is not repo content (its single home is the harness's own task
+  surface), so no schedule-status value stands in the binding config or
+  on any other repo surface.
 - Evidence prose is not an operative state. A directive quoted inside a
   ledger row's prose fields (title, summary, evidence, source) stands as
   evidence about a state, not as the state itself, so prose fields are

@@ -15,8 +15,7 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/manager/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.manager.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_e38e7aafe4b20ce1"
     },
     {
       "task_folder": "narrative",
@@ -33,8 +32,7 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/narrative/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.narrative.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_e38e7aafe4b20ce1"
     },
     {
       "task_folder": "playthrough",
@@ -50,8 +48,7 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/playthrough/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.playthrough.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_a7115f7ccc9324a2",
-      "status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_a7115f7ccc9324a2"
     },
     {
       "task_folder": "sim-harness",
@@ -67,8 +64,7 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/sim-harness/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.sim_harness.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_a7115f7ccc9324a2",
-      "status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_a7115f7ccc9324a2"
     },
     {
       "task_folder": "systems",
@@ -85,8 +81,7 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/systems/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.systems.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_e38e7aafe4b20ce1"
     },
     {
       "task_folder": "verifier",
@@ -102,8 +97,7 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/verifier/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.verifier.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_5680c7837f485249",
-      "status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_5680c7837f485249"
     },
     {
       "task_folder": "world-merger",
@@ -120,8 +114,7 @@
       },
       "bootstrap_prompt": "Pull latest origin/master from https://github.com/DerivedFunction01/dormant-thread-spec (and verify latest standalone bundle in .gemini/Dormant Thread/repo_bundles/ via raw text/plain .sha256 read-back byte check), read tasks/world-merger/TASK.md and loop/config.json, verify checklists/founding-gate.md is closed (stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open), enforce producer_session_id != verifier_session_id, route inbox packets to inbox/processed/ or inbox/rejected/, emit worker tickets via ledger/ledger.py propose (integrator only assigns seq), keep headless text/planner-only scope (no visual/audio contracts), and execute roles.world_merger.on_trigger_prompt from dormant-thread-core-payload.json.",
       "channel": "CHANNEL_GEMINI_APP",
-      "channel_conversation_id": "c_e38e7aafe4b20ce1",
-      "status": "STATUS_PAUSED"
+      "channel_conversation_id": "c_e38e7aafe4b20ce1"
     }
   ],
   "inactive_inventory": [

@@ -1,6 +1,5 @@
 Run Dormant Thread simulated playthrough
 
-Status: paused
 Trigger: every 2 hours
 Inputs: graph/storyline.json; data/slices/; sim/dormant_thread_ssot.py; sim/dt_sim_validator.py; docs/identifiers.md
 Outputs: playthrough findings in ledger/defects.jsonl

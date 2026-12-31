@@ -2,45 +2,53 @@
   "generated_by": "tools/tasks_index.py",
   "tasks": [
     {
+      "folder": "builder-arbitrator",
+      "description": "Scale and assign the Dormant Thread extra builder pool",
+      "sha256": "535dc43bdd838572d7f29d16374332b89a66a1945fe3f8c2ddfc07e8fc49f5c6"
+    },
+    {
+      "folder": "extra-builder",
+      "description": "Execute Dormant Thread overflow tickets as an extra builder",
+      "sha256": "8901f92b9dc00b7f7a7345051d9ca7e7b23f23291663ed970d8fdb8b6a2e90d6"
+    },
+    {
       "folder": "manager",
       "description": "Manage Dormant Thread dispatch board",
-      "status": "paused",
-      "sha256": "47cbb054b03e3f8c0d69565658635d8e8cd26b92da1411c460c94e4d226afe0a"
+      "sha256": "858ef6e2f25de668bcf3cded02f9bde7475a92249f9055fed8d04a9520f1ffe1"
+    },
+    {
+      "folder": "meta-audit",
+      "description": "Steer Dormant Thread dispatch against starvation and aged blockers",
+      "sha256": "a9d3f5eefcb34d6fc94b219376fc02e9aaee5b485efb901e9b898b94cac44849"
     },
     {
       "folder": "narrative",
       "description": "Execute Dormant Thread narrative tickets",
-      "status": "paused",
       "sha256": "da5b315125c103096dc6c4d423aefbe41a60a8f485855161a5754b525d029831"
     },
     {
       "folder": "playthrough",
       "description": "Run Dormant Thread simulated playthrough",
-      "status": "paused",
       "sha256": "6e47a83678aadcc3fa4b29f54d11db1b165cd32a74e5cd1eecd34a3c10c2368d"
     },
     {
       "folder": "sim-harness",
       "description": "Evolve Dormant Thread sim harness",
-      "status": "paused",
       "sha256": "5bbc66235d116835d6d71947058e6f40a9cd28779258e5c1e9ee6c78327137a9"
     },
     {
       "folder": "systems",
       "description": "Execute Dormant Thread systems tickets",
-      "status": "paused",
       "sha256": "973403224378801770e26a2b54a55f404b54f5f11adf49f34072fb6e3b2d8e93"
     },
     {
       "folder": "verifier",
       "description": "Verify Dormant Thread tickets independently",
-      "status": "paused",
       "sha256": "0abc85ddea1d8177b40ee4e3b6bfb7b9a3891085102a730e6002682765a38f51"
     },
     {
       "folder": "world-merger",
       "description": "Merge addenda and world tickets",
-      "status": "paused",
       "sha256": "370b019db155f483241044cdbabc0e68eaed3d43641dc9ffb19535c5fc31b6e8"
     }
   ]

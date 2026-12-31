@@ -478,7 +478,7 @@ Pre-code engineering specification only (zero runtime LLM); all math Python-veri
    * Total continuous survival draw = HPSC idle (15.0 to 25.0 W) + cold-night battery heater (18.0 W continuous; 180 Wh per 10 hr) + lifeboat watchdog (3.00 to 6.25 W) = 36.00 to 49.25 W.
    * Net positive charge margin at Zone 7B 80.0 W tap = 30.75 to 44.00 W continuous (zero starvation trap; covers winter night upkeep with positive recharge headroom).
    * Mode Separation Invariant (AM-D4, DT-RIP-PWR-01): Two distinct survival operating modes exist and MUST NOT be conflated. Mode A (Zone 0 Bare-Sleep Watchdog, heater OFF): <= 18.0 W continuous (432.0 Wh/day) on RAD750 / low-power sleep rail, sustained by the 19.66 W conservative 35-year NASA MMRTG floor (+1.66 W / +40.0 Wh/day net positive margin, Sec 8.1). Mode B (Zone 7B Full HPSC1000 + 18.0 W Cold-Night Heater Active): 36.00 to 49.25 W continuous, exclusively supported by the 80.0 W Zone 7B Geothermal Tap (+30.75 to +44.00 W net charge margin) and NOT sustainable on the bare 35-year MMRTG floor alone.
-   * Snapshot 62/64 cross-reference: See Sections 12.2 and 12.3 (P_avionics updated to 11.0 to 14.0 W, 12.5 W nominal; 20.0 kg starter seed lockbox duty-cycled heater 4.0 to 6.0 W avg, 16.0 to 18.0 W combined with 12.0 W watchdog inside 19.66 W MMRTG floor). Locked 33.33 Wh/km and 74.49 Wh transport baselines remain flagged for independent verifier recalibration.
+   * Snapshot 62/64 cross-reference: See Sections 12.2 and 12.3 (P_avionics updated to 11.0 to 14.0 W, 12.5 W nominal; 20.0 kg starter seed lockbox duty-cycled heater 4.0 to 6.0 W avg, 16.0 to 18.0 W combined with 12.0 W watchdog inside 19.66 W MMRTG floor). Canonical transport baseline is now 30.93 Wh/km shielded (27.95 Wh/km unshielded) and 70.00 Wh 1.5 km corridor abort floor (historical_pre_s62: 33.33 Wh/km, 74.49 Wh).
 * Staged Cold-Boot Inrush Sequence (Prevents BMS Overcurrent Trip):
    * Stage 0 (t = 0 to 10 s): Bus precharge + BMS watchdog self-test (<= 8 W, soft-start resistor limits capacitive spike < 1.5 A).
    * Stage 1 (t = 10 to 45 s): Battery thermal conditioning (18 W heater active if cell temp < 0 C; motor relays locked open).
@@ -487,10 +487,10 @@ Pre-code engineering specification only (zero runtime LLM); all math Python-veri
    * Failure Mode: Attempting simultaneous Stage 1 + Stage 3 boot bypass triggers BMS overcurrent trip (120 s thermal lockout).
 5.2 Fixed-Slot Corridor Abort Energy & Tiered Maintenance Outage Buckets (DT-DISC-H01)
 * Closed Abort-Reserve Calculation (Shielded Prime Body):
-   * Using locked flat basalt consumption (33.33 Wh/km at 37.86 kg, g = 9.81 m/s^2, C_rr = 0.14, eta = 0.52, P_av = 22 W, v = 1.1 m/s):
-   * Mandatory fixed-slot corridor abort floor for a 1.5 km commitment window = (1.5 km * 33.33 Wh/km * 1.25 wind/roughness reserve) + 12.0 Wh Dock Cold Scrub = 74.49 Wh.
-   * Rule: Autonomous dispatches reject sortie launch if projected end-of-outbound Wh drops below the 74.49 Wh abort floor unless the player explicitly overrides into one_way_commitment mode (logged in mission manifest).
-   * Snapshot 62/64 cross-reference: See Sections 12.2 and 12.3 (P_avionics updated to 11.0 to 14.0 W, 12.5 W nominal; 20.0 kg starter seed lockbox duty-cycled heater 4.0 to 6.0 W avg, 16.0 to 18.0 W combined with 12.0 W watchdog inside 19.66 W MMRTG floor). Locked 33.33 Wh/km and 74.49 Wh transport baselines remain flagged for independent verifier recalibration.
+   * Using canonical SSOT flat basalt consumption ([[ref:assets/constants.json#power_thermal_spec.transport_wh_per_km_shielded]] 30.93 Wh/km shielded, 27.95 Wh/km unshielded, at 37.86 kg, g = 9.81 m/s^2, C_rr = 0.14, eta = 0.52, P_av = 12.5 W, v = 1.1 m/s; historical_pre_s62: 33.33 Wh/km at P_av = 22 W):
+   * Mandatory fixed-slot corridor abort floor for a 1.5 km commitment window = (1.5 km * 30.93 Wh/km * 1.25 wind/roughness reserve) + 12.0 Wh Dock Cold Scrub = 70.00 Wh (historical_pre_s62: 74.49 Wh).
+   * Rule: Autonomous dispatches reject sortie launch if projected end-of-outbound Wh drops below the 70.00 Wh abort floor (historical_pre_s62: 74.49 Wh) unless the player explicitly overrides into one_way_commitment mode (logged in mission manifest).
+   * Snapshot 62/64 cross-reference: See Sections 12.2 and 12.3 (P_avionics updated to 11.0 to 14.0 W, 12.5 W nominal; 20.0 kg starter seed lockbox duty-cycled heater 4.0 to 6.0 W avg, 16.0 to 18.0 W combined with 12.0 W watchdog inside 19.66 W MMRTG floor).
 * Tiered Maintenance Outage Buckets (Deterministic Rover/Hauler Scheduler):
    * 25-Cycle Bucket (Light Inspection, 15 min dock lock, 6 Wh): Clean optical domes, verify fastener torque, check < 0.4 mm Faraday vent screen occlusion. Skipping imposes +5% acoustic noise floor penalty per overdue cycle (capped at +25%).
    * 200-Cycle Bucket (Field Servicing, 2 hr dock lock, 24 Wh + consumables): Replace worn Viton seals, re-grease high-load joints, run full BMS balance sweep. Skipping raises unplanned mid-corridor fault chance by +3% per 25 overdue cycles (capped at +30%).
@@ -681,8 +681,8 @@ Status of v10/v11 additions: implemented-unverified (queued for independent :45 
    3. Coupled failure mode (left extended in SEVERE band): abrasion wear accelerates 4.0x (+4.0%/hr vs 1.0%/hr nominal). At >= 80% wear, mast triggers MAST_STOW_FAULT requiring 30 min manual EVA free-up or 18.0 Wh high-torque servo pulse.
 * Detachable Scout vs Drifting Hub Return-Vector Accounting:
    1. Net ground speed relative to a drifting hub obeys v_net = v_scout - v_drift_opposing.
-   2. Using canonical Prime Body shielded basalt cost (33.33 Wh/km) and baseline abort floor (74.49 Wh): outbound 1.50 km costs 50.00 Wh (round-trip 100.00 Wh at zero drift). If opposing drift shifts the hub 0.40 km away during a 2.0 hr sortie (v_drift = 0.20 km/hr), gross return distance rises to 1.90 km and return energy rises to 63.33 Wh (+13.33 Wh, +26.7% penalty).
-   3. Dynamic abort floor formula: E_abort_drift = max(74.49, d_gross_return_km * Wh_per_km * 1.15). At 1.90 km shielded return: 63.33 * 1.15 = 72.83 Wh (clamped to 74.49 Wh). At 2.20 km shielded return: 73.33 * 1.15 = 84.33 Wh (forces earlier turnaround).
+   2. Using canonical Prime Body shielded basalt cost ([[ref:assets/constants.json#power_thermal_spec.transport_wh_per_km_shielded]] 30.93 Wh/km; historical_pre_s62: 33.33 Wh/km) and baseline abort floor (70.00 Wh; historical_pre_s62: 74.49 Wh): outbound 1.50 km costs 46.40 Wh (round-trip 92.79 Wh at zero drift). If opposing drift shifts the hub 0.40 km away during a 2.0 hr sortie (v_drift = 0.20 km/hr), gross return distance rises to 1.90 km and return energy rises to 58.77 Wh (+12.37 Wh, +26.7% penalty).
+   3. Dynamic abort floor formula: E_abort_drift = max(70.00, d_gross_return_km * Wh_per_km * 1.15). At 1.90 km shielded return: 58.77 * 1.15 = 67.58 Wh (clamped to 70.00 Wh). At 2.20 km shielded return: 68.05 * 1.15 = 78.25 Wh (forces earlier turnaround).
    4. Anti-teleport fallback: if SOC_rem < E_return_required, scout enters STRANDED_LOW_SOC (2.0 W distress beacon until hub drift reversal or cached depot recovery).
    5. Snapshot 62/64 cross-reference: See Sections 12.2 and 12.3 (P_avionics updated to 11.0 to 14.0 W, 12.5 W nominal; 20.0 kg starter seed lockbox duty-cycled heater 4.0 to 6.0 W avg, 16.0 to 18.0 W combined with 12.0 W watchdog inside 19.66 W MMRTG floor). Locked 33.33 Wh/km and 74.49 Wh transport baselines remain flagged for independent verifier recalibration.
 10.3 D6 Watchdog + SAL-10 Seed-Chest Heater Reconciliation (Per :10 Residual Census)
@@ -1126,14 +1126,14 @@ Anti-Facade Verification: Pairwise equality check confirms 7 unique tuples acros
    * E3_BAND: teaching_balance >= +40
 * Fail-Forward Stalemate Fallback: If E1 through E4 all evaluate FALSE under compound gate failure, deterministic dispatch routes strictly to STALEMATE_FALLBACK (never an unmapped silent drop).
 16.3 DT-SEAM-S6-02: Zone 7B Entry Floor and Counter-Resonance Damper Draw
-* Base Zone 7B Entry Floor (zone_7b_entry_floor_wh): 74.49 Wh (aligned with existing Section 10.2 scout clamp).
+* Base Zone 7B Entry Floor (zone_7b_entry_floor_wh): 70.00 Wh corridor abort clamp ([[ref:assets/constants.json#power_thermal_spec.transport_wh_per_km_shielded]] 30.93 Wh/km; historical_pre_s62: 74.49 Wh).
 * Counter-Resonance Damper Tuning Draw: 18.00 Wh.
-* Damped Active Entry Floor: 92.49 Wh (74.49 + 18.00 Wh).
-* Fail-Forward Recovery: If battery reserves are in [74.49, 92.48] Wh, player may still cross un-damped with +15 percent thermal drift penalty (zero hard progression lock).
+* Damped Active Entry Floor: 88.00 Wh (70.00 + 18.00 Wh; historical_pre_s62: 92.49 Wh).
+* Fail-Forward Recovery: If battery reserves are in [70.00, 87.99] Wh, player may still cross un-damped with +15 percent thermal drift penalty (zero hard progression lock).
 16.4 Executable Python Invariant Proof (exit code 0, 2026-12-26)
 * len(endings) == len(set(endings.values())) == 7: PASS.
 * Exhaustive disjoint band check for x in range(-100, 101): PASS.
-* round(74.49 + 18.00, 2) == 92.49: PASS.
+* round(70.00 + 18.00, 2) == 88.00: PASS (historical_pre_s62: 74.49 + 18.00 == 92.49).
 End of Section 16.
 17. DT-BMK-10 (P2, Bounded, Snapshot 154-35): Competing Deterministic Heuristic Advisors
 Status: implemented-unverified
@@ -1227,6 +1227,7 @@ Inherited from Doc 08 (retired-drive-doc) and CANONICAL-CONSTANTS-AND-ZONE-LOCK 
 For a sortie segment of cumulative distance d_m (meters) at speed v_mps (1.1 m/s dry basalt nominal), translational drift error e_trans_m and yaw error e_yaw_deg evolve deterministically per tick as:
 e_trans_pct_eff = e_trans_base_pct * m_mode * m_biome * m_thermal * m_fouling * m_dynamic * m_lc
 e_yaw_deg_per_m_eff = e_yaw_base_deg_m * m_mode * m_biome * m_thermal * m_emf * m_lc
+(Biome multiplier `m_biome` defaults to `1.00`; per-biome table defined in `LANE-C Sec 24.1`.)
 Where:
 * Baseline dry outdoor stereo-inertial no-LC reference (anchored to KITTI/EuRoC/Cave envelope, locked pre-code baseline default (tunable post-v0.3 playtest)):
    * e_trans_base_pct = 0.40% of distance traveled (0.0040 m/m).

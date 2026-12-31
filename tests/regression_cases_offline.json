@@ -19,7 +19,7 @@
         "max_p1": 0,
         "exit_reachable": true
       },
-      "slice_sha256": "49c52db1e4d0e527871600574d47016cc5691c1f236a9b61ab0ed07f9c365a14"
+      "slice_sha256": "95796a40fe74a7941f75fa769c3360156ec91aee2faa326c0a9367defedc6113"
     },
     {
       "id": "RC-SLICE-05-ZERO-BATTERY",
@@ -89,7 +89,7 @@
         "max_p1": 1,
         "exit_reachable": true
       },
-      "slice_sha256": "51a14b99f4741ddc9c2e69a9433edb1fbbd94ebb6cf7b81c131abb4fd34e4712"
+      "slice_sha256": "fbde4e3dc1fd309d11cbde4b22d2ce6f5e9c7fb0a70e30ad5081c13f0a8a109b"
     },
     {
       "id": "RC-SCOPE-CAP-LIVE",

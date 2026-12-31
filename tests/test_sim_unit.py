@@ -1,0 +1,284 @@
+"""Unit tests for Dormant Thread sim harness and SSOT module (Track C)."""
+
+from __future__ import annotations
+
+import ast
+from pathlib import Path
+import sys
+import pytest
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from sim import dormant_thread_ssot as ssot
+from sim import dt_sim_validator as val
+import sim.constants as sim_constants
+
+
+def test_ssot_unique_cognition_budget_and_xl_s4_01_spec() -> None:
+    """Check 1: No duplicate class defs, PodCognitionSpec exists, XL_S4_01_SPEC renamed."""
+    src_path = Path(ssot.__file__).resolve()
+    tree = ast.parse(src_path.read_text(encoding="utf-8"), filename=str(src_path))
+    class_names = [node.name for node in tree.body if isinstance(node, ast.ClassDef)]
+    assert len(class_names) == len(set(class_names)), f"Duplicate classes: {class_names}"
+    assert "CognitionBudgetSpec" in class_names
+    assert "PodCognitionSpec" in class_names
+    assert "XlS4OriginDeltaSpec" in class_names
+    assert "XlS4OriginDeltaPlaceholder" not in class_names
+
+    assert ssot.COGNITION_BUDGET_SPEC.local_flash_capacity_gb == 64.0
+    assert ssot.POD_COGNITION_SPEC.pod_working_set_gb == 10.0
+    assert ssot.POD_COGNITION_SPEC.pod_archive_tb == 8.0
+    assert ssot.POD_COGNITION_SPEC.zero_runtime_llm_api is True
+    assert ssot.POD_COGNITION_SPEC.onboard_mode == "DETERMINISTIC_COMPILED_POLICY"
+    assert ssot.POD_COGNITION_SPEC.pod_mode == "LOCAL_BOUNDED_REASONER"
+    assert ssot.POD_COGNITION_SPEC.pruning_tradeoff_active is True
+
+    assert hasattr(ssot, "XL_S4_01_SPEC")
+    assert not hasattr(ssot, "XL_S4_01_PLACEHOLDER")
+    assert ssot.XL_S4_01_SPEC.default_value == 450.0
+    assert ssot.run_self_check()["status"] == "PASS"
+
+
+def test_apply_effect_all_five_real_slice_effects() -> None:
+    """Check 2: All 5 non-simple real slice effects execute accurately."""
+    state = {
+        "day": 1,
+        "battery_mwh": 0,
+        "battery_cap_mwh": 564_000,
+        "carried_g": 0,
+        "ambient_dc": 120,
+        "forensic_ledger_bps": 0,
+        "current_node": "N-A1-01",
+        "spare_bodies_alive": 2,
+    }
+    # 1. day += 1
+    val.apply_effect("day += 1", state)
+    assert state["day"] == 2
+
+    # 2. if battery_wh == 0.0 then current_node = N-A1-FAIL-BATTERY else current_node = N-A1-01
+    if_eff = "if battery_wh == 0.0 then current_node = N-A1-FAIL-BATTERY else current_node = N-A1-01"
+    val.apply_effect(if_eff, state)
+    assert state["current_node"] == "N-A1-FAIL-BATTERY"
+    state["battery_mwh"] = 100_000
+    val.apply_effect(if_eff, state)
+    assert state["current_node"] == "N-A1-01"
+
+    # 3. day += 0
+    val.apply_effect("day += 0", state)
+    assert state["day"] == 2
+
+    # 4. unrest_idx -= 5 (missing numeric key initialized to 0)
+    val.apply_effect("unrest_idx -= 5", state)
+    assert state["unrest_idx"] == -5
+
+    # 5. spare_bodies_alive-=1 (no spaces around -=)
+    val.apply_effect("spare_bodies_alive-=1", state)
+    assert state["spare_bodies_alive"] == 1
+
+
+def test_apply_effect_fail_closed_effect_parse_01() -> None:
+    """Check 3: Unparsed effect raises ValueError, rejects atomically, emits P0 EFFECT-PARSE-01."""
+    state = {
+        "current_node": "N-1",
+        "battery_mwh": 200_000,
+        "battery_cap_mwh": 564_000,
+        "carried_g": 0,
+        "day": 0,
+        "time_slot": "DAWN",
+        "act_2_boundary_crossed": True,
+    }
+    snapshot = dict(state)
+    with pytest.raises(ValueError, match="EFFECT-PARSE-01"):
+        val.apply_effect("garbage effect syntax", state)
+
+    verb = {
+        "verb_id": "V-BAD-EFF",
+        "from_scene": "N-1",
+        "to_scene": "N-2",
+        "slot_cost": 1,
+        "wh_delta": -5.0,
+        "kg_delta": 1.0,
+        "effects": ["day += 1", "not_a_valid_effect"],
+    }
+    scenes = {"N-1": {"is_terminal": False}, "N-2": {"is_terminal": True}}
+    status, err, payload, out_state = val.apply_verb_atomic(state, verb, scenes)
+    assert status == "REJECTED"
+    assert err == "ERR_UNKNOWN_OPERATOR"
+    assert payload is None
+    assert out_state == snapshot
+    assert state == snapshot
+
+    findings, bad = val.check_effect_syntax({"verbs_and_transitions": [verb]}, state)
+    assert len(bad) == 1
+    assert any(f.check_id == "EFFECT-PARSE-01" and f.severity == "P0" for f in findings)
+
+
+def test_eval_condition_fail_closed() -> None:
+    """Check 4: Empty string is True; unparsed condition raises ValueError and rejects atomically."""
+    state = {
+        "current_node": "N-1",
+        "battery_mwh": 200_000,
+        "battery_cap_mwh": 564_000,
+        "carried_g": 0,
+        "day": 0,
+        "time_slot": "DAWN",
+        "act_2_boundary_crossed": True,
+    }
+    assert val.eval_condition("", state) is True
+    assert val.eval_condition("   ", state) is True
+    with pytest.raises(ValueError, match="ERR_UNKNOWN_OPERATOR"):
+        val.eval_condition("battery_wh approx 200", state)
+
+    verb = {
+        "verb_id": "V-BAD-PRE",
+        "from_scene": "N-1",
+        "to_scene": "N-2",
+        "preconditions": ["totally_unparsed_expr"],
+        "effects": [],
+    }
+    scenes = {"N-1": {"is_terminal": False}, "N-2": {"is_terminal": True}}
+    status, err, payload, out_state = val.apply_verb_atomic(state, verb, scenes)
+    assert status == "REJECTED"
+    assert err == "ERR_UNKNOWN_OPERATOR"
+    assert payload is None
+    assert out_state == state
+
+
+def _synthetic_origin_slice() -> dict:
+    return {
+        "meta": {
+            "slice_id": "SYNTH-ORIGIN",
+            "target_start_node": "START",
+            "target_exit_node": "EXIT",
+        },
+        "variables": {
+            "current_node": {"initial_value": "START", "type": "str"},
+            "battery_wh": {"initial_value": 200.0, "type": "float"},
+            "mana_compute_origin": {"initial_value": "PLAYER_FULL", "type": "str"},
+        },
+        "scenes_and_nodes": {
+            "START": {"is_terminal": False},
+            "EXIT": {"is_terminal": True},
+        },
+        "verbs_and_transitions": [
+            {
+                "verb_id": "V-EXIT-PLAYER-FULL",
+                "from_scene": "START",
+                "to_scene": "EXIT",
+                "preconditions": ["mana_compute_origin == PLAYER_FULL"],
+                "effects": [],
+            },
+            {
+                "verb_id": "V-EXIT-PLAYER-PARTIAL",
+                "from_scene": "START",
+                "to_scene": "EXIT",
+                "preconditions": ["mana_compute_origin == PLAYER_PARTIAL"],
+                "effects": [],
+            },
+        ],
+    }
+
+
+def test_origin_matrix_independent_bfs() -> None:
+    """Check 5: origin_matrix runs independent BFS per origin."""
+    data = _synthetic_origin_slice()
+    _findings, result = val.run_hsg_and_bots(data, spare_bodies=1, seed=7)
+    om = result["bots"]["origin_matrix"]
+    assert om["PLAYER_FULL"]["reached_exit"] is True
+    assert om["PLAYER_PARTIAL"]["reached_exit"] is True
+    assert om["PREDECESSOR_SEEDED"]["reached_exit"] is False
+
+
+def test_dynamic_skey_differentiates_slice_vars() -> None:
+    """Check 6: Dynamic slice variables are included in BFS state key."""
+    data = {
+        "meta": {
+            "slice_id": "SYNTH-DYN-SKEY",
+            "target_start_node": "A",
+            "target_exit_node": "EXIT",
+        },
+        "variables": {
+            "current_node": {"initial_value": "A", "type": "str"},
+            "battery_wh": {"initial_value": 200.0, "type": "float"},
+            "key_unlocked": {"initial_value": False, "type": "bool"},
+        },
+        "scenes_and_nodes": {
+            "A": {"is_terminal": False},
+            "EXIT": {"is_terminal": True},
+        },
+        "verbs_and_transitions": [
+            {
+                "verb_id": "V-UNLOCK",
+                "from_scene": "A",
+                "to_scene": "A",
+                "preconditions": ["key_unlocked == false"],
+                "effects": ["key_unlocked = true"],
+            },
+            {
+                "verb_id": "V-GO-EXIT",
+                "from_scene": "A",
+                "to_scene": "EXIT",
+                "preconditions": ["key_unlocked == true"],
+                "effects": [],
+            },
+        ],
+    }
+    _findings, result = val.run_hsg_and_bots(data, spare_bodies=1, seed=1)
+    assert result["hsg"]["exit_reachable"] is True
+    assert result["hsg"]["states_explored"] >= 3
+
+
+def test_hsg_truncated_finding_and_metadata() -> None:
+    """Check 7: BFS truncation emits P1 HSG-TRUNCATED and exposes truncated/max_states."""
+    scenes = {f"N-{i}": {"is_terminal": False} for i in range(6)}
+    scenes["EXIT"] = {"is_terminal": True}
+    verbs = [
+        {
+            "verb_id": f"V-{i}",
+            "from_scene": f"N-{i}",
+            "to_scene": f"N-{i + 1}",
+            "preconditions": [],
+            "effects": [],
+        }
+        for i in range(5)
+    ]
+    data = {
+        "meta": {
+            "slice_id": "SYNTH-TRUNC",
+            "target_start_node": "N-0",
+            "target_exit_node": "EXIT",
+        },
+        "variables": {
+            "current_node": {"initial_value": "N-0", "type": "str"},
+            "battery_wh": {"initial_value": 200.0, "type": "float"},
+        },
+        "scenes_and_nodes": scenes,
+        "verbs_and_transitions": verbs,
+    }
+    findings, result = val.run_hsg_and_bots(data, spare_bodies=1, seed=1, max_states=3)
+    assert result["hsg"]["truncated"] is True
+    assert result["hsg"]["max_states"] == 3
+    assert result["hsg"]["states_explored"] == 3
+    assert any(f.check_id == "HSG-TRUNCATED" and f.severity == "P1" for f in findings)
+
+
+def test_check_dt_rip_pwr_contracts_reads_ssot(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Check 8: check_dt_rip_pwr_contracts reads power_thermal_spec from sim.constants."""
+    class _FakeConstants:
+        def power_thermal_spec(self) -> dict:
+            return {
+                "mmrtg_bol_w": 100.0,
+                "mode_a_bare_sleep_watchdog_max_w": 20.0,
+                "battery_capacity_wh": 500.0,
+                "zone_7b_entry_floor_wh": 100.0,
+            }
+
+    monkeypatch.setattr(sim_constants, "load_constants", lambda path=None: _FakeConstants())
+    findings, metrics = val.check_dt_rip_pwr_contracts()
+    assert metrics["dt_rip_pwr_01_mmrtg_35yr_w"]["bol"] == 100.0
+    assert metrics["tier4_reserve_floor_mwh"] == 100_000
+    assert metrics["dt_rip_pwr_03_cold_sag_mwh"]["+20C"]["usable_mwh"] == 500_000
+    assert metrics["dt_rip_pwr_03_cold_sag_mwh"]["+20C"]["discretionary_mwh"] == 400_000
+    assert any(f.check_id == "PWR-01" for f in findings)

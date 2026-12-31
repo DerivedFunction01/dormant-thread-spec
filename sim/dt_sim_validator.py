@@ -226,7 +226,7 @@ def eval_condition(expr: str, state: Dict[str, Any]) -> bool:
         return True
     m = re.match(r"^([a-zA-Z0-9_]+)\s*(==|!=|>=|<=|>|<)\s*(.+)$", e)
     if not m:
-        return True
+        raise ValueError(f"ERR_UNKNOWN_OPERATOR: unparsed condition {e!r}")
     key, op, raw_rhs = m.group(1), m.group(2), m.group(3).strip().strip('"').strip("'")
 
     # Map float slice names onto fixed-point state keys cleanly
@@ -279,9 +279,45 @@ def eval_condition(expr: str, state: Dict[str, Any]) -> bool:
 
 
 def apply_effect(eff: str, state: Dict[str, Any]) -> None:
-    m = re.match(r"^([a-zA-Z0-9_]+)\s*=\s*(.+)$", eff.strip())
-    if not m:
+    s = eff.strip()
+    if not s:
+        raise ValueError(f"EFFECT-PARSE-01: unparsed effect {eff!r}")
+    m_if = re.match(r"^if\s+(.+?)\s+then\s+(.+?)\s+else\s+(.+)$", s)
+    if m_if:
+        cond_expr, then_eff, else_eff = m_if.group(1), m_if.group(2), m_if.group(3)
+        branch = then_eff if eval_condition(cond_expr, state) else else_eff
+        apply_effect(branch, state)
         return
+    m_cmp = re.match(r"^([a-zA-Z0-9_]+)\s*(\+=|-=)\s*(.+)$", s)
+    if m_cmp:
+        key, op, raw_rhs = m_cmp.group(1), m_cmp.group(2), m_cmp.group(3).strip().strip('"').strip("'")
+        sign = 1.0 if op == "+=" else -1.0
+        delta_f = sign * float(raw_rhs)
+        if key == "battery_wh":
+            state["battery_mwh"] = max(0, min(state["battery_cap_mwh"], state["battery_mwh"] + to_mwh(delta_f)))
+        elif key == "carried_mass_kg":
+            state["carried_g"] = max(0, state["carried_g"] + to_g(delta_f))
+        elif key == "ambient_c":
+            state["ambient_dc"] = state["ambient_dc"] + to_dc(delta_f)
+        elif key == "forensic_ledger_complete":
+            state["forensic_ledger_bps"] = max(0, min(10_000, state["forensic_ledger_bps"] + to_bps(delta_f)))
+        elif key in state and isinstance(state[key], bool):
+            raise ValueError(f"EFFECT-PARSE-01: compound operator on bool key {key!r} in {eff!r}")
+        elif key in state and isinstance(state[key], int):
+            state[key] = state[key] + int(round(delta_f))
+        elif key in state and isinstance(state[key], float):
+            state[key] = round(state[key] + delta_f, 6)
+        elif key not in state:
+            if re.match(r"^-?\d+$", raw_rhs):
+                state[key] = int(round(delta_f))
+            else:
+                state[key] = round(delta_f, 6)
+        else:
+            raise ValueError(f"EFFECT-PARSE-01: compound operator on non-numeric key {key!r} in {eff!r}")
+        return
+    m = re.match(r"^([a-zA-Z0-9_]+)\s*=\s*(.+)$", s)
+    if not m:
+        raise ValueError(f"EFFECT-PARSE-01: unparsed effect {eff!r}")
     key, raw_rhs = m.group(1), m.group(2).strip().strip('"').strip("'")
     if key == "battery_wh":
         state["battery_mwh"] = max(0, min(state["battery_cap_mwh"], to_mwh(float(raw_rhs))))
@@ -323,7 +359,11 @@ def apply_verb_atomic(
         if not sets_flag:
             return ("REJECTED", "ERR_ACT_GATE_VIOLATION", None, state)
     for pre in verb.get("preconditions", []):
-        if not eval_condition(pre, state):
+        try:
+            ok_pre = eval_condition(pre, state)
+        except ValueError:
+            return ("REJECTED", "ERR_UNKNOWN_OPERATOR", None, state)
+        if not ok_pre:
             return ("REJECTED", "ERR_PRECONDITION_FAILED", None, state)
     new_mass_g = state["carried_g"] + to_g(float(verb.get("kg_delta", 0.0)))
     if new_mass_g > BURST_MASS_G:
@@ -345,7 +385,10 @@ def apply_verb_atomic(
         nxt["day"] += total // 4
         nxt["time_slot"] = slot_order[total % 4]
     for eff in verb.get("effects", []):
-        apply_effect(eff, nxt)
+        try:
+            apply_effect(eff, nxt)
+        except ValueError:
+            return ("REJECTED", "ERR_UNKNOWN_OPERATOR", None, state)
     event_payload = {
         "verb_id": verb["verb_id"],
         "from_scene": verb["from_scene"],
@@ -603,13 +646,25 @@ def check_machinations_generalized(data: Dict[str, Any]) -> Tuple[List[Finding],
     }
 
 
+def _load_power_thermal_spec() -> Dict[str, Any]:
+    try:
+        from sim.constants import load_constants
+    except ImportError:
+        repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        if repo_root not in sys.path:
+            sys.path.insert(0, repo_root)
+        from sim.constants import load_constants
+    return load_constants().power_thermal_spec()
+
+
 def check_dt_rip_pwr_contracts() -> Tuple[List[Finding], Dict[str, Any]]:
-    """Verify exact DT-RIP-PWR-01..03 math invariants from LANE-C v5 and LANE-J v5."""
-    bol = 110.0
+    """Verify exact DT-RIP-PWR-01..03 math invariants from SSOT constants."""
+    pts = _load_power_thermal_spec()
+    bol = float(pts["mmrtg_bol_w"])
     pu_only = round(bol * (0.5 ** (35.0 / 87.7)), 2)
     emmrtg = round(bol * ((1.0 - 0.025) ** 35.0), 2)
     nasa_floor = round(bol * ((1.0 - 0.048) ** 35.0), 2)
-    idle_cap = 18.0
+    idle_cap = float(pts["mode_a_bare_sleep_watchdog_max_w"])
     margin_w = round(nasa_floor - idle_cap, 2)
     rosa_clear = 1200.0
     derates = {
@@ -618,31 +673,32 @@ def check_dt_rip_pwr_contracts() -> Tuple[List[Finding], Dict[str, Any]]:
         "twilight_040": round(rosa_clear * 0.40, 1),
         "storm_025": round(rosa_clear * 0.25, 1),
     }
-    pack_mwh = 564_000
+    pack_mwh = to_mwh(float(pts["battery_capacity_wh"]))
+    reserve_floor_mwh = to_mwh(float(pts["zone_7b_entry_floor_wh"]))
     cold_sag = {
-        "+20C": {"usable_mwh": pack_mwh, "discretionary_mwh": pack_mwh - RESERVE_FLOOR_MWH},
-        "-15C": {"usable_mwh": int(round(pack_mwh * 0.68)), "discretionary_mwh": int(round(pack_mwh * 0.68)) - RESERVE_FLOOR_MWH},
-        "-20C": {"usable_mwh": int(round(pack_mwh * 0.60)), "discretionary_mwh": int(round(pack_mwh * 0.60)) - RESERVE_FLOOR_MWH},
-        "-40C": {"usable_mwh": int(round(pack_mwh * 0.45)), "discretionary_mwh": int(round(pack_mwh * 0.45)) - RESERVE_FLOOR_MWH},
+        "+20C": {"usable_mwh": pack_mwh, "discretionary_mwh": pack_mwh - reserve_floor_mwh},
+        "-15C": {"usable_mwh": int(round(pack_mwh * 0.68)), "discretionary_mwh": int(round(pack_mwh * 0.68)) - reserve_floor_mwh},
+        "-20C": {"usable_mwh": int(round(pack_mwh * 0.60)), "discretionary_mwh": int(round(pack_mwh * 0.60)) - reserve_floor_mwh},
+        "-40C": {"usable_mwh": int(round(pack_mwh * 0.45)), "discretionary_mwh": int(round(pack_mwh * 0.45)) - reserve_floor_mwh},
     }
     findings: List[Finding] = []
     if margin_w <= 0:
         findings.append(Finding(
             check_id="PWR-01", severity="P0", category="mmrtg_floor_deficit",
             summary=f"35-yr NASA MMRTG floor {nasa_floor} W fails to cover {idle_cap} W idle cap",
-            linked_dt_ids=["DT-RIP-PWR-01"], provenance="LANE-C v5 Sec 5.1",
+            linked_dt_ids=["DT-RIP-PWR-01"], provenance="assets/constants.json power_thermal_spec",
         ))
     if any(v["discretionary_mwh"] <= 0 for v in cold_sag.values()):
         findings.append(Finding(
             check_id="PWR-03", severity="P0", category="cold_sag_floor_breach",
-            summary="Cold ohmic sag eliminates discretionary budget above 120,000 mWh Tier 4 reserve floor",
-            linked_dt_ids=["DT-RIP-PWR-03"], provenance="LANE-J v5 Sec 6.2",
+            summary=f"Cold ohmic sag eliminates discretionary budget above {reserve_floor_mwh} mWh Tier 4 reserve floor",
+            linked_dt_ids=["DT-RIP-PWR-03"], provenance="assets/constants.json power_thermal_spec",
         ))
     return findings, {
         "dt_rip_pwr_01_mmrtg_35yr_w": {"bol": bol, "pu238_only": pu_only, "emmrtg": emmrtg, "nasa_floor": nasa_floor, "margin_over_18w": margin_w},
         "dt_rip_pwr_02_rosa_derate_w": derates,
         "dt_rip_pwr_03_cold_sag_mwh": cold_sag,
-        "tier4_reserve_floor_mwh": RESERVE_FLOOR_MWH,
+        "tier4_reserve_floor_mwh": reserve_floor_mwh,
     }
 
 
@@ -910,11 +966,43 @@ def check_undeclared_precondition_vars(
         ))
     return findings, missing
 
+def check_effect_syntax(
+    data: Dict[str, Any],
+    init_state: Dict[str, Any],
+) -> Tuple[List[Finding], List[Dict[str, str]]]:
+    """Static EFFECT-PARSE-01 P0 check: verify every verb effect parses cleanly."""
+    bad: List[Dict[str, str]] = []
+    for v in data.get("verbs_and_transitions", []):
+        vid = str(v.get("verb_id") or v.get("id") or "UNKNOWN_VERB")
+        for eff in v.get("effects", []):
+            probe = dict(init_state)
+            if not isinstance(eff, str):
+                bad.append({"verb_id": vid, "effect": repr(eff), "error": "EFFECT-PARSE-01: non-string effect"})
+                continue
+            try:
+                apply_effect(eff, probe)
+            except ValueError as exc:
+                bad.append({"verb_id": vid, "effect": eff, "error": str(exc)})
+    findings: List[Finding] = []
+    if bad:
+        labels = [f"{b['verb_id']}:{b['effect']}" for b in bad]
+        findings.append(Finding(
+            check_id="EFFECT-PARSE-01",
+            severity="P0",
+            category="unparsed_effect",
+            summary=f"EFFECT-PARSE-01: {len(bad)} unparsed effect(s): {', '.join(labels)}",
+            linked_dt_ids=["DT-SIM-01", "DT-SIM-02"],
+            provenance="Static effect syntax audit (EFFECT-PARSE-01)",
+        ))
+    return findings, bad
+
+
 def run_hsg_and_bots(
     data: Dict[str, Any],
     spare_bodies: int,
     seed: int,
     override_start_wh: Optional[float] = None,
+    max_states: int = 400,
 ) -> Tuple[List[Finding], Dict[str, Any]]:
     """Generalized HSG/BFS reachability + 4 automated bot policies."""
     findings: List[Finding] = []
@@ -926,6 +1014,8 @@ def run_hsg_and_bots(
     init_state = build_initial_fixed_state(data, spare_bodies=spare_bodies, override_start_wh=override_start_wh)
     _pre_var_findings, _pre_var_missing = check_undeclared_precondition_vars(data, init_state)
     findings.extend(_pre_var_findings)
+    _eff_findings, _eff_bad = check_effect_syntax(data, init_state)
+    findings.extend(_eff_findings)
     # Build verb index by from_scene
     by_from: Dict[str, List[Dict[str, Any]]] = {}
     for v in verbs:
@@ -949,8 +1039,37 @@ def run_hsg_and_bots(
             provenance="HSG topology check",
         ))
 
-    # BFS on compressed state key
+    base_state_keys = {
+        "schema_version",
+        "slice_id",
+        "current_node",
+        "day",
+        "time_slot",
+        "ambient_dc",
+        "battery_mwh",
+        "battery_cap_mwh",
+        "reserve_floor_mwh",
+        "carried_g",
+        "dry_mass_g",
+        "spare_bodies_alive",
+        "act_2_boundary_crossed",
+        "has_unresolved_critical_entry",
+        "zone_0_quarantine_decoded",
+        "apex_displacement_flag",
+        "forensic_ledger_bps",
+        "rune_vm_mastery_tier",
+        "faraday_bps",
+        "fc_chassis_wear_bps",
+        "mana_compute_origin",
+        "fc_catalyst_type",
+        "boundary_contact_mode",
+        "relay_tx_mode",
+    }
+    dynamic_keys = sorted(k for k in init_state.keys() if k not in base_state_keys)
+
+    # BFS on compressed state key including dynamic slice variables
     def skey(st: Dict[str, Any]) -> Tuple[Any, ...]:
+        dyn_vals = tuple(st.get(k) for k in dynamic_keys)
         return (
             st["current_node"],
             st["battery_mwh"] // 5000,
@@ -958,38 +1077,64 @@ def run_hsg_and_bots(
             st["has_unresolved_critical_entry"],
             st["apex_displacement_flag"],
             st["spare_bodies_alive"],
-        )
+        ) + dyn_vals
 
-    queue: deque = deque([(init_state, [])])
-    visited = {skey(init_state): init_state}
-    adj: Dict[Tuple[Any, ...], List[Tuple[Any, ...]]] = {}
-    rev_adj: Dict[Tuple[Any, ...], List[Tuple[Any, ...]]] = {}
-    coop_path: Optional[List[str]] = None
-    coop_end_state: Dict[str, Any] = init_state
-    exit_keys = set()
+    def _bfs_reachability(start_state: Dict[str, Any]) -> Dict[str, Any]:
+        q: deque = deque([(dict(start_state), [])])
+        vis = {skey(start_state): dict(start_state)}
+        adj_map: Dict[Tuple[Any, ...], List[Tuple[Any, ...]]] = {}
+        rev_map: Dict[Tuple[Any, ...], List[Tuple[Any, ...]]] = {}
+        c_path: Optional[List[str]] = None
+        c_end: Dict[str, Any] = dict(start_state)
+        e_keys = set()
+        while q and len(vis) < max_states:
+            cur, path = q.popleft()
+            ck = skey(cur)
+            adj_map.setdefault(ck, [])
+            if cur["current_node"] == target_exit:
+                e_keys.add(ck)
+                if c_path is None:
+                    c_path = path
+                    c_end = cur
+            for v in by_from.get(cur["current_node"], []):
+                status, _err, _ev, nxt = apply_verb_atomic(cur, v, scenes)
+                if status != "OK":
+                    continue
+                nk = skey(nxt)
+                adj_map[ck].append(nk)
+                rev_map.setdefault(nk, []).append(ck)
+                if nk not in vis:
+                    vis[nk] = nxt
+                    q.append((nxt, path + [v["verb_id"]]))
+        return {
+            "visited": vis,
+            "adj": adj_map,
+            "rev_adj": rev_map,
+            "coop_path": c_path,
+            "coop_end_state": c_end,
+            "exit_keys": e_keys,
+            "exit_reachable": len(e_keys) > 0,
+            "truncated": bool(q),
+        }
 
-    max_states = 400
-    while queue and len(visited) <= max_states:
-        cur, path = queue.popleft()
-        ck = skey(cur)
-        adj.setdefault(ck, [])
-        if cur["current_node"] == target_exit:
-            exit_keys.add(ck)
-            if coop_path is None:
-                coop_path = path
-                coop_end_state = cur
-        for v in by_from.get(cur["current_node"], []):
-            status, _err, _ev, nxt = apply_verb_atomic(cur, v, scenes)
-            if status != "OK":
-                continue
-            nk = skey(nxt)
-            adj[ck].append(nk)
-            rev_adj.setdefault(nk, []).append(ck)
-            if nk not in visited:
-                visited[nk] = nxt
-                queue.append((nxt, path + [v["verb_id"]]))
-
-    exit_reachable = len(exit_keys) > 0
+    bfs_res = _bfs_reachability(init_state)
+    visited = bfs_res["visited"]
+    adj = bfs_res["adj"]
+    rev_adj = bfs_res["rev_adj"]
+    coop_path = bfs_res["coop_path"]
+    coop_end_state = bfs_res["coop_end_state"]
+    exit_keys = bfs_res["exit_keys"]
+    exit_reachable = bfs_res["exit_reachable"]
+    truncated = bfs_res["truncated"]
+    if truncated:
+        findings.append(Finding(
+            check_id="HSG-TRUNCATED",
+            severity="P1",
+            category="bfs_truncated",
+            summary=f"HSG BFS truncated at max_states={max_states} with remaining queue entries",
+            linked_dt_ids=["DT-SIM-01", "DT-SIM-02"],
+            provenance="Generalized HSG/BFS reachability",
+        ))
     if not exit_reachable:
         findings.append(Finding(
             check_id="INV-L2",
@@ -1079,15 +1224,18 @@ def run_hsg_and_bots(
         elif err == "ERR_ACT_GATE_VIOLATION":
             unguarded_hits += 1
 
-    # Bot 4: origin_matrix
+    # Bot 4: origin_matrix (independent per-origin BFS)
     origin_results = {}
     for orig in ("PLAYER_FULL", "PLAYER_PARTIAL", "PREDECESSOR_SEEDED"):
         ost = dict(init_state)
         ost["mana_compute_origin"] = orig
+        obfs = _bfs_reachability(ost)
         origin_results[orig] = {
-            "reached_exit": exit_reachable,
+            "reached_exit": obfs["exit_reachable"],
             "start_node": start_node,
-            "end_wh": round(coop_end_state["battery_mwh"] / 1000.0, 2),
+            "end_wh": round(obfs["coop_end_state"]["battery_mwh"] / 1000.0, 2),
+            "states_explored": len(obfs["visited"]),
+            "truncated": obfs["truncated"],
             "mana_compute_origin": orig,
         }
 
@@ -1096,6 +1244,8 @@ def run_hsg_and_bots(
         "target_exit": target_exit,
         "spare_bodies_alive": spare_bodies,
         "states_explored": len(visited),
+        "max_states": max_states,
+        "truncated": truncated,
         "exit_reachable": exit_reachable,
         "dead_end_nodes": dead_ends,
         "implicitly_failed_state_count": len(failed_states),

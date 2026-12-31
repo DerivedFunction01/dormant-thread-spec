@@ -504,8 +504,8 @@ Route planners evaluate live storm state on macro_world_tick rather than treatin
 * Maintenance funding clock coupling: When maint_unit_status transitions to DEFUNDED_SHUTDOWN (evaluated every 4 macro_world_ticks = 24.0 hr = 8,640,000 base ticks), autonomous debris clearing halts.
 * Status: implemented-unverified (Cluster C1 slice queued for :45 Systems Verifier).
 11.2 Opposing-Drift Return Budget and Retractable Mast Stow (DT-SRX21-01, Cluster C1 Slice)
-* Shielded opposing-drift return distance budget: 1.90 km = 63.33 Wh (derived from 33.33 Wh/km baseline shielded draw).
-* Abort threshold formula: E_abort_drift = max(74.49, d_gross_return * Wh/km * 1.15), ensuring at least a 1.15x safety margin above gross return energy (74.49 Wh floor corresponds to 64.77 Wh gross * 1.15).
+* Shielded opposing-drift return distance budget: 1.90 km = 58.77 Wh (derived from [[ref:assets/constants.json#power_thermal_spec.transport_wh_per_km_shielded]] 30.93 Wh/km baseline shielded draw; historical_pre_s62: 33.33 Wh/km).
+* Abort threshold formula: E_abort_drift = max(70.00, d_gross_return * Wh/km * 1.15), ensuring at least a 1.15x safety margin above gross return energy (70.00 Wh floor corresponds to 60.87 Wh gross * 1.15; historical_pre_s62: 74.49 Wh).
 * Retractable mast stow actuation: 0.25 Wh discrete energy cost per stow/deploy cycle when transitioning into storm-shielded geometry (paired with LANE-C v9 Section 10.2 pressure-adaptive shelter geometry: 1.00x / 12.0 kPa flat-wall vs. 1.85x / 22.2 kPa sloped/rounded, cold-sill condensation lock 0.65x loss, and 0.6 m sill ruled non-blocking per G-OWNER-FILTER-01).
 * Status: implemented-unverified (Cluster C1 slice queued for :45 Systems Verifier).
 12. Zone 0 Rim Signifiers and Act 2+ Civic Reconstruction Levy Queue (v10, :25 Cluster C1)
@@ -513,7 +513,7 @@ Route planners evaluate live storm state on macro_world_tick rather than treatin
 * Typed Schema Anchor (G-SCHEMA-SSOT-01): schemas/zone0_rim_bounds.schema.json
 * Geometry: Zone 0 safe basin centered at Dock Pod (0, 0) with playable radius R_rim = 45.0 m. Wrong-way heading is defined as moving radially outward away from Zone 1 basalt trail azimuth (delta_heading > 110 deg for >= 4.0 s / 400 ticks while r >= 32.0 m).
 * Three-Band Deterministic Terrain Progression (zero floating HUD arrows, strictly diegetic traction and telemetry state):
-   * SAFE_INTERIOR (r in [0.0, 32.0) m): C_rr = 0.14, v = 1.10 m/s nominal, shielded flat basalt cost 33.33 Wh/km (unshielded 30.35 Wh/km).
+   * SAFE_INTERIOR (r in [0.0, 32.0) m): C_rr = 0.14, v = 1.10 m/s nominal, shielded flat basalt cost [[ref:assets/constants.json#power_thermal_spec.transport_wh_per_km_shielded]] 30.93 Wh/km (unshielded 27.95 Wh/km; historical_pre_s62: 33.33 Wh/km).
    * RIM_WARNING_TALUS (r in [32.0, 40.0) m): slope 14 deg, C_rr = 0.22, traction slip factor 0.85x, instantaneous energy 43.7 Wh/km nominal shielded (+31% vs flat baseline). Emits rim_band = WARNING telemetry state.
    * RIM_HARD_SCRIM (r in [40.0, 45.0] m): slope 24 deg, C_rr = 0.34, v clamped to 0.55 m/s, radial inward slide-back torque nudges chassis back toward r < 40.0 m. Hard boundary prevents exiting playable Zone 0 geometry without an Act 2+ anchored winch or climb kit.
 * Coupled Telemetry: Walking wrong-way on RIM_WARNING_TALUS raises loose-scree skid acoustic state per Lane J v9 Sec 10.1 without triggering premature hostile spawns (Zone 0 threat_level = 0).

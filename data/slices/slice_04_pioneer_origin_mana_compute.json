@@ -58,8 +58,8 @@
         "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:98",
         "mana_compute_origin_enum": "dormant_thread_ssot.py:ManaComputeOrigin:65",
         "mana_compute_origin_default": "dormant_thread_ssot.py:MANA_COMPUTE_ORIGIN_DEFAULT:74",
-        "xl_s4_01_placeholder": "dormant_thread_ssot.py:XL_S4_01_PLACEHOLDER:230",
-        "xl_s4_02_bounds": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:227"
+        "xl_s4_01_placeholder": "dormant_thread_ssot.py:XL_S4_01_SPEC:338",
+        "xl_s4_02_bounds": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:340"
       },
       "source_ref": "assets/constants.json"
     },
@@ -234,7 +234,7 @@
         "location": "LANE-B v8.12 Sec 15.1 (closed-verified S150-55)",
         "note": "Backfilled canonical bps_per_macro_tick contract from closed-verified DT-SEAM-S4-01; fail-forward shunt_throttle at >=9500 bps gives net -75 bps/tick."
       },
-      "ssot_ref": "dormant_thread_ssot.py:XL_S4_01_PLACEHOLDER:230"
+      "ssot_ref": "dormant_thread_ssot.py:XL_S4_01_SPEC:338"
     },
     "sal07_t3_ops_per_tick": {
       "region": "R3_power_and_body",
@@ -257,7 +257,7 @@
         "location": "LANE-A Sec 9.2 + CANONICAL-CONSTANTS-AND-ZONE-LOCK Sec 7.7 (closed-verified S149-25)",
         "note": "Backfilled canonical int ops/tick contract from closed-verified DT-SEAM-S4-02; thermal >32 for 3 ticks steps down to 16, Shed Tier 3 SOC<=25% clamps to 0."
       },
-      "ssot_ref": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:227"
+      "ssot_ref": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:340"
     },
     "rune_vm_mastery_tier": {
       "region": "R4_narrative_flags",
@@ -1112,7 +1112,7 @@
         "DT-SEAM-S4-01"
       ],
       "note": "Exact numeric constants for E4 calibration penalty, drift multiplier, and corrupted-log reconciliation cost remain unspecified.",
-      "ssot_ref": "dormant_thread_ssot.py:XL_S4_01_PLACEHOLDER:230"
+      "ssot_ref": "dormant_thread_ssot.py:XL_S4_01_SPEC:338"
     },
     {
       "check_id": "XL-S4-02",
@@ -1126,7 +1126,7 @@
         "DT-SEAM-S4-02"
       ],
       "note": "No explicit ops/tick cap mapped for SAL-07 Tier 2/3 mineral offload under silicon_fault_ratio >= 0.15.",
-      "ssot_ref": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:227"
+      "ssot_ref": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:340"
     },
     {
       "check_id": "XL-S4-03",

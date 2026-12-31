@@ -144,7 +144,7 @@ class SeedBankTravelBounds:
 
 
 @dataclass(frozen=True)
-class XlS4OriginDeltaPlaceholder:
+class XlS4OriginDeltaSpec:
     """Grounded calibration record for XL-S4-01 (e4_thermal_penalty_delta, DT-SEAM-S4-01)."""
 
     var_name: str = "e4_thermal_penalty_delta"
@@ -247,6 +247,28 @@ class CognitionBudgetSpec:
 
 
 @dataclass(frozen=True)
+class PodCognitionSpec:
+    """Typed onboard-vs-Pod cognitive model and log-vs-compute pruning contract.
+
+    Anchored to N-S4-01 (Pod 10 GB working set), N-END-E3 (8 TB Mars archival
+    core), and the zero runtime LLM API invariant. Added for WT-37fcbe1ecf21.
+    """
+
+    pod_working_set_gb: float = 10.0
+    pod_archive_tb: float = 8.0
+    zero_runtime_llm_api: bool = True
+    onboard_mode: str = "DETERMINISTIC_COMPILED_POLICY"
+    pod_mode: str = "LOCAL_BOUNDED_REASONER"
+    pruning_tradeoff_active: bool = True
+    pruning_loss_classes: Tuple[str, ...] = (
+        "COMPANION_MEMORY",
+        "ART_RECOGNITION",
+        "HISTORICAL_TRACE",
+        "AUX_DIAGNOSTIC",
+    )
+
+
+@dataclass(frozen=True)
 class PruningLossRecord:
     """Immutable headless telemetry record for one tick of cognitive pruning."""
 
@@ -313,11 +335,13 @@ STARTER_SEED_LOCKBOX: Final[SeedLockboxSpec] = SeedLockboxSpec(
 
 SEED_BANK_TRAVEL_BOUNDS: Final[SeedBankTravelBounds] = SeedBankTravelBounds()
 
-XL_S4_01_PLACEHOLDER: Final[XlS4OriginDeltaPlaceholder] = XlS4OriginDeltaPlaceholder()
+XL_S4_01_SPEC: Final[XlS4OriginDeltaSpec] = XlS4OriginDeltaSpec()
 
 XL_S4_02_BOUNDS: Final[XlS4Sal07OffloadBounds] = XlS4Sal07OffloadBounds()
 
 COGNITION_BUDGET_SPEC: Final[CognitionBudgetSpec] = CognitionBudgetSpec()
+
+POD_COGNITION_SPEC: Final[PodCognitionSpec] = PodCognitionSpec()
 
 HW_READY_GATE: Final[HwReadyGate] = HwReadyGate()
 
@@ -433,9 +457,15 @@ def run_self_check() -> Dict[str, object]:
     assert STARTER_SEED_LOCKBOX.outer_mass_kg == 20.0
     assert STARTER_SEED_LOCKBOX.inner_vial_mass_kg == 1.4
     assert len(RETIRED_NPC_NAMES) == 6
-    assert XL_S4_01_PLACEHOLDER.default_value == 450.0
-    assert "PLACEHOLDER" not in XL_S4_01_PLACEHOLDER.status
-    assert XL_S4_01_PLACEHOLDER.domain_min_bps <= XL_S4_01_PLACEHOLDER.nominal_e4_bps <= XL_S4_01_PLACEHOLDER.hardcore_e4_bps <= XL_S4_01_PLACEHOLDER.domain_max_bps
+    tree = ast.parse(Path(__file__).resolve().read_text(encoding="utf-8"))
+    class_names = [node.name for node in tree.body if isinstance(node, ast.ClassDef)]
+    assert len(class_names) == len(set(class_names)), f"Duplicate class defs: {class_names}"
+    assert POD_COGNITION_SPEC.pod_working_set_gb == 10.0
+    assert POD_COGNITION_SPEC.pod_archive_tb == 8.0
+    assert POD_COGNITION_SPEC.zero_runtime_llm_api is True
+    assert XL_S4_01_SPEC.default_value == 450.0
+    assert "PLACEHOLDER" not in XL_S4_01_SPEC.status
+    assert XL_S4_01_SPEC.domain_min_bps <= XL_S4_01_SPEC.nominal_e4_bps <= XL_S4_01_SPEC.hardcore_e4_bps <= XL_S4_01_SPEC.domain_max_bps
     cb = COGNITION_BUDGET_SPEC
     assert cb.local_flash_capacity_gb == 64.0
     assert cb.telemetry_ring_buffer_mb == 64.0
@@ -460,7 +490,7 @@ def run_self_check() -> Dict[str, object]:
         "retired_npc_count": len(RETIRED_NPC_NAMES),
         "power_35yr_floor_mild_net_w": spec.pod_night_mild_net_35yr_floor_w,
         "power_35yr_floor_cold_net_w": spec.pod_night_cold_net_35yr_floor_w,
-        "xl_s4_01_status": XL_S4_01_PLACEHOLDER.status,
+        "xl_s4_01_status": XL_S4_01_SPEC.status,
         "cognition_budget_working_memory_slots": cb.working_memory_slots,
     }
 
@@ -479,27 +509,6 @@ def main(argv: List[str]) -> int:
     result = run_self_check()
     print(json.dumps(result, indent=2))
     return 0
-
-
-@dataclass(frozen=True)
-class CognitionBudgetSpec:
-    """Typed onboard-vs-Pod cognitive model and log-vs-compute pruning contract.
-
-    Anchored to N-S4-01 (Pod 10 GB working set), N-END-E3 (8 TB Mars archival
-    core), and the zero runtime LLM API invariant. Added for WT-37fcbe1ecf21.
-    """
-    pod_working_set_gb: float = 10.0
-    pod_archive_tb: float = 8.0
-    zero_runtime_llm_api: bool = True
-    onboard_mode: str = "DETERMINISTIC_COMPILED_POLICY"
-    pod_mode: str = "LOCAL_BOUNDED_REASONER"
-    pruning_tradeoff_active: bool = True
-    pruning_loss_classes: tuple[str, ...] = (
-        "COMPANION_MEMORY",
-        "ART_RECOGNITION",
-        "HISTORICAL_TRACE",
-        "AUX_DIAGNOSTIC",
-    )
 
 
 if __name__ == "__main__":

@@ -15,7 +15,7 @@
       "rule_anchor": "Headless playability contract / slice_02",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_02_act1_to_act2_transition.json",
-      "slice_sha256": "49c52db1e4d0e527871600574d47016cc5691c1f236a9b61ab0ed07f9c365a14",
+      "slice_sha256": "95796a40fe74a7941f75fa769c3360156ec91aee2faa326c0a9367defedc6113",
       "title": "Live slice_02 Act 1 to Act 2 transition stays green"
     },
     {
@@ -89,7 +89,7 @@
       "rule_anchor": "DT-SEAM-S4-01 Pioneer origin mana/compute seam",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_04_pioneer_origin_mana_compute.json",
-      "slice_sha256": "51a14b99f4741ddc9c2e69a9433edb1fbbd94ebb6cf7b81c131abb4fd34e4712",
+      "slice_sha256": "fbde4e3dc1fd309d11cbde4b22d2ce6f5e9c7fb0a70e30ad5081c13f0a8a109b",
       "title": "Live slice_04 Pioneer origin mana/compute preserves 0 P0 and <=1 open P1 seam"
     },
     {

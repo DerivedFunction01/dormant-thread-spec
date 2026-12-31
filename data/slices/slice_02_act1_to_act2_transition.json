@@ -781,14 +781,14 @@
       "from_scene": "N-A1-06",
       "to_scene": "N-A1-08",
       "slot_cost": 1,
-      "wh_delta": -33.33,
+      "wh_delta": -30.93,
       "kg_delta": 0.0,
       "db_peak": 42.0,
       "reversible": true,
       "input_schema_defined": true,
       "diegetic_ux_defined": true,
       "preconditions": [
-        "battery_wh >= 153.33"
+        "battery_wh >= 150.93"
       ],
       "effects": [
         "current_node = N-A1-08"
@@ -799,7 +799,7 @@
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Zone 4 route",
-        "note": "1.0 km shielded transit (33.33 Wh nominal)"
+        "note": "1.0 km shielded transit ([[ref:assets/constants.json#power_thermal_spec.transport_wh_per_km_shielded]] 30.93 Wh nominal; historical_pre_s62: 33.33 Wh)"
       }
     },
     {

@@ -2400,5 +2400,61 @@
     ],
     "provenance_class": "external",
     "remainder_staleness_date": "2027-01-12"
+  },
+  {
+    "seed_id": "SEED-DISCO-ELYSIUM-CORE",
+    "source": {
+      "kind": "game",
+      "title": "Disco Elysium (headless check taxonomy and competing internal advisor-voice benchmark)",
+      "locator": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md#26.3; docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md#17"
+    },
+    "supplies": [
+      "White vs. Red skill-check taxonomy with explicit fail-forward node mapping (DT-BMK-03): retryable White checks unlocked by new evidence or state change versus irreversible Red checks whose failure branches forward rather than hard-locking progress; transfer limit: requires authored fail-forward state transitions per dialogue node, not raw random roll tables",
+      "competing deterministic advisor voices (DT-BMK-10): distinct internal heuristic advisors surfacing divergent risk/evidence recommendations from shared world state without runtime LLM generation; transfer limit: requires deterministic threshold triggers and bounded tone tags per advisor voice"
+    ],
+    "extracted": [
+      {
+        "what": "DT-BMK-03 White vs. Red check taxonomy and fail-forward node mapping anchored to headless dialogue and investigation transitions (status implemented-unverified)",
+        "into": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md",
+        "round": 1
+      },
+      {
+        "what": "DT-BMK-10 competing deterministic heuristic advisor framework anchored to shared telemetry and bounded risk trade-offs (status implemented-unverified)",
+        "into": "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md",
+        "round": 1
+      }
+    ],
+    "remainder": [
+      "per-scene White check re-arming condition matrix mapped onto Act 2 civic and archive investigations (owned by narrative lane)",
+      "advisor disagreement telemetry counters verifying no single heuristic voice dominates >60% of Act 1/2 prompts (owned by sim harness)"
+    ],
+    "classes": [
+      "personas",
+      "storyline_spine",
+      "dialogue"
+    ],
+    "draw_events": [
+      {
+        "round": 1,
+        "decision": "drawn",
+        "draw_reason": "empty_cell_no_remainder",
+        "no_draw_reason": null,
+        "provenance_class": "external",
+        "yield": {
+          "new_dimensions": [],
+          "new_properties": [
+            "dialogue.check_taxonomy.white_vs_red_fail_forward",
+            "advisors.deterministic_voice_competition"
+          ],
+          "new_relations": [],
+          "connectivity_links": [
+            "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md",
+            "docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md"
+          ]
+        }
+      }
+    ],
+    "provenance_class": "external",
+    "remainder_staleness_date": "2027-01-14"
   }
 ]

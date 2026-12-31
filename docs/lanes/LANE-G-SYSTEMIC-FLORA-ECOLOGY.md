@@ -853,8 +853,8 @@ Hygiene check: zero em-dashes, zero en-dashes, zero middots, zero Unicode bullet
 19. Irreversible Sunk-Cost Pruning vs Staged Field Caching (DT-DISC-E01, P2, Lane G Slice)
 Revision Note (v9.2, 2026-12-25, :05 Cluster C2 Fixer Tick): Adds Lane G botanical/biomass slice for DT-DISC-E01 (Audit 5 Cards E1 and E4). All numeric thresholds labeled [Owner Determination]. Strictly pre-code, zero runtime LLM, Rule G-SCOPE-01 honored (zero visuals/audio). Marked strictly implemented-unverified pending :25/:55 Independent Verifier (ed3eeba3).
 19.1 Staged Field Caching (STAGED_CACHE) vs Carry Cost
-* Prime Body shielded flat basalt locomotion math (g = 9.81 m/s^2, C_rr = 0.14, eta = 0.52, P_av = 22.0 W, v = 1.1 m/s):
-* Unladen (37.86 kg): 33.33 Wh/km.
+* Prime Body shielded flat basalt locomotion math (g = 9.81 m/s^2, C_rr = 0.14, eta = 0.52, P_av = 12.5 W, v = 1.1 m/s; historical_pre_s62: P_av = 22.0 W):
+* Unladen (37.86 kg): [[ref:assets/constants.json#power_thermal_spec.transport_wh_per_km_shielded]] 30.93 Wh/km shielded, 27.95 Wh/km unshielded (historical_pre_s62: 33.33 Wh/km).
 * Safe continuous laden (+8.0 kg = 45.86 kg): 39.20 Wh/km (+5.87 Wh/km drag penalty).
 * Burst overload laden (+14.0 kg = 51.86 kg): 43.60 Wh/km (+10.27 Wh/km drag penalty plus 90 s thermal throttle).
 * Caching 8.0 kg across a 1.5 km return corridor saves 8.81 Wh (15.41 Wh vs 14.0 kg burst).

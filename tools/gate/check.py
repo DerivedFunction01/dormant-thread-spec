@@ -20,6 +20,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 from typing import Any
@@ -887,8 +888,15 @@ def check_l38(root: Path, findings: list) -> None:
 
 
 
-def check_code_enforcement(root: Path, findings: list, include_fixtures: bool = False) -> None:
-    """Invoke code-enforcement checks CE-02 through CE-06 and CE-09 from check_code_enforcement.py."""
+def check_code_enforcement(
+    root: Path,
+    findings: list,
+    include_fixtures: bool = False,
+    unchecked: list[str] | None = None,
+    ce01_base: str | None = None,
+    ce01_head: str = "HEAD",
+) -> None:
+    """Invoke code-enforcement checks CE-01 (when git range available), CE-02..CE-06, and CE-15."""
     from importlib.util import module_from_spec, spec_from_file_location
     mod_path = Path(__file__).resolve().parent / "check_code_enforcement.py"
     spec = spec_from_file_location("check_code_enforcement", mod_path)
@@ -897,10 +905,6 @@ def check_code_enforcement(root: Path, findings: list, include_fixtures: bool = 
         return
     mod = module_from_spec(spec)
     spec.loader.exec_module(mod)
-    # In run_gate(), CE-02 top-level section collisions are blocking=True.
-    # Pre-existing LANE-K subsection collisions are surfaced as non-blocking drift findings
-    # here so existing clean-repo gate parity holds; standalone check_code_enforcement.py
-    # enforces both top-level and subsection collisions as blocking=True.
     for item in mod.check_ce02_lane_sections(root, subsection_blocking=True):
         findings.append(item)
     for item in mod.check_ce03_leaks(root, include_fixtures=include_fixtures):
@@ -911,11 +915,135 @@ def check_code_enforcement(root: Path, findings: list, include_fixtures: bool = 
         findings.append(item)
     for item in mod.check_ce06_producer_verifier_split(root):
         findings.append(item)
-    for item in mod.check_ce09_morphology(root, include_fixtures=include_fixtures):
+    for item in mod.check_ce15_no_tracked_bytecode(root):
         findings.append(item)
+    if (root / ".git").exists():
+        resolved_base = ce01_base
+        if not resolved_base:
+            probe = subprocess.run(
+                ["git", "-C", str(root), "rev-parse", "--verify", "HEAD~1"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            if probe.returncode == 0:
+                resolved_base = probe.stdout.strip()
+        if resolved_base:
+            for item in mod.check_ce01_diff(root, resolved_base, ce01_head):
+                findings.append(item)
+        elif unchecked is not None:
+            unchecked.append("CE-01 (single-commit root; no HEAD~1 and no --ce01-base)")
+    elif unchecked is not None:
+        unchecked.append("CE-01 (no .git directory)")
 
 
-def run_gate(root: Path, include_fixtures: bool = False) -> dict[str, Any]:
+def check_subprocesses(
+    root: Path,
+    findings: list,
+    max_orphaned: int = 17,
+    max_overridden: int = 8,
+) -> None:
+    """Run blocking subprocess gates: GATE-GRAPH, GATE-SSOT, GATE-INST, GATE-HEADLESS."""
+    graph_script = root / "graph" / "validate_graph.py"
+    storyline_json = root / "graph" / "storyline.json"
+    if graph_script.is_file() and storyline_json.is_file():
+        res = subprocess.run(
+            [sys.executable, str(graph_script), "--graph", str(storyline_json)],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode != 0:
+            msg = (res.stderr or res.stdout).strip().splitlines()
+            detail = msg[-1] if msg else f"exit code {res.returncode}"
+            findings.append(finding("GATE-GRAPH", "drift", graph_script, root, f"validate_graph failed (rc={res.returncode}): {detail}"))
+
+    ssot_script = root / "sim" / "dormant_thread_ssot.py"
+    if ssot_script.is_file():
+        res = subprocess.run(
+            [sys.executable, str(ssot_script)],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode != 0:
+            msg = (res.stderr or res.stdout).strip().splitlines()
+            detail = msg[-1] if msg else f"exit code {res.returncode}"
+            findings.append(finding("GATE-SSOT", "drift", ssot_script, root, f"dormant_thread_ssot failed (rc={res.returncode}): {detail}"))
+
+    inst_script = root / "tools" / "instance_check.py"
+    if inst_script.is_file() and (root / "docs" / "instances").is_dir():
+        res = subprocess.run(
+            [
+                sys.executable,
+                str(inst_script),
+                "--check",
+                "--root",
+                str(root),
+                "--max-orphaned",
+                str(max_orphaned),
+                "--max-overridden",
+                str(max_overridden),
+            ],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode != 0:
+            msg = [ln.strip() for ln in (res.stdout + "\n" + res.stderr).splitlines() if ln.strip()]
+            detail = "; ".join(msg[-3:]) if msg else f"exit code {res.returncode}"
+            findings.append(finding("GATE-INST", "drift", inst_script, root, f"instance_check failed (rc={res.returncode}): {detail}"))
+
+    headless_script = root / "tools" / "gate" / "run_all_headless_checks.py"
+    if headless_script.is_file():
+        res = subprocess.run(
+            [sys.executable, str(headless_script)],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode != 0:
+            emitted = False
+            try:
+                payload = json.loads(res.stdout)
+                for row in payload.get("results", []):
+                    if row.get("exit_code", 0) != 0 or row.get("status") == "FAIL":
+                        findings.append(
+                            finding(
+                                "GATE-HEADLESS",
+                                "drift",
+                                headless_script,
+                                root,
+                                f"headless check failed: {row.get('check')} (rc={row.get('exit_code')})",
+                            )
+                        )
+                        emitted = True
+            except Exception:
+                pass
+            if not emitted:
+                findings.append(
+                    finding(
+                        "GATE-HEADLESS",
+                        "drift",
+                        headless_script,
+                        root,
+                        f"run_all_headless_checks failed (rc={res.returncode})",
+                    )
+                )
+
+
+def run_gate(
+    root: Path,
+    include_fixtures: bool = False,
+    ce01_base: str | None = None,
+    ce01_head: str = "HEAD",
+    max_orphaned: int = 17,
+    max_overridden: int = 8,
+) -> dict[str, Any]:
     root = root.resolve()
     findings: list[dict[str, Any]] = []
     unchecked: list[str] = []
@@ -940,7 +1068,15 @@ def run_gate(root: Path, include_fixtures: bool = False) -> dict[str, Any]:
     check_l36(root, findings)
     check_l37(root, findings)
     check_l38(root, findings)
-    check_code_enforcement(root, findings, include_fixtures=include_fixtures)
+    check_code_enforcement(
+        root,
+        findings,
+        include_fixtures=include_fixtures,
+        unchecked=unchecked,
+        ce01_base=ce01_base,
+        ce01_head=ce01_head,
+    )
+    check_subprocesses(root, findings, max_orphaned=max_orphaned, max_overridden=max_overridden)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
     return {
         "gate_version": VERSION,
@@ -957,8 +1093,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--include-fixtures", action="store_true", help="Include negative fixtures under tests/fixtures in L-03S and L-16S scans")
+    parser.add_argument("--ce01-base", default=None, help="Base git ref for CE-01 diff check")
+    parser.add_argument("--ce01-head", default="HEAD", help="Head git ref for CE-01 diff check")
+    parser.add_argument("--max-orphaned", type=int, default=17, help="Max allowed orphaned instance entries (GATE-INST ratchet)")
+    parser.add_argument("--max-overridden", type=int, default=8, help="Max allowed overridden instance entries (GATE-INST ratchet)")
     args = parser.parse_args(argv)
-    result = run_gate(args.root, include_fixtures=args.include_fixtures)
+    result = run_gate(
+        args.root,
+        include_fixtures=args.include_fixtures,
+        ce01_base=args.ce01_base,
+        ce01_head=args.ce01_head,
+        max_orphaned=args.max_orphaned,
+        max_overridden=args.max_overridden,
+    )
     if args.json:
         print(json.dumps(result, indent=2, sort_keys=True))
     else:

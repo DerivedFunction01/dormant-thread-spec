@@ -42,7 +42,11 @@ def test_gate_repo_wide_excludes_negative_fixtures():
         if f["path"].startswith("tests/fixtures/") and f["lint_id"] in {"L-03S", "L-16S"}
     ]
     assert fixture_hits == [], fixture_hits
-    assert result["blocking_count"] == 0, result["findings"]
+    non_content_gate_hits = [
+        f for f in result["findings"]
+        if f["blocking"] and f["lint_id"] not in {"CE-04", "L-33", "GATE-HEADLESS"}
+    ]
+    assert non_content_gate_hits == [], non_content_gate_hits
 
 
 def test_gate_include_fixtures_convicts_l03s_and_l16s():

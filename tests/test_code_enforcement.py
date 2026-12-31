@@ -135,7 +135,7 @@ def test_ce01_accepts_substantive_lane_delta_with_flip(tmp_path: Path):
     repo = _init_repo(tmp_path)
     base = _git(repo, "rev-parse", "HEAD")
     lane = repo / "docs" / "lanes" / "LANE-A-TEST.md"
-    lane.write_text(lane.read_text(encoding="utf-8") + "Added concrete spec.\n", encoding="utf-8")
+    lane.write_text(lane.read_text(encoding="utf-8") + "Added concrete specification details for T-01.\n", encoding="utf-8")
     rows = [
         {"id": "T-01", "state": "implemented_unverified", "title": "First ticket"},
         {"id": "T-02", "state": "todo", "title": "Second ticket"},

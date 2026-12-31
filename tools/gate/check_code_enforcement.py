@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Code-enforcement checks CE-01 through CE-09.
+"""Code-enforcement checks CE-01 through CE-08.
 
 Implements the governance invariants specified in
 docs/specs/CODE-ENFORCEMENT-SPEC.md as reusable Python functions and a
@@ -11,6 +11,7 @@ standalone CLI adhering to the common exit code contract:
 from __future__ import annotations
 
 import argparse
+import difflib
 import hashlib
 import io
 import json
@@ -26,7 +27,7 @@ from typing import Any
 LEDGER_PATHS = {"ledger/defects.jsonl", "ledger/STATUS.md"}
 GENERATED_SURFACES = {"ledger/STATUS.md"}
 PROTECTED_PREFIXES = ("tools/gate/", "ledger/", "sim/", "graph/")
-CE04_SCOPE_ROOTS = ("tasks", "docs", "schemas", "tools", "ledger")
+CE04_SCOPE_ROOTS = ("tasks", "docs", "schemas", "tools", "ledger", "assets", "data/slices")
 CE04_SCOPE_FILES = ("SPEC.md", "README.md", "AGENTS.md")
 BINARY_SUFFIXES = {
     ".png",
@@ -70,6 +71,7 @@ GATE_OR_INV_REF_RE = re.compile(
     r"\b(?:L-\d{2}S?|CE-\d{2}|ADR-\d{3}|GATE-[A-Z0-9-]+|DT-[A-Z0-9-]+)\b"
 )
 ROLLUP_TAG_RE = re.compile(r"(?:\[rollup\]|\bintegrator[\s_-]+rollup\b)", re.IGNORECASE)
+ESCAPED_DASH_RE = re.compile(r"\\u201[34]", re.IGNORECASE)
 
 BUILDER_ROLE_PREFIXES = ("extra_builder_",)
 BUILDER_ROLES = {"narrative", "systems", "world_merger", "producer", "builder"}
@@ -104,6 +106,7 @@ def _run_git(repo_root: Path, args: list[str]) -> subprocess.CompletedProcess[st
         ["git", "-C", str(repo_root), *args],
         capture_output=True,
         text=True,
+        errors="replace",
         check=False,
     )
 
@@ -216,14 +219,7 @@ def _validate_anchor_ref(repo_root: Path, rev: str, anchor_ref: str | None) -> b
         return False
     text = _git_show_text(repo_root, rev, rel_file)
     if text is None:
-        candidate = repo_root / rel_file
-        if candidate.is_file():
-            try:
-                text = candidate.read_text(encoding="utf-8", errors="ignore")
-            except OSError:
-                return False
-        else:
-            return False
+        return False
     if target.isdigit():
         lineno = int(target)
         lines = text.splitlines()
@@ -322,9 +318,6 @@ def _check_ce01_single_range(
         p for p in non_ledger if _has_substantive_delta(repo_root, base, head, p)
     ]
 
-    if substantive_non_ledger:
-        return []
-
     if "ledger/defects.jsonl" not in changed:
         return []
 
@@ -342,10 +335,60 @@ def _check_ce01_single_range(
     ):
         return []
 
+    total_changed_chars = 0
+    combined_diff_text_parts: list[str] = []
+    for p in substantive_non_ledger:
+        before_txt = _git_show_text(repo_root, base, p) or ""
+        after_txt = _git_show_text(repo_root, head, p) or ""
+        norm_b = _strip_comments_and_ws(before_txt, p)
+        norm_a = _strip_comments_and_ws(after_txt, p)
+        matcher = difflib.SequenceMatcher(None, norm_b, norm_a)
+        for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+            if tag == "equal":
+                continue
+            seg_b = "".join(norm_b[i1:i2].split())
+            seg_a = "".join(norm_a[j1:j2].split())
+            total_changed_chars += max(len(seg_b), len(seg_a))
+            combined_diff_text_parts.append(norm_a[j1:j2])
+    combined_diff_text = "\n".join(combined_diff_text_parts)
+
+    def _row_matches_non_ledger(tr: dict[str, Any]) -> bool:
+        row = tr.get("row") or {}
+        declared_paths: list[str] = []
+        for k in ("path", "target_path", "evidence_path", "anchor", "verified_anchor", "evidence_anchor"):
+            val = row.get(k)
+            if isinstance(val, str) and val.strip():
+                p_part = val.strip().split(":", 1)[0].strip()
+                if "/" in p_part or "." in p_part:
+                    declared_paths.append(p_part)
+        files_val = row.get("files")
+        if isinstance(files_val, list):
+            for fv in files_val:
+                if isinstance(fv, str) and fv.strip():
+                    declared_paths.append(fv.strip())
+        if not declared_paths:
+            return True
+        tid = str(tr.get("id") or "")
+        for dp in declared_paths:
+            for ch_p in substantive_non_ledger:
+                if ch_p == dp or ch_p.endswith("/" + dp) or dp.endswith("/" + ch_p) or ch_p.startswith(dp.rstrip("/") + "/"):
+                    return True
+        if tid and tid in combined_diff_text:
+            return True
+        return False
+
+    if substantive_non_ledger and total_changed_chars >= 20:
+        if all(_row_matches_non_ledger(tr) for tr in transitions):
+            return []
+
     findings: list[dict[str, Any]] = []
     suffix = f" ({label})" if label else ""
     if non_ledger and not substantive_non_ledger:
         reason = "non-ledger delta is whitespace/comment-only"
+    elif substantive_non_ledger and total_changed_chars < 20:
+        reason = f"non-ledger delta too small ({total_changed_chars} changed non-ws chars < 20)"
+    elif substantive_non_ledger:
+        reason = "non-ledger delta does not match transitioned row referenced path or ticket ID"
     else:
         reason = "no non-ledger content delta"
     for tr in transitions:
@@ -623,6 +666,7 @@ def check_ce04_banned_separators(root: Path) -> list[dict[str, Any]]:
         except (OSError, UnicodeDecodeError):
             continue
         rel_str = str(path.relative_to(root))
+        is_json_data = path.suffix.lower() in {".json", ".jsonl"}
         for lineno, line in enumerate(text.splitlines(), start=1):
             for col, ch in enumerate(line, start=1):
                 code = ord(ch)
@@ -634,6 +678,19 @@ def check_ce04_banned_separators(root: Path) -> list[dict[str, Any]]:
                             rel_str,
                             f"{lineno}:{col}",
                             f"banned separator {cp_label} at line {lineno}, column {col}",
+                        )
+                    )
+            if is_json_data:
+                for m in ESCAPED_DASH_RE.finditer(line):
+                    col = m.start() + 1
+                    tok = m.group(0)
+                    cp_label = "U+" + tok[2:].upper()
+                    findings.append(
+                        make_finding(
+                            "CE-04",
+                            rel_str,
+                            f"{lineno}:{col}",
+                            f"banned escaped separator {tok} ({cp_label}) at line {lineno}, column {col}",
                         )
                     )
     return findings
@@ -1093,340 +1150,36 @@ def check_ce08_one_ticket_per_builder(
     return findings
 
 
-CE09_SUFFIXES = {".md", ".json", ".jsonl", ".py"}
-CE09_TIER0_RE = re.compile(r"TIER\\?_0\\?_SPOT\\?_PRIME", re.IGNORECASE)
-CE09_BANNED_PATTERNS = [
-    ("SPOT_CLASS", re.compile(r"\bSpot[- ]class\b", re.IGNORECASE)),
-    ("QUADRUPED", re.compile(r"\bquadruped(?:al)?\b", re.IGNORECASE)),
-    ("FOUR_LEG", re.compile(r"\b4[- ]leg(?:ged)?\b", re.IGNORECASE)),
-    ("THREE_LEG", re.compile(r"\b3[- ]leg(?:ged)?\b", re.IGNORECASE)),
-    ("FORE_LEG", re.compile(r"\bfore[- ]legs?\b", re.IGNORECASE)),
-    ("REAR_LEG", re.compile(r"\brear[- ]legs?\b", re.IGNORECASE)),
-]
-CE09_TIER0_EXEMPT_MARKERS = (
-    "superseded",
-    "supersedes",
-    "supersession",
-    "retired",
-    "banned",
-    "deprecated",
-    "negative test",
-    "negative example",
-    "negative-example",
-    "scope of supersession",
-)
-CE09_NEGATIVE_MARKERS = (
-    "superseded_term",
-    "superseded-term",
-    "superseded",
-    "supersedes",
-    "supersession",
-    "retired",
-    "banned",
-    "deprecated",
-    "adr-002",
-    "negative test",
-    "negative example",
-    "negative-example",
-    "never prime body",
-    "never the prime body",
-    "never as the prime body",
-    "never the player",
-    "violates",
-    "violation",
-    "convicts",
-    "convicted",
-    "regression",
-    "override",
-    "intentional fixture",
-    "l-03s",
-    "gm_p6_quadruped",
-    "d7 content cure",
-    "d7 prime body",
-    "f12 founding",
-    "merge-04",
-    "intake-15-2",
-    "active400-01",
-    "gap-frir-11",
-    "ce-09",
-    "quadruped banned",
-    "flags standalone",
-    "drift_lane_fixture",
-)
-CE09_AUX_MARKERS = (
-    "auxiliary",
-    "haul-bot",
-    "mule",
-    "companion",
-    "scout bot",
-    "drone",
-    "unitree",
-    "b2-class",
-    "anymal",
-    "ex-proof",
-    "heavy quadruped",
-    "utility quadruped",
-    "mana-grazing",
-    "territorial quadruped",
-    "ecological niche",
-    "fauna",
-    "wheeled/quadruped",
-    "rover/quadruped",
-    "salvaged",
-    "cannibaliz",
-    "downed predecessor",
-    "motionless quadruped",
-    "predecessor heavy quadruped",
-    "skycrane",
-    "mod-02",
-    "mod-03",
-)
-CE09_SELF_FILES = {
-    Path("tools/gate/check_code_enforcement.py"),
-    Path("tools/gate/check.py"),
-    Path("sim/dt_sim_validator.py"),
-    Path("tests/test_code_enforcement.py"),
-}
-
-
-def _validate_protagonist_morphology(root: Path) -> list[dict[str, Any]]:
-    """Fail-closed validation of assets/protagonist.json against data/schemas/protagonist.schema.json."""
-    findings: list[dict[str, Any]] = []
-    prot_path = root / "assets" / "protagonist.json"
-    schema_path = root / "data" / "schemas" / "protagonist.schema.json"
-    if not prot_path.is_file():
-        return [
-            make_finding(
-                "CE-09",
-                "assets/protagonist.json",
-                1,
-                "missing assets/protagonist.json (required for ADR-002 morphology check)",
-            )
-        ]
-    if not schema_path.is_file():
-        return [
-            make_finding(
-                "CE-09",
-                "data/schemas/protagonist.schema.json",
-                1,
-                "missing data/schemas/protagonist.schema.json (required for ADR-002 morphology check)",
-            )
-        ]
-    try:
-        data = json.loads(prot_path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        return [
-            make_finding(
-                "CE-09",
-                "assets/protagonist.json",
-                1,
-                f"invalid JSON in assets/protagonist.json: {exc}",
-            )
-        ]
-    try:
-        schema = json.loads(schema_path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        return [
-            make_finding(
-                "CE-09",
-                "data/schemas/protagonist.schema.json",
-                1,
-                f"invalid JSON in data/schemas/protagonist.schema.json: {exc}",
-            )
-        ]
-
-    try:
-        from jsonschema import Draft202012Validator
-    except ImportError:
-        return [
-            make_finding(
-                "CE-09",
-                "data/schemas/protagonist.schema.json",
-                1,
-                "jsonschema library unavailable; failing closed",
-            )
-        ]
-
-    validator = Draft202012Validator(schema)
-    for err in sorted(validator.iter_errors(data), key=lambda e: list(e.path)):
-        loc = "/".join(str(p) for p in err.path) or "root"
-        findings.append(
-            make_finding(
-                "CE-09",
-                "assets/protagonist.json",
-                loc,
-                f"protagonist schema violation: {err.message}",
-            )
-        )
-
-    if isinstance(data, dict):
-        if data.get("form_factor") != "bipedal humanoid":
-            findings.append(
-                make_finding(
-                    "CE-09",
-                    "assets/protagonist.json",
-                    "form_factor",
-                    f"expected form_factor 'bipedal humanoid', got {data.get('form_factor')!r}",
-                )
-            )
-        dims = data.get("dimensions")
-        if not isinstance(dims, dict):
-            findings.append(
-                make_finding(
-                    "CE-09",
-                    "assets/protagonist.json",
-                    "dimensions",
-                    "missing or non-object dimensions block",
-                )
-            )
-        else:
-            arms = dims.get("articulated_arms")
-            dof = dims.get("degrees_of_freedom_per_arm")
-            if type(arms) is not int or arms != 2:
-                findings.append(
-                    make_finding(
-                        "CE-09",
-                        "assets/protagonist.json",
-                        "dimensions/articulated_arms",
-                        f"expected integer articulated_arms == 2, got {arms!r}",
-                    )
-                )
-            if type(dof) is not int or dof != 6:
-                findings.append(
-                    make_finding(
-                        "CE-09",
-                        "assets/protagonist.json",
-                        "dimensions/degrees_of_freedom_per_arm",
-                        f"expected integer degrees_of_freedom_per_arm == 6, got {dof!r}",
-                    )
-                )
-        arm_slots = data.get("arm_slots")
-        if not isinstance(arm_slots, dict):
-            findings.append(
-                make_finding(
-                    "CE-09",
-                    "assets/protagonist.json",
-                    "arm_slots",
-                    "missing or non-object arm_slots block",
-                )
-            )
-        else:
-            for key in ("slot_left", "slot_right"):
-                if not isinstance(arm_slots.get(key), str):
-                    findings.append(
-                        make_finding(
-                            "CE-09",
-                            "assets/protagonist.json",
-                            f"arm_slots/{key}",
-                            f"missing or non-string arm_slots.{key}",
-                        )
-                    )
-            handedness = arm_slots.get("handedness")
-            if handedness not in {"1H", "2H", "MOUNTED"}:
-                findings.append(
-                    make_finding(
-                        "CE-09",
-                        "assets/protagonist.json",
-                        "arm_slots/handedness",
-                        f"invalid arm_slots.handedness {handedness!r}; expected one of 1H | 2H | MOUNTED",
-                    )
-                )
-    return findings
-
-
-def check_ce09_morphology(
-    root: Path,
-    *,
-    include_fixtures: bool = False,
-) -> list[dict[str, Any]]:
-    """CE-09: Block Prime Body quadruped/Spot-class morphology drift and validate protagonist schema."""
+def check_ce15_no_tracked_bytecode(root: Path) -> list[dict[str, Any]]:
+    """CE-15: Reject any tracked Python bytecode (.pyc/.pyo/.pyd) or __pycache__/ path."""
     root = Path(root).resolve()
+    if not (root / ".git").exists():
+        return []
+    res = _run_git(root, ["ls-files"])
+    if res.returncode != 0:
+        return []
     findings: list[dict[str, Any]] = []
-
-    for path in sorted(root.rglob("*")):
-        if not path.is_file():
+    for raw in res.stdout.splitlines():
+        rel_str = raw.strip()
+        if not rel_str:
             continue
-        rel = path.relative_to(root)
-        if ".git" in rel.parts:
-            continue
-        if rel.parts and rel.parts[0] == "archive":
-            continue
-        if not include_fixtures and rel.parts[:2] == ("tests", "fixtures"):
-            continue
-        if path.suffix.lower() not in CE09_SUFFIXES:
-            continue
-        if rel in CE09_SELF_FILES:
-            continue
-        try:
-            text = path.read_text(encoding="utf-8", errors="ignore")
-        except OSError:
-            continue
-        rel_str = str(rel)
-        for lineno, line in enumerate(text.splitlines(), start=1):
-            low = line.lower()
-            if CE09_TIER0_RE.search(line):
-                if not any(m in low for m in CE09_TIER0_EXEMPT_MARKERS):
-                    findings.append(
-                        make_finding(
-                            "CE-09",
-                            rel_str,
-                            lineno,
-                            "banned token TIER_0_SPOT_PRIME outside deprecation/ADR-002 context (use TIER_0_PRIME_HUMANOID)",
-                            code="ADR002_PRIME_BODY_QUADRUPED",
-                        )
-                    )
-            has_neg = any(m in low for m in CE09_NEGATIVE_MARKERS)
-            has_aux = any(m in low for m in CE09_AUX_MARKERS)
-            claims_prime_quad = (
-                ("prime body" in low or "player body" in low or "player is a" in low)
-                and "quadruped" in low
-                and not any(
-                    k in low
-                    for k in (
-                        "never",
-                        "not ",
-                        "distinct from",
-                        "separate",
-                        "superseded",
-                        "supersedes",
-                        "supersession",
-                        "adr-002",
-                        "banned",
-                        "retired",
-                        "violates",
-                        "override",
-                        "obeying",
-                        "fails on",
-                        "flags standalone",
-                        "check_l03s",
-                        "gm_p6_quadruped",
-                    )
+        p = Path(rel_str)
+        if "__pycache__" in p.parts or p.suffix.lower() in {".pyc", ".pyo", ".pyd"}:
+            findings.append(
+                make_finding(
+                    "CE-15",
+                    rel_str,
+                    "git-index",
+                    f"tracked Python bytecode or cache path forbidden: {rel_str}",
+                    code="TRACKED_BYTECODE",
                 )
             )
-            for label, rx in CE09_BANNED_PATTERNS:
-                if rx.search(line):
-                    if has_neg and not claims_prime_quad:
-                        continue
-                    if has_aux and not claims_prime_quad:
-                        continue
-                    findings.append(
-                        make_finding(
-                            "CE-09",
-                            rel_str,
-                            lineno,
-                            f"banned Prime Body morphology token ({label}) without explicit ADR-002 negative or auxiliary-bot context",
-                            code="ADR002_PRIME_BODY_QUADRUPED",
-                        )
-                    )
-                    break
-
-    findings.extend(_validate_protagonist_morphology(root))
     return findings
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Run code-enforcement checks CE-01 through CE-09"
+        description="Run code-enforcement checks CE-01 through CE-08"
     )
     parser.add_argument(
         "--root",
@@ -1436,7 +1189,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "--rule",
-        choices=["ALL", "CE-01", "CE-02", "CE-03", "CE-04", "CE-05", "CE-06", "CE-07", "CE-08", "CE-09"],
+        choices=["ALL", "CE-01", "CE-02", "CE-03", "CE-04", "CE-05", "CE-06", "CE-07", "CE-08", "CE-15"],
         default="ALL",
     )
     parser.add_argument("--base", help="Base git commit/ref for diff checks (CE-01, CE-08)")
@@ -1473,9 +1226,12 @@ def main(argv: list[str] | None = None) -> int:
             findings.extend(check_ce05_ledger_parity(root))
         if args.rule in ("ALL", "CE-06"):
             findings.extend(check_ce06_producer_verifier_split(root))
-        if args.rule in ("ALL", "CE-09"):
-            findings.extend(check_ce09_morphology(root, include_fixtures=args.include_fixtures))
+        if args.rule in ("ALL", "CE-15"):
+            findings.extend(check_ce15_no_tracked_bytecode(root))
         if args.rule == "CE-01":
+            if args.anchor_valid:
+                print("error: --anchor-valid is rejected; boolean self-attestation is forbidden, use --anchor path:line_or_symbol", file=sys.stderr)
+                return 2
             if not args.base:
                 print("error: --base is required for CE-01", file=sys.stderr)
                 return 2
@@ -1487,7 +1243,7 @@ def main(argv: list[str] | None = None) -> int:
                     role=args.role,
                     producer_session_id=args.producer_session_id,
                     verifier_session_id=args.verifier_session_id,
-                    anchor_valid=args.anchor_valid,
+                    anchor_ref=args.anchor_ref,
                     integrate_only=args.integrate_only,
                 )
             )

@@ -21,9 +21,9 @@ def main() -> int:
             out_deg[e["from"]] += 1
         if e["to"] in in_deg:
             in_deg[e["to"]] += 1
-        if e.get("return_ripple"):
+        if e.get("Return_Ripple"):
             return_ripples += 1
-        if e.get("irreversible_cost"):
+        if e.get("Irreversible_Cost"):
             irrev_costs += 1
     multi_in = sum(1 for nid, d in in_deg.items() if d >= 2)
     dead_non_end = [nid for nid, d in out_deg.items() if d == 0 and not nid.startswith("N-END-")]

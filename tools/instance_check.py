@@ -159,9 +159,15 @@ def main(argv: list[str] | None = None) -> int:
                         help="write nothing; exit 1 naming each stale view")
     parser.add_argument("--root", type=Path, default=ROOT,
                         help="repo root (defaults to this tool's repo)")
+    parser.add_argument("--max-orphaned", type=int, default=None,
+                        help="fail with exit 1 if total orphaned entries exceed this threshold")
+    parser.add_argument("--max-overridden", type=int, default=None,
+                        help="fail with exit 1 if total overridden entries exceed this threshold")
     args = parser.parse_args(argv)
     instance_root = args.root / "docs" / "instances"
     stale: list[str] = []
+    total_orphaned = 0
+    total_overridden = 0
     for spec_path in sorted(instance_root.glob("*.json")):
         if not is_spec(spec_path):
             continue
@@ -169,6 +175,8 @@ def main(argv: list[str] | None = None) -> int:
         counts = {s: 0 for s in STATES}
         for _, state, _ in rows:
             counts[state] += 1
+        total_orphaned += counts["orphaned"]
+        total_overridden += counts["overridden"]
         print(f"{spec_path.stem}: " + ", ".join(f"{counts[s]} {s}" for s in STATES))
         view_path = instance_root / f"{spec_path.stem}.extensions.md"
         rendered = render_view(spec_path.stem, rows)
@@ -178,11 +186,18 @@ def main(argv: list[str] | None = None) -> int:
                 stale.append(str(view_path.relative_to(args.root)))
         else:
             view_path.write_text(rendered, encoding="utf-8")
+    failed = False
     if args.check and stale:
         for name in stale:
             print(f"stale view: {name}")
-        return 1
-    return 0
+        failed = True
+    if args.max_orphaned is not None and total_orphaned > args.max_orphaned:
+        print(f"threshold exceeded: {total_orphaned} orphaned > max {args.max_orphaned}")
+        failed = True
+    if args.max_overridden is not None and total_overridden > args.max_overridden:
+        print(f"threshold exceeded: {total_overridden} overridden > max {args.max_overridden}")
+        failed = True
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

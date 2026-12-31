@@ -24,9 +24,9 @@ Shared identifiers dereferenced by name stand here, one row per name. The regist
 | `correction_loop_skill` | `skills/review/correction_loop/SKILL.md` |
 | `creative_narrative_critic_audit` | declared-absent: no home surface in this repo |
 | `creative_narrative_critic_checklist` | declared-absent: no home surface in this repo |
-| `creative_narrative_critic_skill` | declared-absent: no home surface in this repo |
+| `creative_narrative_critic_skill` | `skills/review/creative_narrative_critic/SKILL.md` |
 | `deadline_doc` | `archive/DORMANT-THREAD-DEADLINE-2026-12-28.md` |
-| `deterministic_scenario_walkthrough_skill` | declared-absent: no home surface in this repo |
+| `deterministic_scenario_walkthrough_skill` | `skills/design/deterministic_scenario_walkthrough/SKILL.md` |
 | `dormant_thread_root` | `repo root` |
 | `dormant_thread_ssot_py` | declared-absent: no home surface in this repo |
 | `dt_sim_validator_py` | declared-absent: no home surface in this repo |
@@ -45,7 +45,7 @@ Shared identifiers dereferenced by name stand here, one row per name. The regist
 | `meta_analysis_grading_integrity` | `skills/research/meta_analysis/grading-integrity.md` |
 | `meta_analysis_ruleset` | `skills/research/meta_analysis/SKILL.md` |
 | `meta_analysis_skill` | `skills/research/meta_analysis/SKILL.md` |
-| `narrative_architecture_skill` | declared-absent: no home surface in this repo |
+| `narrative_architecture_skill` | `skills/design/narrative_architecture/SKILL.md` |
 | `persona_runs_folder` | declared-absent: no home surface in this repo |
 | `pillar_breadth_audit_skill` | `skills/review/pillar_breadth_audit/SKILL.md` |
 | `readme_index` | `README.md` |
@@ -67,7 +67,7 @@ Shared identifiers dereferenced by name stand here, one row per name. The regist
 | `supervision_rules_md` | declared-absent: no home surface in this repo |
 | `sync_manifest_md` | declared-absent: no home surface in this repo |
 | `sync_state_json` | declared-absent: no home surface in this repo |
-| `systemic_balance_and_limits_skill` | declared-absent: no home surface in this repo |
+| `systemic_balance_and_limits_skill` | `skills/design/systemic_balance_and_limits/SKILL.md` |
 | `workspace_rules_and_bundles` | declared-absent: no home surface in this repo |
 | `PROP-CHK-04` | `docs/instances/regression_cases.json` |
 | `PROP-CHK-06` | `docs/instances/autonomous_improvement_loop.json` |

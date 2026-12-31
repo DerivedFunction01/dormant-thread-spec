@@ -1332,3 +1332,27 @@ Scope: Eliminates ghost-shell status for TOWN-01, TOWN-06, and TOWN-07 by establ
 - Appeals beyond local civic leads escalate to TOWN-02 (Guild City) quarterly circuit bench.
 - Zero runtime LLM dependency: fines and tax obligations resolve deterministically from integer tallies in macro_world_tick cycles.
 End of Section 27.
+
+
+## 28. Settlement Rumor & Local Economy Depth Specification (INTAKE-16-5)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open settlement-depth finding INTAKE-16-5 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 28.1 Finding Summary
+- Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
+- Ticket Class: unchallenged_dimension
+- Statement: No inter-town trade-route graph: no origin-destination pairings, transit durations, capacities, seasonal closures, or loss rates
+
+### 28.2 Deterministic Settlement Anchor Pool (TOWN-01 through TOWN-07)
+- TOWN-01 (Frontier Hamlet): timber-yard weather chatter, missing axe-head blame, and mule-track thaw estimates keyed to macro_world_tick mod 7.
+- TOWN-02 (Guild City): assay-weight disputes, smelter coal queue complaints, and circuit-bench docket rumors keyed to macro_world_tick mod 11.
+- TOWN-03 (Central Hub): caravan wheel-tax gripes, granary tally drift whispers, and cistern valve rotation updates keyed to macro_world_tick mod 13.
+- TOWN-04 (Bridge Town): scrap-yard salvage price rumors, toll-beam fatigue talk, and ration-sheet comparisons keyed to macro_world_tick mod 9.
+- TOWN-05 (Lower Lock): sluice-gate leak speculation, pole-boat draft warnings, and dry-season silt estimates keyed to macro_world_tick mod 10.
+- TOWN-06 (Salt-Marsh Crossing): brine-pan yield shifts, reed-cut boundary arguments, and fog-bell misfire accounts keyed to macro_world_tick mod 8.
+- TOWN-07 (Upper Ridge Post): scree-fall closures, relay-bell drift reports, and charcoal sack weight warnings keyed to macro_world_tick mod 6.
+
+### 28.3 Verification & Determinism
+- Every rumor or market variant resolves from integer indices and local settlement flags without free-form text generation at runtime.
+End of Section 28.

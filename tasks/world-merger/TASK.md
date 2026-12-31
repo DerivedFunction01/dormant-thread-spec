@@ -1,6 +1,5 @@
 Merge addenda and world tickets
 
-Status: paused
 Trigger: every 30 minutes
 Inputs: assets/classes.json; assets/dimensions/; assets/coverage/; assets/zones.jsonl; docs/identifiers.md
 Outputs: dimension registers in assets/dimensions/; coverage grids in assets/coverage/; merged findings in ledger/defects.jsonl

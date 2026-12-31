@@ -1,6 +1,5 @@
 Evolve Dormant Thread sim harness
 
-Status: paused
 Trigger: every 2 hours
 Inputs: sim/; tests/; docs/instances/regression_cases.json; tools/gate/check.py; docs/identifiers.md
 Outputs: sim checks in sim/ and tools/gate/; regression findings in ledger/defects.jsonl

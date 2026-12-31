@@ -2,45 +2,88 @@
   "generated_by": "tools/tasks_index.py",
   "tasks": [
     {
+      "folder": "builder-arbitrator",
+      "description": "Scale and assign the Dormant Thread extra builder pool",
+      "sha256": "99c6a8e019735d6d18f1c975822ef48f471114fdad6fa5a46eb3a6eef2426838"
+    },
+    {
+      "folder": "extra-builder-1",
+      "description": "Execute Dormant Thread overflow tickets as extra builder 1",
+      "sha256": "75e90567bb0a78827be6148ce0f140bb17ea32194e4f07fc9614b4d01ed1a09d"
+    },
+    {
+      "folder": "extra-builder-2",
+      "description": "Execute Dormant Thread overflow tickets as extra builder 2",
+      "sha256": "3f3c1769cb339536e26f851940f15fc69d4e0a5682b3c227c27f37875d2b1623"
+    },
+    {
+      "folder": "extra-builder-3",
+      "description": "Execute Dormant Thread overflow tickets as extra builder 3",
+      "sha256": "39697dec8ba55a7c53e9d34f44a3590bd195002e45ca12cce045a13eea7eee42"
+    },
+    {
+      "folder": "extra-builder-4",
+      "description": "Execute Dormant Thread overflow tickets as extra builder 4",
+      "sha256": "5ab9ecc9355489ff892cf3bc339e51853b13f2a681da96971616cb40f9d27b00"
+    },
+    {
+      "folder": "extra-builder-5",
+      "description": "Execute Dormant Thread overflow tickets as extra builder 5",
+      "sha256": "5b5a5c79d9683e2f51a5f3d4f96b46b0a688b8cb6b54a043ee814e375a43affe"
+    },
+    {
+      "folder": "extra-builder-6",
+      "description": "Execute Dormant Thread overflow tickets as extra builder 6",
+      "sha256": "f2682ec6d3eff674667c9abcba7cf2ec5e7b73644556c563fb10e9304fd1a162"
+    },
+    {
+      "folder": "extra-builder-7",
+      "description": "Execute Dormant Thread overflow tickets as extra builder 7",
+      "sha256": "2f34e3cd5d2d62b79d3999ade4d0b280418936cba4ee8ebbaac88abc1d0bdab9"
+    },
+    {
+      "folder": "extra-builder-8",
+      "description": "Execute Dormant Thread overflow tickets as extra builder 8",
+      "sha256": "d7ef75fee10f6d643745cd20864ff0dc6cb4b7464cb452d5b06fb8fa8cb8ecb2"
+    },
+    {
       "folder": "manager",
       "description": "Manage Dormant Thread dispatch board",
-      "status": "paused",
       "sha256": "47cbb054b03e3f8c0d69565658635d8e8cd26b92da1411c460c94e4d226afe0a"
+    },
+    {
+      "folder": "meta-audit",
+      "description": "Steer Dormant Thread dispatch against starvation and aged blockers",
+      "sha256": "15f8df706de213e76b612de2db85d2755ec1e7c39648dbbaf758f80f80c6af22"
     },
     {
       "folder": "narrative",
       "description": "Execute Dormant Thread narrative tickets",
-      "status": "paused",
       "sha256": "da5b315125c103096dc6c4d423aefbe41a60a8f485855161a5754b525d029831"
     },
     {
       "folder": "playthrough",
       "description": "Run Dormant Thread simulated playthrough",
-      "status": "paused",
       "sha256": "6e47a83678aadcc3fa4b29f54d11db1b165cd32a74e5cd1eecd34a3c10c2368d"
     },
     {
       "folder": "sim-harness",
       "description": "Evolve Dormant Thread sim harness",
-      "status": "paused",
       "sha256": "5bbc66235d116835d6d71947058e6f40a9cd28779258e5c1e9ee6c78327137a9"
     },
     {
       "folder": "systems",
       "description": "Execute Dormant Thread systems tickets",
-      "status": "paused",
       "sha256": "973403224378801770e26a2b54a55f404b54f5f11adf49f34072fb6e3b2d8e93"
     },
     {
       "folder": "verifier",
       "description": "Verify Dormant Thread tickets independently",
-      "status": "paused",
       "sha256": "0abc85ddea1d8177b40ee4e3b6bfb7b9a3891085102a730e6002682765a38f51"
     },
     {
       "folder": "world-merger",
       "description": "Merge addenda and world tickets",
-      "status": "paused",
       "sha256": "370b019db155f483241044cdbabc0e68eaed3d43641dc9ffb19535c5fc31b6e8"
     }
   ]

@@ -1,6 +1,5 @@
 Execute Dormant Thread systems tickets
 
-Status: paused
 Trigger: every 30 minutes
 Inputs: assets/; docs/canonical-form.md; docs/instances/; data/schemas/; sim/dormant_thread_ssot.py; docs/identifiers.md
 Outputs: corrected canonical files in assets/, docs/, and data/; findings in ledger/defects.jsonl

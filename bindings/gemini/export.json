@@ -5,7 +5,6 @@
     {
       "task_folder": "manager",
       "description": "Manage Dormant Thread dispatch board",
-      "status": "paused",
       "trigger": "every hour",
       "inputs": "ledger/defects.jsonl through ledger/ledger.py; assets/seeds.json; assets/classes.json; docs/identifiers.md; loop/config.json; checklists/founding-gate.md",
       "outputs": "dispatch and round records in ledger/; regenerated ledger/STATUS.md and exports/",
@@ -27,7 +26,6 @@
     {
       "task_folder": "narrative",
       "description": "Execute Dormant Thread narrative tickets",
-      "status": "paused",
       "trigger": "every 30 minutes",
       "inputs": "assets/seeds.json; assets/classes.json; docs/lanes/; graph/storyline.json; data/slices/; docs/identifiers.md",
       "outputs": "narrative content in docs/lanes/, graph/storyline.json, and data/slices/; findings in ledger/defects.jsonl",
@@ -50,7 +48,6 @@
     {
       "task_folder": "playthrough",
       "description": "Run Dormant Thread simulated playthrough",
-      "status": "paused",
       "trigger": "every 2 hours",
       "inputs": "graph/storyline.json; data/slices/; sim/dormant_thread_ssot.py; sim/dt_sim_validator.py; docs/identifiers.md",
       "outputs": "playthrough findings in ledger/defects.jsonl",
@@ -72,7 +69,6 @@
     {
       "task_folder": "sim-harness",
       "description": "Evolve Dormant Thread sim harness",
-      "status": "paused",
       "trigger": "every 2 hours",
       "inputs": "sim/; tests/; docs/instances/regression_cases.json; tools/gate/check.py; docs/identifiers.md",
       "outputs": "sim checks in sim/ and tools/gate/; regression findings in ledger/defects.jsonl",
@@ -94,7 +90,6 @@
     {
       "task_folder": "systems",
       "description": "Execute Dormant Thread systems tickets",
-      "status": "paused",
       "trigger": "every 30 minutes",
       "inputs": "assets/; docs/canonical-form.md; docs/instances/; data/schemas/; sim/dormant_thread_ssot.py; docs/identifiers.md",
       "outputs": "corrected canonical files in assets/, docs/, and data/; findings in ledger/defects.jsonl",
@@ -117,7 +112,6 @@
     {
       "task_folder": "verifier",
       "description": "Verify Dormant Thread tickets independently",
-      "status": "paused",
       "trigger": "every 2 hours",
       "inputs": "producer output across assets/, docs/, data/, graph/, and sim/; checklists/completeness-map.md; docs/identifiers.md",
       "outputs": "verdict records and findings in ledger/defects.jsonl",
@@ -139,7 +133,6 @@
     {
       "task_folder": "world-merger",
       "description": "Merge addenda and world tickets",
-      "status": "paused",
       "trigger": "every 30 minutes",
       "inputs": "assets/classes.json; assets/dimensions/; assets/coverage/; assets/zones.jsonl; docs/identifiers.md",
       "outputs": "dimension registers in assets/dimensions/; coverage grids in assets/coverage/; merged findings in ledger/defects.jsonl",

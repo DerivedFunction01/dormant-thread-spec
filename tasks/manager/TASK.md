@@ -1,6 +1,5 @@
 Manage Dormant Thread dispatch board
 
-Status: paused
 Trigger: every hour
 Inputs: ledger/defects.jsonl through ledger/ledger.py; assets/seeds.json; assets/classes.json; docs/identifiers.md; loop/config.json; checklists/founding-gate.md
 Outputs: dispatch and round records in ledger/; regenerated ledger/STATUS.md and exports/

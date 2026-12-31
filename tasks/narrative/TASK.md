@@ -1,6 +1,5 @@
 Execute Dormant Thread narrative tickets
 
-Status: paused
 Trigger: every 30 minutes
 Inputs: assets/seeds.json; assets/classes.json; docs/lanes/; graph/storyline.json; data/slices/; docs/identifiers.md
 Outputs: narrative content in docs/lanes/, graph/storyline.json, and data/slices/; findings in ledger/defects.jsonl

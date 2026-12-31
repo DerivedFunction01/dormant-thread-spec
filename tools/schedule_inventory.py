@@ -103,7 +103,7 @@ def render_inventory(
         "# Schedule Inventory",
         "",
         "Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). "
-        "Pause state is authoritative in this inventory: all 7 Dormant Thread schedules remain **PAUSED** "
+        "Pause state is authoritative in this inventory: all Dormant Thread schedules remain **PAUSED** "
         "awaiting owner sign-off.",
         "",
         f"Input fingerprint: {fingerprint}",

@@ -69,6 +69,53 @@
     "sim_harness": {
       "cadence": "every_2h_at_32",
       "layer": "generation_execution"
+    },
+    "meta_audit": {
+      "cadence": "every_2h",
+      "layer": "review_coordination"
+    },
+    "builder_arbitrator": {
+      "cadence": "every_4h",
+      "layer": "review_coordination",
+      "bounds": {
+        "t_target_h": 24.0,
+        "min_builder_floor": 3,
+        "max_builder_cap": 14,
+        "min_schedule_floor": 8,
+        "max_scale_step_per_tick": 2
+      }
+    },
+    "extra_builder_1": {
+      "cadence": "every_1h",
+      "layer": "generation_execution"
+    },
+    "extra_builder_2": {
+      "cadence": "every_1h",
+      "layer": "generation_execution"
+    },
+    "extra_builder_3": {
+      "cadence": "every_1h",
+      "layer": "generation_execution"
+    },
+    "extra_builder_4": {
+      "cadence": "every_1h",
+      "layer": "generation_execution"
+    },
+    "extra_builder_5": {
+      "cadence": "every_1h",
+      "layer": "generation_execution"
+    },
+    "extra_builder_6": {
+      "cadence": "every_1h",
+      "layer": "generation_execution"
+    },
+    "extra_builder_7": {
+      "cadence": "every_1h",
+      "layer": "generation_execution"
+    },
+    "extra_builder_8": {
+      "cadence": "every_1h",
+      "layer": "generation_execution"
     }
   },
   "balance": {

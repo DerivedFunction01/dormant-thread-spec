@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [01] (founding_reason resource site, size_tier camp): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=resource site_size_tier=camp.",
+      "contradiction": "PROP-LORE-01 break [01] (founding_reason resource site, size_tier camp): one cracked seal tag or damp bootprint breaks the founding_reason=resource site_size_tier=camp routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [01] (founding_reason resource site, size_tier camp): local trade shorthand tied to founding_reason=resource site_size_tier=camp uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [02] (founding_reason crossing, size_tier camp): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=crossing_size_tier=camp.",
+      "contradiction": "PROP-LORE-01 break [02] (founding_reason crossing, size_tier camp): one cracked seal tag or damp bootprint breaks the founding_reason=crossing_size_tier=camp routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [02] (founding_reason crossing, size_tier camp): local trade shorthand tied to founding_reason=crossing_size_tier=camp uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [03] (founding_reason refuge, size_tier camp): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=refuge_size_tier=camp.",
+      "contradiction": "PROP-LORE-01 break [03] (founding_reason refuge, size_tier camp): one cracked seal tag or damp bootprint breaks the founding_reason=refuge_size_tier=camp routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [03] (founding_reason refuge, size_tier camp): local trade shorthand tied to founding_reason=refuge_size_tier=camp uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [04] (founding_reason trade post, size_tier camp): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=trade post_size_tier=camp.",
+      "contradiction": "PROP-LORE-01 break [04] (founding_reason trade post, size_tier camp): one cracked seal tag or damp bootprint breaks the founding_reason=trade post_size_tier=camp routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [04] (founding_reason trade post, size_tier camp): local trade shorthand tied to founding_reason=trade post_size_tier=camp uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -44,7 +56,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [05] (founding_reason garrison, size_tier camp): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=garrison_size_tier=camp.",
+      "contradiction": "PROP-LORE-01 break [05] (founding_reason garrison, size_tier camp): one cracked seal tag or damp bootprint breaks the founding_reason=garrison_size_tier=camp routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [05] (founding_reason garrison, size_tier camp): local trade shorthand tied to founding_reason=garrison_size_tier=camp uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -53,7 +68,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [06] (founding_reason exile, size_tier camp): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=exile_size_tier=camp.",
+      "contradiction": "PROP-LORE-01 break [06] (founding_reason exile, size_tier camp): one cracked seal tag or damp bootprint breaks the founding_reason=exile_size_tier=camp routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [06] (founding_reason exile, size_tier camp): local trade shorthand tied to founding_reason=exile_size_tier=camp uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -62,7 +80,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [07] (founding_reason resource site, size_tier hamlet): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=resource site_size_tier=hamlet.",
+      "contradiction": "PROP-LORE-01 break [07] (founding_reason resource site, size_tier hamlet): one cracked seal tag or damp bootprint breaks the founding_reason=resource site_size_tier=hamlet routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [07] (founding_reason resource site, size_tier hamlet): local trade shorthand tied to founding_reason=resource site_size_tier=hamlet uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -71,7 +92,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [08] (founding_reason crossing, size_tier hamlet): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=crossing_size_tier=hamlet.",
+      "contradiction": "PROP-LORE-01 break [08] (founding_reason crossing, size_tier hamlet): one cracked seal tag or damp bootprint breaks the founding_reason=crossing_size_tier=hamlet routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [08] (founding_reason crossing, size_tier hamlet): local trade shorthand tied to founding_reason=crossing_size_tier=hamlet uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -80,7 +104,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [09] (founding_reason refuge, size_tier hamlet): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=refuge_size_tier=hamlet.",
+      "contradiction": "PROP-LORE-01 break [09] (founding_reason refuge, size_tier hamlet): one cracked seal tag or damp bootprint breaks the founding_reason=refuge_size_tier=hamlet routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [09] (founding_reason refuge, size_tier hamlet): local trade shorthand tied to founding_reason=refuge_size_tier=hamlet uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -89,7 +116,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [10] (founding_reason trade post, size_tier hamlet): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=trade post_size_tier=hamlet.",
+      "contradiction": "PROP-LORE-01 break [10] (founding_reason trade post, size_tier hamlet): one cracked seal tag or damp bootprint breaks the founding_reason=trade post_size_tier=hamlet routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [10] (founding_reason trade post, size_tier hamlet): local trade shorthand tied to founding_reason=trade post_size_tier=hamlet uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -98,7 +128,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [11] (founding_reason garrison, size_tier hamlet): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=garrison_size_tier=hamlet.",
+      "contradiction": "PROP-LORE-01 break [11] (founding_reason garrison, size_tier hamlet): one cracked seal tag or damp bootprint breaks the founding_reason=garrison_size_tier=hamlet routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [11] (founding_reason garrison, size_tier hamlet): local trade shorthand tied to founding_reason=garrison_size_tier=hamlet uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -107,7 +140,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [12] (founding_reason exile, size_tier hamlet): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=exile_size_tier=hamlet.",
+      "contradiction": "PROP-LORE-01 break [12] (founding_reason exile, size_tier hamlet): one cracked seal tag or damp bootprint breaks the founding_reason=exile_size_tier=hamlet routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [12] (founding_reason exile, size_tier hamlet): local trade shorthand tied to founding_reason=exile_size_tier=hamlet uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -116,7 +152,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [13] (founding_reason resource site, size_tier village): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=resource site_size_tier=village.",
+      "contradiction": "PROP-LORE-01 break [13] (founding_reason resource site, size_tier village): one cracked seal tag or damp bootprint breaks the founding_reason=resource site_size_tier=village routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [13] (founding_reason resource site, size_tier village): local trade shorthand tied to founding_reason=resource site_size_tier=village uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -125,7 +164,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [14] (founding_reason crossing, size_tier village): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=crossing_size_tier=village.",
+      "contradiction": "PROP-LORE-01 break [14] (founding_reason crossing, size_tier village): one cracked seal tag or damp bootprint breaks the founding_reason=crossing_size_tier=village routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [14] (founding_reason crossing, size_tier village): local trade shorthand tied to founding_reason=crossing_size_tier=village uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -134,7 +176,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [15] (founding_reason refuge, size_tier village): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=refuge_size_tier=village.",
+      "contradiction": "PROP-LORE-01 break [15] (founding_reason refuge, size_tier village): one cracked seal tag or damp bootprint breaks the founding_reason=refuge_size_tier=village routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [15] (founding_reason refuge, size_tier village): local trade shorthand tied to founding_reason=refuge_size_tier=village uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -143,7 +188,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [16] (founding_reason trade post, size_tier village): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=trade post_size_tier=village.",
+      "contradiction": "PROP-LORE-01 break [16] (founding_reason trade post, size_tier village): one cracked seal tag or damp bootprint breaks the founding_reason=trade post_size_tier=village routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [16] (founding_reason trade post, size_tier village): local trade shorthand tied to founding_reason=trade post_size_tier=village uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -152,7 +200,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [17] (founding_reason garrison, size_tier village): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=garrison_size_tier=village.",
+      "contradiction": "PROP-LORE-01 break [17] (founding_reason garrison, size_tier village): one cracked seal tag or damp bootprint breaks the founding_reason=garrison_size_tier=village routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [17] (founding_reason garrison, size_tier village): local trade shorthand tied to founding_reason=garrison_size_tier=village uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -161,7 +212,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [18] (founding_reason exile, size_tier village): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=exile_size_tier=village.",
+      "contradiction": "PROP-LORE-01 break [18] (founding_reason exile, size_tier village): one cracked seal tag or damp bootprint breaks the founding_reason=exile_size_tier=village routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [18] (founding_reason exile, size_tier village): local trade shorthand tied to founding_reason=exile_size_tier=village uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -170,7 +224,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [19] (founding_reason resource site, size_tier town): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=resource site_size_tier=town.",
+      "contradiction": "PROP-LORE-01 break [19] (founding_reason resource site, size_tier town): one cracked seal tag or damp bootprint breaks the founding_reason=resource site_size_tier=town routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [19] (founding_reason resource site, size_tier town): local trade shorthand tied to founding_reason=resource site_size_tier=town uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -179,7 +236,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [20] (founding_reason crossing, size_tier town): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=crossing_size_tier=town.",
+      "contradiction": "PROP-LORE-01 break [20] (founding_reason crossing, size_tier town): one cracked seal tag or damp bootprint breaks the founding_reason=crossing_size_tier=town routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [20] (founding_reason crossing, size_tier town): local trade shorthand tied to founding_reason=crossing_size_tier=town uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -188,7 +248,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [21] (founding_reason refuge, size_tier town): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=refuge_size_tier=town.",
+      "contradiction": "PROP-LORE-01 break [21] (founding_reason refuge, size_tier town): one cracked seal tag or damp bootprint breaks the founding_reason=refuge_size_tier=town routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [21] (founding_reason refuge, size_tier town): local trade shorthand tied to founding_reason=refuge_size_tier=town uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -197,7 +260,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [22] (founding_reason trade post, size_tier town): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=trade post_size_tier=town.",
+      "contradiction": "PROP-LORE-01 break [22] (founding_reason trade post, size_tier town): one cracked seal tag or damp bootprint breaks the founding_reason=trade post_size_tier=town routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [22] (founding_reason trade post, size_tier town): local trade shorthand tied to founding_reason=trade post_size_tier=town uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -206,7 +272,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [23] (founding_reason garrison, size_tier town): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=garrison_size_tier=town.",
+      "contradiction": "PROP-LORE-01 break [23] (founding_reason garrison, size_tier town): one cracked seal tag or damp bootprint breaks the founding_reason=garrison_size_tier=town routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [23] (founding_reason garrison, size_tier town): local trade shorthand tied to founding_reason=garrison_size_tier=town uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -215,7 +284,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [24] (founding_reason exile, size_tier town): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=exile_size_tier=town.",
+      "contradiction": "PROP-LORE-01 break [24] (founding_reason exile, size_tier town): one cracked seal tag or damp bootprint breaks the founding_reason=exile_size_tier=town routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [24] (founding_reason exile, size_tier town): local trade shorthand tied to founding_reason=exile_size_tier=town uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -224,7 +296,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [25] (founding_reason resource site, size_tier city): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=resource site_size_tier=city.",
+      "contradiction": "PROP-LORE-01 break [25] (founding_reason resource site, size_tier city): one cracked seal tag or damp bootprint breaks the founding_reason=resource site_size_tier=city routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [25] (founding_reason resource site, size_tier city): local trade shorthand tied to founding_reason=resource site_size_tier=city uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -233,7 +308,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [26] (founding_reason crossing, size_tier city): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=crossing_size_tier=city.",
+      "contradiction": "PROP-LORE-01 break [26] (founding_reason crossing, size_tier city): one cracked seal tag or damp bootprint breaks the founding_reason=crossing_size_tier=city routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [26] (founding_reason crossing, size_tier city): local trade shorthand tied to founding_reason=crossing_size_tier=city uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -242,7 +320,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [27] (founding_reason refuge, size_tier city): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=refuge_size_tier=city.",
+      "contradiction": "PROP-LORE-01 break [27] (founding_reason refuge, size_tier city): one cracked seal tag or damp bootprint breaks the founding_reason=refuge_size_tier=city routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [27] (founding_reason refuge, size_tier city): local trade shorthand tied to founding_reason=refuge_size_tier=city uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -251,7 +332,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [28] (founding_reason trade post, size_tier city): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=trade post_size_tier=city.",
+      "contradiction": "PROP-LORE-01 break [28] (founding_reason trade post, size_tier city): one cracked seal tag or damp bootprint breaks the founding_reason=trade post_size_tier=city routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [28] (founding_reason trade post, size_tier city): local trade shorthand tied to founding_reason=trade post_size_tier=city uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -260,7 +344,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [29] (founding_reason garrison, size_tier city): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=garrison_size_tier=city.",
+      "contradiction": "PROP-LORE-01 break [29] (founding_reason garrison, size_tier city): one cracked seal tag or damp bootprint breaks the founding_reason=garrison_size_tier=city routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [29] (founding_reason garrison, size_tier city): local trade shorthand tied to founding_reason=garrison_size_tier=city uses clipped measure nouns and dry understatement; retain tag on prune."
     },
     {
       "cell": {
@@ -269,7 +356,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 0,
+      "offscreen_goal": "PROP-LORE-01 routine [30] (founding_reason exile, size_tier city): ordered ledger pegs, swept hearth ash line, and chalked shift tallies calibrated for founding_reason=exile_size_tier=city.",
+      "contradiction": "PROP-LORE-01 break [30] (founding_reason exile, size_tier city): one cracked seal tag or damp bootprint breaks the founding_reason=exile_size_tier=city routine before curfew check.",
+      "memory_pruning": "Dialect/idiom marker [30] (founding_reason exile, size_tier city): local trade shorthand tied to founding_reason=exile_size_tier=city uses clipped measure nouns and dry understatement; retain tag on prune."
     }
   ]
 }

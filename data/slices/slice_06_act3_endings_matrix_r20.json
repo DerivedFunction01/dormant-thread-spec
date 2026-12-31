@@ -28,7 +28,7 @@
         "source_ref": "predecessor corpus: Storyline Node Graph and Flag Ledger Sheet"
       }
     ],
-    "reconciliation_note": "2026-12-27 SSOT Remediation Pass: bound Act 3 endings matrix to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); declared ending_e1_eligible..ending_e4_eligible, battery_wh, hw_ready, ending_id, mana_compute_origin (F-S171-05), stalemate_plaque_visible, and unmet_gate_list_rendered; enforced battery_wh >= 120.0 on V-ENTER-S01..S04-CLIMAX; wired hw_ready (0..5, <2 ABORT_SCUTTLE, >=4 SOLO_INTACT) with dedicated terminal nodes N-END-SOLO-INTACT and N-END-ABORT-SCUTTLE; inlined EP-SLOT-01..06; fixed stale CLM-TEACHING-BOUNDARY-40 prose; added explicit canonical alias note on N-Z7B-STALEMATE-UNSPECIFIED. 2026-12-28 builder_slices-20261228-1505: synced graph/storyline.json N-END-E1/E2 disjoint bands and added zone_7b_entry_floor_wh/post_ending_return_state_mode flags (INTAKE-09-4); resolved Branch S-05 Drift Archive OPT slot and ending_depth_classification under STALEMATE_FALLBACK (INTAKE-ADVSTORY-8). 2026-12-29 extra_builder_6 (INTAKE-15-13): audited all status fields in slice_06 (0 entries with status=unspecified; both XL-S6-02 and N-Z7B-STALEMATE-UNSPECIFIED read status=specified, legacy node ID retained for graph backward compatibility with canonical alias N-Z7B-STALEMATE-FALLBACK); refreshed stale meta.ssot_refs.sha256 and drifted symbol line numbers against live sim/dormant_thread_ssot.py.",
+    "reconciliation_note": "2026-12-27 SSOT Remediation Pass: bound Act 3 endings matrix to dormant_thread_ssot.py (sim/dormant_thread_ssot.py); declared ending_e1_eligible..ending_e4_eligible, battery_wh, hw_ready, ending_id, mana_compute_origin (F-S171-05), stalemate_plaque_visible, and unmet_gate_list_rendered; enforced battery_wh >= 120.0 on V-ENTER-S01..S04-CLIMAX; wired hw_ready (0..5, <2 ABORT_SCUTTLE, >=4 SOLO_INTACT) with dedicated terminal nodes N-END-SOLO-INTACT and N-END-ABORT-SCUTTLE; inlined EP-SLOT-01..06; fixed stale CLM-TEACHING-BOUNDARY-40 prose; added explicit canonical alias note on N-Z7B-STALEMATE-FALLBACK. 2026-12-28 builder_slices-20261228-1505: synced graph/storyline.json N-END-E1/E2 disjoint bands and added zone_7b_entry_floor_wh/post_ending_return_state_mode flags (INTAKE-09-4); resolved Branch S-05 Drift Archive OPT slot and ending_depth_classification under STALEMATE_FALLBACK (INTAKE-ADVSTORY-8). 2026-12-29 extra_builder_6 (INTAKE-15-13): audited all status fields in slice_06 (0 entries with status=unspecified; both XL-S6-02 and N-Z7B-STALEMATE-FALLBACK read status=specified, legacy node ID retained for graph backward compatibility with canonical alias N-Z7B-STALEMATE-FALLBACK); refreshed stale meta.ssot_refs.sha256 and drifted symbol line numbers against live sim/dormant_thread_ssot.py.",
     "ssot_refs": {
       "module": "dormant_thread_ssot.py",
       "sha256": "419103a1e49821fa91ee309a4a05d88b07f9cf84d10f449c55c1112034b819a6",
@@ -59,7 +59,7 @@
         "N-END-E2",
         "N-END-E3",
         "N-END-E4",
-        "N-Z7B-STALEMATE-UNSPECIFIED",
+        "N-Z7B-STALEMATE-FALLBACK",
         "N-END-SOLO-INTACT",
         "N-END-ABORT-SCUTTLE"
       ],
@@ -457,7 +457,7 @@
         "N-S2-03",
         "N-S3-03",
         "N-S4-03",
-        "N-Z7B-STALEMATE-UNSPECIFIED",
+        "N-Z7B-STALEMATE-FALLBACK",
         "N-END-SOLO-INTACT",
         "N-END-ABORT-SCUTTLE"
       ],
@@ -647,7 +647,7 @@
         ]
       }
     },
-    "N-Z7B-STALEMATE-UNSPECIFIED": {
+    "N-Z7B-STALEMATE-FALLBACK": {
       "zone_id": "ZONE_7B_CALDERA",
       "act": 3,
       "sapients_allowed": true,
@@ -663,20 +663,20 @@
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
         "location": "Sec 5 L168-187",
-        "note": "RESOLVED (2026-12-27 Depth-Audit P0): concrete stalemate/retreat contract replacing UNSPECIFIED placeholder; paired with full STALEMATE_FALLBACK epilogue in LANE-K Sec 38."
+        "note": "RESOLVED (2026-12-27 Depth-Audit P0): concrete stalemate/retreat contract (N-Z7B-STALEMATE-FALLBACK) replacing retired placeholder; paired with full STALEMATE_FALLBACK epilogue in LANE-K Sec 38."
       },
       "canonical_alias": "N-Z7B-STALEMATE-FALLBACK",
       "status": "specified",
       "diegetic_ux_defined": true,
       "storylet_header": {
         "storylet_id": "STL-Z7B-STALEMATE-01",
-        "entry_state": "current_node == N-Z7B-STALEMATE-UNSPECIFIED",
+        "entry_state": "current_node == N-Z7B-STALEMATE-FALLBACK",
         "exit_state": "current_node == N-Z7A-CONVERGENCE OR ending_id == STALEMATE_FALLBACK",
         "flag_delta": "on retreat: battery_wh -= 12.0; on commit: ending_id = STALEMATE_FALLBACK, rollback_snapshot_preserved = true",
         "voice_owner": "INTERNAL_RIG_VOICE",
         "prose_mode": "bible_and_sample_scenes"
       },
-      "alias_note": "Legacy identifier N-Z7B-STALEMATE-UNSPECIFIED retained solely for backward-compatible graph edges; canonical semantic alias is N-Z7B-STALEMATE-FALLBACK (status=specified).",
+      "alias_note": "Canonical identifier N-Z7B-STALEMATE-FALLBACK (legacy unspecified suffix retired in Batch B-6) (status=specified).",
       "authored_ending_scene": {
         "ending_id": "STALEMATE_FALLBACK",
         "register": "tense_suspended_equilibrium",
@@ -781,7 +781,7 @@
         "battery_wh>=120.0"
       ],
       "effects": [],
-      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "failure_edge": "N-Z7B-STALEMATE-FALLBACK",
       "status": "canonical",
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
@@ -806,7 +806,7 @@
         "battery_wh>=120.0"
       ],
       "effects": [],
-      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "failure_edge": "N-Z7B-STALEMATE-FALLBACK",
       "status": "canonical",
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
@@ -831,7 +831,7 @@
         "battery_wh>=120.0"
       ],
       "effects": [],
-      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "failure_edge": "N-Z7B-STALEMATE-FALLBACK",
       "status": "canonical",
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
@@ -856,7 +856,7 @@
         "battery_wh>=120.0"
       ],
       "effects": [],
-      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "failure_edge": "N-Z7B-STALEMATE-FALLBACK",
       "status": "canonical",
       "provenance": {
         "doc_id": "declared-absent: predecessor Drive document, retired",
@@ -867,7 +867,7 @@
     {
       "verb_id": "V-ENTER-STALEMATE",
       "from_scene": "N-Z7A-CONVERGENCE",
-      "to_scene": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "to_scene": "N-Z7B-STALEMATE-FALLBACK",
       "slot_cost": 0,
       "wh_delta": 0.0,
       "kg_delta": 0.0,
@@ -895,7 +895,7 @@
     },
     {
       "verb_id": "V-RETURN-FROM-STALEMATE",
-      "from_scene": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "from_scene": "N-Z7B-STALEMATE-FALLBACK",
       "to_scene": "N-Z7A-CONVERGENCE",
       "slot_cost": 1,
       "wh_delta": -12.0,
@@ -1042,7 +1042,7 @@
       "effects": [
         "ending_id = SOLO_INTACT"
       ],
-      "failure_edge": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "failure_edge": "N-Z7B-STALEMATE-FALLBACK",
       "status": "canonical",
       "provenance": {
         "doc_id": "sim/dormant_thread_ssot.py",
@@ -1226,7 +1226,7 @@
       "status": "specified",
       "replaces_opt_placeholder": "LANE-K L204 Branch S-05 Candidate (Drift Archive)",
       "trigger_condition": "spare_bodies_alive == 0 AND act_2_boundary_crossed == true AND all E1..E4 predicates false after entering ZONE_7B_CALDERA",
-      "target_node": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "target_node": "N-Z7B-STALEMATE-FALLBACK",
       "canonical_alias": "N-Z7B-STALEMATE-FALLBACK",
       "ending_id": "STALEMATE_FALLBACK",
       "diegetic_ux_defined": true,

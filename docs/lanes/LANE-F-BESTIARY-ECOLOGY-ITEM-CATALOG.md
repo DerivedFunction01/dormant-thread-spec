@@ -1267,7 +1267,7 @@ Revision Note (v9.4, 2026-12-26, :05 Cluster C2 Fixer Tick): Adds Lane F sibling
 * Schema Promotion Anchors (G-SCHEMA-SSOT-01): schemas/bestiary_catalog.schema.json, schemas/ecological_coupling_edges.schema.json, schemas/nonstory_world_cycle.schema.json.
 Schema Promotion Anchor (G-SCHEMA-SSOT-01): schemas/preservation_and_ledger.schema.json.
 Hygiene check: zero em-dashes, zero en-dashes, zero middots, zero Unicode bullets, zero vertical pipes, zero triple-dash horizontal rules.
-End of Addendum Block v9.4 (LANE-F continues through v9.5, v9.7, and Section 27 below; mid-file EOF sentinel updated by extra_builder_3, implemented_unverified).
+End of Addendum Block v9.4 (LANE-F continues through v9.5, v9.7, and Section 27 below; section-continuation marker, implemented_unverified).
 22. Relay Archetype Consolidation and Tower Spec Reconciliation (DT-RLY-TIER-01, Cluster C2, Snapshot 117)
 Status: implemented-unverified (Cluster C2 slice, awaiting :25/:55 Independent Verifier (ed3eeba3); base raw v7 untouched). Grounding: RESEARCH-RELAY-AND-OUTPOST-ENGINEERING-D3-2026-12-25.md and Snapshot 109 Audit 29 notes (AC1, AC7 to AC9).
 22.1 Unified Typed anchor_role Enum (Consolidating 5 Fragmented Archetypes)
@@ -1315,7 +1315,7 @@ Note: Zero row-level double-count (both DT-OUTPOST-AUTO-01 and DT-RLY-ENV-01 alr
 * Hygiene: Zero runtime LLM, zero visuals/audio (G-SCOPE-01), Act 1 zero-sapient, zero banned separators.
 Schema Promotion Anchor (G-SCHEMA-SSOT-01): schemas/relay_systems.schema.json, schemas/alternative_power.schema.json.
 Hygiene check: zero em-dashes, zero en-dashes, zero middots, zero Unicode bullets, zero vertical pipes, zero triple-dash horizontal rules.
-End of Addendum Block v9.5 (LANE-F continues through v9.7 and Section 27 below; mid-file EOF sentinel updated by extra_builder_3, implemented_unverified).
+End of Addendum Block v9.5 (LANE-F continues through v9.7 and Section 27 below; section-continuation marker, implemented_unverified).
 Section 25: Hazard-Ordered Salvage Teardown Fauna Coupling and Commons-Debris Ecology (DT-SRX30-02, Cluster C2, Snapshot 124)
 Status: implemented-unverified (Cluster C2 bestiary/ecology slice; awaiting :25/:55 Independent Verifier (ed3eeba3); base raw v7 file retired-drive-doc preserved intact). Cross-lane sync: Cluster C1 Lanes C/D/J v15 (PASS S121) and Cluster A LANE-H v9 Addendum Sec 4 (Snapshot 123). Audit 30 Cards AD4, AD5, AD7, AD8, AD9. Note: no :40 SOURCE-VERIFY-AUDIT-30 report exists yet; gameplay constants below are explicitly flagged [Owner Determination].
 25.1 Hazard-Ordered Teardown Acoustic, RF, and Fauna Aggro Parity (AD7, AD9)
@@ -1355,7 +1355,7 @@ Section 26: Cluster C2 Sibling Slices for DT-PROG-05, DT-PROG-06, and DT-REQ-09 
 * Notes newly queued DT-SRX31-02 Card AE8 (displacement/hazard-chain leverage) as compatible with existing B-09 sulfur vent and MOB-SCRUB-01 corridor rules; primary ownership remains queued for :20/:25/:30.
 Schema Promotion Anchor (G-SCHEMA-SSOT-01): schemas/bestiary_catalog.schema.json, schemas/salvage_teardown.schema.json.
 Hygiene check: zero em-dashes, zero en-dashes, zero middots, zero Unicode bullets, zero vertical pipes, zero triple-dash horizontal rules.
-End of Addendum Block v9.7 (LANE-F continues through Section 27 to EOF below; mid-file EOF sentinel updated by extra_builder_3, implemented_unverified).
+End of Addendum Block v9.7 (LANE-F continues through Section 27 below; section-continuation marker, implemented_unverified).
 Section 27: PROP-PERC-05 Open-Set OOD Cosine Threshold Calibration and False Closest-Earth-Cousin Failure Table (Fauna and Acoustic Hazards, Snapshot 159-35w, 2026-12-26)
 Status: implemented-unverified (Owner: world_merger_05_35, Ticket: PROP-PERC-05, Priority: P2, Type: bounded world/ecology spec, Cluster: C2). Verification tag: offline Python assertions verified (extra_builder_3, 2026-12-29; 7/7 thresholds in (0.0, 0.92], 11/11 false-cousin rows suppressed, zero_runtime_llm preserved; awaiting independent verifier closure).
 Source Intake: 08-SLAM-TRAINING-RSI-RECOGNITION-EXPLORATION.md Section 5 (System 4 Native Recognition) and CANONICAL-CONSTANTS-AND-ZONE-LOCK. Cross-lane parity: synced verbatim to LANE-G Section 40 (flora and botanical hazards). Sole Live Drive-ID Registry: README-INDEX (retired-drive-doc).

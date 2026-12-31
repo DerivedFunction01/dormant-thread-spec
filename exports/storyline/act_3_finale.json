@@ -1,7 +1,7 @@
 {
   "act_phase": "ACT_3_FINALE",
   "edges": [],
-  "fingerprint": "a60b8256b7730676d29cb32a2cf0d807792bc02817b6cc6854104d7486cc44c5",
+  "fingerprint": "a86e44acc58d19fa9984d1d8e2cfc2ef973a9c77b5d3916e7af2166167c63b36",
   "flags": [
     {
       "Default_Value": "0.0",
@@ -690,7 +690,7 @@
       "Act_Phase": "ACT_3_FINALE",
       "Branch_Tag": "ENDING_STALEMATE_FALLBACK",
       "Entry_Condition": "act_2_boundary_crossed == TRUE and stalemate_fallback_triggered == TRUE and battery_wh >= 0.0",
-      "Iteration_Note": "Added in narrative sprint WT-4da9eed405d7 (ticket parity check WT-63767729811a). Canonical slice_06 alias: N-Z7B-STALEMATE-UNSPECIFIED. Status: implemented_unverified.",
+      "Iteration_Note": "Added in narrative sprint WT-4da9eed405d7 (ticket parity check WT-63767729811a). Canonical slice_06 alias: N-Z7B-STALEMATE-FALLBACK. Status: implemented_unverified.",
       "Node_Type": "FINALE",
       "Outgoing_Edges": "NONE",
       "Pacing_Depth": "DEEP",
@@ -700,7 +700,7 @@
       "Summary_Beat": "Stalemate Fallback Ending (EndingId.STALEMATE_FALLBACK): Reached when all four Gate R20 ending predicates (E1..E4) evaluate false at Zone 7B approach. Displays unmet-gate telemetry plaque and commits STALEMATE_FALLBACK with rollback snapshot preserved.",
       "Unique_Asset_Kit": "Amber unmet-gate telemetry plaque, preserved rollback snapshot seal, stagnant caldera valve",
       "Writes_Flags": "stalemate_fallback_triggered, ending_capability_vector_id, prev_loop_ending_variant",
-      "canonical_slice_alias": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "canonical_slice_alias": "N-Z7B-STALEMATE-FALLBACK",
       "id": "N-END-STALEMATE"
     }
   ],

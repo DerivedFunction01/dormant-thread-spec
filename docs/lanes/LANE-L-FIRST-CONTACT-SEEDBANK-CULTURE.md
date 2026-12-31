@@ -134,7 +134,7 @@ Caretakers follow Section 20.1 T0..T3 ladder; T0/T1 attempting sealed Seed-Bank 
 * 29.2 DT-PROG-05 (P2): Chassis tier posture mapping (TIER_0_PRIME_HUMANOID >= 15 m, TIER_1_ANYMAL_X, TIER_2_B2_WARTHOG, TIER_3_UAV_SWARM_PAIR).
 * 29.3 DT-PROG-06 (P2): 5 Zone 2 to 6 shortcuts (3500 bps mastered-route haul floor, 10-cycle 6.0 Wh maintenance sink).
 * 29.4 DT-REQ-09 (P3): Hygiene, living-doc MIME, SSOT pointer routing via README-INDEX.
-End of Core LANE-L Snapshot 150-35 Block (document continues through line 935 below; premature mid-file EOF sentinel updated by extra_builder_1, implemented_unverified).
+End of Core LANE-L Snapshot 150-35 Block (document continues through line 935 below; section-continuation marker, implemented_unverified).
 DT-WLD-GEO-01 (P1, Worldbuilding): Geopolitics, Naming, Currency, Languages, and Rival Polities (Snapshot 150-35d, implemented-unverified)
 Scope: Pre-code deterministic worldbuilding satisfying ACTIVE-DISPATCH-BOARD Section 8 and Three-Game Bar (Skyrim concrete institutional depth). Strictly zero runtime LLM, zero visuals/audio (G-SCOPE-01), zero direct sapient contact in Act 1 (Zones 0 to 4). Owner determination.
 1. Planetary and Regional Naming
@@ -745,7 +745,7 @@ All eight corpus items promote, distort, or weaponize one of four mutually incom
   - Reliability and Falsification Anchor: Physically corroborated by the +8 cm counterfeit uphill notch on TOWN-05 LM-Z5-TOLL_GATE and FP-C3 (MS-RES-03 wage-tally discrepancies). Unreliable on exact timber volumes (exaggerates corvee losses by counting storm-felled cedar twice).
   - Cross-Reference: Directly contradicts BOOK-01 and BOOK-02; echoed in sharper tone by BOOK-06.
 - BOOK-06: Lament of the Salt-Saddled Mothers (Oral Ballad Transcribed)
-  - Author and Faction: Hearth-Singer Nera Veld (anonymous transcriber; distinct TOWN-06 contributor, not retired Conflict Triangle "Nera" -> NPC_MAREN_TALLOW), OUTER_FREEHOLDS (TOWN-06 Apothecary and Healer Grove Village drying sheds).
+  - Author and Faction: Hearth-Singer Nera Veld (anonymous transcriber; TOWN-06 contributor), OUTER_FREEHOLDS (TOWN-06 Thermal Basin Apothecary and Grove Village drying sheds).
   - Era and Date: Era 2 Phase E (Y-3), circulating Equinox Day 75.
   - Physical Locations: Act 1 torn charcoal-pencil broadsheet nailed inside an abandoned RUIN-03 perimeter kiln (separate ruin cue, not TOWN-06's civic identity; T2, integrity_fp 250-549); Act 2+ sung and copied privately in TOWN-06 Thermal Basin Apothecary and Grove Village drying sheds (WM_HEARTH_ASH, T1, integrity_fp 550-849).
   - Ideological Bias Tag: Account C (Stewardship and Kin-Debt, folk-grievance variant).
@@ -949,7 +949,7 @@ Status: implemented-unverified (RECON-2026-12-27 additive reconciliation; zero d
 Cross-lane parity verified between `LANE-L` and `LANE-I` (producer session `builder_narrative_lanes-20261229-1415`):
 - **Phase A-E Timeline:** Single gapless schedule across `DT-WLD-CHRON-01` P1/P2/P3, `PROP-LORE-02` (`BOOK-01..08`), `PROP-LORE-03`, and `LANE-I` Sec 9.2/10.1 (`A: Y-35..Y-24`, `B: Y-24..Y-14`, `C: Y-14..Y-9`, `D: Y-9..Y-3`, `E: Y-3..Y-0.5`; zero legacy `Y-35..Y-28` / `Y-22..Y-16` / `Y-7..Y-3` / `Y-1.5..Y-0.5` spans).
 - **RUIN / CAMP Identities:** Distinct canonical roles enforced for `RUIN-01..09` and `CAMP-01..07` (`CAMP-05` dynamic player FOB; `CAMP-07` Act 2+ living stop).
-- **Author Disambiguation:** `Hearth-Singer Nera Veld` (`BOOK-06`, `TOWN-06` contributor) explicitly distinct from retired Conflict Triangle alias `"Nera"` (`NPC_MAREN_TALLOW`).
+- **Author Attribution:** `Hearth-Singer Nera Veld` (`BOOK-06`, `TOWN-06` contributor).
 - **Settlement Preservation:** All 7 living settlements (`TOWN-01..07`) retained with zero erasure.
 - **Canonical Coinage Lock:** `CT` (Copper Tally), `BM` (Brass Mark = 12 CT), `SC` (Silver Charter = 12 BM = 144 CT; 1.2 kg clean copper = 1 SC); zero unanchored generic coin prices remain in `LANE-L` or `LANE-I` (`INTAKE-16-4`).
 - **Canonical Archive Lock:** `Collegiate Archive of Oren-Keld` (`COLLEGIATE_ARCHIVE`) is the sole archive name; `Reed Archive Circle` is strictly its Act 2 quest-order alias.

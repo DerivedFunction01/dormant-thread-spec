@@ -8,7 +8,7 @@ The form difference is recorded in the build notes for the coordinator
 delta record.
 
 Implemented mechanically: L-08, L-09, L-10, L-11, L-14, L-22, L-23, L-24,
-L-25, L-27, L-29, L-30, L-31, L-32, L-33, L-34, L-35, L-36, L-37, L-38,
+L-25, L-27, L-29, L-30, L-31, L-32, L-33, L-34, L-35, L-36, L-37, L-38, L-39, L-40,
 plus two named mechanical subsets, L-03S (superseded-term subset) and
 L-16S (unchallenged-dimension subset). Every other register row is
 reported as declared-not-implemented with its register ID, never skipped
@@ -905,6 +905,167 @@ def check_l38(root: Path, findings: list) -> None:
 
 
 
+
+def check_l39(root: Path, findings: list) -> None:
+    """GAP-BOTW-13: BOTW/Mushoku invariants + XL_S4_01_SPEC parity vs slice_04."""
+    sim_path = root / "sim" / "dt_sim_validator.py"
+    if not sim_path.exists():
+        findings.append(finding("L-39", "drift", sim_path, root, "sim/dt_sim_validator.py missing; L-39 fails closed"))
+        return
+    from importlib.util import module_from_spec, spec_from_file_location
+    spec = spec_from_file_location("dt_sim_validator_l39", sim_path)
+    if spec is None or spec.loader is None:
+        findings.append(finding("L-39", "drift", sim_path, root, "failed to load sim/dt_sim_validator.py"))
+        return
+    mod = module_from_spec(spec)
+    sys.modules["dt_sim_validator_l39"] = mod
+    try:
+        spec.loader.exec_module(mod)
+    except Exception as exc:
+        findings.append(finding("L-39", "drift", sim_path, root, f"dt_sim_validator failed to import: {exc}"))
+        return
+
+    res = mod.check_botw_mushoku_invariants(root)
+    for err in res.get("errors", []):
+        findings.append(finding("L-39", "drift", sim_path, root, err))
+
+    # Verify XL_S4_01_SPEC parity vs slice_04
+    ssot_path = root / "sim" / "dormant_thread_ssot.py"
+    s4_path = root / "data" / "slices" / "slice_04_pioneer_origin_mana_compute.json"
+    if not ssot_path.exists() or not s4_path.exists():
+        findings.append(finding("L-39", "drift", s4_path, root, "XL_S4_01_SPEC parity target missing"))
+        return
+    ssot_spec = spec_from_file_location("dt_ssot_l39", ssot_path)
+    if ssot_spec is None or ssot_spec.loader is None:
+        findings.append(finding("L-39", "drift", ssot_path, root, "failed to load dormant_thread_ssot.py"))
+        return
+    ssot = module_from_spec(ssot_spec)
+    sys.modules["dt_ssot_l39"] = ssot
+    ssot_spec.loader.exec_module(ssot)
+    xl = ssot.XL_S4_01_SPEC
+
+    try:
+        s4_data = json.loads(s4_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        findings.append(finding("L-39", "drift", s4_path, root, f"slice_04 JSON parse failed: {exc}"))
+        return
+
+    raw_s4 = s4_path.read_text(encoding="utf-8")
+    if '"xl_s4_01_placeholder"' in raw_s4:
+        findings.append(finding("L-39", "drift", s4_path, root, "retired key xl_s4_01_placeholder present in slice_04"))
+    if '"xl_s4_01_spec"' not in raw_s4:
+        findings.append(finding("L-39", "drift", s4_path, root, "canonical key xl_s4_01_spec missing in slice_04"))
+
+    xl_entry = None
+    for row in s4_data.get("cross_lane_checks", []):
+        if row.get("check_id") == "XL-S4-01":
+            xl_entry = row
+            break
+    if xl_entry is None:
+        findings.append(finding("L-39", "drift", s4_path, root, "XL-S4-01 cross_lane_checks entry missing in slice_04"))
+        return
+    if xl_entry.get("status") != "specified":
+        findings.append(finding("L-39", "drift", s4_path, root, f"XL-S4-01 status must be 'specified', got {xl_entry.get('status')!r}"))
+    sv = xl_entry.get("specified_values", {})
+    expected = {
+        "nominal_e4_bps": xl.nominal_e4_bps,
+        "hardcore_e4_bps": xl.hardcore_e4_bps,
+        "passive_cool_bps": xl.passive_cool_bps,
+        "shunt_throttle_at_bps": xl.shunt_throttle_at_bps,
+        "shunt_throttle_net_bps": xl.shunt_throttle_net_bps,
+    }
+    for k, exp_v in expected.items():
+        if sv.get(k) != exp_v:
+            findings.append(finding("L-39", "drift", s4_path, root, f"XL-S4-01 {k} mismatch: slice_04={sv.get(k)!r}, ssot={exp_v!r}"))
+
+
+_AUTHOR_SPLICE_NAMES = (
+    "Brandon Sanderson",
+    "Patrick Rothfuss",
+    "George R. R. Martin",
+    "J. R. R. Tolkien",
+    "Ursula K. Le Guin",
+    "Susanna Clarke",
+    "Joe Abercrombie",
+    "Robin Hobb",
+    "Steven Erikson",
+    "Robert Jordan",
+    "Rifujin na Magonote",
+    "Kanehito Yamada",
+    "Tsukasa Abe",
+)
+
+_AUTHOR_SPLICE_RE = re.compile(
+    r"\b(?:" + "|".join(re.escape(n) for n in _AUTHOR_SPLICE_NAMES) + r")\b",
+    re.IGNORECASE,
+)
+
+
+def check_author_splice(root: Path, findings: list) -> None:
+    """GAP-FRIR-13: flag real-world author name splices, non-canonical TOWN-06 name, and charcoal camp."""
+    lanes_dir = root / "docs" / "lanes"
+    if not lanes_dir.exists():
+        return
+    for path in sorted(lanes_dir.glob("*.md")):
+        for lineno, line in enumerate(path.read_text(encoding="utf-8", errors="ignore").splitlines(), start=1):
+            m = _AUTHOR_SPLICE_RE.search(line)
+            if m:
+                findings.append(finding("L-40", "drift", path, root, f"author-splice token '{m.group(0)}' at line {lineno}"))
+            if "Apothecary and Healer Grove Village" in line:
+                findings.append(finding("L-40", "drift", path, root, f"non-canonical TOWN-06 display name at line {lineno}"))
+            if "charcoal camp" in line.lower():
+                findings.append(finding("L-40", "drift", path, root, f"retired 'charcoal camp' splice at line {lineno}"))
+
+
+_MIDFILE_EOF_RE = re.compile(
+    r"(?:^\s*(?:EOF|END OF FILE)\s*$|mid-file\s+EOF\s+sentinel|premature\s+(?:mid-file\s+)?EOF|to\s+EOF\b)",
+    re.IGNORECASE,
+)
+
+_MONOLITHIC_EVIL_RE = re.compile(
+    r"\b(?:monolithic[\s_-]+evil|monolithically\s+evil)\b",
+    re.IGNORECASE,
+)
+
+_MONOLITHIC_EVIL_GUARDRAIL_CONTEXT_RE = re.compile(
+    r"(?:no\s+polity|never|not\s+be|prohibit|anti-monolithic|guardrail|cannot|may\s+not)",
+    re.IGNORECASE,
+)
+
+
+def check_l40(root: Path, findings: list) -> None:
+    """GAP-FRIR-13 & GAP-FRIR-14: mid-file EOF sentinels, duplicate H2/H3, anti-monolithic-evil, author-splice."""
+    lanes_dir = root / "docs" / "lanes"
+    if not lanes_dir.exists():
+        return
+    for path in sorted(lanes_dir.glob("*.md")):
+        lines = path.read_text(encoding="utf-8", errors="ignore").splitlines()
+        total = len(lines)
+        seen_headings: dict[str, list[int]] = {}
+        in_fence = False
+        for lineno, line in enumerate(lines, start=1):
+            if line.strip().startswith("```"):
+                in_fence = not in_fence
+                continue
+            if in_fence:
+                continue
+            # (a) mid-file EOF / END OF FILE sentinels
+            if lineno < total and _MIDFILE_EOF_RE.search(line):
+                findings.append(finding("L-40", "drift", path, root, f"mid-file EOF sentinel at line {lineno}"))
+            # (b) duplicate H2/H3 headings
+            hm = re.match(r"^(#{2,3})\s+(.+?)\s*$", line)
+            if hm:
+                key = hm.group(2).strip().lower()
+                seen_headings.setdefault(key, []).append(lineno)
+            # (c) anti-monolithic-evil faction guardrail (ignore technical 'monolithic delta' / 'monolithic cargo carrier')
+            if _MONOLITHIC_EVIL_RE.search(line) and not _MONOLITHIC_EVIL_GUARDRAIL_CONTEXT_RE.search(line):
+                findings.append(finding("L-40", "drift", path, root, f"monolithic-evil faction framing at line {lineno}"))
+        for key, idxs in seen_headings.items():
+            if len(idxs) > 1:
+                findings.append(finding("L-40", "drift", path, root, f"duplicate H2/H3 heading '{key}' at lines {idxs}"))
+    # (d) author-splice helper
+    check_author_splice(root, findings)
+
 def check_code_enforcement(
     root: Path,
     findings: list,
@@ -1085,6 +1246,8 @@ def run_gate(
     check_l36(root, findings)
     check_l37(root, findings)
     check_l38(root, findings)
+    check_l39(root, findings)
+    check_l40(root, findings)
     check_code_enforcement(
         root,
         findings,

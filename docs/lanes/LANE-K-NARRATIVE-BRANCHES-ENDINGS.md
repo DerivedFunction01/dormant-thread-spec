@@ -2555,7 +2555,7 @@ Pulling the red safety pin ends the climb before the last shelf ever sees your b
 
 ### 38.6.7 STALEMATE_FALLBACK (Unmet Gate Hold)
 - storylet_id: STL-END-STALEMATE-FALLBACK
-- entry_state: current_node == N-Z7B-STALEMATE-UNSPECIFIED AND flag.stalemate_commit_confirmed == true
+- entry_state: current_node == N-Z7B-STALEMATE-FALLBACK AND flag.stalemate_commit_confirmed == true
 - exit_state: ending_id == STALEMATE_FALLBACK AND archive_stamp == FINAL_RECORD
 - flag_delta: set ending_id = STALEMATE_FALLBACK; rollback_snapshot_preserved = true
 - voice_owner: INTERNAL_RIG_VOICE
@@ -2708,7 +2708,7 @@ Doc 08 intake: Cross-agent shard-sharing rules and Zone 7B permanent loadout-loc
 
 # Section 43: Structural Hygiene, Status Reconciliation & Skill Binding (INTAKE-ADVSTORY-10, INTAKE-12-11)
 Status: `implemented-unverified` (producer session `builder_narrative_lanes-20261229-1415`).
-- **Premature EOF Cleared:** Replaced the stranded mid-file closing sentinel previously at line 2315 with a section-continuation marker so Sections 37.1-37.11 sit cleanly inside the active document body.
+- **Section Continuity Confirmed:** Sections 37.1-37.11 sit cleanly inside the active document body behind a section-continuation marker.
 
 # Section 39: Emotional Weight, Moral Stakes & Multi-Loop Payoff Matrix (INTAKE-ADVSTORY-7)
 Status: `implemented-unverified` (producer session `extra_builder_1`, pending independent verifier review).

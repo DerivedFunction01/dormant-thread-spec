@@ -2267,6 +2267,130 @@ def check_exit_reachability_dir(slices_dir: str, spare_bodies: int = 1, seed: in
     }
 
 
+def check_botw_mushoku_invariants(root: Any = None) -> Dict[str, Any]:
+    """Validate BOTW physics/chemistry numeric bounds and Mushoku travel/fork & raid caps (GAP-BOTW-13)."""
+    base = str(root) if root is not None else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    errors: List[str] = []
+    checks: Dict[str, bool] = {}
+
+    # 1. Load SSOT module from target root
+    ssot_path = os.path.join(base, "sim", "dormant_thread_ssot.py")
+    if not os.path.isfile(ssot_path):
+        errors.append(f"missing SSOT module: {ssot_path}")
+        return {"check": "botw_mushoku_invariants", "status": "FAIL", "checks": checks, "errors": errors}
+
+    spec = importlib.util.spec_from_file_location("dt_ssot_b6", ssot_path)
+    if spec is None or spec.loader is None:
+        errors.append("failed to create module spec for sim/dormant_thread_ssot.py")
+        return {"check": "botw_mushoku_invariants", "status": "FAIL", "checks": checks, "errors": errors}
+    ssot = importlib.util.module_from_spec(spec)
+    sys.modules["dt_ssot_b6"] = ssot
+    spec.loader.exec_module(ssot)
+
+    # 2. BOTW physics/chemistry numeric bounds on SSOT
+    pts = ssot.PowerThermalSpec()
+    b_cap_ok = pts.battery_capacity_wh > 0 and 0.0 <= pts.battery_start_wh <= pts.battery_capacity_wh
+    checks["botw_battery_bounds"] = b_cap_ok
+    if not b_cap_ok:
+        errors.append(f"battery bounds invalid: start={pts.battery_start_wh}, cap={pts.battery_capacity_wh}")
+
+    solar_ok = pts.damaged_solar_peak_w >= pts.day0_throttled_compute_ceiling_w > 0
+    checks["botw_solar_vs_compute_bounds"] = solar_ok
+    if not solar_ok:
+        errors.append(f"solar/compute bounds invalid: solar={pts.damaged_solar_peak_w}, ceiling={pts.day0_throttled_compute_ceiling_w}")
+
+    avionics_ok = 0.0 < pts.p_avionics_min_w <= pts.p_avionics_nominal_w <= pts.p_avionics_max_w
+    checks["botw_avionics_bounds"] = avionics_ok
+    if not avionics_ok:
+        errors.append("avionics power bounds out of order")
+
+    transport_ok = 0.0 < pts.transport_wh_per_km_unshielded <= pts.transport_wh_per_km_shielded
+    checks["botw_transport_bounds"] = transport_ok
+    if not transport_ok:
+        errors.append("transport Wh/km bounds out of order")
+
+    z7b_ok = 0.0 < pts.zone_7b_entry_floor_wh < pts.battery_capacity_wh
+    checks["botw_zone_7b_floor_bounds"] = z7b_ok
+    if not z7b_ok:
+        errors.append(f"zone_7b_entry_floor_wh out of range: {pts.zone_7b_entry_floor_wh}")
+
+    xl1 = ssot.XL_S4_01_SPEC
+    xl1_ok = (
+        0 <= xl1.domain_min_bps <= xl1.passive_cool_bps <= xl1.nominal_e4_bps <= xl1.hardcore_e4_bps <= xl1.domain_max_bps
+        and 0 < xl1.shunt_throttle_at_bps <= 10000
+        and xl1.shunt_throttle_net_bps < 0
+    )
+    checks["botw_xl_s4_01_bounds"] = xl1_ok
+    if not xl1_ok:
+        errors.append(f"XL_S4_01_SPEC bounds invalid: {xl1}")
+
+    xl2 = ssot.XL_S4_02_BOUNDS
+    xl2_ok = (
+        0 <= xl2.min_ops_per_tick <= xl2.default_ops_per_tick <= xl2.sustained_cap_ops_per_tick <= xl2.burst_max_ops_per_tick
+        and 0.0 < xl2.thermal_stepdown_temp_c <= 85.0
+        and 0.0 < xl2.shed_tier3_soc_pct < 100.0
+    )
+    checks["botw_xl_s4_02_bounds"] = xl2_ok
+    if not xl2_ok:
+        errors.append(f"XL_S4_02_BOUNDS invalid: {xl2}")
+
+    # Optional weather stacking cap check in LANE-B when present
+    lane_b_path = os.path.join(base, "docs", "lanes", "LANE-B-RUNE-MAGIC-SPEC.md")
+    if os.path.isfile(lane_b_path):
+        lane_b_txt = open(lane_b_path, "r", encoding="utf-8", errors="ignore").read()
+        m_mult = re.search(r"total_mult\s*\\?=\s*min\(\s*([0-9]+(?:\.[0-9]+)?)", lane_b_txt)
+        if m_mult:
+            cap = float(m_mult.group(1))
+            mult_ok = 1.0 <= cap <= 3.0
+            checks["botw_weather_stack_cap"] = mult_ok
+            if not mult_ok:
+                errors.append(f"LANE-B weather stacking cap out of [1.0, 3.0]: {cap}")
+
+    # 3. Mushoku travel/fork offset and raid cap check in LANE-K
+    lane_k_path = os.path.join(base, "docs", "lanes", "LANE-K-NARRATIVE-BRANCHES-ENDINGS.md")
+    if not os.path.isfile(lane_k_path):
+        errors.append(f"missing LANE-K: {lane_k_path}")
+        checks["mushoku_lane_k_present"] = False
+    else:
+        lk_txt = open(lane_k_path, "r", encoding="utf-8", errors="ignore").read()
+        m_fork_a = re.search(r"Fork A offset\s+t_depart_macro\s*-\s*(\d+)", lk_txt)
+        fork_a_ok = bool(m_fork_a) and int(m_fork_a.group(1)) == 24
+        checks["mushoku_fork_a_offset"] = fork_a_ok
+        if not fork_a_ok:
+            errors.append("Mushoku Fork A offset missing or not equal to t_depart_macro - 24")
+
+        m_fork_b = re.search(r"Fork B max raid cap\s+(\d+)", lk_txt)
+        fork_b_ok = bool(m_fork_b) and 0 < int(m_fork_b.group(1)) <= 24
+        checks["mushoku_fork_b_raid_cap"] = fork_b_ok
+        if not fork_b_ok:
+            errors.append("Mushoku Fork B max raid cap missing or exceeds 24")
+
+        m_roster = re.search(r"max\s+(\d+)\s+entities:\s*(\d+)x(\d+)\s+or\s+(\d+)x(\d+)", lk_txt)
+        if m_roster:
+            cap_e = int(m_roster.group(1))
+            prod1 = int(m_roster.group(2)) * int(m_roster.group(3))
+            prod2 = int(m_roster.group(4)) * int(m_roster.group(5))
+            roster_ok = cap_e == 24 and prod1 == cap_e and prod2 == cap_e
+        else:
+            roster_ok = False
+        checks["mushoku_raid_roster_math"] = roster_ok
+        if not roster_ok:
+            errors.append("Mushoku Multi-Party Raid roster math invalid (expected max 24 entities: 4x6 or 3x8)")
+
+        m_fork_e = re.search(r"Fork E\s+Mushoku Tensei tagged\s+inspiration_only", lk_txt)
+        fork_e_ok = bool(m_fork_e)
+        checks["mushoku_inspiration_only_tag"] = fork_e_ok
+        if not fork_e_ok:
+            errors.append("Mushoku Fork E inspiration_only provenance tag missing")
+
+    return {
+        "check": "botw_mushoku_invariants",
+        "status": "PASS" if not errors else "FAIL",
+        "checks": checks,
+        "errors": errors,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Dormant Thread Pre-Code Spec-Validation Harness v3")
     parser.add_argument("slice_json", nargs="?", default=None, help="Path to declarative slice JSON file")

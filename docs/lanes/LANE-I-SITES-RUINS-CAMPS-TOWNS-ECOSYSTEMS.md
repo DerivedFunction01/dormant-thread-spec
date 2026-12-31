@@ -131,7 +131,7 @@ TOWN-05: Bridge and Tollgate Crossing
 * Geographic Setting: Deep canyon river crossing along the primary trade arterial.
 * Built Environment: Two-span stone arch bridge with an integrated gatehouse tower, portcullis, and iron balance scale.
 * Socio-Technical Infrastructure: Operates strictly on a non-verbal toll scale based on axle count and gross freight displacement; issues stamped lead tokens.
-TOWN-06: Apothecary and Healer Grove Village
+TOWN-06: Thermal Basin Apothecary and Grove Village
 * Classification: OPT, Act 2+ ONLY.
 * Geographic Setting: Sheltered thermal basin with extensive natural terracing.
 * Built Environment: Mud-brick drying sheds, solar distillation glassware racks, spring-fed maceration cisterns.
@@ -484,7 +484,7 @@ Zero visual or audio asset specs (G-SCOPE-01); zero runtime LLM; Act 1 zero-sapi
 * TOWN-05 (Bridge and Tollgate Crossing, WEIR_GUILD / border interface, canonical alias LM-Z5-TOLL_GATE)
    * Typology and Civic Core: Two-span cut-stone arch bridge spanning deep canyon; integrated gatehouse tower, vertical iron portcullis, sheltered mechanical weigh-scale bay.
    * 3-Layer Stratigraphy: Layer 1 (steel-cored anchor bolts grouted into north canyon wall); Layer 2 (Y-42 contested march stonework showing patched arrow-slit masonry); Layer 3 (active timber toll booth, stamped lead-token press, counterweight balance beam).
-* TOWN-06 (Apothecary and Healer Grove Village, OUTER_FREEHOLDS / neutral ground)
+* TOWN-06 (Thermal Basin Apothecary and Grove Village, OUTER_FREEHOLDS / neutral ground)
    * Typology and Civic Core: Sun-facing terraced thermal basin; low thick-walled mud-brick drying sheds, angled glass solar-distillation frames, spring-fed stone maceration cisterns.
    * 3-Layer Stratigraphy: Layer 1 (buried insulated ceramic thermal conduit beneath central spring); Layer 2 (old Hearth-Keeper ash-tithing cairn rings around upper warm pool); Layer 3 (active reed-thatch drying roofs, mortared terracotta basins, neutral boundary marker stones).
 * TOWN-07 (Seasonal Caravan Depot, eastern desert margin)

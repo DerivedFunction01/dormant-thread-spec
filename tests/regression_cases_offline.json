@@ -89,7 +89,7 @@
         "max_p1": 1,
         "exit_reachable": true
       },
-      "slice_sha256": "fbde4e3dc1fd309d11cbde4b22d2ce6f5e9c7fb0a70e30ad5081c13f0a8a109b"
+      "slice_sha256": "c0594d14fb650571e0a5085862eab10954a7ca15d9fa6069fd4da04032568c18"
     },
     {
       "id": "RC-SCOPE-CAP-LIVE",
@@ -162,7 +162,7 @@
       "owning_skill": "verification_gate",
       "rule_anchor": "PROP-CHK-01 / GAP-PAYLOAD-01 / DT-SEAM-S6-01",
       "kind": "slice_assertion",
-      "slice_sha256": "ad7f16b84a8b25a23ff04016e525d17887816858c388a908f5a68afaafaed730",
+      "slice_sha256": "8b75c5e6c3315781b2706a25bb8356ea5e16f890c54d7e186420e92053cce314",
       "slice_path": "data/slices/slice_06_act3_endings_matrix_r20.json",
       "assertion": {
         "required_variables": [

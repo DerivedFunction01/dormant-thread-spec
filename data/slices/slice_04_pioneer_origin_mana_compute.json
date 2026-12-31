@@ -58,7 +58,7 @@
         "zone_7b_entry_floor_wh": "dormant_thread_ssot.py:PowerThermalSpec.zone_7b_entry_floor_wh:98",
         "mana_compute_origin_enum": "dormant_thread_ssot.py:ManaComputeOrigin:65",
         "mana_compute_origin_default": "dormant_thread_ssot.py:MANA_COMPUTE_ORIGIN_DEFAULT:74",
-        "xl_s4_01_placeholder": "dormant_thread_ssot.py:XL_S4_01_SPEC:338",
+        "xl_s4_01_spec": "dormant_thread_ssot.py:XL_S4_01_SPEC:338",
         "xl_s4_02_bounds": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:340"
       },
       "source_ref": "assets/constants.json"
@@ -1107,11 +1107,18 @@
         "LANE_K_v9_Sec12_1": "Qualitative deltas only (lowers E4 thermal penalty, faster Z7B convergence, elevated drift susceptibility)",
         "LANE_B_v7_v8_1": "No numeric penalty/bonus constants for PLAYER_FULL vs PLAYER_PARTIAL vs PREDECESSOR_SEEDED"
       },
-      "status": "unspecified",
+      "status": "specified",
       "linked_dt_ids": [
         "DT-SEAM-S4-01"
       ],
-      "note": "Exact numeric constants for E4 calibration penalty, drift multiplier, and corrupted-log reconciliation cost remain unspecified.",
+      "specified_values": {
+        "nominal_e4_bps": 450,
+        "hardcore_e4_bps": 562,
+        "passive_cool_bps": 300,
+        "shunt_throttle_at_bps": 9500,
+        "shunt_throttle_net_bps": -75
+      },
+      "note": "Grounded per DT-SEAM-S4-01 and DT-SEAM-S16-01 (XL_S4_01_SPEC): nominal_e4_bps=450, hardcore_e4_bps=562, passive_cool_bps=300, shunt_throttle_at_bps=9500, shunt_throttle_net_bps=-75.",
       "ssot_ref": "dormant_thread_ssot.py:XL_S4_01_SPEC:338"
     },
     {

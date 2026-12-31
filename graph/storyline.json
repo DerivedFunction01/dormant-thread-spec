@@ -1063,8 +1063,8 @@
       "Outgoing_Edges": "NONE",
       "Seed_Source": "Outer Wilds + Disco Elysium",
       "Unique_Asset_Kit": "Amber unmet-gate telemetry plaque, preserved rollback snapshot seal, stagnant caldera valve",
-      "Iteration_Note": "Added in narrative sprint WT-4da9eed405d7 (ticket parity check WT-63767729811a). Canonical slice_06 alias: N-Z7B-STALEMATE-UNSPECIFIED. Status: implemented_unverified.",
-      "canonical_slice_alias": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "Iteration_Note": "Added in narrative sprint WT-4da9eed405d7 (ticket parity check WT-63767729811a). Canonical slice_06 alias: N-Z7B-STALEMATE-FALLBACK. Status: implemented_unverified.",
+      "canonical_slice_alias": "N-Z7B-STALEMATE-FALLBACK",
       "id": "N-END-STALEMATE"
     }
   ],

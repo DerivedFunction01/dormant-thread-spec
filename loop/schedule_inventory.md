@@ -2,6 +2,8 @@
 
 Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Pause state is authoritative in this inventory: all 7 Dormant Thread schedules remain **PAUSED** awaiting owner sign-off.
 
+Input fingerprint: f1d858c535a57365461985e217a7d87aac0e1d379eb71e4566f1dd1adb410be8
+
 ## Role Cadences and Status
 
 - `manager`: cadence `every_1h_at_00`, status `STATUS_PAUSED`, task file `tasks/manager/TASK.md`
@@ -30,7 +32,7 @@ Layer declarations and the budget stand in `loop/config.json` (the roles' `layer
 - `narrative`: layer generation/execution, 2 wakes per hour
 - `systems`: layer generation/execution, 2 wakes per hour
 - `world_merger`: layer generation/execution, 2 wakes per hour
-- `playthrough`: layer generation/execution, 0.5 wakes per hour; span: the storyline graph and all slices per wake
+- `playthrough`: layer generation/execution, 0.5 wakes per hour; span: storyline graph and all slices per wake
 - `sim_harness`: layer generation/execution, 0.5 wakes per hour
 - Total declared wakes: 8.5 per hour; review-layer wakes: 1.5 per hour; review share 17.6 percent, at or under the declared cap of 20 percent
 - Exception/sampling lane for the review stream: `verifier` (declared in the loop config balance block)
@@ -39,6 +41,9 @@ Layer declarations and the budget stand in `loop/config.json` (the roles' `layer
 
 - `skills/combination_pricing`
 - `skills/completeness_audit`
+- `skills/design/deterministic_scenario_walkthrough`
+- `skills/design/narrative_architecture`
+- `skills/design/systemic_balance_and_limits`
 - `skills/dimension_challenge`
 - `skills/representation_audit`
 - `skills/research/meta_analysis`
@@ -46,6 +51,7 @@ Layer declarations and the budget stand in `loop/config.json` (the roles' `layer
 - `skills/review/autonomous_improvement_loop`
 - `skills/review/component_gap_detection`
 - `skills/review/correction_loop`
+- `skills/review/creative_narrative_critic`
 - `skills/review/instance_extension`
 - `skills/review/loop_design`
 - `skills/review/pillar_breadth_audit`

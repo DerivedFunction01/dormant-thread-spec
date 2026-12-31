@@ -123,23 +123,39 @@ def _ledger_root(tmp_path: Path, rows: list[dict]) -> Path:
 
 def test_l36_declared_values_and_exempted_mirror_pass(tmp_path):
     root = _ledger_root(tmp_path, [
-        {"id": "T-1", "state": "todo"},
-        {"id": "FOUND-DET-F11", "state": "closed", "status": "open"},
-        {"id": "T-2", "state": "implemented_unverified", "status": "implemented_unverified"},
+        {"id": "T-1", "state": "todo", "priority": "unrated", "severity": "unrated"},
+        {"id": "T-2", "state": "closed", "priority": "P1", "severity": "blocking"},
+        {"id": "T-3", "state": "implemented_unverified", "priority": "P2", "severity": "non_blocking"},
     ])
     assert findings_for(gate.check_l36, root, "L-36") == []
 
 
 def test_l36_novel_enum_is_convicted(tmp_path):
-    root = _ledger_root(tmp_path, [{"id": "T-3", "state": "active_unverified"}])
+    root = _ledger_root(tmp_path, [
+        {"id": "T-3", "state": "active_unverified", "priority": "unrated", "severity": "unrated"},
+    ])
     hits = findings_for(gate.check_l36, root, "L-36")
     assert len(hits) == 1 and "active_unverified" in hits[0]["message"]
 
 
 def test_l36_unexempted_disagreement_is_convicted(tmp_path):
-    root = _ledger_root(tmp_path, [{"id": "T-4", "state": "closed", "status": "open"}])
+    root = _ledger_root(tmp_path, [
+        {"id": "T-4", "state": "closed", "status": "open", "priority": "P1", "severity": "blocking"},
+    ])
     hits = findings_for(gate.check_l36, root, "L-36")
-    assert len(hits) == 1 and "T-4" in hits[0]["message"]
+    assert len(hits) == 1 and "legacy key" in hits[0]["message"]
+
+
+def test_l36_priority_severity_mismatch_and_missing_are_convicted(tmp_path):
+    root = _ledger_root(tmp_path, [
+        {"id": "T-5", "state": "open", "priority": "P0", "severity": "non_blocking"},
+        {"id": "T-6", "state": "open"},
+    ])
+    hits = findings_for(gate.check_l36, root, "L-36")
+    assert len(hits) == 3
+    msgs = " | ".join(h["message"] for h in hits)
+    assert "T-5" in msgs and "mismatch" in msgs
+    assert "T-6" in msgs and "priority" in msgs and "severity" in msgs
 
 
 # --- L-37 Drive-identifier scan -------------------------------------------

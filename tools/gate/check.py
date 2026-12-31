@@ -804,11 +804,14 @@ def check_l36(root: Path, findings: list) -> None:
         findings.append(finding("L-36", "drift", register, root, "declared ledger register could not be read; the leg fails closed"))
         return
     states = set(data.get("states", []))
-    statuses = set(data.get("statuses", []))
-    exempt = {
-        item.get("id")
-        for item in data.get("state_status_disagreement_exemptions", [])
-        if isinstance(item, dict)
+    priorities = set(data.get("priorities", []))
+    severities = set(data.get("severities", []))
+    expected_severity = {
+        "P0": "blocking",
+        "P1": "blocking",
+        "P2": "non_blocking",
+        "P3": "non_blocking",
+        "unrated": "unrated",
     }
     for lineno, line in enumerate(register.read_text(encoding="utf-8").splitlines(), start=1):
         if not line.strip():
@@ -823,10 +826,24 @@ def check_l36(root: Path, findings: list) -> None:
         row_id = row.get("id", f"line {lineno}")
         if "state" in row and row["state"] not in states:
             findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries state \"{row['state']}\", outside the declared state set"))
-        if "status" in row and row["status"] not in statuses:
-            findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries status \"{row['status']}\", outside the declared status set"))
-        if "state" in row and "status" in row and row["state"] != row["status"] and row_id not in exempt:
-            findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries disagreeing state \"{row['state']}\" and status \"{row['status']}\" and stands outside the data file's named exemptions"))
+        if "status" in row:
+            findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries legacy key \"status\"; state governs exclusively (ADR-014)"))
+        priority = row.get("priority")
+        severity = row.get("severity")
+        if priority not in priorities:
+            findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries missing or out-of-enum priority {priority!r}"))
+        if severity not in severities:
+            findings.append(finding("L-36", "drift", register, root, f"row {row_id} carries missing or out-of-enum severity {severity!r}"))
+        if priority in expected_severity and severity in severities and severity != expected_severity[priority]:
+            findings.append(
+                finding(
+                    "L-36",
+                    "drift",
+                    register,
+                    root,
+                    f"row {row_id} has priority/severity mismatch: priority={priority!r} requires severity={expected_severity[priority]!r}, got {severity!r}",
+                )
+            )
 
 
 DRIVE_TOKEN_RE = re.compile(r"[A-Za-z0-9_-]{28,}")

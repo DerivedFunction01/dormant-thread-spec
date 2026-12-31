@@ -65,5 +65,14 @@
   "morphological_assessment_cadences": {},
   "staleness_cadences": {},
   "falsification_quota": null,
-  "kill_gate_admissible_grounds": null
+  "kill_gate_admissible_grounds": null,
+  "round_ledger_entry_schema": {
+    "required_f11_fields": [
+      "round_id",
+      "per_class_additions",
+      "challenged_classes_in_round"
+    ],
+    "class_id_source": "assets/classes.json",
+    "per_class_additions_form": "dict[class_id, list[str]] (empty dict {} when zero additions in round)"
+  }
 }

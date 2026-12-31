@@ -342,6 +342,8 @@ def main(argv: list[str] | None = None) -> int:
     append_parser.add_argument("--title")
     append_parser.add_argument("--state")
     append_parser.add_argument("--finding-class", dest="finding_class")
+    append_parser.add_argument("--priority", default=None)
+    append_parser.add_argument("--severity", default=None)
     transition_parser = sub.add_parser("transition")
     transition_parser.add_argument("--id", dest="row_id", required=True)
     transition_parser.add_argument("--state")
@@ -381,9 +383,13 @@ def main(argv: list[str] | None = None) -> int:
             ("title", args.title),
             ("state", args.state),
             ("finding_class", args.finding_class),
+            ("priority", args.priority),
+            ("severity", args.severity),
         ):
             if value is not None:
                 row[key] = value
+        row.setdefault("priority", "unrated")
+        row.setdefault("severity", "unrated")
         append_row(args.ledger, row)
         print(json.dumps(row, sort_keys=True))
         return 0

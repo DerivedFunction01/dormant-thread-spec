@@ -69,9 +69,10 @@
     {
       "command": "python3 tools/schedule_inventory.py",
       "name": "schedule inventory generator",
-      "reason": "Declared not implemented. Its inputs are the loop config and the schedule records; at founding only loop/config.example.json stood, no founded loop/config.json.",
-      "status": "declared",
-      "version": "0.0.0"
+      "status": "implemented",
+      "version": "1.0.0",
+      "home": "tools/schedule_inventory.py",
+      "note": "Generates loop/schedule_inventory.md from loop/config.json and grouped skills/ tree; preserves STATUS_PAUSED without writing pause state into loop/config.json; --check exits nonzero on drift."
     },
     {
       "command": "python3 tools/storyline_index.py",

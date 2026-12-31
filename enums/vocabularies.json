@@ -159,6 +159,18 @@
     "draw_decision": [
       "drawn",
       "refused"
+    ],
+    "priorities": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "unrated"
+    ],
+    "severities": [
+      "blocking",
+      "non_blocking",
+      "unrated"
     ]
   }
 }

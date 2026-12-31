@@ -24,7 +24,7 @@ Kind: augment-item
 Anchor module: SKILL.md
 Anchor item: scope-and-format-hygiene
 State: overridden
-Candidate core matches: SKILL.md:24
+Candidate core matches: SKILL.md:25
 
 ## Dormant Thread round_ledger.jsonl, live regression replay, cross-lane entity parity, and anti-false-convergence gate declarations
 
@@ -32,7 +32,7 @@ Kind: declare
 Anchor module: SKILL.md
 Anchor item: round-ledger-regression-parity-gates
 State: overridden
-Candidate core matches: SKILL.md:24
+Candidate core matches: SKILL.md:25
 
 ## PROP-CHK-08 locked 2026-12-26 rulings declaration re-homed to decisions/ADR-002 and assets/constants.json.
 
@@ -47,7 +47,7 @@ Kind: declare
 Anchor module: SKILL.md
 Anchor item: canon-parity-and-eof-hygiene-checks
 State: overridden
-Candidate core matches: SKILL.md:24
+Candidate core matches: SKILL.md:25
 
 ## Dormant Thread storylet QBN quality header schema extension (preconditions, qualities, cooldowns)
 

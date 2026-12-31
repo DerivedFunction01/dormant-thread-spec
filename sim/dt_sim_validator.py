@@ -2402,6 +2402,8 @@ def main() -> None:
     parser.add_argument("--plateau-rounds", type=int, default=3, help="Number of consecutive rounds for plateau check (default 3)")
     parser.add_argument("--check-research-block", default=None, help="Path to Markdown run report to verify generic research-ideas section")
     parser.add_argument("--check-exit-reachability-dir", default=None, help="Directory of slice JSON files to run standing per-slice exit-reachability gate (T2-SLICE-01)")
+    parser.add_argument("--graph-json", default=None, help="Path to graph/storyline.json for B-7 invariant checks")
+    parser.add_argument("--check-b7-invariants", action="store_true", help="Run check_sequence_independence, check_ending_band_disjointness, and check_tech_tree_graph")
     parser.add_argument("--live-lanes-json", help="Optional live lanes manifest JSON")
     parser.add_argument("--report-md", help="Optional Markdown report output path")
     parser.add_argument("--report-json", help="Optional JSON report output path")
@@ -2417,7 +2419,7 @@ def main() -> None:
     parser.add_argument("--ascii-mode", default="both", choices=["zone", "site", "both"], help="ASCII map view mode")
     args = parser.parse_args()
 
-    if (args.gm_kit_check or args.regression_set or args.plateau_check or args.check_research_block or args.check_exit_reachability_dir) and not args.slice_json:
+    if (args.gm_kit_check or args.regression_set or args.plateau_check or args.check_research_block or args.check_exit_reachability_dir or args.check_b7_invariants) and not args.slice_json:
         standalone_out: Dict[str, Any] = {}
         exit_rc = 0
         live_manifest_sa = None
@@ -2453,6 +2455,26 @@ def main() -> None:
             standalone_out["exit_reachability_dir"] = er_res
             if er_res["status"] != "PASS":
                 exit_rc = 1
+        if args.check_b7_invariants:
+            repo_root_sa = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            g_path_sa = args.graph_json or os.path.join(repo_root_sa, "graph", "storyline.json")
+            s6_path_sa = os.path.join(repo_root_sa, "data", "slices", "slice_06_act3_endings_matrix_r20.json")
+            with open(g_path_sa, "r", encoding="utf-8") as fg_sa:
+                g_data_sa = json.load(fg_sa)
+            with open(s6_path_sa, "r", encoding="utf-8") as fs6_sa:
+                s6_data_sa = json.load(fs6_sa)
+            seq_res = check_sequence_independence(g_data_sa)
+            band_res = check_ending_band_disjointness(g_data_sa, s6_data_sa)
+            tt_res = check_tech_tree_graph(g_data_sa)
+            b7_ok = seq_res["ok"] and band_res["ok"] and tt_res["ok"]
+            standalone_out["b7_invariants"] = {
+                "status": "PASS" if b7_ok else "FAIL",
+                "sequence_independence": seq_res,
+                "ending_band_disjointness": band_res,
+                "tech_tree_graph": tt_res,
+            }
+            if not b7_ok:
+                exit_rc = 1
         # Preserve exact single-key output shape for standalone --gm-kit-check compatibility
         if len(standalone_out) == 1:
             print(json.dumps(next(iter(standalone_out.values())), indent=2))
@@ -2486,7 +2508,37 @@ def main() -> None:
 
     f_bat, bat_unguarded = check_unguarded_wh_verbs(data)
     f_ssot, ssot_stats = check_ssot_parity(data, args.ssot_path)
-    all_findings = f_schema + f_drift + f_mach + f_pwr + f_hsg + f_bat + f_ssot
+    b7_invariants_res = None
+    f_b7: list[Finding] = []
+    repo_root_live = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    g_path_live = args.graph_json or os.path.join(repo_root_live, "graph", "storyline.json")
+    if (args.check_b7_invariants or os.path.exists(g_path_live)) and os.path.exists(g_path_live):
+        with open(g_path_live, "r", encoding="utf-8") as fg_live:
+            g_data_live = json.load(fg_live)
+        seq_live = check_sequence_independence(g_data_live)
+        tt_live = check_tech_tree_graph(g_data_live)
+        if "post_ending_contract" in data and "teaching_balance_bands" in data.get("post_ending_contract", {}):
+            band_live = check_ending_band_disjointness(g_data_live, data)
+        else:
+            s6_live_path = os.path.join(repo_root_live, "data", "slices", "slice_06_act3_endings_matrix_r20.json")
+            if os.path.exists(s6_live_path):
+                with open(s6_live_path, "r", encoding="utf-8") as fs6_live:
+                    band_live = check_ending_band_disjointness(g_data_live, json.load(fs6_live))
+            else:
+                band_live = {"ok": True, "points_checked": 0, "overlaps": [], "gaps": [], "edge_mismatches": [], "errors": []}
+        b7_invariants_res = {
+            "status": "PASS" if (seq_live["ok"] and band_live["ok"] and tt_live["ok"]) else "FAIL",
+            "sequence_independence": seq_live,
+            "ending_band_disjointness": band_live,
+            "tech_tree_graph": tt_live,
+        }
+        if not seq_live["ok"]:
+            f_b7.append(Finding(severity="P0", check_id="B7-SEQ-INDEP-01", location="graph/storyline.json", message="; ".join(seq_live["errors"])))
+        if not band_live["ok"]:
+            f_b7.append(Finding(severity="P0", check_id="B7-ENDING-BAND-01", location="slice_06", message="; ".join(band_live["errors"])))
+        if not tt_live["ok"]:
+            f_b7.append(Finding(severity="P0", check_id="B7-TECH-TREE-01", location="graph/storyline.json", message="; ".join(tt_live["errors"])))
+    all_findings = f_schema + f_drift + f_mach + f_pwr + f_hsg + f_bat + f_ssot + f_b7
     p0 = sum(1 for x in all_findings if x.severity == "P0")
     p1 = sum(1 for x in all_findings if x.severity == "P1")
     p2 = sum(1 for x in all_findings if x.severity == "P2")
@@ -2521,6 +2573,7 @@ def main() -> None:
         "gm_kit_check": (check_gm_kit_regression(json.load(open(args.gm_kit_check, "r", encoding="utf-8"))) if args.gm_kit_check else None),
         "regression_set": (check_regression_set(args.regression_set, current_slice_data=data, live_manifest=live_manifest) if args.regression_set else None),
         "plateau_check": (check_plateau(args.plateau_check, plateau_rounds=args.plateau_rounds) if args.plateau_check else None),
+        "b7_invariants": b7_invariants_res,
         "findings": [asdict(x) for x in all_findings],
     }
 
@@ -2577,8 +2630,9 @@ def main() -> None:
 
 
 def check_sequence_independence(graph_data: dict[str, Any]) -> dict[str, Any]:
-    """GAP-BOTW-09: Verify 4! = 24 clue-pair permutation commutativity and Act 1 sapient callback guard."""
+    """GAP-BOTW-09: Stateful evaluator for 4! = 24 clue-pair permutation commutativity and Act 1 callback guard."""
     import itertools
+    import re
 
     errors: list[str] = []
     clue_graph = graph_data.get("clue_graph")
@@ -2611,6 +2665,25 @@ def check_sequence_independence(graph_data: dict[str, Any]) -> dict[str, Any]:
     if not inv_mem_ok:
         errors.append("INV-SEQ-MEM-01 missing or blocks_when_false is not true")
 
+    # 1. Verify parity between INV-SEQ-CLUE-01 fields and clue_graph
+    cg_exit_threshold = clue_graph.get("exit_threshold_pairs")
+    cg_full_bonus = clue_graph.get("full_bonus_pairs")
+    cg_bonus_channel = clue_graph.get("epistemic_bonus_channel")
+
+    if cg_bonus_channel != "DIRECT_SENSOR":
+        errors.append(f"Expected epistemic_bonus_channel DIRECT_SENSOR, got {cg_bonus_channel!r}")
+
+    if isinstance(inv_clue, dict):
+        inv_exit = inv_clue.get("exit_threshold_pairs")
+        inv_bonus = inv_clue.get("full_bonus_pairs")
+        inv_chan = inv_clue.get("bonus_channel")
+        if inv_exit != cg_exit_threshold:
+            errors.append(f"INV-SEQ-CLUE-01 exit_threshold_pairs ({inv_exit!r}) != clue_graph ({cg_exit_threshold!r})")
+        if inv_bonus != cg_full_bonus:
+            errors.append(f"INV-SEQ-CLUE-01 full_bonus_pairs ({inv_bonus!r}) != clue_graph ({cg_full_bonus!r})")
+        if inv_chan != cg_bonus_channel:
+            errors.append(f"INV-SEQ-CLUE-01 bonus_channel ({inv_chan!r}) != clue_graph ({cg_bonus_channel!r})")
+
     clue_pairs = clue_graph.get("clue_pairs", [])
     if len(clue_pairs) != 4:
         errors.append(f"Expected 4 clue pairs for 4!=24 permutation check, found {len(clue_pairs)}")
@@ -2622,44 +2695,98 @@ def check_sequence_independence(graph_data: dict[str, Any]) -> dict[str, Any]:
             "errors": errors,
         }
 
-    exit_threshold = int(clue_graph.get("exit_threshold_pairs", 2))
-    full_bonus = int(clue_graph.get("full_bonus_pairs", 4))
-    bonus_channel = clue_graph.get("epistemic_bonus_channel")
-    if bonus_channel != "DIRECT_SENSOR":
-        errors.append(f"Expected epistemic_bonus_channel DIRECT_SENSOR, got {bonus_channel!r}")
+    # 2. Check no clue pair carries order-dependent constraints (requires_prior / order_dependent: true)
+    flag_map: dict[str, str] = {}
+    reader_gate_map: dict[str, str] = {}
+    for cp in clue_pairs:
+        cid = str(cp.get("clue_pair_id", ""))
+        fname = str(cp.get("flag_name", ""))
+        rgate = str(cp.get("reader_gate_node", "N-A1-08"))
+        flag_map[cid] = fname
+        reader_gate_map[cid] = rgate
+        if cp.get("requires_prior"):
+            errors.append(f"Clue pair {cid} has order-dependent requires_prior: {cp.get('requires_prior')!r}")
+        if cp.get("order_dependent") is True:
+            errors.append(f"Clue pair {cid} declares order_dependent: true")
 
-    flag_map = {cp.get("clue_pair_id"): cp.get("flag_name") for cp in clue_pairs}
-    cp_ids = list(flag_map.keys())
     if len(set(flag_map.values())) != 4 or any(not v for v in flag_map.values()):
         errors.append("Each clue pair must map to a unique non-empty flag_name")
 
-    expected_flags = frozenset(flag_map.values())
-    expected_exit = len(expected_flags) >= exit_threshold
-    expected_bonus = (bonus_channel == "DIRECT_SENSOR") and (len(expected_flags) >= full_bonus)
+    # 3. Verify live node wiring: every clue pair flag is written by >=1 live node and read by N-A1-08 (or reader_gate_node)
+    def _split_flags(raw: Any) -> set[str]:
+        return {tok for tok in re.split(r"[,\s]+", str(raw or "")) if tok}
 
-    # Also validate mid-sequence threshold invariance on all 24 permutations
-    def _eval_order(order: tuple[str, ...]) -> tuple[frozenset[str], bool, bool]:
-        resolved: set[str] = set()
+    nodes = graph_data.get("nodes", [])
+    node_by_id = {n.get("id"): n for n in nodes if isinstance(n, dict) and n.get("id")}
+    all_writers: dict[str, set[str]] = {}
+    for nid, node in node_by_id.items():
+        for wf in _split_flags(node.get("Writes_Flags")):
+            all_writers.setdefault(wf, set()).add(nid)
+
+    for cid, fname in flag_map.items():
+        writers = all_writers.get(fname, set())
+        if not writers:
+            errors.append(f"Clue pair flag {fname} ({cid}) is not written by any live node's Writes_Flags")
+        gate_id = reader_gate_map.get(cid, "N-A1-08")
+        gate_node = node_by_id.get(gate_id)
+        if gate_node is None:
+            errors.append(f"Exit gate node {gate_id} for {cid} missing from graph nodes")
+        else:
+            gate_reads = _split_flags(gate_node.get("Reads_Flags"))
+            if fname not in gate_reads:
+                errors.append(f"Clue pair flag {fname} ({cid}) is not read by exit gate node {gate_id} Reads_Flags")
+
+    # 4. Stateful transition trace across all 4! = 24 permutations
+    exit_threshold = int(cg_exit_threshold) if isinstance(cg_exit_threshold, int) else 2
+    full_bonus = int(cg_full_bonus) if isinstance(cg_full_bonus, int) else 4
+    cp_by_id = {cp.get("clue_pair_id"): cp for cp in clue_pairs}
+
+    def _run_stateful_trace(order: tuple[str, ...]) -> tuple[tuple[tuple[str, bool], ...], bool, int | None, bool, list[str]]:
+        trace_errors: list[str] = []
+        state: dict[str, bool] = {fname: False for fname in flag_map.values()}
         exit_triggered = False
+        exit_step: int | None = None
         bonus_triggered = False
-        for cid in order:
+        for step_idx, cid in enumerate(order, start=1):
+            cp = cp_by_id[cid]
             fname = flag_map[cid]
-            resolved.add(fname)
-            if len(resolved) >= exit_threshold:
+            req = cp.get("requires_prior")
+            if req:
+                req_list = [req] if isinstance(req, str) else list(req)
+                for r_id in req_list:
+                    r_flag = flag_map.get(r_id, r_id)
+                    if not state.get(r_flag, False):
+                        trace_errors.append(f"Blocked {cid} at step {step_idx}: prior {r_id} unresolved")
+                        break
+            if cp.get("order_dependent") is True and step_idx > 1:
+                trace_errors.append(f"Order-dependent gate hit at step {step_idx} for {cid}")
+            # Require live node writer before flipping state
+            if all_writers.get(fname):
+                state[fname] = True
+            resolved_count = sum(1 for v in state.values() if v)
+            if not exit_triggered and resolved_count >= exit_threshold:
                 exit_triggered = True
-            if bonus_channel == "DIRECT_SENSOR" and len(resolved) >= full_bonus:
+                exit_step = step_idx
+            if cg_bonus_channel == "DIRECT_SENSOR" and resolved_count >= full_bonus:
                 bonus_triggered = True
-        return frozenset(resolved), exit_triggered, bonus_triggered
+        return tuple(sorted(state.items())), exit_triggered, exit_step, bonus_triggered, trace_errors
 
+    cp_ids = list(flag_map.keys())
     perms = list(itertools.permutations(cp_ids))
-    baseline = (expected_flags, expected_exit, expected_bonus)
+    baseline = None
     for perm in perms:
-        outcome = _eval_order(perm)
-        if outcome != baseline:
-            errors.append(f"Order {perm} did not commute to {baseline}: got {outcome}")
+        final_state, exit_ok, exit_step, bonus_ok, t_errs = _run_stateful_trace(perm)
+        if t_errs:
+            errors.append(f"Order {perm} failed stateful guard: {t_errs[0]}")
+            break
+        outcome = (final_state, exit_ok, exit_step, bonus_ok)
+        if baseline is None:
+            baseline = outcome
+        elif outcome != baseline:
+            errors.append(f"Order {perm} diverged from baseline {baseline}: got {outcome}")
             break
 
-    # Verify INV-SEQ-MEM-01 blocks PROM/ALLY callbacks when act_2_boundary_crossed is false
+    # 5. Verify INV-SEQ-MEM-01 blocks PROM/ALLY callbacks when act_2_boundary_crossed is false
     if isinstance(inv_mem, dict):
         blocked = set(inv_mem.get("blocked_callback_prefixes_when_false", []))
         for req in ("PROM", "ALLY"):
@@ -2675,7 +2802,6 @@ def check_sequence_independence(graph_data: dict[str, Any]) -> dict[str, Any]:
         "inv_seq_mem_01": inv_mem_ok,
         "errors": errors,
     }
-
 
 def _edge_tb_matches(edge: dict[str, Any], tb: int) -> bool:
     clauses = edge.get("condition_ast", {}).get("clauses", [])

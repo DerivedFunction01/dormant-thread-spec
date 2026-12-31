@@ -425,3 +425,51 @@ def test_check_tech_tree_graph_negative() -> None:
     assert res_orp["ok"] is False
     assert "BP-ORPHAN" in res_orp["orphans"]
     assert any("source_ref" in e for e in res_orp["errors"])
+
+
+def test_check_sequence_independence_probe_invariant_mismatch() -> None:
+    """P1-1 adversarial probe 1: Mismatched INV-SEQ-CLUE-01 threshold/channel must fail."""
+    import copy
+
+    graph_data = _load_repo_json("graph/storyline.json")
+    bad = copy.deepcopy(graph_data)
+    bad["sequence_independence_invariants"]["INV-SEQ-CLUE-01"]["exit_threshold_pairs"] = 99
+    bad["sequence_independence_invariants"]["INV-SEQ-CLUE-01"]["bonus_channel"] = "WRONG"
+    res = val.check_sequence_independence(bad)
+    assert res["ok"] is False
+    assert any("exit_threshold_pairs" in e for e in res["errors"])
+    assert any("bonus_channel" in e for e in res["errors"])
+
+
+def test_check_sequence_independence_probe_order_constraint() -> None:
+    """P1-1 adversarial probe 2: Injected requires_prior or order_dependent: true must fail."""
+    import copy
+
+    graph_data = _load_repo_json("graph/storyline.json")
+    bad_prior = copy.deepcopy(graph_data)
+    bad_prior["clue_graph"]["clue_pairs"][1]["requires_prior"] = "CLUE-PAIR-01"
+    res_prior = val.check_sequence_independence(bad_prior)
+    assert res_prior["ok"] is False
+    assert any("requires_prior" in e for e in res_prior["errors"])
+
+    bad_ord = copy.deepcopy(graph_data)
+    bad_ord["clue_graph"]["clue_pairs"][2]["order_dependent"] = True
+    res_ord = val.check_sequence_independence(bad_ord)
+    assert res_ord["ok"] is False
+    assert any("order_dependent" in e for e in res_ord["errors"])
+
+
+def test_check_sequence_independence_probe_stripped_node_writer() -> None:
+    """P1-1 adversarial probe 3: Stripping clue_pair_01_resolved from N-A1-02 Writes_Flags must fail."""
+    import copy
+
+    graph_data = _load_repo_json("graph/storyline.json")
+    bad = copy.deepcopy(graph_data)
+    for node in bad["nodes"]:
+        if node.get("id") == "N-A1-02":
+            flags = [t.strip() for t in node["Writes_Flags"].split(",") if t.strip() and t.strip() != "clue_pair_01_resolved"]
+            node["Writes_Flags"] = ", ".join(flags)
+            break
+    res = val.check_sequence_independence(bad)
+    assert res["ok"] is False
+    assert any("clue_pair_01_resolved" in e and "not written" in e for e in res["errors"])

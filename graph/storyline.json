@@ -113,7 +113,7 @@
       "Summary_Beat": "A split Mars-mission conduit hull sits half-buried beside scorched relay trenches; unshielded mana leaks induce deterministic telemetry glitches until the player pairs Faraday screening with bounded Rune VM test loops.",
       "Entry_Condition": "N-A1-04 complete",
       "Reads_Flags": "rune_vm_mastery_tier, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known",
-      "Writes_Flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_04_resolved",
+      "Writes_Flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_04_resolved, has_schematic_blueprint",
       "Outgoing_Edges": "E-09, E-10",
       "Seed_Source": "Noita + CMU SubT",
       "Unique_Asset_Kit": "Split titanium hull ribs, scorched copper busbars, copper-mesh Faraday baffle, humming relay ring",
@@ -592,7 +592,7 @@
       "Pacing_Depth": "STANDARD",
       "Summary_Beat": "S-01 Beat 3 (Joint Acoustic-Relay Expedition): Human acousticians carrying bronze metronomes pair with Faraday-shielded robot relays to clear Zone 7A ridge debris together under shared command cadence.",
       "Entry_Condition": "N-S1-02 complete and capsule_14_extracted == TRUE",
-      "Reads_Flags": "comm_stage, teaching_balance, forensic_ledger_complete",
+      "Reads_Flags": "comm_stage, teaching_balance, forensic_ledger_complete, has_schematic_blueprint",
       "Writes_Flags": "zone_7b_damper_balanced",
       "Outgoing_Edges": "E-58, E-100, E-101",
       "Seed_Source": "Outer Wilds + Frieren",
@@ -2548,9 +2548,9 @@
       "Type": "bool",
       "Domain": "TRUE / FALSE",
       "Default_Value": "False",
-      "Writers_Count": "0",
-      "Readers_Count": "0",
-      "Notes_Or_Conflict_Risk": "GAP-SUBN-06 flag tracking LANE-H closed-loop tech_tree_graph blueprint unlock state.",
+      "Writers_Count": "1",
+      "Readers_Count": "1",
+      "Notes_Or_Conflict_Risk": "GAP-SUBN-06 flag tracking LANE-H closed-loop tech_tree_graph blueprint unlock state (written at N-A1-06, read at N-S1-03).",
       "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "Standard; zero mutex conflict"
     }
@@ -6430,13 +6430,19 @@
       {
         "ruin_id": "RUIN-09",
         "zone": "ZONE_4_PASS",
-        "channel": "physical_trace",
+        "channel": "forensic_synthesis",
         "linked_clue_pairs": [
           "CLUE-PAIR-01",
           "CLUE-PAIR-02",
           "CLUE-PAIR-03",
           "CLUE-PAIR-04"
-        ]
+        ],
+        "per_pair_channels": {
+          "CLUE-PAIR-01": "physical_trace",
+          "CLUE-PAIR-02": "direct_observation",
+          "CLUE-PAIR-03": "archival_log",
+          "CLUE-PAIR-04": "physical_trace"
+        }
       }
     ],
     "clue_pairs": [
@@ -6468,8 +6474,9 @@
           "RUIN-09"
         ],
         "channels": [
-          "physical_trace",
-          "archival_log"
+          "archival_log",
+          "forensic_synthesis",
+          "physical_trace"
         ],
         "contradiction_summary": "dry slate tag vs wet scour flash-flood residue"
       },
@@ -6484,8 +6491,9 @@
           "RUIN-09"
         ],
         "channels": [
-          "physical_trace",
-          "direct_observation"
+          "direct_observation",
+          "forensic_synthesis",
+          "physical_trace"
         ],
         "contradiction_summary": "calm-sky ration jar vs undisturbed hearth/0.2 mm rust"
       },

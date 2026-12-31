@@ -365,7 +365,7 @@
       "to": "N-A1-08"
     }
   ],
-  "fingerprint": "259dbe7660019d5843f8e050378e23d57064c0d9d878a24d293b8e153b0fc0bf",
+  "fingerprint": "d89a9ad1a8031c196faacb42e60f2869bd977cc3663d097eb8dc0cb27bc1abd0",
   "flags": [
     {
       "Default_Value": "False",
@@ -630,6 +630,17 @@
       "Readers_Count": "7",
       "Type": "int",
       "Writers_Count": "13"
+    },
+    {
+      "Default_Value": "False",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "has_schematic_blueprint",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "GAP-SUBN-06 flag tracking LANE-H closed-loop tech_tree_graph blueprint unlock state (written at N-A1-06, read at N-S1-03).",
+      "Readers_Count": "1",
+      "Type": "bool",
+      "Writers_Count": "1"
     },
     {
       "Default_Value": "False",
@@ -946,7 +957,7 @@
       "Seed_Source": "Noita + CMU SubT",
       "Summary_Beat": "A split Mars-mission conduit hull sits half-buried beside scorched relay trenches; unshielded mana leaks induce deterministic telemetry glitches until the player pairs Faraday screening with bounded Rune VM test loops.",
       "Unique_Asset_Kit": "Split titanium hull ribs, scorched copper busbars, copper-mesh Faraday baffle, humming relay ring",
-      "Writes_Flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_04_resolved",
+      "Writes_Flags": "rune_vm_mastery_tier, forensic_ledger_complete, mana_compute_origin, hazard_attribution_verdict, lexicon_entry_state, quarantine_exit_state, deduction_gate_status, failsafe_polarity_known, relay_chain_gap_fallback, check_outcome_audit_state, clue_contradiction_pairs_logged, residue_mismatch_verified, act1_log_breadcrumbs_read, myth_subsystem_mappings_verified, act1_log_contradictions_resolved, act1_red_herring_eliminated, myth_schism_link_verified, relig_shrine_traces_logged, prior_run_signature_matched, arch_stratigraphy_traces_logged, clue_pair_04_resolved, has_schematic_blueprint",
       "id": "N-A1-06"
     },
     {

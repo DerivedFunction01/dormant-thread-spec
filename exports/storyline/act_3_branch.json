@@ -1,7 +1,7 @@
 {
   "act_phase": "ACT_3_BRANCH",
   "edges": [],
-  "fingerprint": "259dbe7660019d5843f8e050378e23d57064c0d9d878a24d293b8e153b0fc0bf",
+  "fingerprint": "d89a9ad1a8031c196faacb42e60f2869bd977cc3663d097eb8dc0cb27bc1abd0",
   "flags": [
     {
       "Default_Value": "0.0",
@@ -156,6 +156,17 @@
       "Readers_Count": "7",
       "Type": "int",
       "Writers_Count": "13"
+    },
+    {
+      "Default_Value": "False",
+      "Domain": "TRUE / FALSE",
+      "Flag_Name": "has_schematic_blueprint",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "GAP-SUBN-06 flag tracking LANE-H closed-loop tech_tree_graph blueprint unlock state (written at N-A1-06, read at N-S1-03).",
+      "Readers_Count": "1",
+      "Type": "bool",
+      "Writers_Count": "1"
     },
     {
       "Default_Value": "False",
@@ -387,7 +398,7 @@
       "Node_Type": "BOTTLENECK",
       "Outgoing_Edges": "E-58, E-100, E-101",
       "Pacing_Depth": "STANDARD",
-      "Reads_Flags": "comm_stage, teaching_balance, forensic_ledger_complete",
+      "Reads_Flags": "comm_stage, teaching_balance, forensic_ledger_complete, has_schematic_blueprint",
       "Region_Zone": "ZONE_7A_APPROACH",
       "Seed_Source": "Outer Wilds + Frieren",
       "Summary_Beat": "S-01 Beat 3 (Joint Acoustic-Relay Expedition): Human acousticians carrying bronze metronomes pair with Faraday-shielded robot relays to clear Zone 7A ridge debris together under shared command cadence.",

@@ -1343,6 +1343,8 @@
   "env_routine": "Tool clips racked left-to-right by torque size above a wiped maintenance bench.",
   "env_break": "One snapped insulated driver sits wet beside an unsealed junction box cover.",
   "clue_graph": {
+    "_generated_from": "graph/storyline.json#clue_graph",
+    "_read_only_mirror": true,
     "schema_version": "1.0.0",
     "act1_zero_sapient": true,
     "exit_threshold_pairs": 2,
@@ -1416,13 +1418,19 @@
       {
         "ruin_id": "RUIN-09",
         "zone": "ZONE_4_PASS",
-        "channel": "physical_trace",
+        "channel": "forensic_synthesis",
         "linked_clue_pairs": [
           "CLUE-PAIR-01",
           "CLUE-PAIR-02",
           "CLUE-PAIR-03",
           "CLUE-PAIR-04"
-        ]
+        ],
+        "per_pair_channels": {
+          "CLUE-PAIR-01": "physical_trace",
+          "CLUE-PAIR-02": "direct_observation",
+          "CLUE-PAIR-03": "archival_log",
+          "CLUE-PAIR-04": "physical_trace"
+        }
       }
     ],
     "clue_pairs": [
@@ -1454,8 +1462,9 @@
           "RUIN-09"
         ],
         "channels": [
-          "physical_trace",
-          "archival_log"
+          "archival_log",
+          "forensic_synthesis",
+          "physical_trace"
         ],
         "contradiction_summary": "dry slate tag vs wet scour flash-flood residue"
       },
@@ -1470,8 +1479,9 @@
           "RUIN-09"
         ],
         "channels": [
-          "physical_trace",
-          "direct_observation"
+          "direct_observation",
+          "forensic_synthesis",
+          "physical_trace"
         ],
         "contradiction_summary": "calm-sky ration jar vs undisturbed hearth/0.2 mm rust"
       },

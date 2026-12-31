@@ -36,7 +36,7 @@
         "max_p1": 0,
         "exit_reachable": true
       },
-      "slice_sha256": "b34cf76e98635a16692510a4e031ca1f5894ee21e468649b48b9ec3b8b75cb83"
+      "slice_sha256": "00fba3235603e73820334083683d0e99047121a381acd43337de34edbd323069"
     },
     {
       "id": "RC-SLICE-01-KNOWN-GAPS",
@@ -55,7 +55,7 @@
         "exact_p2": 0
       },
       "resolution_note": "Updated 2026-12-29 by extra_builder_3 (implemented_unverified, awaiting verifier closure): live data/slices/slice_01_act1_opening.json SHA-256 recomputed directly from HEAD d8058f5 and returns PASS 0/0/0 under sim/dt_sim_validator.py (supersedes stale 4d97bc70 hash and rejects earlier mismatched 8fd09a98 hash).",
-      "slice_sha256": "00faabedc1806a429ccc11de41b2a5cd75dbbc12c1d8b43884f5f9e2734ab348"
+      "slice_sha256": "6cb49d5992dc23854a9abcbf613dce44b97c949442688c941a8a7b968b06ea30"
     },
     {
       "id": "RC-SLICE-03-OPEN-SEAMS",

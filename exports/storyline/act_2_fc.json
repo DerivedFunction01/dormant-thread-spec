@@ -7,6 +7,40 @@
       "Edge_ID": "E-18",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Translator bond grows",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-01",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-02",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-10",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-18",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-01 complete or N-FC-02 complete or N-FC-10 complete"
+      },
       "from": "N-FC-01",
       "to": "N-FC-11"
     },
@@ -16,6 +50,40 @@
       "Edge_ID": "E-19",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Villagers stay wary",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-01",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-02",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-10",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-19",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-01 complete or N-FC-02 complete or N-FC-10 complete"
+      },
       "from": "N-FC-02",
       "to": "N-FC-11"
     },
@@ -25,6 +93,35 @@
       "Edge_ID": "E-22",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Brief taboo shield",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_social_rank",
+            "value": "noble_scholar"
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-01",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-22",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-01 complete and fc_social_rank == noble_scholar or village_elder"
+      },
       "from": "N-FC-01",
       "to": "N-FC-06"
     },
@@ -34,6 +131,35 @@
       "Edge_ID": "E-24",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Asset freeze in Guild City",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": ">=",
+            "flag": "fc_rumor_tier",
+            "value": 2
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-06",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-24",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-06 complete and fc_rumor_tier >= 2"
+      },
       "from": "N-FC-06",
       "to": "N-FC-07"
     },
@@ -43,6 +169,35 @@
       "Edge_ID": "E-25",
       "Irreversible_Cost": "Temporary detention",
       "Return_Ripple": "Magistrate rumor spike",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_chassis_wear",
+            "value": "battle_scarred_smoking"
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-07",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-25",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-07 complete and fc_chassis_wear == battle_scarred_smoking"
+      },
       "from": "N-FC-07",
       "to": "N-FC-08"
     },
@@ -52,6 +207,30 @@
       "Edge_ID": "E-30",
       "Irreversible_Cost": "None",
       "Return_Ripple": "No living witness",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-09",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-30",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-09 complete"
+      },
       "from": "N-FC-09",
       "to": "N-FC-10"
     },
@@ -61,6 +240,40 @@
       "Edge_ID": "E-31",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Town shutters crack open",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-01",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-02",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-10",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-31",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-01 complete or N-FC-02 complete or N-FC-10 complete"
+      },
       "from": "N-FC-10",
       "to": "N-FC-11"
     },
@@ -70,6 +283,30 @@
       "Edge_ID": "E-33",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Translation drift begins",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-11",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-33",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-11 complete"
+      },
       "from": "N-FC-11",
       "to": "N-FC-12"
     },
@@ -79,6 +316,35 @@
       "Edge_ID": "E-69",
       "Irreversible_Cost": "Missed off-screen season and political window",
       "Return_Ripple": "Heavy Earth-habit imprint shapes reception",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_social_rank",
+            "value": "noble_scholar"
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-01",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-69",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-01 complete and fc_social_rank == noble_scholar or village_elder"
+      },
       "from": "N-FC-13",
       "to": "N-FC-06"
     },
@@ -88,6 +354,40 @@
       "Edge_ID": "E-70",
       "Irreversible_Cost": "High world-fog on outside towns",
       "Return_Ripple": "Strong imprint speeds local teaching",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-01",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-02",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-10",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-70",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-01 complete or N-FC-02 complete or N-FC-10 complete"
+      },
       "from": "N-FC-13",
       "to": "N-FC-11"
     },
@@ -97,6 +397,30 @@
       "Edge_ID": "E-72",
       "Irreversible_Cost": "Unseen seasons and politics advance",
       "Return_Ripple": "Higher imprint and world-fog",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": ">=",
+            "flag": "fc_readiness_delay_days",
+            "value": 45
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-72",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_readiness_delay_days >= 45"
+      },
       "from": "N-FC-01",
       "to": "N-FC-13"
     },
@@ -106,6 +430,30 @@
       "Edge_ID": "E-73",
       "Irreversible_Cost": "Stiffer faction dogma resistance",
       "Return_Ripple": "Immediate geopolitical clarity",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "<",
+            "flag": "fc_readiness_delay_days",
+            "value": 15
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-73",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_readiness_delay_days < 15"
+      },
       "from": "N-FC-04",
       "to": "N-FC-14"
     },
@@ -115,6 +463,30 @@
       "Edge_ID": "E-79",
       "Irreversible_Cost": "bounty_tier escalation",
       "Return_Ripple": "Indirect ripple to Guild City checkpoints",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_return_state",
+            "value": "FUGITIVE_OR_DESERTER"
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-79",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_return_state == FUGITIVE_OR_DESERTER"
+      },
       "from": "N-FC-15",
       "to": "N-FC-21"
     },
@@ -124,6 +496,30 @@
       "Edge_ID": "E-80",
       "Irreversible_Cost": "Permanent loss of witness",
       "Return_Ripple": "Incomplete thief rumor in frontier hamlets",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_return_state",
+            "value": "PARTIAL_TESTIMONY_DYING"
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-80",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_return_state == PARTIAL_TESTIMONY_DYING"
+      },
       "from": "N-FC-15",
       "to": "N-FC-24"
     },
@@ -133,6 +529,30 @@
       "Edge_ID": "E-81",
       "Irreversible_Cost": "Lost stall seniority",
       "Return_Ripple": "Salt price shift ripples to Guild City",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_return_state",
+            "value": "CONVENIENTLY_REPLACED"
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-81",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_return_state == CONVENIENTLY_REPLACED"
+      },
       "from": "N-FC-16",
       "to": "N-FC-22"
     },
@@ -142,6 +562,30 @@
       "Edge_ID": "E-83",
       "Irreversible_Cost": "Frozen escrow coin",
       "Return_Ripple": "Border march diplomatic standoff",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_return_state",
+            "value": "PRESUMED_CAPTURED_RANSOM"
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-83",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_return_state == PRESUMED_CAPTURED_RANSOM"
+      },
       "from": "N-FC-17",
       "to": "N-FC-25"
     },
@@ -151,6 +595,30 @@
       "Edge_ID": "E-85",
       "Irreversible_Cost": "Severed town citizenship",
       "Return_Ripple": "Dead-drop rumors only",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_return_state",
+            "value": "REFUSES_TO_RETURN_EXILE"
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-85",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_return_state == REFUSES_TO_RETURN_EXILE"
+      },
       "from": "N-FC-18",
       "to": "N-FC-23"
     },
@@ -160,6 +628,30 @@
       "Edge_ID": "E-86",
       "Irreversible_Cost": "Zero legal record",
       "Return_Ripple": "Quiet camp turnover",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_return_state",
+            "value": "UNNOTICED_NEVER_MISSED"
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-86",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_return_state == UNNOTICED_NEVER_MISSED"
+      },
       "from": "N-FC-18",
       "to": "N-FC-20"
     },
@@ -169,6 +661,30 @@
       "Edge_ID": "E-87",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Low-alarm ledger tick",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "fc_return_state",
+            "value": "UNNOTICED_NEVER_MISSED"
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-87",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and fc_return_state == UNNOTICED_NEVER_MISSED"
+      },
       "from": "N-FC-19",
       "to": "N-FC-20"
     },
@@ -178,6 +694,40 @@
       "Edge_ID": "E-88",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Quiet baseline trust",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-01",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-02",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-10",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-88",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-01 complete or N-FC-02 complete or N-FC-10 complete"
+      },
       "from": "N-FC-19",
       "to": "N-FC-11"
     },
@@ -187,11 +737,35 @@
       "Edge_ID": "E-95",
       "Irreversible_Cost": "Incomplete proof",
       "Return_Ripple": "Split hamlet rumor confidence",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-09",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-95",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-FC-09 complete"
+      },
       "from": "N-FC-24",
       "to": "N-FC-10"
     }
   ],
-  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "fingerprint": "a60b8256b7730676d29cb32a2cf0d807792bc02817b6cc6854104d7486cc44c5",
   "flags": [
     {
       "Default_Value": "False",
@@ -870,7 +1444,7 @@
       "Flag_Name": "teaching_balance",
       "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "INV-FLAG-03 (Lane K Sec 10, v5 implemented-unverified): clamped range; disjoint bands (<0.35 / 0.35-0.65 / >0.65 normalized).",
-      "Notes_Or_Conflict_Risk": "Negative preserves stasis, -40..+40 balanced bridge, >+40 over-overwrite.",
+      "Notes_Or_Conflict_Risk": "PROP-STORY-02 disjoint bands: <=-40 stasis (E2), -39..+39 balanced bridge (E1), >=+40 over-overwrite (E3). Precedence E4 > E3 > E2 > E1 > STALEMATE_FALLBACK.",
       "Readers_Count": "8",
       "Type": "int",
       "Writers_Count": "8"
@@ -970,7 +1544,7 @@
       "Entry_Condition": "act_2_boundary_crossed == TRUE and fc_chassis_wear == mana_glowing_unshielded",
       "Iteration_Note": "Hooks directly into Lane J lockup confiscation recovery flow. Fast guild patrol contact keeps world-fog low while locking sharper dogma resistance.; Snapshot 115 DT-SRX26-01 (LANE-K v18 Sec 23.2, implemented-unverified): reads dry_fit_verified at Guild City customs/quarantine crossing.; [v21 DT-BMK-02/03] CB-PRUNE-ALLY; CHK-FC-GUILD-01 RED (fail-forward to N-FC-07).; [v22 DT-WLD-CAST-01/DT-BMK-04] Reads cast_depth_anchor_state, anchor_promotion_guard_state.; [v23 DT-BMK-06] REF-FC03-STAKE Tool vs Weapon assay.",
       "Node_Type": "BRANCH",
-      "Outgoing_Edges": "E-20, E-26",
+      "Outgoing_Edges": "E-20",
       "Pacing_Depth": "STANDARD",
       "Reads_Flags": "act_2_boundary_crossed, fc_social_rank, fc_chassis_wear, fc_magic_training, fc_isolation_origin, dry_fit_verified, memory_prune_callback_state, cast_depth_anchor_state, anchor_promotion_guard_state, pragmatic_referent_class, disambiguation_assay_steps, ecological_taboo_violation_count, relig_shrine_traces_logged, relig_schism_exposure_tier, arch_stratigraphy_traces_logged",
       "Region_Zone": "REGION_GUILD_CITY",
@@ -1002,7 +1576,7 @@
       "Entry_Condition": "act_2_boundary_crossed == TRUE and fc_recovery_outcome == abandoned_or_failed",
       "Iteration_Note": "DEEPENED (:30 tick, 2026-12-25): Entry charge = fearful exile distrust; Exit charge = earned partial reparation (or locked rumor shun if ignored). 6-channel Ripple Ledger tags: CAMP_REPARATION_DIRECT, CAMP_NIGHT_DROP, UNANSWERED_EXILE. Play-test: skipping return-apology leaves camp traders applying +25% barter surcharge; night drop trims surcharge to +10% without exposing chassis. Coupled readiness-delay/imprint/world-fog preserved; zero runtime LLM, Act 2+ only.",
       "Node_Type": "BRANCH",
-      "Outgoing_Edges": "E-28, E-31",
+      "Outgoing_Edges": "E-28",
       "Pacing_Depth": "DEEP",
       "Reads_Flags": "act_2_boundary_crossed, fc_social_rank, fc_recovery_outcome, fc_isolation_origin, fc_readiness_delay_days",
       "Region_Zone": "REGION_AFTERMATH_CAMP",
@@ -1018,7 +1592,7 @@
       "Entry_Condition": "N-FC-01 complete and fc_social_rank == noble_scholar or village_elder",
       "Iteration_Note": "Must keep intact per governance rule; pair warmth with faint whispers watching the robot's eyes. Draws on The Odyssey and The Return of Martin Guerre delayed-return tension.; [v21 DT-BMK-02] CB-PRUNE-PROM promise return mismatch beat (64 MB ring buffer).",
       "Node_Type": "BRANCH",
-      "Outgoing_Edges": "E-22, E-24",
+      "Outgoing_Edges": "E-24",
       "Pacing_Depth": "DEEP",
       "Reads_Flags": "fc_recovery_outcome, fc_social_rank, trust_score, fc_readiness_delay_days, fc_world_fog_level, memory_prune_callback_state",
       "Region_Zone": "REGION_FRONTIER_HAMLETS",
@@ -1050,7 +1624,7 @@
       "Entry_Condition": "N-FC-07 complete and fc_chassis_wear == battle_scarred_smoking",
       "Iteration_Note": "DEEPENED (:30 tick 2026-12-25, implemented-unverified): Deterministic 3-channel exoneration gate (threshold >=2 of 3 clues, owner determination); respects boundary_contact_mode (DIRECT cell interrogation, PASSIVE slate-slot exchange, RUMOR_ONLY dock transcript); reads pod_archive_sovereignty to modulate magistrate custody paranoia (autonomous vs. council_charter). Play-test check: high imprint ratio + 2 physical clues still exonerates without speech checks; 0 clues never softlocks (releases under bounty surcharge).; Snapshot 99 (DT-ACT2-ARRIVAL-01 / DT-ACT2-GUILD-01, implemented-unverified): wires player_window_disposition, guild_rank_id, and legal_status onto magistrate custody & trial outcomes.",
       "Node_Type": "BRANCH",
-      "Outgoing_Edges": "E-26, E-29",
+      "Outgoing_Edges": "E-29",
       "Pacing_Depth": "DEEP",
       "Reads_Flags": "presumed_dead_return_state, fc_chassis_wear, fc_rumor_tier, fc_imprint_ratio, fc_world_fog_level, boundary_contact_mode, pod_archive_sovereignty, fc_posture_mode, pragmatic_referent_class, rumor_hop_decay_tier, first_contact_polity_first_seen",
       "Region_Zone": "REGION_GUILD_CITY",
@@ -1098,7 +1672,7 @@
       "Entry_Condition": "N-FC-01 complete or N-FC-02 complete or N-FC-10 complete",
       "Iteration_Note": "Deterministic Stage 0 to Stage 1 unlock; zero LLM text generation.",
       "Node_Type": "BOTTLENECK",
-      "Outgoing_Edges": "E-33, E-34",
+      "Outgoing_Edges": "E-33",
       "Pacing_Depth": "STANDARD",
       "Reads_Flags": "trust_score, comm_stage, fc_imprint_ratio, fc_readiness_delay_days",
       "Region_Zone": "REGION_FRONTIER_HAMLETS",
@@ -1114,7 +1688,7 @@
       "Entry_Condition": "N-FC-11 complete",
       "Iteration_Note": "DEEPENED (:30 tick, 2026-12-25): Entry charge = opaque pointing guesswork; Exit charge = verified thermal/viability verb pair (DORMANT vs. DEAD). 3-channel clue redundancy (visual sprout growth, conductive warmth comparison, ash sterility control) + Audit 8 H8 multi-valid SVO tuple tolerance so equivalent gesture sequences pass cleanly. 6-channel Ripple Ledger tags: VERIFIED_DORMANT_TOKEN, UNRESOLVED_TABOO_JAR. Play-test: skipping gesture disambiguation freezes seed-bank clinic acceptance in N-SB-02 without softlocking survival. Strictly non-LLM, Act 2+ only.; [v21 DT-BMK-02] CB-PRUNE-PROM promise return mismatch beat (64 MB ring buffer).",
       "Node_Type": "STORYLET",
-      "Outgoing_Edges": "E-34, E-35",
+      "Outgoing_Edges": "E-34",
       "Pacing_Depth": "DEEP",
       "Reads_Flags": "comm_stage, trust_score, memory_prune_callback_state",
       "Region_Zone": "REGION_FRONTIER_HAMLETS",

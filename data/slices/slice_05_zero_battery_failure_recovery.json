@@ -895,7 +895,7 @@
         "flag_delta": "set prune_recognition_seen = true",
         "voice_owner": "INTERNAL_RIG_VOICE",
         "prose_mode": "bible_and_sample_scenes",
-        "dramatized_scene": "The voltage warning drops one tone lower and holds there. To keep the ankle servos warm enough for the climb back to the rim, the rig flushes the oldest acoustic clip out of the ring buffer. Nothing sparks. Nothing alarms. A timestamp column simply goes gray \u2014 04:12:08, three seconds of wind over wet basalt and the sound of a rivet settling \u2014 replaced by four kilobytes of clean margin. The rig checks the empty index twice, as if a second read might bring back why it mattered."
+        "dramatized_scene": "The voltage warning drops one tone lower and holds there. To keep the ankle servos warm enough for the climb back to the rim, the rig flushes the oldest acoustic clip out of the ring buffer. Nothing sparks. Nothing alarms. A timestamp column simply goes gray, 04:12:08, three seconds of wind over wet basalt and the sound of a rivet settling, replaced by four kilobytes of clean margin. The rig checks the empty index twice, as if a second read might bring back why it mattered."
       },
       {
         "storylet_id": "PEAK-Z7B-REARGUARD-01",
@@ -906,7 +906,7 @@
         "flag_delta": "set rear_guard_loss_recorded = true; preserve irreversible SHARED_BOND severance flag",
         "voice_owner": "COMPANION_AND_RIG_SILENCE",
         "prose_mode": "bible_and_sample_scenes",
-        "dramatized_scene": "At eighty watts from the geothermal tap there is no bandwidth left for a goodbye, only a hand braced against the slipping bulkhead latch until the counterweight pin drops home. The hatch seals with a flat iron clack that travels straight up the rig's forearm. On the far side, the beacon pulse blinks twice \u2014 steady, unhurried \u2014 then drops off the local bus because the wire never reached this far anyway. No rollback restores the voice that was never cached."
+        "dramatized_scene": "At eighty watts from the geothermal tap there is no bandwidth left for a goodbye, only a hand braced against the slipping bulkhead latch until the counterweight pin drops home. The hatch seals with a flat iron clack that travels straight up the rig's forearm. On the far side, the beacon pulse blinks twice, steady, unhurried, then drops off the local bus because the wire never reached this far anyway. No rollback restores the voice that was never cached."
       },
       {
         "storylet_id": "PEAK-QUIET-R1",
@@ -950,7 +950,7 @@
         "flag_delta": "set prior_run_reveal_seen = true",
         "voice_owner": "INTERNAL_RIG_VOICE",
         "prose_mode": "bible_and_sample_scenes",
-        "dramatized_scene": "Beneath the oxidized scuff mark where the winch hook rides home, three parallel notches are scored into the anodized bulkhead \u2014 spaced at the exact sweep of a two-arm prime manipulator bracing against a dead-battery slide. The maintenance log insists this chassis is the first recovery pass. The burr along the aluminum edge is too dark to be from today."
+        "dramatized_scene": "Beneath the oxidized scuff mark where the winch hook rides home, three parallel notches are scored into the anodized bulkhead, spaced at the exact sweep of a two-arm prime manipulator bracing against a dead-battery slide. The maintenance log insists this chassis is the first recovery pass. The burr along the aluminum edge is too dark to be from today."
       }
     ]
   },
@@ -966,7 +966,7 @@
     "reboot"
   ],
   "emotional_register": "grieving resolve",
-  "interpersonal_tension": "Tamsin confronts the player over whether remembering a vanished settlement helps or traps survivors.",
+  "interpersonal_tension": "Sera Venn (NPC_SERA_VENN) confronts the player over whether remembering a vanished settlement helps or traps survivors.",
   "loss_stake": "Pruning the historical log frees compute headroom at the cost of erasing witness testimony.",
   "env_routine": "Memorial strips tied flat across the intake rail in weather-faded cord.",
   "env_break": "The newest strip is knotted loose with raw ink smeared by bare fingers."

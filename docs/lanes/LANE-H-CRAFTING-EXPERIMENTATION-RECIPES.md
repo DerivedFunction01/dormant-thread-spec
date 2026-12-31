@@ -834,11 +834,18 @@ Audit Items Applied: F-01 (Section 8.2 Pod 10,240 MB quota reconciled to canonic
 Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
 Defines the bidirectional reconciliation contract for shared entity IDs referenced across `docs/lanes/`, `assets/`, and `data/slices/` so neither forward references nor reverse orphan entries drift silently.
 
-| Parity Direction | Source Set | Target Set | Failure Condition |
-| :--- | :--- | :--- | :--- |
-| `ENT-FWD-01` | Crafting/item references in `LANE-H` | Canonical ID definitions in `LANE-F` / `assets/` | Referenced item, reagent, or station ID lacks a defining record |
-| `ENT-REV-01` | Normative item/station records in `LANE-F` | Recipe, loot, or site usage in `LANE-H` / `LANE-I` | Defined ID has zero downstream usage and zero `reserved` tag |
-| `ENT-UNIT-01` | Recipe mass, energy, and time units | Canonical unit table in `assets/constants.json` | Unit mismatch or unscaled conversion between lanes |
+- `ENT-FWD-01`:
+  - source_set: Crafting/item references in `LANE-H`
+  - target_set: Canonical ID definitions in `LANE-F` / `assets/`
+  - failure_condition: Referenced item, reagent, or station ID lacks a defining record
+- `ENT-REV-01`:
+  - source_set: Normative item/station records in `LANE-F`
+  - target_set: Recipe, loot, or site usage in `LANE-H` / `LANE-I`
+  - failure_condition: Defined ID has zero downstream usage and zero `reserved` tag
+- `ENT-UNIT-01`:
+  - source_set: Recipe mass, energy, and time units
+  - target_set: Canonical unit table in `assets/constants.json`
+  - failure_condition: Unit mismatch or unscaled conversion between lanes
 
 ### Verifier Reconciliation Contract
 - Run both `ENT-FWD-01` and `ENT-REV-01` on every cross-lane ticket closure; one-way existence checks never satisfy `T1-ENTITY-01`.

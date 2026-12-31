@@ -1,7 +1,7 @@
 {
   "act_phase": "ACT_3_BRANCH",
   "edges": [],
-  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "fingerprint": "a60b8256b7730676d29cb32a2cf0d807792bc02817b6cc6854104d7486cc44c5",
   "flags": [
     {
       "Default_Value": "0.0",
@@ -295,7 +295,7 @@
       "Flag_Name": "teaching_balance",
       "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "INV-FLAG-03 (Lane K Sec 10, v5 implemented-unverified): clamped range; disjoint bands (<0.35 / 0.35-0.65 / >0.65 normalized).",
-      "Notes_Or_Conflict_Risk": "Negative preserves stasis, -40..+40 balanced bridge, >+40 over-overwrite.",
+      "Notes_Or_Conflict_Risk": "PROP-STORY-02 disjoint bands: <=-40 stasis (E2), -39..+39 balanced bridge (E1), >=+40 over-overwrite (E3). Precedence E4 > E3 > E2 > E1 > STALEMATE_FALLBACK.",
       "Readers_Count": "8",
       "Type": "int",
       "Writers_Count": "8"
@@ -385,7 +385,7 @@
       "Entry_Condition": "N-S1-02 complete and capsule_14_extracted == TRUE",
       "Iteration_Note": "Directly previews E1 verb remix.",
       "Node_Type": "BOTTLENECK",
-      "Outgoing_Edges": "E-58",
+      "Outgoing_Edges": "E-58, E-100, E-101",
       "Pacing_Depth": "STANDARD",
       "Reads_Flags": "comm_stage, teaching_balance, forensic_ledger_complete",
       "Region_Zone": "ZONE_7A_APPROACH",
@@ -433,7 +433,7 @@
       "Entry_Condition": "N-S4-02 complete and rune_vm_mastery_tier >= 4",
       "Iteration_Note": "Strongest Gate R20 engineering climax.; [v21 DT-BMK-01/03] Zone 7B survival matrix lock; CHK-S4-MIG-01 RED (fail-forward to N-END-E4).",
       "Node_Type": "BOTTLENECK",
-      "Outgoing_Edges": "E-67",
+      "Outgoing_Edges": "E-67, E-99",
       "Pacing_Depth": "DEEP",
       "Reads_Flags": "rune_vm_mastery_tier, predecessor_threads_resolved, mana_compute_origin, z7b_entry_delay_days, z7b_rear_guard_role_lock, cast_conflict_triangle_state, act2_pacing_recovery_beats_completed, compression_fatigue_flag, fquest_sanction_fork_state, myth_schism_link_verified, sidearc_collision_state, sidearc_clock_expiry_day",
       "Region_Zone": "ZONE_7B_CALDERA",

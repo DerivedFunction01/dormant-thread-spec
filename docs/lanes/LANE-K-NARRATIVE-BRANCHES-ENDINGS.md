@@ -172,7 +172,7 @@ Every ending obeys **Gate R20**:
 
 
 - **E2: Quarantine Beacon (Branch S-02 Winner)**
-  - Predicate: `act_2_boundary_crossed == true` AND `kilopower_secured == true` AND `forensic_ledger_complete >= 0.90` AND `zone_7b_isolation_seals_installed == true`.
+  - Predicate: `act_2_boundary_crossed == true` AND `kilopower_secured == true` AND `forensic_ledger_complete >= 0.90` AND `zone_7b_isolation_seals_installed == true` AND `teaching_balance <= -40`.
   - Core Verb Remix: High-stealth placement of mu-metal baffles and low-flux grounding stakes replicates Zone 0's quarantine geometry around Zone 7B.
   - Irreversible Cost: Zone 4 pass sealed, radio tether severed, robot permanently isolated from inhabited valleys.
 
@@ -204,7 +204,6 @@ Every ending obeys **Gate R20**:
 - [OPT] **Branch S-05 Candidate (Open-Form Slot):** Consider a neutral/failure-tolerant "Drift Archive" epilogue if the player dies with `spare_bodies_alive == 0` after opening Zone 7A (capsule left behind for future finders).
 
 
-End of Core Sections 1 to 7 (document continues through Section 36 and PROP addenda below).
 
 
 ## Revision Note (v2, 2026-12-25 :30 Tick)
@@ -1045,7 +1044,6 @@ Hard Constraints: Pre-code deterministic specification only, zero runtime LLM, R
 - `VC-SRX27-D04`: `DT-SRX23-02` remains on HOLD, Act 1 remains strictly zero-sapient, and `Flag_Ledger` carries 0 flags with 0 readers.
 
 
-[End of Section 22, LANE-K v17, Snapshot 105]
 
 
 # Section 23: Snapshot 115 Cluster D Narrative Slices (DT-SRX29-01, DT-SRX26-01, DT-SRX23-02 HOLD)
@@ -1089,7 +1087,6 @@ Aligns branching logistics, environmental risk, and zone-crossing verification b
 - Storyline Node Graph & Flag Ledger Sheet remains synchronized (62 nodes, 98 edges, 63+ flags, 0 readers missing, 0 non-FINALE dead-ends, 0 NEEDS_DEPTH_EXPAND).
 
 
-End of Section 23.
 
 
 # Section 24: Snapshot 128 Cluster D Sibling Narrative Slices (DT-PROG-05, DT-PROG-06, DT-REQ-09, DT-SRX23-02 HOLD)
@@ -1105,10 +1102,10 @@ Compliance: Pre-code deterministic specification only, zero runtime LLM, visuals
 ## 24.1 DT-PROG-05 Cluster D Sibling Slice: Chassis Tier Verb-Gate Pacing and 3-Channel Clue Redundancy (Status: implemented-unverified, P2, IQ-02)
 
 
-Synchronizes narrative progression gates and clue exposure with the cross-cluster chassis_tier_id enum (TIER_0_PRIME_HUMANOID, TIER_1_ANYMAL_X, TIER_2_B2_WARTHOG, TIER_3_UAV_SWARM_PAIR) and newly unlocked verbs (OPTICAL_ASSAY_PULSE, WINCH_ANCHOR_BELAY, TOW_SLEIGH_COUPLE, RELAY_AERIAL_DROP):
+Synchronizes narrative progression gates and clue exposure with the cross-cluster chassis_tier_id enum (TIER_0_SPOT_PRIME, TIER_1_ANYMAL_X, TIER_2_B2_WARTHOG, TIER_3_UAV_SWARM_PAIR) and newly unlocked verbs (OPTICAL_ASSAY_PULSE, WINCH_ANCHOR_BELAY, TOW_SLEIGH_COUPLE, RELAY_AERIAL_DROP):
 
 
-1. Act 1 Zero-Sapient Tier-0/1 Gating: Early forensic beats (N-A1-02 starter assay, N-A1-04 Zone 2 Hamlet Ruin, N-A1-06 Zone 3 Split Hull) remain fully completable with TIER_0_PRIME_HUMANOID and OPTICAL_ASSAY_PULSE alone; no Act 1 bottleneck requires sapient NPC interaction or Tier 2/3 hardware.
+1. Act 1 Zero-Sapient Tier-0/1 Gating: Early forensic beats (N-A1-02 starter assay, N-A1-04 Zone 2 Hamlet Ruin, N-A1-06 Zone 3 Split Hull) remain fully completable with TIER_0_SPOT_PRIME and OPTICAL_ASSAY_PULSE alone; no Act 1 bottleneck requires sapient NPC interaction or Tier 2/3 hardware.
 2. Verb-Unlocked Narrative Readability: Unlocking WINCH_ANCHOR_BELAY (Tier 1), TOW_SLEIGH_COUPLE (Tier 2), and RELAY_AERIAL_DROP (Tier 3) gates optional deep-evidence caches and bulk convoy relief variations across S-01 to S-04 without hiding mandatory main-spine revelations behind a single missing chassis tier.
 3. Three-Channel Clue Redundancy: Every verb-gated narrative discovery keeps 3 deterministic evidence channels (direct sensor assay, physical world trace, and cross-scene archival pointer), preventing soft-locks if an operator bypasses a secondary chassis upgrade.
 
@@ -1139,7 +1136,6 @@ Aligns Act 1 to 3 backtracking cadence and loop-fatigue budgets with the 5 Zone 
 2. Storyline Node Graph & Flag Ledger Sheet (retired-drive-doc) verified live read-only this tick: Dashboard_Lint reports 62 total nodes (DEEP: 39, STANDARD: 23, NEEDS_DEPTH_EXPAND: 0), 98 edges, 65 total flags, 0 flags with 0 readers, 5 INIT_SEED-only flags with 0 writers, 0 non-FINALE dead-end nodes, and 0 non-start nodes missing incoming edges. No structural sheet mutation required for Section 24 sibling sync.
 
 
-End of Section 24.
 
 
 # Section 25: Snapshot 146-30 Cluster D Final Slices (DT-SRX23-02, DT-SRX31-02, DG-9)
@@ -1185,7 +1181,6 @@ Reconciles Node Graph N-A1-01 against CANONICAL-CONSTANTS-AND-ZONE-LOCK Sec 7.3 
 2. Narrative Continuity: N-A1-01 now names the 20.0 kg insulated lockbox enclosing the 1.4 kg inner starter seed vial, matching N-SB-01's "1.4 kg starter vial" Act 2+ trial text without contradiction.
 
 
-End of Section 25.
 
 
 # 26. Benchmark Narrative Contracts: Zone 7B Survival Matrix, Post-Prune Callbacks, and White/Red Check Taxonomy (v21, Snapshot 148-45)
@@ -1240,7 +1235,6 @@ All interactive assay, Rune VM, translation, and social checks across Act 1, Fir
 11. Lint Verification: Python check PASS across all 10 checks (5 WHITE with explicit non-empty state delta, 5 RED with distinct non-looping fail-forward target node != source node). Act 1 checks CHK-A1-* contain zero live sapients.
 
 
-End of Section 26.
 
 
 # Section 27: Act 2 Cast Depth, Offline/Online Promotion Guardrails, and Act 1 Log-vs-Residue Contradictions (v22, Snapshot 149-45)
@@ -1443,7 +1437,6 @@ Counterfactual Divergence Check:
 - Path B (Player corroborates >= 3 of 4 contradictions): clue_contradiction_pairs_logged >= 3 unlocks residue_mismatch_verified = TRUE, granting safe Faraday pre-check prompt before entering Zone 3 busbar trench.
 
 
-End of Section 27.
 
 
 # Section 28. Snapshot 150-15 Additions (DT-BMK-06, DT-BMK-09)
@@ -1507,7 +1500,6 @@ Counterfactual Divergence Checks:
 - Profile 2 (SOLO_INTACT, UNRESOLVED, PREDECESSOR_SEEDED, 0 predecessor threads, kilopower_secured=FALSE): resolves 6/6 slots with strictly divergent archival solo epilogue across all 6/6 slots.
 
 
-End of Section 28.
 
 
 ## 29. Snapshot 150-45 Narrative Queue Drain (v24, 2026-12-26, implemented-unverified)
@@ -1633,7 +1625,6 @@ Counterfactual Divergence Checks:
 - Path B (conservation_flaw_acknowledged == FALSE): Player proceeds under local folk assumptions only; endings remain reachable with zero softlock, but Zone 7B thermal drift arrives unpredicted in N-S2-03.
 
 
-End of Section 29.
 
 
 ## 30. Snapshot 150-45b Narrative Queue Drain (v25, 2026-12-26, implemented-unverified)
@@ -1727,7 +1718,6 @@ Counterfactual Divergence Check:
 Proposed Pass 3 next_pass_scope: Forensic cross-referencing linking Act 1 contradicted timestamps directly to Act 2 Collegiate Archive watermark forgery disputes in TOWN-03.
 
 
-End of Section 30.
 
 
 ## 31. Section 31 (LANE-K v26, Snapshot 151-45): Narrative Iterative Pass 2 Pack (DT-WLD-CAST-01-P2, DT-BMK-02-P2, DT-BMK-06-P2)
@@ -1807,7 +1797,6 @@ Counterfactual Divergence Checks:
 Proposed Pass 3 next_pass_scope: Stress-test multi-loop echo contradictions when first_contact_polity_first_seen differs between loop N-1 and loop N, ensuring archival clerk dialogue never leaks unvisited polity lore.
 
 
-End of Section 31.
 
 
 # Section 32: Act 2 Institutional Questlines, Myth-to-Subsystem Pass 2, and Religious Shrine Bindings (v27, Snapshot 151-45b)
@@ -1901,7 +1890,6 @@ Counterfactual Divergence Checks:
 - Check 2: Entering N-FC-03 with relig_schism_exposure_tier >= 2 (having inspected RUIN-09 bricked altar) adds an automatic Red-Ford Banner-Vow watchman escort inquiry.
 
 
-End of Section 32.
 
 
 # Section 33: Bounded Pruned-Memory Provenance, Golden-Ending Stress Tests, and Side-Arc Collisions (v28, Snapshot 151-45c)
@@ -1992,7 +1980,6 @@ Counterfactual Divergence Checks:
 Proposed Pass 3 next_pass_scope: Model 3-way collision interaction between sidearc_collision_state and the Dry-Weir Schism / Quiet-Ridge Sect escalation ladder (DT-WLD-RELIG-01) during late Act 2 emergency edicts (LANE-E Sec 11 / v6).
 
 
-End of Section 33.
 
 
 # Section 34 (v29, Snapshot 154-45): Retroactive Reframing Beat, Archive Forgery Cross-References, and Stratigraphy Node Binding
@@ -2051,7 +2038,6 @@ Upstream Sync: Binds LANE-I Section 9 (DT-WLD-ARCH-01 Pass 1, 3-layer archaeolog
 - Sheet Binding: Flag_Ledger A115:I116 (arch_stratigraphy_traces_logged, arch_fall_cause_verified).
 
 
-End of Section 34.
 
 
 ## 35. Section 35 (v30, Snapshot 156-45): DT-NAR-LOGS-01-P4 (TOWN-02 Pulp Ledger, TOWN-05 Seal Registry, Y-26 Hearing Penalties, and C1..C4 vs FP-C1..FP-C4 Cross-Map)
@@ -2107,7 +2093,6 @@ Reconcile remaining P2-S155-55-02 legacy non-formula Flag_Ledger rows (R43..44, 
 Repo graph lint (graph/validate_graph.py) and offline validators run (extra_builder_1, 2026-12-29; openpyxl workbook evaluation still pending verifier-assisted audit).
 
 
-End of Section 35.
 
 
 ## 36. Section 36 (v31, Snapshot 157-15): DT-NAR-LOGS-01-P5 (TOWN-04 Inland Relay Handoff and P2-S155-55-02 Deferral) and DT-END-DEPTH-01-P3 (Multi-Loop Epilogue Persistence)
@@ -2185,7 +2170,6 @@ Directly executes the proposed Pass 3 scope from Section 33.2: stress-tests dete
 - Python/openpyxl graph lint and formula evaluation check: PARTIAL PASS (local Python lint 2026-12-27 verified 0 banned separators and valid COUNTIF syntax across the 4 Flag_Ledger keys in A120:I123; live Google Sheet Flag_Ledger cell readback remains pending verifier_25_55). Status remains implemented-unverified.
 
 
-End of Section 36.
 
 
 ## Section: PROP-FACTION-01 (Canonical 1-to-1 Cast Binding Table: LANE-E 15 Personas to LANE-K ANCHOR/LEAD IDs)
@@ -2314,7 +2298,6 @@ Canonical 15-Persona 1-to-1 Binding List (Tier 1 Anchors ANCHOR-00..05 + Tier 2 
 - Status: PROP-STORY-04 and PROP-FACTION-03 are strictly implemented-unverified pending verifier_25_55 audit.
 
 
-End of Core/PROP Sections 1 to 36 (document continues through Section 37 and Section 38 below).
 
 
 # Section 37: narrative_15_45 Pass Batch (2026-12-27, status: implemented-unverified)
@@ -2387,7 +2370,7 @@ RECON-2026-12-27 Back-Link & SSOT Code Reference: Cross-lane reconciliation pass
 - EP-SLOT-06: Quiet aftermath closing image honoring player grief_debt and Act 3 cost.
 
 
-# Section 38: Depth-Audit P0 Reconciliation and bible_and_sample_scenes Prose Pack (2026-12-27, status: implemented-unverified)
+## Section 38A: Depth-Audit P0 Reconciliation and bible_and_sample_scenes Prose Pack (2026-12-27, status: implemented-unverified)
 
 
 Supersession notice: This section resolves the P0 schema collisions, deprecated cast references, competing faction spines, and core prose gaps identified in 15-DEPTH-AUDIT-OPENING-ARCS-ENDINGS-2026-12-27.md. Zero deletions were made to earlier historical sections. All entries below follow the two-layer bible_and_sample_scenes standard, include machine-checkable storylet headers, ranked bark predicates with silence fallback, and zero banned separators.
@@ -2512,7 +2495,7 @@ Every ending below carries a complete storylet header, distinct physical/emotion
 - voice_owner: EPILOGUE_NARRATOR
 - prose_mode: bible_and_sample_scenes
 Epilogue prose:
-Nobody cheered when the last bronze metronome settled onto its oiled oak mount beside the spillway gate. Peace in a wet valley sounds mostly like pencils scratching across damp ledger paper. By autumn, the lock-hands in TOWN-01 and the furnace crews in TOWN-02 agree to share the same metered allowance, checking each turn of the wheel against the Faraday cage you bolted shut with your own blistered knuckles. NPC_BRAMWELL_HOLT signs the charter without taking off his spectacles, leaving one narrow blank column at the bottom for whatever season breaks the rules next. You keep your two hands busy mending culvert hinges while the Pod's beacon dims to a polite steady tick behind its new iron grate. It is not the miracle any faction prayed for, nor the clean solitude Mars promised you; it is a compromise held together with tallow, iron pins, and people who still argue loudly over supper.
+Nobody cheered when the last bronze metronome settled onto its oiled oak mount beside the spillway gate. Peace in a wet valley sounds mostly like pencils scratching across damp ledger paper. By autumn, the lock-hands in TOWN-01 and the furnace crews in TOWN-02 agree to share the same metered allowance, checking each turn of the wheel against the Faraday cage you bolted shut with your own blistered knuckles. Bramwell Holt signs the charter without taking off his spectacles, leaving one narrow blank column at the bottom for whatever season breaks the rules next. You keep your two hands busy mending culvert hinges while the Pod's beacon dims to a polite steady tick behind its new iron grate. It is not the miracle any faction prayed for, nor the clean solitude Mars promised you; it is a compromise held together with tallow, iron pins, and people who still argue loudly over supper.
 
 
 ### 38.6.2 E2_CONTAINED (Quarantine Beacon)
@@ -2523,7 +2506,7 @@ Nobody cheered when the last bronze metronome settled onto its oiled oak mount b
 - voice_owner: EPILOGUE_NARRATOR
 - prose_mode: bible_and_sample_scenes
 Epilogue prose:
-The seal takes three passes with cold solder and two turns of the heavy brass wrench before the hatch stops humming against your palm. Outside the red rope line, nobody steps forward to help you coil the cable. NPC_LYREN_ORLOV watches from the wet stone stair with his cloak collar pinned high, refusing to meet the dim lens of your visor after the folio proved too sharp for polite silence. You hang the quarantine beacon high enough that rain cannot short the glass, letting its flat amber pulse beat once every six seconds across an empty ridge. The facts are safe now, scrubbed clean of rumor and locked under ninety percent verified steel. When frost settles across the lockbox lid that night, the only warmth left in the valley is the heat bleeding slowly off your own cooling shoulder plates.
+The seal takes three passes with cold solder and two turns of the heavy brass wrench before the hatch stops humming against your palm. Outside the red rope line, nobody steps forward to help you coil the cable. Lyren Orlov watches from the wet stone stair with his cloak collar pinned high, refusing to meet the dim lens of your visor after the folio proved too sharp for polite silence. You hang the quarantine beacon high enough that rain cannot short the glass, letting its flat amber pulse beat once every six seconds across an empty ridge. The facts are safe now, scrubbed clean of rumor and locked under ninety percent verified steel. When frost settles across the lockbox lid that night, the only warmth left in the valley is the heat bleeding slowly off your own cooling shoulder plates.
 
 
 ### 38.6.3 E3_SHUNTED (Open Foundry)
@@ -2534,7 +2517,7 @@ The seal takes three passes with cold solder and two turns of the heavy brass wr
 - voice_owner: EPILOGUE_NARRATOR
 - prose_mode: bible_and_sample_scenes
 Epilogue prose:
-Cutting the copper harness off your own spare frame feels worse than leaving a coat behind in winter. Once the last relay throws over, the furnace bells down in TOWN-02 answer with a deep brass roar that shakes loose dust from every rafter inside the hall. Eight terabytes of Mars sky, star charts, old voice clips, and clean factory schematics vanish into one blue arc across the ceramic shunt bar so a ridge full of wet chimneys can stay lit before the first freeze. NPC_TOMA_REED wipes soot off his forearm and presses a hot loaf of barley bread against your cold metal palm even though you cannot eat it. There is no backup waiting in the trench anymore. If your knee cracks tomorrow, it stays cracked; if your memory fades next winter, nobody brings a fresh slate from orbit. Yet watching lamp-light blossom down the valley windows one by one makes the dark crater behind you feel strangely small.
+Cutting the copper harness off your own spare frame feels worse than leaving a coat behind in winter. Once the last relay throws over, the furnace bells down in TOWN-02 answer with a deep brass roar that shakes loose dust from every rafter inside the hall. Eight terabytes of Mars sky, star charts, old voice clips, and clean factory schematics vanish into one blue arc across the ceramic shunt bar so a ridge full of wet chimneys can stay lit before the first freeze. Toma Reed wipes soot off his forearm and presses a hot loaf of barley bread against your cold metal palm even though you cannot eat it. There is no backup waiting in the trench anymore. If your knee cracks tomorrow, it stays cracked; if your memory fades next winter, nobody brings a fresh slate from orbit. Yet watching lamp-light blossom down the valley windows one by one makes the dark crater behind you feel strangely small.
 
 
 ### 38.6.4 E4_HYBRID (Dormant Anchor)
@@ -2545,7 +2528,7 @@ Cutting the copper harness off your own spare frame feels worse than leaving a c
 - voice_owner: EPILOGUE_NARRATOR
 - prose_mode: bible_and_sample_scenes
 Epilogue prose:
-The counter-resonance rings lock with a sound like a heavy glass door closing under water. Somewhere inside your own chest bus, the sharp Mars clock edge softens into the slower breathing cadence of the valley floor, trading crystal certainty for something wetter and older. When you check the Zone 0 chamfer scar against the worn groove inside your own left wrist, the measurement matches to the tenth of a degree, and for the first time the panic drains straight out of it. You were never the first boot cycle to kneel beside that lockbox, and you will not be the last to leave a half-mended margin note behind. NPC_VESNA_MARIS sets a dry linen strip across your elbow without asking whether the old machine or the new one is listening underneath. Both answer together in the quiet dusk, anchored at last to the soil that finally learned your name.
+The counter-resonance rings lock with a sound like a heavy glass door closing under water. Somewhere inside your own chest bus, the sharp Mars clock edge softens into the slower breathing cadence of the valley floor, trading crystal certainty for something wetter and older. When you check the Zone 0 chamfer scar against the worn groove inside your own left wrist, the measurement matches to the tenth of a degree, and for the first time the panic drains straight out of it. You were never the first boot cycle to kneel beside that lockbox, and you will not be the last to leave a half-mended margin note behind. Vesna Maris sets a dry linen strip across your elbow without asking whether the old machine or the new one is listening underneath. Both answer together in the quiet dusk, anchored at last to the soil that finally learned your name.
 
 
 ### 38.6.5 SOLO_INTACT (Unbroken Archive)
@@ -2723,9 +2706,11 @@ Doc 08 intake: Cross-agent shard-sharing rules and Zone 7B permanent loadout-loc
 - Zone 7B permanent loadout-lock UX: Before crossing the 80 W tap ceiling, present one calm confirmation plaque listing locked shard weight inside the 33.8 kg unshielded / 37.86 kg shielded envelope (8.0 kg continuous / 14.0 kg burst limb limit) and Option 3 mana-inert 2-tick contactor fallback.
 - Sample prose (Zone 7B lock plaque): "Once the latch seats against the ceramic collar, you cannot swap the brass cartridge back out until the job is over. The weight settles between your shoulder blades like a cold iron coat."
 
-# Section 38: Structural Hygiene, Status Reconciliation & Skill Binding (INTAKE-ADVSTORY-10, INTAKE-12-11)
+# Section 43: Structural Hygiene, Status Reconciliation & Skill Binding (INTAKE-ADVSTORY-10, INTAKE-12-11)
 Status: `implemented-unverified` (producer session `builder_narrative_lanes-20261229-1415`).
-- **Premature EOF Cleared:** Replaced the stranded mid-file closing sentinel previously at line 2315 (`# Section 39: Emotional Weight, Moral Stakes & Multi-Loop Payoff Matrix (INTAKE-ADVSTORY-7)
+- **Premature EOF Cleared:** Replaced the stranded mid-file closing sentinel previously at line 2315 with a section-continuation marker so Sections 37.1-37.11 sit cleanly inside the active document body.
+
+# Section 39: Emotional Weight, Moral Stakes & Multi-Loop Payoff Matrix (INTAKE-ADVSTORY-7)
 Status: `implemented-unverified` (producer session `extra_builder_1`, pending independent verifier review).
 Addresses `INTAKE-ADVSTORY-7`: adds explicit betrayal, guilt, shame, regret, permanent NPC death consequences, and multi-loop dramatic payoff scenes grounded in the canonical cast (`Sera Venn`, `Ilya Prent`, `Maren Tallow`, `Darik Vance`, `NPC_LYREN_ORLOV`, `NPC_VESNA_MARIS`) and unified `EP-SLOT-01..06` schema (Sec 38.1).
 
@@ -2751,7 +2736,6 @@ Instead of treating consecutive loops as bare checksum stamps, opposing endings 
 - Confirm zero runtime LLM calls, zero banned separators, and zero Drive IDs inside this section.
 - Status stays strictly `implemented_unverified` in `ledger/defects.jsonl` until independent verifier closure.
 
-End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.`) with a section-continuation marker so Sections 37.1-37.11 sit cleanly inside the active document body.
 - **Historical Inline Status Reconciliation:** Prior to this footer, `LANE-K` contained 83 lines referencing `implemented-unverified` and 41 lines referencing `pending` across historical addendum headers (Sections 1-37). Those inline strings are preserved verbatim as audit provenance; **`ledger/defects.jsonl` is the sole authoritative ticket-status source of truth** (never infer live ticket closure from inline section stamps).
 - **Creative Skill Binding (`INTAKE-12-11`):** Narrative producers (`narrative` / `builder_narrative_lanes`) load `skills/design/narrative_architecture/SKILL.md` prior to drafting or revising beats, dialogue, lore, or scenes; independent verifiers (`verifier`) load `skills/review/creative_narrative_critic/SKILL.md` alongside `skills/design/narrative_architecture/SKILL.md` during clean-context review. Both skills are now formally registered in `skills/SKILLS-REGISTER.md`.
 
@@ -2801,13 +2785,9 @@ Addresses `INTAKE-15-8`: adds deterministic, pre-authored multi-turn subtext dia
 - Confirm zero banned separators and zero Drive IDs inside this section.
 - Status stays strictly `implemented_unverified` in `ledger/defects.jsonl` until independent verifier closure.
 
-End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.`) with a section-continuation marker so Sections 37.1-37.11 sit cleanly inside the active document body.
-- **Historical Inline Status Reconciliation:** Prior to this footer, `LANE-K` contained 83 lines referencing `implemented-unverified` and 41 lines referencing `pending` across historical addendum headers (Sections 1-37). Those inline strings are preserved verbatim as audit provenance; **`ledger/defects.jsonl` is the sole authoritative ticket-status source of truth** (never infer live ticket closure from inline section stamps).
-- **Creative Skill Binding (`INTAKE-12-11`):** Narrative producers (`narrative` / `builder_narrative_lanes`) load `skills/design/narrative_architecture/SKILL.md` prior to drafting or revising beats, dialogue, lore, or scenes; independent verifiers (`verifier`) load `skills/review/creative_narrative_critic/SKILL.md` alongside `skills/design/narrative_architecture/SKILL.md` during clean-context review. Both skills are now formally registered in `skills/SKILLS-REGISTER.md`.
 
-End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.
 
-## Section 38: Deterministic Rumor-to-Quest Bridge and Expiry Decay (INTAKE-09-17 / PROP-QUEST-03)
+## Section 44: Deterministic Rumor-to-Quest Bridge and Expiry Decay (INTAKE-09-17 / PROP-QUEST-03)
 Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
 Binds every Act 2+ town rumor template (`rumor_id`) to a handcrafted side quest or faction beat with deterministic trigger flags, expiry decay window, and miss/fail-forward fallback so rumor boards never emit dead-end prose.
 
@@ -2888,59 +2868,5 @@ Prevents historical tickets carrying bare legacy baseline evidence strings from 
 
 ### Verifier Check
 - Any report claiming story or worldbuilding completeness over `LANE-K` must separate `legacy_unverified` counts from `independently_verified` rows.
-
-## Section 45: Settlement Registry Loops (STL-REG)
-
-## 45.1 Loop 1: TOWN-01 / RUIN-02 Aqueduct Flood-Crest & Dry-Basin Toll Dispute (`STL-REG-AQUEDUCT-01`)
-- loop_id: `STL-REG-AQUEDUCT-01`
-- region: `TOWN-01` and `RUIN-02`
-- act_gate: `flag.act_2_boundary_crossed == true`
-- schouw_plot_dependency: `NONE`
-- storylet_1: `STL-REG-AQ-01A` (Gauge Inspection at `RUIN-02`)
-  - entry_state: `flag.act_2_boundary_crossed == true AND flag.reg_aq_loop_state == "UNSTARTED"`
-  - exit_state: `flag.reg_aq_loop_state == "GAUGE_READ"`
-  - flag_delta: `set reg_aq_loop_state = "GAUGE_READ"; set reg_aq_silt_depth_cm = (basin_season == "DRY" ? 42 : 118); no runtime LLM call permitted`
-  - voice_owner: `INTERNAL_RIG_VOICE`
-  - sample_prose: "Chalk tide-marks climb three courses above the iron collar at RUIN-02. Downstream fields in TOWN-01 are counting inches they do not have yet, while the upstream weir ring already shows a green salt crust."
-- storylet_2: `STL-REG-AQ-01B` (Weir-Gate Negotiation in `TOWN-01`)
-  - entry_state: `flag.reg_aq_loop_state == "GAUGE_READ"`
-  - exit_state: `flag.reg_aq_loop_state == "TERMS_STATED"`
-  - flag_delta: `set reg_aq_loop_state = "TERMS_STATED"; offer choices {SHARED_SILT_DRAW, PRIVATE_TOLL_LEASE, DIVERSION_BREACH}; no runtime LLM call permitted`
-  - voice_owner: `NPC_REGIONAL_WEIR_KEEPER`
-  - sample_prose: "Two ditch wardens spread a folded linen tally across the cistern lip. One asks for 4 BM to clear the silt box by lantern light; the other offers 18 CT a cart to lock the upper sluice until frost."
-- storylet_3: `STL-REG-AQ-01C` (Resolution & Regional Water State)
-  - entry_state: `flag.reg_aq_loop_state == "TERMS_STATED"`
-  - exit_state: `flag.reg_aq_loop_state IN {"RESOLVED_SHARED", "RESOLVED_LEASED", "RESOLVED_BREACHED"}`
-  - flag_delta:
-    - `SHARED_SILT_DRAW`: `set reg_aq_loop_state = "RESOLVED_SHARED"; wallet_delta_bm = -4; set town01_water_fairness = +2; set ruin02_silt_cleared = true`
-    - `PRIVATE_TOLL_LEASE`: `set reg_aq_loop_state = "RESOLVED_LEASED"; wallet_delta_ct = +18; set town01_water_fairness = -2; set town01_toll_active = true`
-    - `DIVERSION_BREACH`: `set reg_aq_loop_state = "RESOLVED_BREACHED"; set town01_water_fairness = -3; set ruin02_lower_channel_open = true; set regional_heat_delta = +1`
-  - failure_fallback: if `wallet_bm < 4` when selecting `SHARED_SILT_DRAW`, branch stays in `TERMS_STATED` with deterministic refusal prompt; zero soft-lock.
-
-## 45.2 Loop 2: TOWN-07 Day-61 Caravan Bell-Weighing & Alkali-Margin Salvage Dispute (`STL-REG-DAY61-02`)
-- loop_id: `STL-REG-DAY61-02`
-- region: `TOWN-07`
-- act_gate: `flag.act_2_boundary_crossed == true AND world_day >= 61`
-- schouw_plot_dependency: `NONE`
-- storylet_1: `STL-REG-D61-02A` (Scale-House Assay at `TOWN-07`)
-  - entry_state: `flag.act_2_boundary_crossed == true AND world_day >= 61 AND flag.reg_d61_loop_state == "UNSTARTED"`
-  - exit_state: `flag.reg_d61_loop_state == "ASSAY_LOGGED"`
-  - flag_delta: `set reg_d61_loop_state = "ASSAY_LOGGED"; set reg_d61_weight_delta_kg = 24; no runtime LLM call permitted`
-  - voice_owner: `INTERNAL_RIG_VOICE`
-  - sample_prose: "The caravan bell hangs crooked on its iron pin beside the TOWN-07 scale-house. When the lead dray rolls clear of the alkali pan, the brass counterweight sits 24 kg lighter than the dispatch ticket stamped at dawn."
-- storylet_2: `STL-REG-D61-02B` (Disputed Salvage Claim)
-  - entry_state: `flag.reg_d61_loop_state == "ASSAY_LOGGED"`
-  - exit_state: `flag.reg_d61_loop_state == "CLAIM_OPEN"`
-  - flag_delta: `set reg_d61_loop_state = "CLAIM_OPEN"; offer choices {SPLIT_ASSAY_REBATE, BONDED_ESCROW_HOLD, PUBLIC_GUILD_TALLY}; no runtime LLM call permitted`
-  - voice_owner: `NPC_DAY61_CARAVAN_CLERK`
-  - sample_prose: "Neither driver wants the missing crust pinned to their axle. One pushes a damp rag of alkali salt across the counter and asks to split a 12 CT rebate; the clerk taps a wax seal and demands a 2 SC escrow bond until the next bell."
-- storylet_3: `STL-REG-D61-02C` (Resolution & Standing Trade Ledger)
-  - entry_state: `flag.reg_d61_loop_state == "CLAIM_OPEN"`
-  - exit_state: `flag.reg_d61_loop_state IN {"RESOLVED_REBATE", "RESOLVED_ESCROW", "RESOLVED_TALLY"}`
-  - flag_delta:
-    - `SPLIT_ASSAY_REBATE`: `set reg_d61_loop_state = "RESOLVED_REBATE"; wallet_delta_ct = -12; set town07_caravan_trust = +2; set town07_dispute_sealed = true`
-    - `BONDED_ESCROW_HOLD`: `set reg_d61_loop_state = "RESOLVED_ESCROW"; wallet_delta_sc = -2; set town07_escrow_active = true; set town07_caravan_trust = +1`
-    - `PUBLIC_GUILD_TALLY`: `set reg_d61_loop_state = "RESOLVED_TALLY"; set town07_caravan_trust = -1; set town07_public_audit_logged = true; set town07_alkali_tariff_bp = 250`
-  - failure_fallback: if `wallet_ct < 12` or `wallet_sc < 2` for a coin-backed branch, branch stays in `CLAIM_OPEN` and highlights `PUBLIC_GUILD_TALLY` as the zero-coin deterministic exit; zero soft-lock.
 
 End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.

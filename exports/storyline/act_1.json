@@ -7,6 +7,30 @@
       "Edge_ID": "E-01",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 0.0
+          },
+          {
+            "cmp": ">=",
+            "flag": "spare_bodies_alive",
+            "value": 0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-01",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-01",
+        "guard_class": "starter_open",
+        "op": "AND",
+        "source_entry_condition": "N-A1-01 complete"
+      },
       "from": "N-A1-01",
       "to": "N-A1-02"
     },
@@ -16,6 +40,30 @@
       "Edge_ID": "E-02",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-01",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-02",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-01 complete"
+      },
       "from": "N-A1-01",
       "to": "N-A1-03"
     },
@@ -25,6 +73,30 @@
       "Edge_ID": "E-03",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-01",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-03",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-01 complete"
+      },
       "from": "N-A1-02",
       "to": "N-A1-03"
     },
@@ -34,6 +106,30 @@
       "Edge_ID": "E-04",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-03",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-04",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-03 complete"
+      },
       "from": "N-A1-03",
       "to": "N-A1-04"
     },
@@ -43,6 +139,30 @@
       "Edge_ID": "E-05",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-04",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-05",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-04 complete"
+      },
       "from": "N-A1-03",
       "to": "N-A1-05"
     },
@@ -52,6 +172,30 @@
       "Edge_ID": "E-06",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-04",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-06",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-04 complete"
+      },
       "from": "N-A1-04",
       "to": "N-A1-05"
     },
@@ -61,6 +205,30 @@
       "Edge_ID": "E-07",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-04",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-07",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-04 complete"
+      },
       "from": "N-A1-04",
       "to": "N-A1-06"
     },
@@ -70,6 +238,30 @@
       "Edge_ID": "E-08",
       "Irreversible_Cost": "Consumes raw mineral salvage",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-04",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-08",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-04 complete"
+      },
       "from": "N-A1-05",
       "to": "N-A1-06"
     },
@@ -79,6 +271,30 @@
       "Edge_ID": "E-09",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-06",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-09",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-06 complete"
+      },
       "from": "N-A1-06",
       "to": "N-A1-07"
     },
@@ -88,6 +304,30 @@
       "Edge_ID": "E-10",
       "Irreversible_Cost": "None",
       "Return_Ripple": "None",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-06",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-10",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-06 complete"
+      },
       "from": "N-A1-06",
       "to": "N-A1-08"
     },
@@ -97,11 +337,35 @@
       "Edge_ID": "E-11",
       "Irreversible_Cost": "Permanent loss if stripped",
       "Return_Ripple": "Affects S-04 and E4",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": false
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 10.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-A1-06",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-11",
+        "guard_class": "act_1_resource_and_zone_lock",
+        "op": "AND",
+        "source_entry_condition": "N-A1-06 complete"
+      },
       "from": "N-A1-07",
       "to": "N-A1-08"
     }
   ],
-  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "fingerprint": "a60b8256b7730676d29cb32a2cf0d807792bc02817b6cc6854104d7486cc44c5",
   "flags": [
     {
       "Default_Value": "False",

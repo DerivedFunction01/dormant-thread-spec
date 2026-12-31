@@ -7,6 +7,30 @@
       "Edge_ID": "E-36",
       "Irreversible_Cost": "Travel battery/ration cost",
       "Return_Ripple": "Prosperity contrast",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": ">=",
+            "flag": "comm_stage",
+            "value": 1
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-36",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "comm_stage >= 1"
+      },
       "from": "N-MR-01",
       "to": "N-MR-02"
     },
@@ -16,6 +40,30 @@
       "Edge_ID": "E-37",
       "Irreversible_Cost": "Permit fee",
       "Return_Ripple": "Scholar faction unlocks",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": ">=",
+            "flag": "comm_stage",
+            "value": 2
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-37",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "comm_stage >= 2"
+      },
       "from": "N-MR-02",
       "to": "N-MR-03"
     },
@@ -25,11 +73,40 @@
       "Edge_ID": "E-41",
       "Irreversible_Cost": "Pod charge drained",
       "Return_Ripple": "Lower grief debt",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-MR-04",
+            "value": true
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-FC-05",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-41",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-MR-04 complete or N-FC-05 complete"
+      },
       "from": "N-MR-04",
       "to": "N-MR-05"
     }
   ],
-  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "fingerprint": "a60b8256b7730676d29cb32a2cf0d807792bc02817b6cc6854104d7486cc44c5",
   "flags": [
     {
       "Default_Value": "0.0",
@@ -169,7 +246,7 @@
       "Flag_Name": "teaching_balance",
       "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "INV-FLAG-03 (Lane K Sec 10, v5 implemented-unverified): clamped range; disjoint bands (<0.35 / 0.35-0.65 / >0.65 normalized).",
-      "Notes_Or_Conflict_Risk": "Negative preserves stasis, -40..+40 balanced bridge, >+40 over-overwrite.",
+      "Notes_Or_Conflict_Risk": "PROP-STORY-02 disjoint bands: <=-40 stasis (E2), -39..+39 balanced bridge (E1), >=+40 over-overwrite (E3). Precedence E4 > E3 > E2 > E1 > STALEMATE_FALLBACK.",
       "Readers_Count": "8",
       "Type": "int",
       "Writers_Count": "8"
@@ -225,7 +302,7 @@
       "Entry_Condition": "comm_stage >= 2",
       "Iteration_Note": "Contrast institutional arrogance with genuinely brilliant local acoustic cadence craft.",
       "Node_Type": "STORYLET",
-      "Outgoing_Edges": "E-39, E-40",
+      "Outgoing_Edges": "E-39, E-40, E-68",
       "Pacing_Depth": "STANDARD",
       "Reads_Flags": "comm_stage, teaching_balance, rune_vm_mastery_tier",
       "Region_Zone": "REGION_ACADEMY_ENCLAVE",

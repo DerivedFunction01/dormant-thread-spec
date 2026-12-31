@@ -1,7 +1,7 @@
 {
   "act_phase": "ACT_3_FINALE",
   "edges": [],
-  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "fingerprint": "a60b8256b7730676d29cb32a2cf0d807792bc02817b6cc6854104d7486cc44c5",
   "flags": [
     {
       "Default_Value": "0.0",
@@ -57,6 +57,17 @@
       "Readers_Count": "3",
       "Type": "bool",
       "Writers_Count": "2"
+    },
+    {
+      "Default_Value": "564.0",
+      "Domain": "0.0 to 564.0",
+      "Flag_Name": "battery_wh",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "WT-PT-ENDING-WRITERS-01: Remaining battery energy in Wh evaluated by terminal ending gates.",
+      "Readers_Count": "4",
+      "Type": "float",
+      "Writers_Count": "1"
     },
     {
       "Default_Value": "DORMANT",
@@ -202,6 +213,17 @@
       "Writers_Count": "13"
     },
     {
+      "Default_Value": "0",
+      "Domain": "0 to 4",
+      "Flag_Name": "hw_ready",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "WT-PT-ENDING-WRITERS-01: Hardware readiness count evaluated by terminal ending gates.",
+      "Readers_Count": "4",
+      "Type": "int",
+      "Writers_Count": "1"
+    },
+    {
       "Default_Value": "False",
       "Domain": "TRUE / FALSE",
       "Flag_Name": "kilopower_secured",
@@ -255,6 +277,17 @@
       "Readers_Count": "1",
       "Type": "enum",
       "Writers_Count": "6"
+    },
+    {
+      "Default_Value": "PRE_COMMIT_AUTOSAVE_ROLLBACK",
+      "Domain": "PRE_COMMIT_AUTOSAVE_ROLLBACK / TERMINAL_CREDITS_ONLY / POST_ENDING_FREE_ROAM",
+      "Flag_Name": "post_ending_return_state_mode",
+      "Loop_Reset_Partition": "persists_across_loop",
+      "Mutex_Fallback_Note": "Standard; zero mutex conflict",
+      "Notes_Or_Conflict_Risk": "PROP-STORY-02: PRE_COMMIT_AUTOSAVE_ROLLBACK preserves committed FINAL RECORD epilogue while allowing reload from N-Z7A-CONVERGENCE.",
+      "Readers_Count": "7",
+      "Type": "enum",
+      "Writers_Count": "1"
     },
     {
       "Default_Value": "UNRESOLVED",
@@ -378,6 +411,17 @@
       "Writers_Count": "2"
     },
     {
+      "Default_Value": "none",
+      "Domain": "none/disclosed_all/selective_keepsake/withheld_identity",
+      "Flag_Name": "solo_forensic_entry_state",
+      "Loop_Reset_Partition": "resets_on_loop",
+      "Mutex_Fallback_Note": "3-tier surrogate fallback (Lane K Sec 10, v5 implemented-unverified): living clerk/apprentice -> physical ledger/drop-stone -> delayed rumor courier (2 time slots).",
+      "Notes_Or_Conflict_Risk": "Extreme divergence route 2; must remain intact across iterations.",
+      "Readers_Count": "1",
+      "Type": "enum",
+      "Writers_Count": "2"
+    },
+    {
       "Default_Value": "1.0",
       "Domain": "0 to 3",
       "Flag_Name": "spare_bodies_alive",
@@ -405,7 +449,7 @@
       "Flag_Name": "teaching_balance",
       "Loop_Reset_Partition": "persists_across_loop",
       "Mutex_Fallback_Note": "INV-FLAG-03 (Lane K Sec 10, v5 implemented-unverified): clamped range; disjoint bands (<0.35 / 0.35-0.65 / >0.65 normalized).",
-      "Notes_Or_Conflict_Risk": "Negative preserves stasis, -40..+40 balanced bridge, >+40 over-overwrite.",
+      "Notes_Or_Conflict_Risk": "PROP-STORY-02 disjoint bands: <=-40 stasis (E2), -39..+39 balanced bridge (E1), >=+40 over-overwrite (E3). Precedence E4 > E3 > E2 > E1 > STALEMATE_FALLBACK.",
       "Readers_Count": "8",
       "Type": "int",
       "Writers_Count": "8"
@@ -546,9 +590,26 @@
   "nodes": [
     {
       "Act_Phase": "ACT_3_FINALE",
+      "Branch_Tag": "ENDING_ABORT_SCUTTLE",
+      "Entry_Condition": "act_2_boundary_crossed == TRUE and hw_ready < 2 and battery_wh >= 0.0",
+      "Iteration_Note": "Added in narrative sprint WT-4da9eed405d7 (ticket parity check WT-63767729811a). Canonical slice_06 alias: N-END-ABORT-SCUTTLE. Status: implemented_unverified.",
+      "Node_Type": "FINALE",
+      "Outgoing_Edges": "NONE",
+      "Pacing_Depth": "DEEP",
+      "Reads_Flags": "act_2_boundary_crossed, hw_ready, battery_wh, spare_bodies_alive, ending_capability_vector_id, post_ending_return_state_mode",
+      "Region_Zone": "ZONE_7B_CALDERA",
+      "Seed_Source": "Frostpunk + NieR: Automata",
+      "Summary_Beat": "Abort Scuttle Ending (EndingId.ABORT_SCUTTLE): When hw_ready < 2 at Zone 7B approach, controlled hardware scuttle seals the archive and halts cascade amplification rather than risking an unshielded breach.",
+      "Unique_Asset_Kit": "Scuttled containment beacon, fused archive hatch, cold emergency log plaque",
+      "Writes_Flags": "spare_bodies_alive, ending_capability_vector_id, prev_loop_ending_variant",
+      "canonical_slice_alias": "N-END-ABORT-SCUTTLE",
+      "id": "N-END-ABORT"
+    },
+    {
+      "Act_Phase": "ACT_3_FINALE",
       "Branch_Tag": "ENDING_E1",
-      "Entry_Condition": "comm_stage == 3 and teaching_balance between -40 and 40 and forensic_ledger_complete >= 0.70 and zone_7b_damper_balanced == TRUE",
-      "Iteration_Note": "Irreversible cost locked: autonomous override forfeited forever.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E1_DAMPED).",
+      "Entry_Condition": "comm_stage == 3 and teaching_balance between -39 and 39 and forensic_ledger_complete >= 0.70 and zone_7b_damper_balanced == TRUE",
+      "Iteration_Note": "Irreversible cost locked: autonomous override forfeited forever.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E1_DAMPED).; [PROP-STORY-02] Disjoint band [-39, +39], zone_7b_entry_floor_wh=120.0, PRE_COMMIT_AUTOSAVE_ROLLBACK.",
       "Node_Type": "FINALE",
       "Outgoing_Edges": "NONE",
       "Pacing_Depth": "DEEP",
@@ -563,8 +624,8 @@
     {
       "Act_Phase": "ACT_3_FINALE",
       "Branch_Tag": "ENDING_E2",
-      "Entry_Condition": "kilopower_secured == TRUE and forensic_ledger_complete >= 0.90 and zone_7b_isolation_seals_installed == TRUE",
-      "Iteration_Note": "Irreversible cost locked: lifelong isolation from human valleys.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E2_CONTAINED).",
+      "Entry_Condition": "teaching_balance <= -40 and kilopower_secured == TRUE and forensic_ledger_complete >= 0.90 and zone_7b_isolation_seals_installed == TRUE",
+      "Iteration_Note": "Irreversible cost locked: lifelong isolation from human valleys.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E2_CONTAINED).; [PROP-STORY-02] Disjoint band <= -40, zone_7b_entry_floor_wh=120.0, PRE_COMMIT_AUTOSAVE_ROLLBACK.",
       "Node_Type": "FINALE",
       "Outgoing_Edges": "NONE",
       "Pacing_Depth": "DEEP",
@@ -580,7 +641,7 @@
       "Act_Phase": "ACT_3_FINALE",
       "Branch_Tag": "ENDING_E3",
       "Entry_Condition": "teaching_balance >= 40 and regional_hope >= 70 and grief_debt <= 35 and zone_7b_power_shunt_complete == TRUE",
-      "Iteration_Note": "Irreversible cost locked: spare_bodies_alive == 0 and Earth archive unrecoverable.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E3_SHUNTED).",
+      "Iteration_Note": "Irreversible cost locked: spare_bodies_alive == 0 and Earth archive unrecoverable.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E3_SHUNTED).; [PROP-STORY-02] Disjoint band >= +40, zone_7b_entry_floor_wh=120.0, PRE_COMMIT_AUTOSAVE_ROLLBACK.",
       "Node_Type": "FINALE",
       "Outgoing_Edges": "NONE",
       "Pacing_Depth": "DEEP",
@@ -596,7 +657,7 @@
       "Act_Phase": "ACT_3_FINALE",
       "Branch_Tag": "ENDING_E4",
       "Entry_Condition": "rune_vm_mastery_tier >= 4 and predecessor_threads_resolved >= 2 and zone_7b_hybrid_migration_committed == TRUE",
-      "Iteration_Note": "Irreversible cost locked: protected Mars firmware forfeited permanently.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E4_HYBRID / SOLO_INTACT).",
+      "Iteration_Note": "Irreversible cost locked: protected Mars firmware forfeited permanently.; [v21 DT-BMK-01] Evaluates z7b_survival_matrix_tier outcome.; [v23 DT-BMK-09] 6-slot modular epilogue ledger (E4_HYBRID / SOLO_INTACT).; [PROP-STORY-02] Highest precedence E4 > E3 > E2 > E1 > STALEMATE_FALLBACK; zone_7b_entry_floor_wh=120.0, PRE_COMMIT_AUTOSAVE_ROLLBACK.",
       "Node_Type": "FINALE",
       "Outgoing_Edges": "NONE",
       "Pacing_Depth": "DEEP",
@@ -607,6 +668,40 @@
       "Unique_Asset_Kit": "Hybrid electric-mana core lattice, glowing unshielded chassis ribs, dormant humming anchor stone",
       "Writes_Flags": "pod_archive_sovereignty, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, prev_loop_ending_variant, opposing_loop_pair_detected",
       "id": "N-END-E4"
+    },
+    {
+      "Act_Phase": "ACT_3_FINALE",
+      "Branch_Tag": "ENDING_SOLO_INTACT",
+      "Entry_Condition": "act_2_boundary_crossed == TRUE and hw_ready >= 4 and battery_wh >= 120.0",
+      "Iteration_Note": "Added in narrative sprint WT-4da9eed405d7 (ticket parity check WT-63767729811a). Canonical slice_06 alias: N-END-SOLO-INTACT. Status: implemented_unverified.",
+      "Node_Type": "FINALE",
+      "Outgoing_Edges": "NONE",
+      "Pacing_Depth": "DEEP",
+      "Reads_Flags": "act_2_boundary_crossed, hw_ready, battery_wh, spare_bodies_alive, solo_forensic_entry_state, epilogue_ending_variant, ending_capability_vector_id",
+      "Region_Zone": "ZONE_7B_CALDERA",
+      "Seed_Source": "Outer Wilds + Rain World",
+      "Summary_Beat": "Solo Intact Ending (EndingId.SOLO_INTACT): With hw_ready >= 4 and intact chassis telemetry, the robot completes Zone 7B stabilization autonomously without ceding Pod executive override or signing an external treaty concession.",
+      "Unique_Asset_Kit": "Intact chassis relay core, locked autonomous Pod seal, silent caldera ridge marker",
+      "Writes_Flags": "epilogue_ending_variant, ending_capability_vector_id, prev_loop_ending_variant",
+      "canonical_slice_alias": "N-END-SOLO-INTACT",
+      "id": "N-END-SOLO"
+    },
+    {
+      "Act_Phase": "ACT_3_FINALE",
+      "Branch_Tag": "ENDING_STALEMATE_FALLBACK",
+      "Entry_Condition": "act_2_boundary_crossed == TRUE and stalemate_fallback_triggered == TRUE and battery_wh >= 0.0",
+      "Iteration_Note": "Added in narrative sprint WT-4da9eed405d7 (ticket parity check WT-63767729811a). Canonical slice_06 alias: N-Z7B-STALEMATE-UNSPECIFIED. Status: implemented_unverified.",
+      "Node_Type": "FINALE",
+      "Outgoing_Edges": "NONE",
+      "Pacing_Depth": "DEEP",
+      "Reads_Flags": "act_2_boundary_crossed, stalemate_fallback_triggered, battery_wh, forensic_ledger_complete, ending_capability_vector_id, post_ending_return_state_mode",
+      "Region_Zone": "ZONE_7B_CALDERA",
+      "Seed_Source": "Outer Wilds + Disco Elysium",
+      "Summary_Beat": "Stalemate Fallback Ending (EndingId.STALEMATE_FALLBACK): Reached when all four Gate R20 ending predicates (E1..E4) evaluate false at Zone 7B approach. Displays unmet-gate telemetry plaque and commits STALEMATE_FALLBACK with rollback snapshot preserved.",
+      "Unique_Asset_Kit": "Amber unmet-gate telemetry plaque, preserved rollback snapshot seal, stagnant caldera valve",
+      "Writes_Flags": "stalemate_fallback_triggered, ending_capability_vector_id, prev_loop_ending_variant",
+      "canonical_slice_alias": "N-Z7B-STALEMATE-UNSPECIFIED",
+      "id": "N-END-STALEMATE"
     }
   ],
   "source": "graph/storyline.json"

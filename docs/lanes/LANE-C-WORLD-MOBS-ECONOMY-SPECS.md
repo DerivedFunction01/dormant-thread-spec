@@ -1004,7 +1004,7 @@ Status: implemented-unverified (Cluster C1 / Lane C Slice, awaiting independent 
 17. Tier-Gated Verb Economy, Anti-Grind Shortcut Corridors, and Hygiene Sync (v16, Snapshot 127)
 Status: implemented-unverified (Cluster C1 / Lane C Sibling Slices, zero double-count; synced to LANE-B v8.10 Sec 14.27). Pre-code deterministic specification only; zero runtime LLM, zero visuals/audio (G-SCOPE-01), Act 1 zero-sapient, zero hardcoded stop dates (DORMANT-THREAD-DEADLINE sole authority).
 17.1 DT-PROG-05 Tier-Gated Verb Economy & Threat Scaling (IQ-02)
-* Synced to chassis_tier_id enum in LANE-B v8.10 Sec 14.27.1 (TIER_0_PRIME_HUMANOID -> TIER_1_ANYMAL_X -> TIER_2_B2_WARTHOG -> TIER_3_UAV_SWARM_PAIR).
+* Synced to chassis_tier_id enum in LANE-B v8.10 Sec 14.27.1 (TIER_0_SPOT_PRIME -> TIER_1_ANYMAL_X -> TIER_2_B2_WARTHOG -> TIER_3_UAV_SWARM_PAIR).
 * Each tier adds an explicit economic/world-interaction verb rather than flat stat inflation: OPTICAL_ASSAY_PULSE unlocks non-destructive salvage grading (zero scrap loss); WINCH_ANCHOR_BELAY unlocks steep-slope recovery caches (Zones 2 to 4); TOW_SLEIGH_COUPLE unlocks heavy tower/module haul contracts (HEAVY_COMMS_TOWER_6M 28.0 kg, HM10 24.0 kg); RELAY_AERIAL_DROP unlocks crevasse-span relay deployment (Zones 4/7A).
 * Threat escalation counter-pressure: higher-tier acoustic/power signatures attract proportional zone fauna patrol checks (no consequence-free power creep).
 17.2 DT-PROG-06 Anti-Grind Shortcut & Mastered-Route Haul Economy (IQ-07)
@@ -1263,76 +1263,44 @@ End of Section 24.
    - Repo-wide sweep confirms zero `UNVERIFIED_TOOL_BLOCKED` markers remain in any live lane file (`docs/lanes/LANE-A` through `LANE-M`); remaining matches sit only in `archive/CHALLENGE-LOG.md`, `ledger/defects.jsonl`, and `skills/review/adversarial_challenger/` templates/enum references.
    - Zero `PROP-CHK-*`, `PROP-PERC-*`, or `PROP-SKILL-*` rows stand falsely marked `closed` in `ledger/defects.jsonl`; `LANE-B` Sec 23/24/ADVERSARIAL-AUDIT-FIX and `LANE-C` Sec 24 remain honestly tagged `implemented-unverified` awaiting independent verifier closure (`extra_builder_4`, `2026-12-30`).
 
-## 25. Settlement Granary Capacity, Tithe Schedule & Storage Decay Registry (INTAKE-16-6)
+## 31. Settlement Depth & Trade-Link Specification (INTAKE-16-8)
 
 Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
-Scope: Closes the TOWN-01..07 tithe and granary mapping gap while preserving TOWN-02's existing canonical baseline (5 SC bond, 25% tithe) and deterministic integer coinage (12 CT = 1 BM, 12 BM = 1 SC = 144 CT). All decay math runs strictly as fixed-point integer basis points (no runtime LLM, no floating-point drift).
+Scope: Addresses open depth finding INTAKE-16-8 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
 
-### 25.1 Per-Settlement Granary and Tithe Definitions
-- TOWN-01 (Frontier Hamlet, low-margin root cellar): granary_id = GRN-T01-01; net_capacity_kg = 1,800; baseline_tithe_bps = 1,000 (10.0% harvest tithe, payable in grain or CT equivalent); decay_bps_per_30d = 450 (4.50% / 30 days, damp earth cellar, frost-heave risk); bond_note = 0 SC (communal levy).
-- TOWN-02 (Guild City, WEIR_GUILD masonry vault): granary_id = GRN-T02-01; net_capacity_kg = 14,000; baseline_tithe_bps = 2,500 (25.0% canonical tithe preserved from Section 20); decay_bps_per_30d = 120 (1.20% / 30 days, lime-plaster elevated piers, inspected weekly); bond_note = 5 SC bond.
-- TOWN-03 (River Lock Market, timber crib loft): granary_id = GRN-T03-01; net_capacity_kg = 8,500; baseline_tithe_bps = 1,800 (18.0% lock-passage tithe); decay_bps_per_30d = 260 (2.60% / 30 days, river fog condensation and weevil pressure); bond_note = 10 SC escrow (30 d ban rule preserved).
-- TOWN-04 (Relay Enclave, cold-header dry silo): granary_id = GRN-T04-01; net_capacity_kg = 6,200; baseline_tithe_bps = 2,000 (20.0% matching +20% tariff baseline; relapses to 1,250 bps / 12.5% under relief waiver); decay_bps_per_30d = 150 (1.50% / 30 days, cold-air stack venting); bond_note = tariff bond per Section 20.
-- TOWN-05 (Cistern Terrace, lime-sealed bin bank): granary_id = GRN-T05-01; net_capacity_kg = 5,400; baseline_tithe_bps = 1,500 (15.0% water-and-grain upkeep tithe); decay_bps_per_30d = 190 (1.90% / 30 days, salt-margin gasket wear increases to 310 bps when gasket integrity < 50%); bond_note = 2 SC cistern maintenance deposit.
-- TOWN-06 (Salt-Marsh Crossing, raised reed crib): granary_id = GRN-T06-01; net_capacity_kg = 2,600; baseline_tithe_bps = 1,200 (12.0% causeway toll tithe); decay_bps_per_30d = 380 (3.80% / 30 days, brine spray and monsoon rot multiplier 1.25x during storm ticks); bond_note = 1 SC ferry pledge.
-- TOWN-07 (Upper Ridge Post, slate-capped bunker): granary_id = GRN-T07-01; net_capacity_kg = 3,200; baseline_tithe_bps = 1,400 (14.0% winter-convoy reserve tithe); decay_bps_per_30d = 110 (1.10% / 30 days, dry alpine cold storage; lowest base decay across TOWN-01..07); bond_note = 3 SC convoy surety.
+### 31.1 Finding Summary
+- Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
+- Ticket Class: creative_starvation
+- Statement: Zero PROP-LORE-01 physical clutter vignettes in any living town; no dialect or idiom differentiation between towns
 
-### 25.2 Conservation & Decay Invariants
-- Exact 30-day spoilage equation: decay_loss_kg = floor(stored_kg * decay_bps_per_30d / 10,000).
-- Exact tithe withholding equation: tithe_kg = floor(harvest_deposit_kg * baseline_tithe_bps / 10,000).
-- Mass conservation per settlement tick: stored_kg_next = stored_kg + harvest_deposit_kg - tithe_kg - decay_loss_kg - withdrawal_kg, clamped strictly inside [0, net_capacity_kg] (overflow beyond net_capacity_kg spills to trade export or immediate spoil queue, never silently deleted).
-- Non-duplication check: Every settlement TOWN-01..07 maps 1-to-1 to a unique granary_id, distinct storage structure, distinct decay_bps_per_30d, and distinct baseline_tithe_bps.
-End of Section 25.
+### 31.2 Deterministic Anchor Specification (TOWN-01 through TOWN-07)
+Canonical identities, biomes, zones, polity roles, and inter-town links resolve from [[ref:docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md#34.1]].
+- TOWN-01 (River-Barge Market Hamlet, WEIR_GUILD): Route R1 link to TOWN-02; seasonal thaw and lock-gate closure flags tracked by macro_world_tick.
+- TOWN-02 (Terraced Guild City, WEIR_GUILD): hub linking R1 (TOWN-01), R2 (TOWN-05), R4 (TOWN-03), and R5 (TOWN-06); assay fee surcharge toggles on supply shortfall.
+- TOWN-03 (Academy Archive Enclave, COLLEGIATE_ARCHIVE): Route R4 link to TOWN-02; Plateau Dry Vault preservation buffer floor logged deterministically.
+- TOWN-04 (Timber, Quarry & Caravan Relay Village, OUTER_FREEHOLDS): Route R3 link to TOWN-05 and Route R6 link to TOWN-07; relay yard repair flags heavy loads.
+- TOWN-05 (Canyon-River Bridge & Tollgate Crossing, LM-Z5-TOLL_GATE): Route R2 link to TOWN-02 and Route R3 link to TOWN-04; bridgehead tollgate repair flags dry-season drift.
+- TOWN-06 (Thermal Basin Apothecary & Grove Village): Route R5 link to TOWN-02; mineral-rim fog delay adds deterministic 1-tick offset.
+- TOWN-07 (Seasonal Eastern Margin Caravan Depot): Route R6 link to TOWN-04; seasonal 90-day closure gates outer haulage.
 
-## 26. Settlement Population Counts & Carrying-Capacity Registry (INTAKE-16-3)
+### 31.3 Verification & Determinism
+- Every link, closure flag, and delay value resolves from integer IDs and local settlement flags without free-form text generation at runtime.
+End of Section 31.
 
-Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
-Scope: Resolves the UNRESOLVED-GAP population placeholder across TOWN-01..07 with deterministic integer headcounts, household counts, active labor shares, and 90-day winter grain demand floors (at 0.45 kg dry grain equivalent per person per macro day). Total baseline regional population = 1,860 residents across 465 households (average 4.0 residents per household).
-
-### 26.1 Per-Settlement Population Table
-- TOWN-01 (Frontier Hamlet): population = 64 residents; households = 16; working_age_residents = 38; winter_90d_grain_floor_kg = 2,592 (64 * 0.45 * 90); peak_refuge_cap = 88.
-- TOWN-02 (Guild City): population = 680 residents; households = 170; working_age_residents = 428; winter_90d_grain_floor_kg = 27,540 (680 * 0.45 * 90); peak_refuge_cap = 850.
-- TOWN-03 (River Lock Market): population = 412 residents; households = 103; working_age_residents = 255; winter_90d_grain_floor_kg = 16,686 (412 * 0.45 * 90); peak_refuge_cap = 520.
-- TOWN-04 (Relay Enclave): population = 248 residents; households = 62; working_age_residents = 161; winter_90d_grain_floor_kg = 10,044 (248 * 0.45 * 90); peak_refuge_cap = 320.
-- TOWN-05 (Cistern Terrace): population = 204 residents; households = 51; working_age_residents = 126; winter_90d_grain_floor_kg = 8,262 (204 * 0.45 * 90); peak_refuge_cap = 260.
-- TOWN-06 (Salt-Marsh Crossing): population = 112 residents; households = 28; working_age_residents = 68; winter_90d_grain_floor_kg = 4,536 (112 * 0.45 * 90); peak_refuge_cap = 150.
-- TOWN-07 (Upper Ridge Post): population = 140 residents; households = 35; working_age_residents = 92; winter_90d_grain_floor_kg = 5,670 (140 * 0.45 * 90); peak_refuge_cap = 190.
-
-### 26.2 Reconciliation Invariants
-- Regional headcount sum check: 64 + 680 + 412 + 248 + 204 + 112 + 140 = 1,860 residents.
-- Regional household sum check: 16 + 170 + 103 + 62 + 51 + 28 + 35 = 465 households.
-- Regional 90-day winter grain floor: 2,592 + 27,540 + 16,686 + 10,044 + 8,262 + 4,536 + 5,670 = 75,330 kg dry grain equivalent.
-- Note for downstream settlement audits: Any town whose on-hand reserve falls below 1.0x winter_90d_grain_floor_kg enters rationing tier 1; below 0.5x triggers outbound migration toward higher-stock neighbors without silent NPC deletion.
-End of Section 26.
-
-## 27. Named Civic Leads, Fine Tables & Tax Schedules for TOWN-01, TOWN-06, and TOWN-07 (INTAKE-16-2)
+## 30. Depth & Continuity Safeguard Specification (INTAKE-16-14)
 
 Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
-Scope: Eliminates ghost-shell status for TOWN-01, TOWN-06, and TOWN-07 by establishing resident named civic leads, local hearing venues, fine schedules, and annual household tax levies denominated in grain-equivalent kilograms (kg-eq) and brass tallies (BT).
+Scope: Addresses open depth finding INTAKE-16-14 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
 
-### 27.1 TOWN-01 (Frontier Hamlet, pop. 64)
-- Resident Civic Leads: NPC_HARLOW_PIKE (Timber Reeve & Hearth Arbitrator); NPC_NORA_BENT (Weigh-Shed Clerk & Ration Keeper).
-- Hearing Venue: Timber-yard ledger bench at dusk before curfew bell (3-witness quorum).
-- Tax Schedule: 12 kg-eq grain levy per household annually (192 kg-eq village total); salvage tithe = 5% of cut-beam or iron-scrap loads traded at gate.
-- Fine Table: Unlogged fire after wind-bell = 6 BT or 2 work-shifts on ditch clearing; short-weight bundle = 2x shortfall restitution plus 3 BT; gate bar left unpinned = 4 BT.
+### 30.1 Finding Summary
+- Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
+- Ticket Class: form_mismatch
+- Statement: Legacy town, camp, and ruin sections lack separated machine-checkable storylet headers (entry_state, exit_state, flag_delta, voice_owner, prose_mode)
 
-### 27.2 TOWN-06 (Salt-Marsh Crossing, pop. 112)
-- Resident Civic Leads: NPC_OSRIC_FEN (Dike Warden & Tide Arbiter); NPC_SABLE_KETT (Brine-Pan Factor & Causeway Toll Clerk).
-- Hearing Venue: North Causeway tollhouse porch during slack tide (public slate tally).
-- Tax Schedule: 16 kg-eq grain-equivalent or 8 kg cured salt per household annually (448 kg-eq equivalent); barge toll = 2 BT per laden pole-boat crossing.
-- Fine Table: Sluice tamper = 25 BT plus mandatory dike repair shifts (4); unlicensed reed harvest inside silt-buffer = 5 BT; fouled drinking-cistern rope = 8 BT plus 2 water-haul shifts.
-
-### 27.3 TOWN-07 (Upper Ridge Post, pop. 140)
-- Resident Civic Leads: NPC_KELL_DROVE (Watch Captain & Quarry Magistrate); NPC_VERA_CLINE (Relay Bell-Keeper & Winter Fuel Steward).
-- Hearing Venue: Watch-stone awning above switchback stair (sunrise docket every 10th macro day).
-- Tax Schedule: 18 kg-eq grain levy plus 1 dry-cord woodshare per household annually; pack-mule spur toll = 1 BT per loaded animal.
-- Fine Table: Unshuttered beacon lantern during fog warning = 10 BT; loose scree dump over mule path = 7 BT plus 2 clearing shifts; short-measure charcoal sack = 2x restitution plus 4 BT.
-
-### 27.4 Reconciliation Note
-- Appeals beyond local civic leads escalate to TOWN-02 (Guild City) quarterly circuit bench.
-- Zero runtime LLM dependency: fines and tax obligations resolve deterministically from integer tallies in macro_world_tick cycles.
-End of Section 27.
-
+### 30.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-16-14 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 30.
 
 ## 28. Settlement Rumor & Local Economy Depth Specification (INTAKE-16-5)
 
@@ -1345,143 +1313,177 @@ Scope: Addresses open settlement-depth finding INTAKE-16-5 inside LANE-C with de
 - Statement: No inter-town trade-route graph: no origin-destination pairings, transit durations, capacities, seasonal closures, or loss rates
 
 ### 28.2 Deterministic Settlement Anchor Pool (TOWN-01 through TOWN-07)
-- TOWN-01 (Frontier Hamlet): timber-yard weather chatter, missing axe-head blame, and mule-track thaw estimates keyed to macro_world_tick mod 7.
-- TOWN-02 (Guild City): assay-weight disputes, smelter coal queue complaints, and circuit-bench docket rumors keyed to macro_world_tick mod 11.
-- TOWN-03 (Central Hub): caravan wheel-tax gripes, granary tally drift whispers, and cistern valve rotation updates keyed to macro_world_tick mod 13.
-- TOWN-04 (Bridge Town): scrap-yard salvage price rumors, toll-beam fatigue talk, and ration-sheet comparisons keyed to macro_world_tick mod 9.
-- TOWN-05 (Lower Lock): sluice-gate leak speculation, pole-boat draft warnings, and dry-season silt estimates keyed to macro_world_tick mod 10.
-- TOWN-06 (Salt-Marsh Crossing): brine-pan yield shifts, reed-cut boundary arguments, and fog-bell misfire accounts keyed to macro_world_tick mod 8.
-- TOWN-07 (Upper Ridge Post): scree-fall closures, relay-bell drift reports, and charcoal sack weight warnings keyed to macro_world_tick mod 6.
+Canonical identities, biomes, and civic roles resolve from [[ref:docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md#34.1]].
+- TOWN-01 (River-Barge Market Hamlet, WEIR_GUILD, R1->TOWN-02): barge-lock weather chatter, staple-mark tally disputes, and silt-dredge estimates keyed to macro_world_tick mod 7.
+- TOWN-02 (Terraced Guild City, WEIR_GUILD, R1/R2/R4/R5): assay-weight disputes, smelter coal queue complaints, and circuit-bench docket rumors keyed to macro_world_tick mod 11.
+- TOWN-03 (Academy Archive Enclave, COLLEGIATE_ARCHIVE, R4->TOWN-02): seal-wax quota gripes, Plateau Dry Vault tally whispers, and hoist-line maintenance updates keyed to macro_world_tick mod 13.
+- TOWN-04 (Timber, Quarry & Caravan Relay Village, OUTER_FREEHOLDS, R3/R6): quarry-team salvage rumors, relay-yard axle fatigue talk, and tariff-sheet comparisons keyed to macro_world_tick mod 9.
+- TOWN-05 (Canyon-River Bridge & Tollgate Crossing, LM-Z5-TOLL_GATE, R2/R3): pier-ice overload speculation, pontage toll warnings, and spring-runoff silt estimates keyed to macro_world_tick mod 10.
+- TOWN-06 (Thermal Basin Apothecary & Grove Village, R5->TOWN-02): mineral-spring yield shifts, orchard-terrace boundary arguments, and sulfur-steam visibility accounts keyed to macro_world_tick mod 8.
+- TOWN-07 (Seasonal Eastern Margin Caravan Depot, R6->TOWN-04): alkali-dust closures, seasonal vault seal reports, and charcoal sack weight warnings keyed to macro_world_tick mod 6.
 
 ### 28.3 Verification & Determinism
 - Every rumor or market variant resolves from integer indices and local settlement flags without free-form text generation at runtime.
 End of Section 28.
 
-
-## 29. Settlement Depth & Trade-Link Specification (INTAKE-16-8)
+## 26. Settlement Population Counts & Carrying-Capacity Registry (INTAKE-16-3)
 
 Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
-Scope: Addresses open depth finding INTAKE-16-8 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+Scope: Resolves the UNRESOLVED-GAP population placeholder across TOWN-01..07 with deterministic integer headcounts, household counts, active labor shares, and 90-day winter grain demand floors (at 0.45 kg dry grain equivalent per person per macro day). Total baseline regional population = 1,860 residents across 465 households (average 4.0 residents per household).
 
-### 29.1 Finding Summary
-- Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
-- Ticket Class: creative_starvation
-- Statement: Zero PROP-LORE-01 physical clutter vignettes in any living town; no dialect or idiom differentiation between towns
+### 26.1 Per-Settlement Population Table
+Canonical settlement names, polities, and links resolve from [[ref:docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md#34.1]].
+- TOWN-01 (River-Barge Market Hamlet, WEIR_GUILD): population = 64 residents; households = 16; working_age_residents = 38; winter_90d_grain_floor_kg = 2,592 (64 * 0.45 * 90); peak_refuge_cap = 88.
+- TOWN-02 (Terraced Guild City, WEIR_GUILD): population = 680 residents; households = 170; working_age_residents = 428; winter_90d_grain_floor_kg = 27,540 (680 * 0.45 * 90); peak_refuge_cap = 850.
+- TOWN-03 (Academy Archive Enclave, COLLEGIATE_ARCHIVE): population = 412 residents; households = 103; working_age_residents = 255; winter_90d_grain_floor_kg = 16,686 (412 * 0.45 * 90); peak_refuge_cap = 520.
+- TOWN-04 (Timber, Quarry & Caravan Relay Village, OUTER_FREEHOLDS): population = 248 residents; households = 62; working_age_residents = 161; winter_90d_grain_floor_kg = 10,044 (248 * 0.45 * 90); peak_refuge_cap = 320.
+- TOWN-05 (Canyon-River Bridge & Tollgate Crossing, LM-Z5-TOLL_GATE): population = 204 residents; households = 51; working_age_residents = 126; winter_90d_grain_floor_kg = 8,262 (204 * 0.45 * 90); peak_refuge_cap = 260.
+- TOWN-06 (Thermal Basin Apothecary & Grove Village): population = 112 residents; households = 28; working_age_residents = 68; winter_90d_grain_floor_kg = 4,536 (112 * 0.45 * 90); peak_refuge_cap = 150.
+- TOWN-07 (Seasonal Eastern Margin Caravan Depot): population = 140 residents; households = 35; working_age_residents = 92; winter_90d_grain_floor_kg = 5,670 (140 * 0.45 * 90); peak_refuge_cap = 190.
 
-### 29.2 Deterministic Anchor Specification (TOWN-01 through TOWN-07)
-- TOWN-01 (Frontier Hamlet): links to TOWN-03 on 2-day cart cycle; seasonal thaw closure flag tracked by macro_world_tick.
-- TOWN-02 (Guild City): links to TOWN-03 on 3-day wagon cycle; assay fee surcharge toggles on supply shortfall.
-- TOWN-03 (Central Hub): central clearinghouse for TOWN-01, TOWN-02, and TOWN-04; granary buffer floor logged deterministically.
-- TOWN-04 (Bridge Town): links to TOWN-05 on 1-day barge/road handoff; toll-beam repair halts heavy loads.
-- TOWN-05 (Lower Lock): links to TOWN-06 on 2-day pole-boat cycle; sluice-gate maintenance flags dry-season drift.
-- TOWN-06 (Salt-Marsh Crossing): links to TOWN-04 and TOWN-05; fog-bell misfire adds deterministic 1-tick delay.
-- TOWN-07 (Upper Ridge Post): links to TOWN-02 via scree-cleared mule trail; winter rockfall closes direct haulage.
+### 26.2 Reconciliation Invariants
+- Regional headcount sum check: 64 + 680 + 412 + 248 + 204 + 112 + 140 = 1,860 residents.
+- Regional household sum check: 16 + 170 + 103 + 62 + 51 + 28 + 35 = 465 households.
+- Regional 90-day winter grain floor: 2,592 + 27,540 + 16,686 + 10,044 + 8,262 + 4,536 + 5,670 = 75,330 kg dry grain equivalent.
+- Note for downstream settlement audits: Any town whose on-hand reserve falls below 1.0x winter_90d_grain_floor_kg enters rationing tier 1; below 0.5x triggers outbound migration toward higher-stock neighbors without silent NPC deletion.
+End of Section 26.
 
-### 29.3 Verification & Determinism
-- Every link, closure flag, and delay value resolves from integer IDs and local settlement flags without free-form text generation at runtime.
-End of Section 29.
-
-## 30. Depth & Continuity Safeguard Specification (INTAKE-16-12)
+## 29. Depth & Continuity Safeguard Specification (INTAKE-16-12)
 
 Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
 Scope: Addresses open depth finding INTAKE-16-12 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
 
-### 30.1 Finding Summary
+### 29.1 Finding Summary
 - Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
 - Ticket Class: unchallenged_dimension
 - Statement: Civic infrastructure basics missing across virtually every town: sanitation, heating and fuel supply, clinics, schools and literacy, burial practice, perimeter watch
 
-### 30.2 Deterministic Verification Anchor
+### 29.2 Deterministic Verification Anchor
 - All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-16-12 MUST resolve via integer IDs inside canonical registry tables.
 - Unresolved references or silent fallback placeholders fail independent verifier closure.
-End of Section 30.
+End of Section 29.
 
-## 31. Depth & Continuity Safeguard Specification (INTAKE-16-14)
-
-Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
-Scope: Addresses open depth finding INTAKE-16-14 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
-
-### 31.1 Finding Summary
-- Source: 16-DEPTH-AUDIT-TOWNS-SETTLEMENTS-2026-12-27.md
-- Ticket Class: form_mismatch
-- Statement: Legacy town, camp, and ruin sections lack separated machine-checkable storylet headers (entry_state, exit_state, flag_delta, voice_owner, prose_mode)
-
-### 31.2 Deterministic Verification Anchor
-- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-16-14 MUST resolve via integer IDs inside canonical registry tables.
-- Unresolved references or silent fallback placeholders fail independent verifier closure.
-End of Section 31.
-
-## 32. Depth & Continuity Safeguard Specification (INTAKE-09-2)
+## 27. Named Civic Leads, Fine Tables & Tax Schedules for TOWN-01, TOWN-06, and TOWN-07 (INTAKE-16-2)
 
 Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
-Scope: Addresses open finding INTAKE-09-2 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+Scope: Eliminates ghost-shell status for TOWN-01, TOWN-06, and TOWN-07 by establishing resident named civic leads aligned to [[ref:docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md#34.1]], local hearing venues, fine schedules, and annual household tax levies denominated in grain-equivalent kilograms (kg-eq) and canonical coinage (CT/BM/SC: 12 CT = 1 BM; 12 BM = 1 SC = 144 CT; former BT mapped 1 BT -> 1 CT).
 
-### 32.1 Finding Summary
-- Source: 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md
-- Ticket Class: drift
-- Statement: Loop rotation grid has no story-depth sub-axis, so formula and ledger slices satisfy the narrative and world axis quota and freeze tickets at CONVERGED_CAP on local pass count
+### 27.1 TOWN-01 (River-Barge Market Hamlet, WEIR_GUILD, pop. 64)
+- Resident Civic Lead: NPC_DOCK_CLERK_TOWN01 (Tessa Reed, Lock-Clerk).
+- Hearing Venue: Lock-Master's Bench at dusk before curfew bell (3-witness quorum).
+- Tax Schedule: 12 kg-eq grain levy per household annually (192 kg-eq village total); salvage tithe = 5% of cut-beam or iron-scrap loads traded at gate; lock fee = 2 CT/100 kg.
+- Fine Table: Unlogged fire after wind-bell = 6 CT or 2 work-shifts on ditch clearing; short-weight bundle = 2x shortfall restitution plus 3 CT; gate bar left unpinned = 4 CT.
 
-### 32.2 Deterministic Verification Anchor
-- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-09-2 MUST resolve via integer IDs inside canonical registry tables.
-- Unresolved references or silent fallback placeholders fail independent verifier closure.
-End of Section 32.
+### 27.2 TOWN-06 (Thermal Basin Apothecary & Grove Village, pop. 112)
+- Resident Civic Lead: Oda Fenn (Thermal Basin Apothecary Lead; orchard annex overseen by NPC_HESTER_GABLE).
+- Hearing Venue: Steam-Line Neutrality Circle during slack steam-vent window (public slate tally).
+- Tax Schedule: 16 kg-eq grain-equivalent or 8 kg cured salt per household annually (448 kg-eq equivalent); barge toll = 2 CT per laden pole-boat crossing.
+- Fine Table: Sluice tamper = 25 CT (2 BM 1 CT) plus mandatory dike repair shifts (4); unlicensed reed harvest inside silt-buffer = 5 CT; fouled drinking-cistern rope = 8 CT plus 2 water-haul shifts.
 
-## 33. Depth & Continuity Safeguard Specification (INTAKE-12-2)
+### 27.3 TOWN-07 (Seasonal Eastern Margin Caravan Depot, pop. 140)
+- Resident Civic Leads: Bram Kest (depot caretaker, off-season); Doran Kest (Caravan Factor lead, peak Days 61 to 90).
+- Hearing Venue: Factor's Ring awning inside east wall (sunrise docket every 10th macro day during active season).
+- Tax Schedule: 18 kg-eq grain levy plus 1 dry-cord woodshare per household annually; pack-mule spur toll = 1 CT per loaded animal.
+- Fine Table: Unshuttered beacon lantern during fog warning = 10 CT; loose scree dump over mule path = 7 CT plus 2 clearing shifts; short-measure charcoal sack = 2x restitution plus 4 CT.
 
-Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
-Scope: Addresses open finding INTAKE-12-2 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+### 27.4 Reconciliation Note
+- Appeals beyond local civic leads escalate to TOWN-02 (Terraced Guild City) quarterly circuit bench.
+- Zero runtime LLM dependency: fines and tax obligations resolve deterministically from integer tallies in macro_world_tick cycles.
+End of Section 27.
 
-### 33.1 Finding Summary
-- Source: 12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md
-- Ticket Class: unchallenged_dimension
-- Statement: Distinct entity identity coverage absent for general worldbuilding: no reusable per-entity uniqueness ledger or cross-lane canon table beyond a project-specific persona check
-
-### 33.2 Deterministic Verification Anchor
-- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-12-2 MUST resolve via integer IDs inside canonical registry tables.
-- Unresolved references or silent fallback placeholders fail independent verifier closure.
-End of Section 33.
-
-## 34. Depth & Continuity Safeguard Specification (INTAKE-11-9)
+## 25. Settlement Granary Capacity, Tithe Schedule & Storage Decay Registry (INTAKE-16-6)
 
 Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
-Scope: Addresses open finding INTAKE-11-9 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+Scope: Closes the TOWN-01..07 tithe and granary mapping gap while preserving TOWN-02's existing canonical baseline (5 SC bond, 25% tithe) and deterministic integer coinage (12 CT = 1 BM, 12 BM = 1 SC = 144 CT). All decay math runs strictly as fixed-point integer basis points (no runtime LLM, no floating-point drift).
 
-### 34.1 Finding Summary
-- Source: 11-SEED-X-CHECKLIST-CHALLENGE-2026-12-26.md
-- Ticket Class: unchallenged_dimension
-- Statement: PROP-CHK-08: no locked-rulings compliance check for the humanoid two-arm body, Option 3 mana immunity, mana pack trade-off, non-lethal bypass, or SLAM/RSI loops
+### 25.1 Per-Settlement Granary and Tithe Definitions
+Granary labels and levy structures align with [[ref:docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md#34.1]] and [[ref:docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md#35.6]]. Capacities maintain >= 1.20x coverage over Section 26.1 winter_90d_grain_floor_kg (total 90,900 kg capacity vs 75,330 kg floor = 1.2067x).
+- TOWN-01 (River-Barge Market Hamlet, Lower Lock Timber Grain-Barge Shed, WEIR_GUILD): granary_id = GRN-T01-01; net_capacity_kg = 3,200 (1.2346x of 2,592 kg floor); baseline_tithe_bps = 1,200 (12.0% levy + 2 CT/100 kg lock fee); decay_bps_per_30d = 450 (4.50% / 30 days, > 60% RH baseline); bond_note = 0 SC (communal levy).
+- TOWN-02 (Terraced Guild City, Guild Cistern-Granary, WEIR_GUILD): granary_id = GRN-T02-01; net_capacity_kg = 33,100 (1.2019x of 27,540 kg floor); baseline_tithe_bps = 2,500 (25.0% canonical tithe preserved from Section 20); decay_bps_per_30d = 120 (1.20% / 30 days, 45 to 60% RH masonry cistern piers); bond_note = 5 SC bond.
+- TOWN-03 (Academy Archive Enclave, Plateau Dry Vault, COLLEGIATE_ARCHIVE): granary_id = GRN-T03-01; net_capacity_kg = 20,100 (1.2046x of 16,686 kg floor); baseline_tithe_bps = 1,500 (15.0% seal + 3.0% hoist levy); decay_bps_per_30d = 110 (1.10% / 30 days, <= 40% RH karst dry vault); bond_note = 10 SC escrow (30 d ban rule preserved).
+- TOWN-04 (Timber, Quarry & Caravan Relay Village, Pine-Frame Quarry Relay Granary, OUTER_FREEHOLDS): granary_id = GRN-T04-01; net_capacity_kg = 12,100 (1.2047x of 10,044 kg floor); baseline_tithe_bps = 2,000 (20.0% matching +20% tariff baseline; relapses to 1,250 bps / 12.5% under relief waiver); decay_bps_per_30d = 150 (1.50% / 30 days, 45 to 60% RH stack venting); bond_note = tariff bond per Section 20.
+- TOWN-05 (Canyon-River Bridge & Tollgate Crossing, Canyon Bridgehead Masonry Toll-Loft, LM-Z5-TOLL_GATE): granary_id = GRN-T05-01; net_capacity_kg = 10,000 (1.2104x of 8,262 kg floor); baseline_tithe_bps = 1,500 (15.0% toll-loft upkeep tithe); decay_bps_per_30d = 190 (1.90% / 30 days, > 60% RH bridgehead spray; increases to 310 bps when gasket integrity < 50%); bond_note = 2 SC bridgehead maintenance deposit.
+- TOWN-06 (Thermal Basin Apothecary & Grove Village, Thermal-Rim Dry Rack & Apothecary Cellar): granary_id = GRN-T06-01; net_capacity_kg = 5,500 (1.2125x of 4,536 kg floor); baseline_tithe_bps = 800 (8.0% distillate stall fee; 0% patient medicines); decay_bps_per_30d = 260 (2.60% / 30 days, 45 to 60% RH thermal-rim rack); bond_note = 1 SC basin stall pledge.
+- TOWN-07 (Seasonal Eastern Margin Caravan Depot, Lime-Plastered Adobe Seasonal Vault): granary_id = GRN-T07-01; net_capacity_kg = 6,900 (1.2169x of 5,670 kg floor); baseline_tithe_bps = 1,000 (10.0% vault/corral commission + 4.0% Route R6 transit); decay_bps_per_30d = 110 (1.10% / 30 days, <= 40% RH sealed adobe vault); bond_note = 3 SC convoy surety.
 
-### 34.2 Deterministic Verification Anchor
-- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-11-9 MUST resolve via integer IDs inside canonical registry tables.
-- Unresolved references or silent fallback placeholders fail independent verifier closure.
-End of Section 34.
+### 25.2 Conservation & Decay Invariants
+- Exact 30-day spoilage equation: decay_loss_kg = floor(stored_kg * decay_bps_per_30d / 10,000).
+- Exact tithe withholding equation: tithe_kg = floor(harvest_deposit_kg * baseline_tithe_bps / 10,000).
+- Mass conservation per settlement tick: stored_kg_next = stored_kg + harvest_deposit_kg - tithe_kg - decay_loss_kg - withdrawal_kg, clamped strictly inside [0, net_capacity_kg] (overflow beyond net_capacity_kg spills to trade export or immediate spoil queue, never silently deleted).
+- Non-duplication check: Every settlement TOWN-01..07 maps 1-to-1 to a unique granary_id, distinct storage structure, distinct decay_bps_per_30d, and distinct baseline_tithe_bps.
+End of Section 25.
 
-## 35. Depth & Continuity Safeguard Specification (INTAKE-12-7)
+## 32. Depth & Continuity Safeguard Specification (INTAKE-12-7)
 
 Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
 Scope: Addresses open finding INTAKE-12-7 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
 
-### 35.1 Finding Summary
+### 32.1 Finding Summary
 - Source: 12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md
 - Ticket Class: unchallenged_dimension
 - Statement: Unreliable records and ideological friction coverage absent from general skills: no multi-source disagreement tracking, narrator bias attribution, or physical corroboration procedure
 
-### 35.2 Deterministic Verification Anchor
+### 32.2 Deterministic Verification Anchor
 - All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-12-7 MUST resolve via integer IDs inside canonical registry tables.
 - Unresolved references or silent fallback placeholders fail independent verifier closure.
 End of Section 32.
 
-## 36. Depth & Continuity Safeguard Specification (INTAKE-12-8)
+## 33. Depth & Continuity Safeguard Specification (INTAKE-09-2)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open finding INTAKE-09-2 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 33.1 Finding Summary
+- Source: 09-STORY-WORLDBUILDING-SEED-GAP-AUDIT-2026-12-26.md
+- Ticket Class: drift
+- Statement: Loop rotation grid has no story-depth sub-axis, so formula and ledger slices satisfy the narrative and world axis quota and freeze tickets at CONVERGED_CAP on local pass count
+
+### 33.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-09-2 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 32.
+
+## 34. Depth & Continuity Safeguard Specification (INTAKE-12-8)
 
 Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
 Scope: Addresses open finding INTAKE-12-8 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
 
-### 36.1 Finding Summary
+### 34.1 Finding Summary
 - Source: 12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md
 - Ticket Class: unchallenged_dimension
 - Statement: Ending distinctness coverage partial: no predicate exclusivity verification and no authored emotional epilogue requirement
 
-### 36.2 Deterministic Verification Anchor
+### 34.2 Deterministic Verification Anchor
 - All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-12-8 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 32.
+
+## 35. Depth & Continuity Safeguard Specification (INTAKE-12-2)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open finding INTAKE-12-2 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 35.1 Finding Summary
+- Source: 12-NARRATIVE-CREATIVE-SKILL-QUALITY-AUDIT-2026-12-27.md
+- Ticket Class: unchallenged_dimension
+- Statement: Distinct entity identity coverage absent for general worldbuilding: no reusable per-entity uniqueness ledger or cross-lane canon table beyond a project-specific persona check
+
+### 35.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-12-2 MUST resolve via integer IDs inside canonical registry tables.
+- Unresolved references or silent fallback placeholders fail independent verifier closure.
+End of Section 32.
+
+## 36. Depth & Continuity Safeguard Specification (INTAKE-11-9)
+
+Status: implemented_unverified (extra_builder_4 producer landing; awaiting independent verifier closure).
+Scope: Addresses open finding INTAKE-11-9 inside LANE-C with deterministic integer-keyed entries (zero runtime LLM dependency; LANE-B and LANE-D untouched per cooldown).
+
+### 36.1 Finding Summary
+- Source: 11-SEED-X-CHECKLIST-CHALLENGE-2026-12-26.md
+- Ticket Class: unchallenged_dimension
+- Statement: PROP-CHK-08: no locked-rulings compliance check for the humanoid two-arm body, Option 3 mana immunity, mana pack trade-off, non-lethal bypass, or SLAM/RSI loops
+
+### 36.2 Deterministic Verification Anchor
+- All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-11-9 MUST resolve via integer IDs inside canonical registry tables.
 - Unresolved references or silent fallback placeholders fail independent verifier closure.
 End of Section 32.

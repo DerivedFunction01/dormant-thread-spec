@@ -1,10 +1,10 @@
 {
   "counts": {
-    "edges": 98,
-    "flags": 122,
-    "nodes": 62
+    "edges": 101,
+    "flags": 130,
+    "nodes": 65
   },
-  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "fingerprint": "a60b8256b7730676d29cb32a2cf0d807792bc02817b6cc6854104d7486cc44c5",
   "nodes": [
     {
       "act_phase": "ACT_1",
@@ -144,6 +144,19 @@
     },
     {
       "act_phase": "ACT_3_FINALE",
+      "branch_tag": "ENDING_ABORT_SCUTTLE",
+      "id": "N-END-ABORT",
+      "in_edges": [
+        "E-100"
+      ],
+      "node_type": "FINALE",
+      "out_edges": [],
+      "reads_flags": "act_2_boundary_crossed, hw_ready, battery_wh, spare_bodies_alive, ending_capability_vector_id, post_ending_return_state_mode",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "spare_bodies_alive, ending_capability_vector_id, prev_loop_ending_variant"
+    },
+    {
+      "act_phase": "ACT_3_FINALE",
       "branch_tag": "ENDING_E1",
       "id": "N-END-E1",
       "in_edges": [
@@ -193,6 +206,32 @@
       "reads_flags": "act_2_boundary_crossed, rune_vm_mastery_tier, predecessor_threads_resolved, zone_7b_hybrid_migration_committed, mana_compute_origin, z7b_entry_delay_days, z7b_rear_guard_role_lock, z7b_survival_matrix_tier, pragmatic_referent_class, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, sidearc_aqueduct_charter_state, act2_pacing_recovery_beats_completed, cross_lane_aftermath_ripple_tier, myth_schism_link_verified, ending_stress_case_verified, retro_reframe_anomaly_logged, prior_run_signature_matched, arch_fall_cause_verified, act3_faction_debt_tier, prev_loop_ending_variant, opposing_loop_pair_detected",
       "region_zone": "ZONE_7B_CALDERA",
       "writes_flags": "pod_archive_sovereignty, epilogue_slots_resolved, epilogue_ending_variant, ending_capability_vector_id, prev_loop_ending_variant, opposing_loop_pair_detected"
+    },
+    {
+      "act_phase": "ACT_3_FINALE",
+      "branch_tag": "ENDING_SOLO_INTACT",
+      "id": "N-END-SOLO",
+      "in_edges": [
+        "E-99"
+      ],
+      "node_type": "FINALE",
+      "out_edges": [],
+      "reads_flags": "act_2_boundary_crossed, hw_ready, battery_wh, spare_bodies_alive, solo_forensic_entry_state, epilogue_ending_variant, ending_capability_vector_id",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "epilogue_ending_variant, ending_capability_vector_id, prev_loop_ending_variant"
+    },
+    {
+      "act_phase": "ACT_3_FINALE",
+      "branch_tag": "ENDING_STALEMATE_FALLBACK",
+      "id": "N-END-STALEMATE",
+      "in_edges": [
+        "E-101"
+      ],
+      "node_type": "FINALE",
+      "out_edges": [],
+      "reads_flags": "act_2_boundary_crossed, stalemate_fallback_triggered, battery_wh, forensic_ledger_complete, ending_capability_vector_id, post_ending_return_state_mode",
+      "region_zone": "ZONE_7B_CALDERA",
+      "writes_flags": "stalemate_fallback_triggered, ending_capability_vector_id, prev_loop_ending_variant"
     },
     {
       "act_phase": "ACT_2_FC",
@@ -766,7 +805,7 @@
       ],
       "reads_flags": "teaching_balance, local_lore_preserved, forensic_ledger_complete, council_resolution_state, fc_posture_mode, blackout_vault_unlocked, player_window_disposition, guild_rank_id, legal_status, faction_quest_tier_civil, faction_quest_tier_scholar, myth_subsystem_mappings_verified",
       "region_zone": "REGION_ACADEMY_ENCLAVE",
-      "writes_flags": "teaching_balance, local_lore_preserved, trust_score, council_resolution_state, blackout_party_mode, sidearc_aqueduct_charter_state"
+      "writes_flags": "teaching_balance, local_lore_preserved, trust_score, council_resolution_state, blackout_party_mode, sidearc_aqueduct_charter_state, ending_e1_eligible"
     },
     {
       "act_phase": "ACT_3_BRANCH",
@@ -778,6 +817,8 @@
       ],
       "node_type": "BOTTLENECK",
       "out_edges": [
+        "E-100",
+        "E-101",
         "E-58"
       ],
       "reads_flags": "comm_stage, teaching_balance, forensic_ledger_complete",
@@ -814,7 +855,7 @@
       ],
       "reads_flags": "forensic_ledger_complete, kilopower_secured, fc_posture_mode, z1_village_archetype, blackout_vault_unlocked, blackout_party_mode, player_window_disposition, legal_status",
       "region_zone": "ZONE_6M_RIDGE_SCREE",
-      "writes_flags": "forensic_ledger_complete, zone_0_quarantine_decoded, blackout_vault_unlocked"
+      "writes_flags": "forensic_ledger_complete, zone_0_quarantine_decoded, blackout_vault_unlocked, ending_e2_eligible"
     },
     {
       "act_phase": "ACT_3_BRANCH",
@@ -861,7 +902,7 @@
       ],
       "reads_flags": "teaching_balance, regional_hope, grief_debt, relay_hold_vs_push, fc_posture_mode, blackout_vault_unlocked, blackout_party_mode, player_window_disposition, guild_rank_id, legal_status",
       "region_zone": "REGION_CONTESTED_MARCH",
-      "writes_flags": "teaching_balance, grief_debt, bounty_tier, rest_before_return"
+      "writes_flags": "teaching_balance, grief_debt, bounty_tier, rest_before_return, ending_e3_eligible"
     },
     {
       "act_phase": "ACT_3_BRANCH",
@@ -907,7 +948,7 @@
       ],
       "reads_flags": "rune_vm_mastery_tier, comm_stage, local_lore_preserved, mana_compute_origin, blackout_vault_unlocked, blackout_party_mode, myth_subsystem_mappings_verified, conservation_flaw_acknowledged",
       "region_zone": "REGION_ACADEMY_ENCLAVE",
-      "writes_flags": "rune_vm_mastery_tier, zone_0_quarantine_decoded, faction_quest_tier_scholar, myth_subsystem_mappings_verified, conservation_flaw_acknowledged, sidearc_scriptorium_schism_state"
+      "writes_flags": "rune_vm_mastery_tier, zone_0_quarantine_decoded, faction_quest_tier_scholar, myth_subsystem_mappings_verified, conservation_flaw_acknowledged, sidearc_scriptorium_schism_state, ending_e4_eligible"
     },
     {
       "act_phase": "ACT_3_BRANCH",
@@ -918,7 +959,8 @@
       ],
       "node_type": "BOTTLENECK",
       "out_edges": [
-        "E-67"
+        "E-67",
+        "E-99"
       ],
       "reads_flags": "rune_vm_mastery_tier, predecessor_threads_resolved, mana_compute_origin, z7b_entry_delay_days, z7b_rear_guard_role_lock, cast_conflict_triangle_state, act2_pacing_recovery_beats_completed, compression_fatigue_flag, fquest_sanction_fork_state, myth_schism_link_verified, sidearc_collision_state, sidearc_clock_expiry_day",
       "region_zone": "ZONE_7B_CALDERA",

@@ -7,6 +7,30 @@
       "Edge_ID": "E-45",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Caravan stamina boost",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-SB-01",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-45",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-SB-01 complete"
+      },
       "from": "N-SB-01",
       "to": "N-SB-02"
     },
@@ -16,6 +40,30 @@
       "Edge_ID": "E-47",
       "Irreversible_Cost": "Possible blight damage",
       "Return_Ripple": "Herbalist guild reaction",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-SB-01",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-47",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-SB-01 complete"
+      },
       "from": "N-SB-02",
       "to": "N-SB-03"
     },
@@ -25,6 +73,35 @@
       "Edge_ID": "E-48",
       "Irreversible_Cost": "None",
       "Return_Ripple": "Checkpoint confiscations",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": ">=",
+            "flag": "grain_acceptance",
+            "value": 50
+          },
+          {
+            "cmp": "==",
+            "node_visited": "N-SB-01",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-48",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "N-SB-01 complete and grain_acceptance >= 50"
+      },
       "from": "N-SB-03",
       "to": "N-SB-04"
     },
@@ -34,11 +111,35 @@
       "Edge_ID": "E-50",
       "Irreversible_Cost": "Heavy payload fatigue",
       "Return_Ripple": "Region-wide seed buffer",
+      "condition_ast": {
+        "clauses": [
+          {
+            "cmp": "==",
+            "flag": "act_2_boundary_crossed",
+            "value": true
+          },
+          {
+            "cmp": ">=",
+            "flag": "battery_wh",
+            "value": 20.0
+          },
+          {
+            "cmp": "==",
+            "flag": "zone_0_quarantine_decoded",
+            "value": true
+          }
+        ],
+        "deny_bypass": true,
+        "edge_ref": "E-50",
+        "guard_class": "act_2_boundary_and_resource",
+        "op": "AND",
+        "source_entry_condition": "act_2_boundary_crossed == TRUE and zone_0_quarantine_decoded == TRUE"
+      },
       "from": "N-SB-04",
       "to": "N-SB-05"
     }
   ],
-  "fingerprint": "d9efbb529be59f4f13edc1abea7bf4e46d982eaf6eb6950dd6b5ed6823b0d550",
+  "fingerprint": "a60b8256b7730676d29cb32a2cf0d807792bc02817b6cc6854104d7486cc44c5",
   "flags": [
     {
       "Default_Value": "0.0",
@@ -223,7 +324,7 @@
       "Entry_Condition": "N-SB-01 complete",
       "Iteration_Note": "Shows grounded ecological risk rather than free magic farming.",
       "Node_Type": "BRANCH",
-      "Outgoing_Edges": "E-48, E-49",
+      "Outgoing_Edges": "E-48",
       "Pacing_Depth": "STANDARD",
       "Reads_Flags": "invasive_risk, regional_hope, faction_quest_tier_scholar",
       "Region_Zone": "REGION_GUILD_CITY",

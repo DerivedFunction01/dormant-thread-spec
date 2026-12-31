@@ -33,7 +33,7 @@
       "rule_anchor": "Fail-forward zero-battery recovery invariant",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_05_zero_battery_failure_recovery.json",
-      "slice_sha256": "b34cf76e98635a16692510a4e031ca1f5894ee21e468649b48b9ec3b8b75cb83",
+      "slice_sha256": "00fba3235603e73820334083683d0e99047121a381acd43337de34edbd323069",
       "title": "Live slice_05 zero-battery failure recovery stays green (no energy inversion)"
     },
     {
@@ -53,7 +53,7 @@
       "rule_anchor": "09-STORY-WORLDBUILDING-SEED-GAP-AUDIT P0 slice_01 finding",
       "slice_drive_id": "declared-absent: predecessor Drive slice, retired; the repo slice lands under data/slices/ at merge",
       "slice_path": "data/slices/slice_01_act1_opening.json",
-      "slice_sha256": "00faabedc1806a429ccc11de41b2a5cd75dbbc12c1d8b43884f5f9e2734ab348",
+      "slice_sha256": "6cb49d5992dc23854a9abcbf613dce44b97c949442688c941a8a7b968b06ea30",
       "title": "Live slice_01 Act 1 opening passes offline validator (0 P0, 0 P1, 0 P2; implemented_unverified)"
     },
     {

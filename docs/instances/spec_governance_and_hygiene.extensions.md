@@ -73,3 +73,10 @@ Kind: new-item
 Anchor module: SKILL.md
 Anchor item: gov_b05-governance-check
 State: current
+
+## Adapted cast entries carry no contract: branch ID, role tier, deterministic motivation, schedule and trigger hooks, and relationship boundary declarations are unchecked (Doc B R11); proposed landing: augmentation-depth item for passes addin
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_b12-governance-check
+State: current

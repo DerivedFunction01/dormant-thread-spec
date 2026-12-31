@@ -1376,3 +1376,18 @@ Anchors all six authored Act 1 prior-wave survivor log IDs (`LOG-Z1-A` through `
 - Every entry carries an explicit `Y-XX` range drawn solely from the canonical Phase A-E timeline (`LANE-I` Sec 9.2/10.1).
 - Reconciles the two cross-phase depositions (`LOG-Z1-B` at `CAMP-01` and `LOG-Z3-A` at `RUIN-07`) without altering cooldown-locked `LANE-K`.
 - Zero restated log prose, zero Drive IDs, zero banned separators (`U+2014`, `U+2013`, `U+00B7`), and ledger status set strictly to `implemented_unverified`.
+
+
+### 35.6 Complete 7-Town Tithe Rate and Granary Storage-Decay Binding Matrix (INTAKE-16-6 / DT-SRX20-01)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Reconciles `Sec 34.2` (`DT-SRX20-01` storage-decay multipliers) with `Sec 35.1` (`currency_tribute_mech` levies) across all 7 canonical towns so zero settlements default to an unmapped granary or missing baseline tithe/levy rate.
+
+| Town ID | Canonical Granary / Vault Facility | RH Band | Decay Multiplier | Baseline Levy / Tithe Rate (`Sec 35.1`) | Drought Floor / Condition |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`TOWN-01`** | Lower Lock Timber Grain-Barge Shed | `> 60%` | `1.00x` | `12.0%` catch/cooperage levy + `2 CT/100 kg` lock fee | `8.0%` drought floor; brine-keg tokens |
+| **`TOWN-02`** | Guild Cistern-Granary (`8 x 5.5 m^3`) | `45 to 60%` | `0.50x` | `25.0%` baseline tithe reserve (`1.2 kg Cu = 1 SC`) | Scales down under `drought_band >= B` |
+| **`TOWN-03`** | Plateau Dry Vault (`6 x 3.7 m^3`) | `<= 40%` | `0.25x` | `15.0%` archive seal/charter fee + `3.0%` hoist levy | Zero-open-flame karst preservation |
+| **`TOWN-04`** | Pine-Frame Quarry Relay Granary | `45 to 60%` | `0.50x` | `+5.0%` base Triangle T1 tariff (`4 CT` / `2 CT` lodging) | `+12.5%` relapse / `+20.0%` embargo |
+| **`TOWN-05`** | Canyon Bridgehead Masonry Toll-Loft | `> 60%` | `1.00x` | Flat pontage toll (`4 CT` foot / `10 CT` mule / `24 CT` wagon) | `>= 1,350 kg/pier` ice overload cap |
+| **`TOWN-06`** | Thermal-Rim Dry Rack & Apothecary Cellar | `45 to 60%` | `0.50x` | `8.0%` distillate stall fee | `0%` exemption on patient medicines |
+| **`TOWN-07`** | Lime-Plastered Adobe Seasonal Vault | `<= 40%` | `0.25x` | `10.0%` vault/corral commission + `4.0%` Route R6 transit | Sealed 90 days/yr; cup-only off-season |

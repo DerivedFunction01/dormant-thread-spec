@@ -25,3 +25,10 @@ Anchor module: SKILL.md
 Anchor item: closures-stand-against-contradiction
 State: overridden
 Candidate core matches: SKILL.md:24
+
+## Five-part extraction lens completeness check (story, events, characters, locations, asset design) per extraction (GOV-B03, Doc B R3)
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: five-part-extraction-lens-completeness-check
+State: current

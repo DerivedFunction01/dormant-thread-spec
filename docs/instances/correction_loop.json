@@ -73,5 +73,29 @@
       "legacy_archive_read_only": "archive/CHALLENGE-LOG.md",
       "ssot_constants_doc": "sim/dormant_thread_ssot.py"
     }
+  },
+  {
+    "against": "4011583e626657c0062df11c2a7f7da25741dc7d56cb1dba7540190f7c9e9858",
+    "anchor": {
+      "item": "five-part-extraction-lens-completeness-check",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET Doc B R3 (GOV-B03)",
+    "kind": "new-item",
+    "sentinel": "five_part_extraction_lens_completeness_check",
+    "summary": "Five-part extraction lens completeness check (story, events, characters, locations, asset design) per extraction (GOV-B03, Doc B R3)",
+    "ticket_id": "GOV-B03",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "required_dimensions": [
+        "story: arc stakes, premise alignment, and setup/payoff hooks",
+        "events: deterministic trigger, state transition, and macro_world_tick coupling",
+        "characters: named persona/faction owner, voice boundary, and contradiction",
+        "locations: canonical site/zone/town anchor and traversal linkage",
+        "asset_design: headless mechanical footprint, invariants, and zero runtime LLM dependency"
+      ],
+      "pass_rule": "Every extraction pass must record explicit PASS or N/A-with-reason for all 5 dimensions; silent omission fails augmentation-depth review.",
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
   }
 ]

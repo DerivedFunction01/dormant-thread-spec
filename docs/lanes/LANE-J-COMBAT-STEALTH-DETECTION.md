@@ -543,3 +543,18 @@ Disposition: PASS (0 runtime LLM, external API, embedding, or non-deterministic 
 
 
 End of LANE-J-COMBAT-STEALTH-DETECTION.md.
+## Timed Branch Discipline & Per-Tick Branch Tagging Contract (GOV-B13, Doc B R12)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Adds the three missing timed forms of branch discipline inside LANE-J combat/stealth decision encounters (zero runtime LLM, deterministic tick boundaries).
+
+1. No Premature Collapse Before Declared Decision Point:
+   - Competing tactical branches (for example: stealth bypass vs. lure diversion vs. kinetic break) MUST remain live until the explicit decision_point_tick or player-confirmed commit flag is reached.
+   - Early pruning of an unreached branch before its declared decision point is forbidden unless a hard resource floor (for example: SOC <= 25% reserve lock) renders it mathematically infeasible.
+
+2. Per-Tick Branch Tagging:
+   - Every encounter simulation step emits a deterministic branch_tag field recording the active candidate set (for example: BR_STEALTH_OPEN, BR_LURE_ACTIVE, BR_DISENGAGE_LOCKED) so post-run audits can verify live parallelism and detect silent premature collapse.
+
+3. Scheduled Side-by-Side Branch Evaluation:
+   - At each declared checkpoint tick (t_checkpoint in {entry, midpoint, pre_commit}), evaluate surviving branches side by side against the same state snapshot (energy_wh, detection_risk_bps, ammo_units, recovery_ticks) and log the delta table prior to selecting a winner.
+   - Single-path assertions may only replace side-by-side evaluation after the decision_point_tick has locked.

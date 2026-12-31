@@ -1102,10 +1102,10 @@ Compliance: Pre-code deterministic specification only, zero runtime LLM, visuals
 ## 24.1 DT-PROG-05 Cluster D Sibling Slice: Chassis Tier Verb-Gate Pacing and 3-Channel Clue Redundancy (Status: implemented-unverified, P2, IQ-02)
 
 
-Synchronizes narrative progression gates and clue exposure with the cross-cluster chassis_tier_id enum (TIER_0_SPOT_PRIME, TIER_1_ANYMAL_X, TIER_2_B2_WARTHOG, TIER_3_UAV_SWARM_PAIR) and newly unlocked verbs (OPTICAL_ASSAY_PULSE, WINCH_ANCHOR_BELAY, TOW_SLEIGH_COUPLE, RELAY_AERIAL_DROP):
+Synchronizes narrative progression gates and clue exposure with the cross-cluster chassis_tier_id enum (TIER_0_PRIME_HUMANOID, TIER_1_ANYMAL_X, TIER_2_B2_WARTHOG, TIER_3_UAV_SWARM_PAIR) and newly unlocked verbs (OPTICAL_ASSAY_PULSE, WINCH_ANCHOR_BELAY, TOW_SLEIGH_COUPLE, RELAY_AERIAL_DROP):
 
 
-1. Act 1 Zero-Sapient Tier-0/1 Gating: Early forensic beats (N-A1-02 starter assay, N-A1-04 Zone 2 Hamlet Ruin, N-A1-06 Zone 3 Split Hull) remain fully completable with TIER_0_SPOT_PRIME and OPTICAL_ASSAY_PULSE alone; no Act 1 bottleneck requires sapient NPC interaction or Tier 2/3 hardware.
+1. Act 1 Zero-Sapient Tier-0/1 Gating: Early forensic beats (N-A1-02 starter assay, N-A1-04 Zone 2 Hamlet Ruin, N-A1-06 Zone 3 Split Hull) remain fully completable with TIER_0_PRIME_HUMANOID and OPTICAL_ASSAY_PULSE alone; no Act 1 bottleneck requires sapient NPC interaction or Tier 2/3 hardware.
 2. Verb-Unlocked Narrative Readability: Unlocking WINCH_ANCHOR_BELAY (Tier 1), TOW_SLEIGH_COUPLE (Tier 2), and RELAY_AERIAL_DROP (Tier 3) gates optional deep-evidence caches and bulk convoy relief variations across S-01 to S-04 without hiding mandatory main-spine revelations behind a single missing chassis tier.
 3. Three-Channel Clue Redundancy: Every verb-gated narrative discovery keeps 3 deterministic evidence channels (direct sensor assay, physical world trace, and cross-scene archival pointer), preventing soft-locks if an operator bypasses a secondary chassis upgrade.
 

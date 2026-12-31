@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Code-enforcement checks CE-01 through CE-08.
+"""Code-enforcement checks CE-01 through CE-09, plus CE-15.
 
 Implements the governance invariants specified in
 docs/specs/CODE-ENFORCEMENT-SPEC.md as reusable Python functions and a
@@ -1150,6 +1150,341 @@ def check_ce08_one_ticket_per_builder(
     return findings
 
 
+CE09_SUFFIXES = {".md", ".json", ".jsonl", ".py"}
+CE09_TIER0_RE = re.compile(r"TIER\\?_0\\?_SPOT\\?_PRIME", re.IGNORECASE)
+CE09_BANNED_PATTERNS = [
+    ("SPOT_CLASS", re.compile(r"\bSpot[- ]class\b", re.IGNORECASE)),
+    ("QUADRUPED", re.compile(r"\bquadruped(?:al)?\b", re.IGNORECASE)),
+    ("FOUR_LEG", re.compile(r"\b4[- ]leg(?:ged)?\b", re.IGNORECASE)),
+    ("THREE_LEG", re.compile(r"\b3[- ]leg(?:ged)?\b", re.IGNORECASE)),
+    ("FORE_LEG", re.compile(r"\bfore[- ]legs?\b", re.IGNORECASE)),
+    ("REAR_LEG", re.compile(r"\brear[- ]legs?\b", re.IGNORECASE)),
+]
+CE09_TIER0_EXEMPT_MARKERS = (
+    "superseded",
+    "supersedes",
+    "supersession",
+    "retired",
+    "banned",
+    "deprecated",
+    "negative test",
+    "negative example",
+    "negative-example",
+    "scope of supersession",
+)
+CE09_NEGATIVE_MARKERS = (
+    "superseded_term",
+    "superseded-term",
+    "superseded",
+    "supersedes",
+    "supersession",
+    "retired",
+    "banned",
+    "deprecated",
+    "adr-002",
+    "negative test",
+    "negative example",
+    "negative-example",
+    "never prime body",
+    "never the prime body",
+    "never as the prime body",
+    "never the player",
+    "violates",
+    "violation",
+    "convicts",
+    "convicted",
+    "regression",
+    "override",
+    "intentional fixture",
+    "l-03s",
+    "gm_p6_quadruped",
+    "d7 content cure",
+    "d7 prime body",
+    "f12 founding",
+    "merge-04",
+    "intake-15-2",
+    "active400-01",
+    "gap-frir-11",
+    "ce-09",
+    "quadruped banned",
+    "flags standalone",
+    "drift_lane_fixture",
+)
+CE09_AUX_MARKERS = (
+    "auxiliary",
+    "haul-bot",
+    "mule",
+    "companion",
+    "scout bot",
+    "drone",
+    "unitree",
+    "b2-class",
+    "anymal",
+    "ex-proof",
+    "heavy quadruped",
+    "utility quadruped",
+    "mana-grazing",
+    "territorial quadruped",
+    "ecological niche",
+    "fauna",
+    "wheeled/quadruped",
+    "rover/quadruped",
+    "salvaged",
+    "cannibaliz",
+    "downed predecessor",
+    "motionless quadruped",
+    "predecessor heavy quadruped",
+    "skycrane",
+    "mod-02",
+    "mod-03",
+)
+CE09_SELF_FILES = {
+    Path("tools/gate/check_code_enforcement.py"),
+    Path("tools/gate/check.py"),
+    Path("sim/dt_sim_validator.py"),
+    Path("tests/test_code_enforcement.py"),
+}
+
+
+def _validate_protagonist_morphology(root: Path) -> list[dict[str, Any]]:
+    """Fail-closed validation of assets/protagonist.json against data/schemas/protagonist.schema.json."""
+    findings: list[dict[str, Any]] = []
+    prot_path = root / "assets" / "protagonist.json"
+    schema_path = root / "data" / "schemas" / "protagonist.schema.json"
+    if not prot_path.is_file():
+        return [
+            make_finding(
+                "CE-09",
+                "assets/protagonist.json",
+                1,
+                "missing assets/protagonist.json (required for ADR-002 morphology check)",
+            )
+        ]
+    if not schema_path.is_file():
+        return [
+            make_finding(
+                "CE-09",
+                "data/schemas/protagonist.schema.json",
+                1,
+                "missing data/schemas/protagonist.schema.json (required for ADR-002 morphology check)",
+            )
+        ]
+    try:
+        data = json.loads(prot_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        return [
+            make_finding(
+                "CE-09",
+                "assets/protagonist.json",
+                1,
+                f"invalid JSON in assets/protagonist.json: {exc}",
+            )
+        ]
+    try:
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        return [
+            make_finding(
+                "CE-09",
+                "data/schemas/protagonist.schema.json",
+                1,
+                f"invalid JSON in data/schemas/protagonist.schema.json: {exc}",
+            )
+        ]
+
+    try:
+        from jsonschema import Draft202012Validator
+    except ImportError:
+        return [
+            make_finding(
+                "CE-09",
+                "data/schemas/protagonist.schema.json",
+                1,
+                "jsonschema library unavailable; failing closed",
+            )
+        ]
+
+    validator = Draft202012Validator(schema)
+    for err in sorted(validator.iter_errors(data), key=lambda e: list(e.path)):
+        loc = "/".join(str(p) for p in err.path) or "root"
+        findings.append(
+            make_finding(
+                "CE-09",
+                "assets/protagonist.json",
+                loc,
+                f"protagonist schema violation: {err.message}",
+            )
+        )
+
+    if isinstance(data, dict):
+        if data.get("form_factor") != "bipedal humanoid":
+            findings.append(
+                make_finding(
+                    "CE-09",
+                    "assets/protagonist.json",
+                    "form_factor",
+                    f"expected form_factor 'bipedal humanoid', got {data.get('form_factor')!r}",
+                )
+            )
+        dims = data.get("dimensions")
+        if not isinstance(dims, dict):
+            findings.append(
+                make_finding(
+                    "CE-09",
+                    "assets/protagonist.json",
+                    "dimensions",
+                    "missing or non-object dimensions block",
+                )
+            )
+        else:
+            arms = dims.get("articulated_arms")
+            dof = dims.get("degrees_of_freedom_per_arm")
+            if type(arms) is not int or arms != 2:
+                findings.append(
+                    make_finding(
+                        "CE-09",
+                        "assets/protagonist.json",
+                        "dimensions/articulated_arms",
+                        f"expected integer articulated_arms == 2, got {arms!r}",
+                    )
+                )
+            if type(dof) is not int or dof != 6:
+                findings.append(
+                    make_finding(
+                        "CE-09",
+                        "assets/protagonist.json",
+                        "dimensions/degrees_of_freedom_per_arm",
+                        f"expected integer degrees_of_freedom_per_arm == 6, got {dof!r}",
+                    )
+                )
+        arm_slots = data.get("arm_slots")
+        if not isinstance(arm_slots, dict):
+            findings.append(
+                make_finding(
+                    "CE-09",
+                    "assets/protagonist.json",
+                    "arm_slots",
+                    "missing or non-object arm_slots block",
+                )
+            )
+        else:
+            for key in ("slot_left", "slot_right"):
+                if not isinstance(arm_slots.get(key), str):
+                    findings.append(
+                        make_finding(
+                            "CE-09",
+                            "assets/protagonist.json",
+                            f"arm_slots/{key}",
+                            f"missing or non-string arm_slots.{key}",
+                        )
+                    )
+            handedness = arm_slots.get("handedness")
+            if handedness not in {"1H", "2H", "MOUNTED"}:
+                findings.append(
+                    make_finding(
+                        "CE-09",
+                        "assets/protagonist.json",
+                        "arm_slots/handedness",
+                        f"invalid arm_slots.handedness {handedness!r}; expected one of 1H | 2H | MOUNTED",
+                    )
+                )
+    return findings
+
+
+def check_ce09_morphology(
+    root: Path,
+    *,
+    include_fixtures: bool = False,
+) -> list[dict[str, Any]]:
+    """CE-09: Block Prime Body quadruped/Spot-class morphology drift and validate protagonist schema."""
+    root = Path(root).resolve()
+    findings: list[dict[str, Any]] = []
+
+    for path in sorted(root.rglob("*")):
+        if not path.is_file():
+            continue
+        rel = path.relative_to(root)
+        if ".git" in rel.parts:
+            continue
+        if rel.parts and rel.parts[0] == "archive":
+            continue
+        if rel.parts[:2] == ("ledger", "verification"):
+            # Dated evidence records quote the findings they verify,
+            # banned terms included; evidence class, not authored surface.
+            continue
+        if not include_fixtures and rel.parts[:2] == ("tests", "fixtures"):
+            continue
+        if path.suffix.lower() not in CE09_SUFFIXES:
+            continue
+        if rel in CE09_SELF_FILES:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8", errors="ignore")
+        except OSError:
+            continue
+        rel_str = str(rel)
+        for lineno, line in enumerate(text.splitlines(), start=1):
+            low = line.lower()
+            if CE09_TIER0_RE.search(line):
+                if not any(m in low for m in CE09_TIER0_EXEMPT_MARKERS):
+                    findings.append(
+                        make_finding(
+                            "CE-09",
+                            rel_str,
+                            lineno,
+                            "banned token TIER_0_SPOT_PRIME outside deprecation/ADR-002 context (use TIER_0_PRIME_HUMANOID)",
+                            code="ADR002_PRIME_BODY_QUADRUPED",
+                        )
+                    )
+            has_neg = any(m in low for m in CE09_NEGATIVE_MARKERS)
+            has_aux = any(m in low for m in CE09_AUX_MARKERS)
+            claims_prime_quad = (
+                ("prime body" in low or "player body" in low or "player is a" in low)
+                and "quadruped" in low
+                and not any(
+                    k in low
+                    for k in (
+                        "never",
+                        "not ",
+                        "distinct from",
+                        "separate",
+                        "superseded",
+                        "supersedes",
+                        "supersession",
+                        "adr-002",
+                        "banned",
+                        "retired",
+                        "violates",
+                        "override",
+                        "obeying",
+                        "fails on",
+                        "flags standalone",
+                        "check_l03s",
+                        "gm_p6_quadruped",
+                    )
+                )
+            )
+            for label, rx in CE09_BANNED_PATTERNS:
+                if rx.search(line):
+                    if has_neg and not claims_prime_quad:
+                        continue
+                    if has_aux and not claims_prime_quad:
+                        continue
+                    findings.append(
+                        make_finding(
+                            "CE-09",
+                            rel_str,
+                            lineno,
+                            f"banned Prime Body morphology token ({label}) without explicit ADR-002 negative or auxiliary-bot context",
+                            code="ADR002_PRIME_BODY_QUADRUPED",
+                        )
+                    )
+                    break
+
+    findings.extend(_validate_protagonist_morphology(root))
+    return findings
+
+
 def check_ce15_no_tracked_bytecode(root: Path) -> list[dict[str, Any]]:
     """CE-15: Reject any tracked Python bytecode (.pyc/.pyo/.pyd) or __pycache__/ path."""
     root = Path(root).resolve()
@@ -1179,7 +1514,7 @@ def check_ce15_no_tracked_bytecode(root: Path) -> list[dict[str, Any]]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Run code-enforcement checks CE-01 through CE-08"
+        description="Run code-enforcement checks CE-01 through CE-09 and CE-15"
     )
     parser.add_argument(
         "--root",
@@ -1189,7 +1524,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "--rule",
-        choices=["ALL", "CE-01", "CE-02", "CE-03", "CE-04", "CE-05", "CE-06", "CE-07", "CE-08", "CE-15"],
+        choices=["ALL", "CE-01", "CE-02", "CE-03", "CE-04", "CE-05", "CE-06", "CE-07", "CE-08", "CE-09", "CE-15"],
         default="ALL",
     )
     parser.add_argument("--base", help="Base git commit/ref for diff checks (CE-01, CE-08)")
@@ -1226,6 +1561,8 @@ def main(argv: list[str] | None = None) -> int:
             findings.extend(check_ce05_ledger_parity(root))
         if args.rule in ("ALL", "CE-06"):
             findings.extend(check_ce06_producer_verifier_split(root))
+        if args.rule in ("ALL", "CE-09"):
+            findings.extend(check_ce09_morphology(root, include_fixtures=args.include_fixtures))
         if args.rule in ("ALL", "CE-15"):
             findings.extend(check_ce15_no_tracked_bytecode(root))
         if args.rule == "CE-01":

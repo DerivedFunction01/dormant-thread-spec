@@ -297,7 +297,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "unchallenged_dimension",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "The design record carries the programme-level hard stop as a declared field with its halt act and closeout form; a missing declaration fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -315,7 +315,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "unchallenged_dimension",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "Every drawn or extracted seed row records its strengths and blind-spot entries at draw or extraction time; a row recorded without them fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -333,7 +333,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "form_mismatch",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "Every adapted cast entry declares its branch ID, role tier, deterministic motivation, schedule and trigger hooks, and relationship boundaries; an entry missing any declaration fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -351,7 +351,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "unchallenged_dimension",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "Every feature names its player-experience check against the MDA chain, the Schell lenses, the 3Cs, and the core loop triad; a feature naming none fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -369,7 +369,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "form_mismatch",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "No engine lock, camera, shader, or mesh specification stands in the core spine; any such specification found there fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -387,7 +387,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "unchallenged_dimension",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "The cohesion matrix records all six perspectives with a side-by-side branch comparison for each; a missing perspective or comparison fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -405,7 +405,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "drift",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "The bidirectional cross-lane entity reconciliation detector runs every round and reports zero unreconciled entities; an unrun round or an unreconciled entity fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -423,7 +423,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "unchallenged_dimension",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "Every dimension score stands on its own against a per-dimension floor with a named remediation owner, never averaged into a single mean; a missing floor or owner fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -441,7 +441,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "unchallenged_dimension",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "The per-persona detector runs over voice, allegiance, and schedule parity for every persona in the cast; an unchecked persona fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -459,7 +459,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "drift",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "Every registered skill stands in the wiring matrix with a named owner role and a running gate; a skill missing either fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   },
@@ -477,7 +477,7 @@
     "ticket_status": "implemented_unverified",
     "value": {
       "finding_class": "self_grading",
-      "pass_rule": "Explicit check recorded with file/line evidence; silent omission fails governance review.",
+      "pass_rule": "Every closure count is stated with the iterative depth reached beside it, per area; a closure figure stated without its depth fails this check.",
       "skill_edit_policy": "zero edits to SKILL.md"
     }
   }

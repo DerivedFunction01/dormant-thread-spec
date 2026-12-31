@@ -1074,7 +1074,7 @@ def check_code_enforcement(
     ce01_base: str | None = None,
     ce01_head: str = "HEAD",
 ) -> None:
-    """Invoke code-enforcement checks CE-01 (when git range available), CE-02..CE-06, and CE-15."""
+    """Invoke code-enforcement checks CE-01 (when git range available), CE-02..CE-06, CE-09, and CE-15."""
     from importlib.util import module_from_spec, spec_from_file_location
     mod_path = Path(__file__).resolve().parent / "check_code_enforcement.py"
     spec = spec_from_file_location("check_code_enforcement", mod_path)
@@ -1092,6 +1092,8 @@ def check_code_enforcement(
     for item in mod.check_ce05_ledger_parity(root):
         findings.append(item)
     for item in mod.check_ce06_producer_verifier_split(root):
+        findings.append(item)
+    for item in mod.check_ce09_morphology(root, include_fixtures=include_fixtures):
         findings.append(item)
     for item in mod.check_ce15_no_tracked_bytecode(root):
         findings.append(item)

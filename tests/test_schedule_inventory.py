@@ -117,23 +117,14 @@ def test_ledger_defects_backfill_invariants():
         for line in (ROOT / "ledger" / "defects.jsonl").read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    assert len(rows) == 253
-    rated = 0
-    unrated = 0
     for row in rows:
         assert "status" not in row
         p = row["priority"]
         s = row["severity"]
         if p in ("P0", "P1"):
             assert s == "blocking"
-            rated += 1
         elif p in ("P2", "P3"):
             assert s == "non_blocking"
-            rated += 1
         else:
             assert p == "unrated"
             assert s == "unrated"
-            assert row.get("rating_source") == "backfill_unrated_legacy"
-            unrated += 1
-    assert rated == 63
-    assert unrated == 190

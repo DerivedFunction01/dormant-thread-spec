@@ -10,7 +10,7 @@ Evidence scope. CE-09's scan excludes the dated evidence records under `ledger/v
 
 ## Basis
 
-Gemini's pre-unpause check run against master 71ab3b0 reported the CE-09 tests failing on the missing function. The restoration's first run over the standing tree convicted seven lines: three carrying the banned token TIER_0_SPOT_PRIME in two lane documents, and four quoting the word quadruped inside the verification pass's evidence record. The token convictions are genuine drift under ADR-002 and are cured in this act to the canonical token the rule itself prescribes, TIER_0_PRIME_HUMANOID, which already stands in the enum's owning surfaces. The evidence convictions are the scope question this record settles.
+Gemini's pre-unpause check run against master 71ab3b0 reported the CE-09 tests failing on the missing function. The restoration's first run over the standing tree convicted seven lines: three carrying the banned, superseded token TIER_0_SPOT_PRIME in two lane documents, and four quoting the word quadruped inside the verification pass's evidence record. The token convictions are genuine drift under ADR-002 and are cured in this act to the canonical token the rule itself prescribes, TIER_0_PRIME_HUMANOID, which already stands in the enum's owning surfaces. The evidence convictions are the scope question this record settles.
 
 ## Consequences
 

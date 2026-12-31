@@ -66,3 +66,10 @@ Kind: new-item
 Anchor module: SKILL.md
 Anchor item: gov_b01-governance-check
 State: current
+
+## Per-seed strengths and blind-spot matrix is not recorded at draw or extraction time (Doc B R4); proposed landing: augmentation-depth seed rows item extension
+
+Kind: new-item
+Anchor module: SKILL.md
+Anchor item: gov_b05-governance-check
+State: current

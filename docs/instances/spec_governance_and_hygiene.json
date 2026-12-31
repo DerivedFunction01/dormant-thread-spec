@@ -249,5 +249,38 @@
       "enforcement": "fail_if_missing_qbn_field_on_checked_storylet_headers",
       "ticket_id": "GOV-B16"
     }
+  },
+  {
+    "against": "336180a518a48dd2cd7414f7dc2915d9bc8c224d7e542595dfbb36e8af37f08f",
+    "anchor": {
+      "item": "storylet-qbn-quality-header-schema-extension",
+      "module": "SKILL.md"
+    },
+    "basis": "META-ANALYSIS-CHECKLIST-RULESET Doc B R15 (GOV-B16)",
+    "kind": "new-item",
+    "sentinel": "storylet_qbn_quality_header_schema_extension",
+    "summary": "Storylet QBN quality header schema extension (preconditions, qualities, cooldowns) for storylet header lint (GOV-B16, Doc B R15)",
+    "ticket_id": "GOV-B16",
+    "ticket_status": "implemented_unverified",
+    "value": {
+      "base_required_header_fields": [
+        "entry_state",
+        "exit_state",
+        "flag_delta",
+        "voice_owner",
+        "prose_mode"
+      ],
+      "qbn_extension_fields": {
+        "preconditions": "List of deterministic boolean/range predicates evaluated before firing (zero runtime LLM).",
+        "qualities": "Map of quality_id to integer threshold or band delta governing storylet eligibility and weight.",
+        "cooldowns": "Non-negative integer tick/macro-day cooldown preventing immediate re-fire loops; 0 means repeatable without delay."
+      },
+      "validation_rules": [
+        "Every precondition references a declared flag or quality symbol.",
+        "Every quality delta uses integer or fixed-point units (no ungrounded floats or RNG caps).",
+        "Cooldown must be an integer >= 0 with explicit unit (ticks or macro_days)."
+      ],
+      "skill_edit_policy": "zero edits to SKILL.md"
+    }
   }
 ]

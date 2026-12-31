@@ -103,7 +103,6 @@ def main() -> int:
             "bootstrap_prompt": schedule["bootstrap_prompt"],
             "channel": schedule["channel"],
             "channel_conversation_id": schedule["channel_conversation_id"],
-            "schedule_status": schedule["status"],
         })
     export = {
         "generated_by": "tools/tasks_index.py",

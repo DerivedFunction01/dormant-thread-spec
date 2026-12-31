@@ -2,8 +2,10 @@
 """Deterministic schedule inventory generator (BEGIN-03).
 
 Reads loop/config.json and the grouped skills/ tree (ADR-012) and writes
-loop/schedule_inventory.md preserving STATUS_PAUSED without writing pause
-state into loop/config.json. Never restates dispatch.precedence inline (L-23).
+loop/schedule_inventory.md. The inventory carries cadences and role
+structure only: schedule status is not repo content (its single home is
+the harness's own task surface), so no status stands in the config or in
+this inventory. Never restates dispatch.precedence inline (L-23).
 """
 from __future__ import annotations
 
@@ -103,17 +105,17 @@ def render_inventory(
         "# Schedule Inventory",
         "",
         "Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). "
-        "Pause state is authoritative in this inventory: all Dormant Thread schedules remain **PAUSED** "
-        "awaiting owner sign-off.",
+        "Schedule status is not repo content and stands in no inventory: its single home is the "
+        "harness's own task surface.",
         "",
         f"Input fingerprint: {fingerprint}",
         "",
-        "## Role Cadences and Status",
+        "## Role Cadences",
         "",
     ]
     for role, meta in roles.items():
         lines.append(
-            f"- `{role}`: cadence `{meta['cadence']}`, status `STATUS_PAUSED`, "
+            f"- `{role}`: cadence `{meta['cadence']}`, "
             f"task file `{role_task_path(role)}`"
         )
 

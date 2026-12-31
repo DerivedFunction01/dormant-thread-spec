@@ -50,7 +50,7 @@ def test_schedule_inventory_double_run_determinism(tmp_path):
     b2 = out2.read_text(encoding="utf-8")
     assert b1 == b2
     assert "Input fingerprint: " in b1
-    assert "STATUS_PAUSED" in b1
+    assert "STATUS_PAUSED" not in b1
     assert "bounded_ready" not in b1
 
 

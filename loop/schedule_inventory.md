@@ -1,28 +1,28 @@
 # Schedule Inventory
 
-Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Pause state is authoritative in this inventory: all Dormant Thread schedules remain **PAUSED** awaiting owner sign-off.
+Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Schedule status is not repo content and stands in no inventory: its single home is the harness's own task surface.
 
-Input fingerprint: e389eab00210bf443a8e7a1923ed98e89f7215dec593e9adbc3a09e5e2df4798
+Input fingerprint: 28b6a460212201a431533f4f97a9ab8319ffa7e4a397671c6f1e0e545f5df4d4
 
-## Role Cadences and Status
+## Role Cadences
 
-- `manager`: cadence `every_1h_at_00`, status `STATUS_PAUSED`, task file `tasks/manager/TASK.md`
-- `narrative`: cadence `every_30m_at_15_45`, status `STATUS_PAUSED`, task file `tasks/narrative/TASK.md`
-- `systems`: cadence `every_30m_at_05_35`, status `STATUS_PAUSED`, task file `tasks/systems/TASK.md`
-- `world_merger`: cadence `every_30m_at_05_35`, status `STATUS_PAUSED`, task file `tasks/world-merger/TASK.md`
-- `verifier`: cadence `every_2h_at_25`, status `STATUS_PAUSED`, task file `tasks/verifier/TASK.md`
-- `playthrough`: cadence `every_2h_at_02`, status `STATUS_PAUSED`, task file `tasks/playthrough/TASK.md`
-- `sim_harness`: cadence `every_2h_at_32`, status `STATUS_PAUSED`, task file `tasks/sim-harness/TASK.md`
-- `meta_audit`: cadence `every_2h`, status `STATUS_PAUSED`, task file `tasks/meta-audit/TASK.md`
-- `builder_arbitrator`: cadence `every_4h`, status `STATUS_PAUSED`, task file `tasks/builder-arbitrator/TASK.md`
-- `extra_builder_1`: cadence `every_1h`, status `STATUS_PAUSED`, task file `tasks/extra-builder-1/TASK.md`
-- `extra_builder_2`: cadence `every_1h`, status `STATUS_PAUSED`, task file `tasks/extra-builder-2/TASK.md`
-- `extra_builder_3`: cadence `every_1h`, status `STATUS_PAUSED`, task file `tasks/extra-builder-3/TASK.md`
-- `extra_builder_4`: cadence `every_1h`, status `STATUS_PAUSED`, task file `tasks/extra-builder-4/TASK.md`
-- `extra_builder_5`: cadence `every_1h`, status `STATUS_PAUSED`, task file `tasks/extra-builder-5/TASK.md`
-- `extra_builder_6`: cadence `every_1h`, status `STATUS_PAUSED`, task file `tasks/extra-builder-6/TASK.md`
-- `extra_builder_7`: cadence `every_1h`, status `STATUS_PAUSED`, task file `tasks/extra-builder-7/TASK.md`
-- `extra_builder_8`: cadence `every_1h`, status `STATUS_PAUSED`, task file `tasks/extra-builder-8/TASK.md`
+- `manager`: cadence `every_1h_at_00`, task file `tasks/manager/TASK.md`
+- `narrative`: cadence `every_30m_at_15_45`, task file `tasks/narrative/TASK.md`
+- `systems`: cadence `every_30m_at_05_35`, task file `tasks/systems/TASK.md`
+- `world_merger`: cadence `every_30m_at_05_35`, task file `tasks/world-merger/TASK.md`
+- `verifier`: cadence `every_2h_at_25`, task file `tasks/verifier/TASK.md`
+- `playthrough`: cadence `every_2h_at_02`, task file `tasks/playthrough/TASK.md`
+- `sim_harness`: cadence `every_2h_at_32`, task file `tasks/sim-harness/TASK.md`
+- `meta_audit`: cadence `every_2h`, task file `tasks/meta-audit/TASK.md`
+- `builder_arbitrator`: cadence `every_4h`, task file `tasks/builder-arbitrator/TASK.md`
+- `extra_builder_1`: cadence `every_1h`, task file `tasks/extra-builder-1/TASK.md`
+- `extra_builder_2`: cadence `every_1h`, task file `tasks/extra-builder-2/TASK.md`
+- `extra_builder_3`: cadence `every_1h`, task file `tasks/extra-builder-3/TASK.md`
+- `extra_builder_4`: cadence `every_1h`, task file `tasks/extra-builder-4/TASK.md`
+- `extra_builder_5`: cadence `every_1h`, task file `tasks/extra-builder-5/TASK.md`
+- `extra_builder_6`: cadence `every_1h`, task file `tasks/extra-builder-6/TASK.md`
+- `extra_builder_7`: cadence `every_1h`, task file `tasks/extra-builder-7/TASK.md`
+- `extra_builder_8`: cadence `every_1h`, task file `tasks/extra-builder-8/TASK.md`
 
 ## Dispatch Precedence and Bounds
 

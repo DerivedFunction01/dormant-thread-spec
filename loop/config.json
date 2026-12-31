@@ -1,5 +1,5 @@
 {
-  "comment": "Loop configuration re-stamped at the founding merge from the Gemini reconciliation config, itself derived from the Drive schedule exports. Pause state is owned by loop/schedule_inventory.md and stands in no field here.",
+  "comment": "Loop configuration re-stamped at the founding merge from the Gemini reconciliation config, itself derived from the Drive schedule exports. Schedule status is not repo content (ADR-015): it stands in no field here and in no other repo file; its home is the harness's own task surface.",
   "analysis_corpus_manifest": {
     "corpus_id": "dormant-thread-spec-founding-2026-12-27",
     "commit": "71ffb0a8ea9f6ea30a4fc6e1d2e4b6dc2a89538a",

@@ -1073,6 +1073,12 @@ def check_code_enforcement(
     unchecked: list[str] | None = None,
     ce01_base: str | None = None,
     ce01_head: str = "HEAD",
+    ce01_role: str = "producer",
+    ce01_producer_session_id: str | None = None,
+    ce01_verifier_session_id: str | None = None,
+    ce01_anchor_ref: str | None = None,
+    ce01_anchor_valid: bool = False,
+    ce01_integrate_only: bool = False,
 ) -> None:
     """Invoke code-enforcement checks CE-01 (when git range available), CE-02..CE-06, CE-09, and CE-15."""
     from importlib.util import module_from_spec, spec_from_file_location
@@ -1109,7 +1115,17 @@ def check_code_enforcement(
             if probe.returncode == 0:
                 resolved_base = probe.stdout.strip()
         if resolved_base:
-            for item in mod.check_ce01_diff(root, resolved_base, ce01_head):
+            for item in mod.check_ce01_diff(
+                root,
+                resolved_base,
+                ce01_head,
+                role=ce01_role,
+                producer_session_id=ce01_producer_session_id,
+                verifier_session_id=ce01_verifier_session_id,
+                anchor_valid=ce01_anchor_valid,
+                anchor_ref=ce01_anchor_ref,
+                integrate_only=ce01_integrate_only,
+            ):
                 findings.append(item)
         elif unchecked is not None:
             unchecked.append("CE-01 (single-commit root; no HEAD~1 and no --ce01-base)")
@@ -1158,6 +1174,12 @@ def run_gate(
     include_fixtures: bool = False,
     ce01_base: str | None = None,
     ce01_head: str = "HEAD",
+    ce01_role: str = "producer",
+    ce01_producer_session_id: str | None = None,
+    ce01_verifier_session_id: str | None = None,
+    ce01_anchor_ref: str | None = None,
+    ce01_anchor_valid: bool = False,
+    ce01_integrate_only: bool = False,
     max_orphaned: int = 17,
     max_overridden: int = 8,
 ) -> dict[str, Any]:
@@ -1194,6 +1216,12 @@ def run_gate(
         unchecked=unchecked,
         ce01_base=ce01_base,
         ce01_head=ce01_head,
+        ce01_role=ce01_role,
+        ce01_producer_session_id=ce01_producer_session_id,
+        ce01_verifier_session_id=ce01_verifier_session_id,
+        ce01_anchor_ref=ce01_anchor_ref,
+        ce01_anchor_valid=ce01_anchor_valid,
+        ce01_integrate_only=ce01_integrate_only,
     )
     check_subprocesses(root, findings, max_orphaned=max_orphaned, max_overridden=max_overridden)
     findings.sort(key=lambda f: (f["lint_id"], f["path"], f["message"]))
@@ -1214,6 +1242,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--include-fixtures", action="store_true", help="Include negative fixtures under tests/fixtures in L-03S and L-16S scans")
     parser.add_argument("--ce01-base", default=None, help="Base git ref for CE-01 diff check")
     parser.add_argument("--ce01-head", default="HEAD", help="Head git ref for CE-01 diff check")
+    parser.add_argument("--ce01-role", choices=["producer", "verifier"], default="producer", help="Actor role for CE-01 authorized-verifier-closure check")
+    parser.add_argument("--ce01-producer-session-id", default=None, help="Producer session ID for CE-01 verifier closure check")
+    parser.add_argument("--ce01-verifier-session-id", default=None, help="Verifier session ID for CE-01 verifier closure check")
+    parser.add_argument("--ce01-anchor-ref", default=None, help="Anchor path/ref for CE-01 verifier closure check")
+    parser.add_argument("--ce01-anchor-valid", action="store_true", help="Mark anchor valid for CE-01 verifier closure check")
+    parser.add_argument("--ce01-integrate-only", action="store_true", help="Allow seq-only/no-transition integration delta under CE-01")
     parser.add_argument("--max-orphaned", type=int, default=17, help="Max allowed orphaned instance entries (GATE-INST ratchet)")
     parser.add_argument("--max-overridden", type=int, default=8, help="Max allowed overridden instance entries (GATE-INST ratchet)")
     args = parser.parse_args(argv)
@@ -1222,6 +1256,12 @@ def main(argv: list[str] | None = None) -> int:
         include_fixtures=args.include_fixtures,
         ce01_base=args.ce01_base,
         ce01_head=args.ce01_head,
+        ce01_role=args.ce01_role,
+        ce01_producer_session_id=args.ce01_producer_session_id,
+        ce01_verifier_session_id=args.ce01_verifier_session_id,
+        ce01_anchor_ref=args.ce01_anchor_ref,
+        ce01_anchor_valid=args.ce01_anchor_valid,
+        ce01_integrate_only=args.ce01_integrate_only,
         max_orphaned=args.max_orphaned,
         max_overridden=args.max_overridden,
     )

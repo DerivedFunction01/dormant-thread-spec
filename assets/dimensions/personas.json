@@ -27,11 +27,63 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-E persona role archetypes; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "designation",
+      "form": "vocabulary",
+      "values": [
+        "PRIMARY",
+        "SECONDARY",
+        "SERVED",
+        "CUSTOMER",
+        "MISUSE_ADVERSARY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim persona role priority tags from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md Sec 1.2 (line 41); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "grief_and_recovery",
+      "form": "vocabulary",
+      "values": [
+        "NONE",
+        "SHOCK",
+        "WITHDRAWAL",
+        "BLAME",
+        "MEMORIAL_PENDING",
+        "RECOVERING",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim per-ally grief and recovery enum from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md Sec 1.4 (line 65); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "trust_friction_state",
+      "form": "vocabulary",
+      "values": [
+        "GUARDED",
+        "COOPERATIVE",
+        "VOLATILE_STRAIN",
+        "RESILIENT_RECONCILED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim paired trust and friction state machine enums from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md Sec 5.1 (lines 420-423); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "player_window_disposition",
+      "form": "vocabulary",
+      "values": [
+        "UNSEEN",
+        "DECLINED",
+        "IGNORED",
+        "EXPIRED",
+        "COMMITTED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim window disposition enum from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md Sec 25.1 (line 1038); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_1 independent founding dimension challenge on LANE-E (challenger distinct from producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -48,10 +100,58 @@
         "candidate_axis": "faction_stance",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/factions.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "disposition",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-E Sec 1.2 starting_stance (line 49)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "role_archetype",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-E Sec 3.1 and Sec 3.2 archetypes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "designation",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-E Sec 1.2 (line 41)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "grief_and_recovery",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-E Sec 1.4 (line 65); owned by individual personas rather than factions."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "trust_friction_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-E Sec 5.1 (lines 420-423)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "player_window_disposition",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-E Sec 25.1 (line 1038)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "board_id",
+        "outcome": "axis_refused",
+        "reason": "Polity/faction regional board enum owned by assets/dimensions/factions.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "zero_runtime_llm",
+        "outcome": "axis_refused",
+        "reason": "Constant hard constraint per LANE-E line 17, not a varying dimension axis."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent founding dimension challenge applied by extra_builder_1 grounded in docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md; re-derive upon independent verifier closure, owner sign-off, or addition of new persona instances."
   }
 }

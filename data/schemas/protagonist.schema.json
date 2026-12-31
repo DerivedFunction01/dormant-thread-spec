@@ -55,6 +55,195 @@
    "type": "string"
   },
   "starting_state": {
+   "additionalProperties": true,
+   "properties": {
+    "interiority": {
+     "additionalProperties": false,
+     "description": "Typed interiority, flaw, regret, and social-debt state contract (GAP-MUSH-02).",
+     "properties": {
+      "channels": {
+       "contains": {
+        "const": "social_debt"
+       },
+       "items": {
+        "type": "string"
+       },
+       "minItems": 7,
+       "type": "array",
+       "uniqueItems": true
+      },
+      "flaw_state": {
+       "additionalProperties": false,
+       "properties": {
+        "active_flaw_tags": {
+         "items": {
+          "type": "string"
+         },
+         "type": "array"
+        },
+        "flaw_origin_events": {
+         "items": {
+          "type": "string"
+         },
+         "type": "array"
+        },
+        "flaw_resolution_mode": {
+         "type": "string"
+        },
+        "max_concurrent_flaws": {
+         "minimum": 0,
+         "type": "integer"
+        }
+       },
+       "required": [
+        "active_flaw_tags",
+        "max_concurrent_flaws",
+        "flaw_origin_events",
+        "flaw_resolution_mode"
+       ],
+       "type": "object"
+      },
+      "last_reflection_tick": {
+       "minimum": 0,
+       "type": "integer"
+      },
+      "note": {
+       "type": "string"
+      },
+      "regret_state": {
+       "additionalProperties": false,
+       "properties": {
+        "cumulative_regret_bps": {
+         "minimum": 0,
+         "type": "integer"
+        },
+        "decay_on_idle_allowed": {
+         "type": "boolean"
+        },
+        "max_regret_bps": {
+         "minimum": 0,
+         "type": "integer"
+        },
+        "regret_entries": {
+         "items": {
+          "type": "object"
+         },
+         "type": "array"
+        }
+       },
+       "required": [
+        "regret_entries",
+        "cumulative_regret_bps",
+        "max_regret_bps",
+        "decay_on_idle_allowed"
+       ],
+       "type": "object"
+      },
+      "schema_mode": {
+       "type": "string"
+      },
+      "social_debt_state": {
+       "additionalProperties": false,
+       "properties": {
+        "net_debt_bm": {
+         "type": "integer"
+        },
+        "net_debt_ct": {
+         "type": "integer"
+        },
+        "net_debt_sc": {
+         "type": "integer"
+        },
+        "obligations": {
+         "items": {
+          "type": "object"
+         },
+         "type": "array"
+        },
+        "overdue_obligation_count": {
+         "minimum": 0,
+         "type": "integer"
+        }
+       },
+       "required": [
+        "obligations",
+        "net_debt_ct",
+        "net_debt_bm",
+        "net_debt_sc",
+        "overdue_obligation_count"
+       ],
+       "type": "object"
+      },
+      "state_vector_bps": {
+       "additionalProperties": {
+        "maximum": 10000,
+        "minimum": 0,
+        "type": "integer"
+       },
+       "properties": {
+        "flaw": {
+         "maximum": 10000,
+         "minimum": 0,
+         "type": "integer"
+        },
+        "intent": {
+         "maximum": 10000,
+         "minimum": 0,
+         "type": "integer"
+        },
+        "memory_echo": {
+         "maximum": 10000,
+         "minimum": 0,
+         "type": "integer"
+        },
+        "regret": {
+         "maximum": 10000,
+         "minimum": 0,
+         "type": "integer"
+        },
+        "social_debt": {
+         "maximum": 10000,
+         "minimum": 0,
+         "type": "integer"
+        },
+        "uncertainty": {
+         "maximum": 10000,
+         "minimum": 0,
+         "type": "integer"
+        },
+        "value_tension": {
+         "maximum": 10000,
+         "minimum": 0,
+         "type": "integer"
+        }
+       },
+       "required": [
+        "intent",
+        "uncertainty",
+        "value_tension",
+        "memory_echo",
+        "flaw",
+        "regret",
+        "social_debt"
+       ],
+       "type": "object"
+      }
+     },
+     "required": [
+      "schema_mode",
+      "channels",
+      "state_vector_bps",
+      "last_reflection_tick",
+      "flaw_state",
+      "regret_state",
+      "social_debt_state"
+     ],
+     "type": "object"
+    }
+   },
+   "required": [
+    "interiority"
+   ],
    "type": "object"
   }
  },

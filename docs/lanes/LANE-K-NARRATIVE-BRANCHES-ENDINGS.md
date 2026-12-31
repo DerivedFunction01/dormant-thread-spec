@@ -1538,10 +1538,30 @@ CAMP-01..07 Breadcrumb Corpus (7 entries, completing the 16-log set):
 10. CAMP-01 (N-A1-02, Era A, 0.5 yr): Most recent bivouac tin-plate scratch note marking wind-direction reversal and an unburned flare tube.
 11. CAMP-02 (N-A1-04, Era C, 19 yr): Early timber-cutter camp ledger documenting steady spring-water clarity and uncorroded iron nails.
 12. CAMP-03 (N-A1-05, Era B, 13 yr): Drover rest-ring tally stone notched with three abandoned wagon axles after a dry-lightning fire.
-13. CAMP-04 (N-A1-05, Era B, 7.8 yr): Apothecary drying-rack tag strip noting bitter bark thickening along runoff channels.
-13. CAMP-04 (N-A1-05, Era B, 7.8 yr) [RECON-2026-12-27 canonical metadata: Zone 1 Early, Capsule 01, Phase C, Y-14 to Y-9; see CAMP_REGISTRY['CAMP-04'] in dormant_thread_ssot.py]: Drover rest-ring tally stone notched with three abandoned wagon axles after a dry-lightning fire.
+13. CAMP-04 (N-A1-05, Era B, 7.8 yr) [RECON-2026-12-27 canonical metadata: Zone 1 Early, Capsule 01, Phase C, Y-14 to Y-9; see CAMP_REGISTRY['CAMP-04'] in dormant_thread_ssot.py]: Apothecary drying-rack tag strip noting bitter bark thickening along runoff channels.
+14. CAMP-05 (N-A1-06, Era A, active dynamic FOB / charging halt; 4 m x 4 m stone-bordered cleared dirt pad per LANE-I): Roll-out grounding-mat stencil sheet and chalked charge-log slate recording baseline 0.0 A stray leakage before first module placement.
 15. CAMP-06 (N-A1-07, Era B, 4.9 yr): Patrol signal-post parchment stub reporting green corona arcing on wet pack-mules near the hull seam.
 16. CAMP-07 (N-A1-08, Era A, 1.1 yr): Quarantine picket notice stamped with guild red ink ordering all caravans to clear Zone 4 before dusk.
+
+Diegetic Entry Registry (GAP-SUBN-03, unique 16-entry corpus index):
+| Index | Entry ID | Site ID | Node | Era | Artifact Medium |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | DB-01 | RUIN-01 | N-A1-02 | Era A | Sensor black-box dump |
+| 2 | DB-02 | RUIN-02 | N-A1-02 | Era A | Maintenance PDA log |
+| 3 | DB-03 | RUIN-03 | N-A1-04 | Era C | Damp-sealed tally ledger |
+| 4 | DB-04 | RUIN-04 | N-A1-04 | Era B | Watchman ink-log |
+| 5 | DB-05 | RUIN-05 | N-A1-05 | Era A | Hearth chalk-board |
+| 6 | DB-06 | RUIN-06 | N-A1-06 | Era C | Bulkhead engineering plaque |
+| 7 | DB-07 | RUIN-07 | N-A1-06 | Era B | Salvage carbon-copy manifest |
+| 8 | DB-08 | RUIN-08 | N-A1-07 | Era B | Wax-coated field notebook |
+| 9 | DB-09 | RUIN-09 | N-A1-08 | Era A | Gatekeeper dispatch slip |
+| 10 | DB-10 | CAMP-01 | N-A1-02 | Era A | Tin-plate scratch note |
+| 11 | DB-11 | CAMP-02 | N-A1-04 | Era C | Timber-cutter camp ledger |
+| 12 | DB-12 | CAMP-03 | N-A1-05 | Era B | Notched drover tally stone |
+| 13 | DB-13 | CAMP-04 | N-A1-05 | Era B (Zone 1 Early / Phase C canonical) | Apothecary drying-rack tag strip |
+| 14 | DB-14 | CAMP-05 | N-A1-06 | Era A (dynamic FOB) | Grounding-mat stencil and charge-log slate |
+| 15 | DB-15 | CAMP-06 | N-A1-07 | Era B | Patrol parchment stub |
+| 16 | DB-16 | CAMP-07 | N-A1-08 | Era A | Guild quarantine picket notice |
 
 
 Reconstruction Trigger and Counterfactual Divergence:

@@ -13,7 +13,7 @@
         "ALLIED",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-E faction posture bands; pending independent challenger and owner sign-off."
+      "admission_basis": "Independently challenged (Round 1) against docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md faction posture bands and paired trust/friction states (Sec 5.1, Sec 19, Sec 37); retained under docs/schema-evolution.md."
     },
     {
       "axis_id": "resource_posture",
@@ -25,12 +25,46 @@
         "ISOLATIONIST",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-E faction resource strategies; pending independent challenger and owner sign-off."
+      "admission_basis": "Independently challenged (Round 1) against docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md faction resource strategies and mutual-exclusion matrix (Sec 37); retained under docs/schema-evolution.md."
+    },
+    {
+      "axis_id": "legal_status",
+      "form": "vocabulary",
+      "values": [
+        "UNREGISTERED_CONSTRUCT",
+        "LICENSED_GUILD_PROPERTY",
+        "INDEPENDENT_CHARTERED_ENVOY",
+        "BANNED_ANOMALY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted at Round 1 independent founding dimension challenge from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md line 64 (per-polity legal_status enum)."
+    },
+    {
+      "axis_id": "signal_intent_enum",
+      "form": "vocabulary",
+      "values": [
+        "ALIGNED",
+        "SYNTAX_ONLY_ECHO",
+        "DISCREPANT_NO_REFERENT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted at Round 1 independent founding dimension challenge from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md line 897-902 (canonical signal-intent mismatch enum shared across Lane E, Lane K, and Lane L)."
+    },
+    {
+      "axis_id": "board_id",
+      "form": "vocabulary",
+      "values": [
+        "BOARD_LIMESTONE_SLUICE",
+        "BOARD_TIMBER_CAUSEWAY",
+        "BOARD_BORDER_RIDGE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted at Round 1 independent founding dimension challenge from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md line 695 (closed board_id enum governing civic/guild contract boards)."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_1 independent founding dimension challenge on LANE-E (challenger distinct from producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,10 +81,40 @@
         "candidate_axis": "npc_retirement_list",
         "outcome": "axis_refused",
         "reason": "Owned by assets/constants.json and sim/dormant_thread_ssot.py."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "legal_status",
+        "outcome": "axis_adopted",
+        "reason": "Explicit per-polity legal_status enum defined in LANE-E; producer proposal omitted this primary polity axis."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "signal_intent_enum",
+        "outcome": "axis_adopted",
+        "reason": "Canonical cross-lane signal-intent mismatch enum defined in LANE-E and shared with LANE-K and LANE-L."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "board_id",
+        "outcome": "axis_adopted",
+        "reason": "Closed enum of 3 guild/civic boards declared in LANE-E governing faction contract dispatch."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "grief_and_recovery",
+        "outcome": "axis_refused",
+        "reason": "Owned by individual human ally state (personas class), not the faction/polity class register."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "zero_runtime_llm",
+        "outcome": "axis_refused",
+        "reason": "Constant invariant per LANE-E Sec 19; zero variation across faction instances."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Independently challenged at Round 1 against docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md; re-derive upon independent verifier review, owner sign-off, or addition of new faction instances."
   }
 }

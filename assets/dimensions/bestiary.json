@@ -12,7 +12,7 @@
         "APEX",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-F fauna ecology tiers; pending independent challenger and owner sign-off."
+      "admission_basis": "Independently challenged (Round 1) against docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md Sec 1.1-1.8 fauna ecology tiers; retained under docs/schema-evolution.md recurrence and named-consumer criteria."
     },
     {
       "axis_id": "biome_affinity",
@@ -25,12 +25,55 @@
         "WETLAND",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-F habitat bindings; pending independent challenger and owner sign-off."
+      "admission_basis": "Independently challenged (Round 1) against docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md Sec 1, Sec 6.1, and Sec 9.1 habitat/biome bindings; retained under docs/schema-evolution.md."
+    },
+    {
+      "axis_id": "ecological_niche",
+      "form": "vocabulary",
+      "values": [
+        "HERBIVORE_DRAFT_PACK",
+        "CABLE_METAL_SCAVENGER_SWARMER",
+        "AMBUSH_TERRITORIAL_APEX",
+        "AERIAL_CLIFF_HUNTER_SCAVENGER",
+        "AQUATIC_RIPARIAN_AMPHIBIOUS",
+        "SUBTERRANEAN_NOCTURNAL",
+        "MANA_SYMBIOTIC_BIOLUM_EMI",
+        "ANCIENT_MECHANICAL_REMNANT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted at Round 1 independent founding dimension challenge from docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md Sec 1.1-1.8 (all 28 species B-01..B-28 partition cleanly across these 8 ecological niches)."
+    },
+    {
+      "axis_id": "inter_species_relation",
+      "form": "multi_value_set",
+      "values": [
+        "PREY_ON",
+        "SCAVENGE",
+        "COMPETE",
+        "FLEES",
+        "AVOIDS",
+        "SYMBIO",
+        "NEUTRAL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted at Round 1 independent founding dimension challenge from docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md Sec 2.1 deterministic trophic ecology interaction codes."
+    },
+    {
+      "axis_id": "taxonomy_tier",
+      "form": "vocabulary",
+      "values": [
+        "EARTH_PRIOR_ONLY",
+        "FIELD_SCANNED_0_3",
+        "COMPANION_VERIFIED_ACT2",
+        "POD_DISTILLED_1_0",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted at Round 1 independent founding dimension challenge from docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md Sec 27.1 taxonomy_tier enum for open-set OOD field scanning."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_3 independent founding dimension challenge on LANE-F (challenger distinct from producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,10 +90,40 @@
         "candidate_axis": "prime_body_form",
         "outcome": "axis_refused",
         "reason": "Owned by assets/protagonist.json (single-owner rule); not a bestiary axis."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "ecological_niche",
+        "outcome": "axis_adopted",
+        "reason": "All 28 species (B-01..B-28) in LANE-F Sec 1.1-1.8 partition across these 8 ecological niches; producer proposal omitted this primary taxonomy axis."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "inter_species_relation",
+        "outcome": "axis_adopted",
+        "reason": "LANE-F Sec 2.1 defines the 7 deterministic pairwise interaction codes (PREY_ON, SCAVENGE, COMPETE, FLEES, AVOIDS, SYMBIO, NEUTRAL) used across the trophic ecology matrix."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "taxonomy_tier",
+        "outcome": "axis_adopted",
+        "reason": "LANE-F Sec 27.1 defines the 4-value taxonomy_tier enum governing open-set OOD scanning progression across bestiary specimens."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "zero_runtime_llm",
+        "outcome": "axis_refused",
+        "reason": "Constant true per LANE-F Sec 27.1; zero variation across bestiary instances, so it is a contract invariant rather than a coverage axis."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "boss_phase_count",
+        "outcome": "axis_refused",
+        "reason": "Confined to the 6 regional bosses in LANE-F Sec 1 rather than the general bestiary class; fails recurrence/generalization criterion under docs/schema-evolution.md."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Independently challenged at Round 1 against docs/lanes/LANE-F-BESTIARY-ECOLOGY-ITEM-CATALOG.md Sec 1.1-1.8, Sec 2.1, and Sec 27.1; re-derive upon independent verifier review, owner sign-off, or addition of new bestiary class instances."
   }
 }

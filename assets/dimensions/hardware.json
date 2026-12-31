@@ -27,11 +27,46 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-A durability bands; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "connector_standard",
+      "form": "vocabulary",
+      "values": [
+        "ERA0_BAYONET",
+        "ERA1_FLANGE",
+        "PRECURSOR_HEX",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim interface standards from docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md Sec 13 (lines 764-766); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "ip_rating",
+      "form": "vocabulary",
+      "values": [
+        "IP53",
+        "IP54",
+        "IP65",
+        "IP67",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim IEC 60529 ingress protection ratings across shipped hardware in docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md Sec 1.3 and Sec 17.1 (lines 152, 164, 176, 200, 956-959); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "chassis_tier_id",
+      "form": "vocabulary",
+      "values": [
+        "TIER_0_PRIME_HUMANOID",
+        "TIER_1_ANYMAL_X",
+        "TIER_2_B2_WARTHOG",
+        "TIER_3_UAV_SWARM_PAIR",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim canonical chassis capability tiers from docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md Sec 22.2 (lines 1074-1077); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_2 independent founding dimension challenge on LANE-A (challenger distinct from producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -48,10 +83,52 @@
         "candidate_axis": "mana_compute_origin",
         "outcome": "axis_refused",
         "reason": "Owned by assets/constants.json and sim/dormant_thread_ssot.py."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "subsystem_class",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-A Sec 1.3 and Sec 3 subsystem/facility classes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "wear_band",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-A Sec 1.2 deterministic degradation bands."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "connector_standard",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-A Sec 13 (lines 764-766)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "ip_rating",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-A Sec 1.3 and Sec 17.1 (lines 152, 164, 176, 200, 956-959)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "chassis_tier_id",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-A Sec 22.2 (lines 1074-1077)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "teaching_balance",
+        "outcome": "axis_refused",
+        "reason": "Narrative/ending divergence band across E1..E4, not a hardware dimension axis."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "zero_runtime_llm",
+        "outcome": "axis_refused",
+        "reason": "Constant hard constraint per LANE-A line 28, not a varying dimension axis."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent founding dimension challenge applied by extra_builder_2 grounded in docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md; re-derive upon independent verifier closure, owner sign-off, or addition of new hardware class instances."
   }
 }

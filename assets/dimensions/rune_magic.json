@@ -12,7 +12,7 @@
         "STORED_GLYPH",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-B rune casting modes; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-B Sec 1-2; pending owner sign-off."
     },
     {
       "axis_id": "cost_channel",
@@ -24,12 +24,37 @@
         "FATIGUE",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-B rune cost channels; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-B Sec 2.1 and Sec 3; pending owner sign-off."
+    },
+    {
+      "axis_id": "physical_medium",
+      "form": "vocabulary",
+      "values": [
+        "INK",
+        "CHALK",
+        "METAL",
+        "CRYSTAL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-B Sec 1.2 Physical Mediums (Ink, Chalk, Metal, Crystal); pending owner sign-off."
+    },
+    {
+      "axis_id": "discovery_stage",
+      "form": "vocabulary",
+      "values": [
+        "STAGE_1_RITUAL_RECIPE",
+        "STAGE_2_SWAPPABLE_GLYPH",
+        "STAGE_3_CHAINED_PIPELINE",
+        "STAGE_4_MEMORY_LATCH",
+        "STAGE_5_COMPILER_PATCH",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-B Sec 4 Progressive Discovery Ladder (Stages 1..5); pending owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_6-2026-12-31-f433462 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -46,10 +71,40 @@
         "candidate_axis": "battery_zero_recovery",
         "outcome": "axis_refused",
         "reason": "Owned by data/slices/slice_05_zero_battery_failure_recovery.json."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "casting_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-B Sec 1-2."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "cost_channel",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-B Sec 2.1 and Sec 3."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "physical_medium",
+        "outcome": "axis_adopted",
+        "reason": "Captures LANE-B Sec 1.2 physical inscription mediums (Ink, Chalk, Metal, Crystal)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "discovery_stage",
+        "outcome": "axis_adopted",
+        "reason": "Captures LANE-B Sec 4 Progressive Discovery Ladder (Stages 1..5)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "electric_hardware_wattage",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed by extra_builder_6 against docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md (Sec 1.2, Sec 4); re-derive upon owner sign-off or addition of new rune-magic instances."
   }
 }

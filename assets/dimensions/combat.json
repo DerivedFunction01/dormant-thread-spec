@@ -13,7 +13,7 @@
         "RETREAT",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-J combat and stealth modes; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-J combat and stealth modes; pending owner sign-off."
     },
     {
       "axis_id": "detection_state",
@@ -25,12 +25,36 @@
         "COMMITTED",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-J detection ladder; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-J detection ladder; pending owner sign-off."
+    },
+    {
+      "axis_id": "emission_channel",
+      "form": "vocabulary",
+      "values": [
+        "ACOUSTIC",
+        "RF_EMI",
+        "THERMAL",
+        "OPTICAL_LOS",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-J Unified Emission-to-Detection Propagation (acoustics, RF, thermodynamics, LOS); pending owner sign-off."
+    },
+    {
+      "axis_id": "act_threat_scope",
+      "form": "vocabulary",
+      "values": [
+        "ACT1_NON_SAPIENT_FAUNA",
+        "ACT1_RUIN_SENTINEL",
+        "ACT2_HUMAN_GUARD",
+        "ACT2_CURFEW_TRESPASS",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-J Sec 0.2 Strict Act-Gating Invariant (Act 1 fauna/sentinels vs. Act 2+ human guards/curfews); pending owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_7-2026-12-31-f433462 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,10 +71,40 @@
         "candidate_axis": "comm_stage",
         "outcome": "axis_refused",
         "reason": "Owned by assets/constants.json and sim/dormant_thread_ssot.py (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "engagement_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-J combat/stealth scope."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "detection_state",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-J detection ladder."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "emission_channel",
+        "outcome": "axis_adopted",
+        "reason": "Captures LANE-J Unified Emission-to-Detection Propagation channels (acoustic, RF/EMI, thermal, LOS)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "act_threat_scope",
+        "outcome": "axis_adopted",
+        "reason": "Enforces LANE-J Sec 0.2 Act 1 non-sapient vs. Act 2+ human guard threat gating."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "flora_growth_phase",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/flora.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed by extra_builder_7 against docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md (Sec 0.2, emission-to-detection propagation); re-derive upon owner sign-off or addition of new combat instances."
   }
 }

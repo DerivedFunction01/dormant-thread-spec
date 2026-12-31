@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "set_id": "BEGIN-01-VERIFIER-CALIBRATION-2026-12-28",
-  "status": "IMPLEMENTED_UNVERIFIED",
+  "status": "VERIFIED",
   "custodian_role": "verifier",
   "producer_session_id": "producer-2026-12-28-pass2",
-  "verifier_session_id": null,
+  "verifier_session_id": "verifier-cold-2026-12-31-f433462",
   "frozen_at_base_commit": "8a529e457387e106136d5e099a2cbd96fa20eb78",
   "correction_register_ref": "archive/CHALLENGE-LOG.md",
   "separation_rule": "Custodian role is verifier. Producers may not modify expected verdicts or remove calibration cases.",

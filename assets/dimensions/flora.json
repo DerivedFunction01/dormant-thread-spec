@@ -13,7 +13,7 @@
         "DECAYING",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-G flora lifecycle; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-G flora lifecycle; pending owner sign-off."
     },
     {
       "axis_id": "utility_role",
@@ -26,12 +26,34 @@
         "SIGNAL",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-G flora utility categories; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-G Species 01..24 utility categories; pending owner sign-off."
+    },
+    {
+      "axis_id": "scope_tier",
+      "form": "vocabulary",
+      "values": [
+        "CORE",
+        "OPT",
+        "INVASIVE_VECTOR",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-G [CORE] / [OPT] species tags (Species 01..24) and Vectors 1..4; pending owner sign-off."
+    },
+    {
+      "axis_id": "ecological_origin",
+      "form": "vocabulary",
+      "values": [
+        "NATIVE_ENDEMIC",
+        "EARTH_INTRODUCED",
+        "HYBRID_DRIFT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-G native Species 01..24 vs. Earth introduced Vectors 1..4; pending owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_5-2026-12-31-f433462 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -48,10 +70,40 @@
         "candidate_axis": "fauna_threat_tier",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/bestiary.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "growth_phase",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-G lifecycle."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "utility_role",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-G Species 01..24."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "scope_tier",
+        "outcome": "axis_adopted",
+        "reason": "Covers CORE/OPT species tagging and Vectors 1..4 in LANE-G."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "ecological_origin",
+        "outcome": "axis_adopted",
+        "reason": "Separates native Species 01..24 from Earth bio-vectors 1..4 in LANE-G."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "combat_damage_profile",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/combat.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed by extra_builder_5 against docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md (Species 01..24, Vectors 1..4); re-derive upon owner sign-off or addition of new flora instances."
   }
 }

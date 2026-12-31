@@ -22,4 +22,4 @@ Before running a script or invoking a shell for a task, the governing execution 
 
 ## Addenda are banned as a form
 
-A correction edits its owning file. History is git's. No file accumulates dated addenda, correction logs, or superseded copies of itself inside the tree; superseded material leaves the tree or enters `archive/` under its rule.
+A correction edits its owning file. History is git's. No file accumulates dated addenda, correction logs, or superseded copies of itself inside the tree; superseded material leaves the tree or enters `archive/` under its single governing policy (`docs/decisions/ADR-018-archive-policy.md`, `archive/OWNERSHIP.md`).

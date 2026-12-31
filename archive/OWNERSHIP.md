@@ -7,3 +7,5 @@ Read-only. Holds three evidence classes and nothing else. Working material never
 - Dated governance records: predecessor records whose facts are historical at filing (deadlines, hard stops, setup rulings), one file per record under its date. A dated governance record is evidence: it may be cited from the loop design record and from contract prose as provenance for a pause, a bound, or a ruling, and it is never entered as configuration and never read as a present-tense fact.
 
 Owner: Manager. A file enters only under one of the three classes, in the act that names its class; anything else is working material and belongs in its own home.
+
+Single archive policy (ADR-018): this directory and `AGENTS.md` carry the sole governing archive policy for the repo. The predecessor zero-deletion parallel-copy policy is not preserved as a living repo rule; history lives in git, and only the three read-only evidence classes above enter `archive/`.

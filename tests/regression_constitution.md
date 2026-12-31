@@ -1,8 +1,8 @@
 # Regression Set Constitution (BEGIN-01)
 
-- Status: `IMPLEMENTED_UNVERIFIED`
+- Status: `VERIFIED`
 - Producer session: `producer-2026-12-28-pass3`
-- Verifier session: pending independent session (`verifier_session_id != producer_session_id`)
+- Verifier session: `verifier-cold-2026-12-31-f433462` (independent of `producer-2026-12-28-pass3`)
 - Custodian role: `verifier` (`tasks/verifier/TASK.md`; distinct from all producer roles)
 
 ## Authoritative Sources

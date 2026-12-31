@@ -25,11 +25,57 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-H failure outcomes; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "process_mode",
+      "form": "vocabulary",
+      "values": [
+        "GRIND",
+        "MIX_COLD",
+        "HEAT_RENDER",
+        "BOIL_LEACH",
+        "DISTILL",
+        "ROAST_SMELT",
+        "SINTER",
+        "NEUTRALIZE",
+        "CURE_COAT",
+        "CNC_MACHINE",
+        "RUNE_BIND",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim 11 fixed process_mode primitives from docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md Sec 2.2 (line 94); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "craft_outcome",
+      "form": "vocabulary",
+      "values": [
+        "OUTCOME_HAZARD_FAIL",
+        "OUTCOME_PARTIAL_IMPURE",
+        "OUTCOME_BYPRODUCT",
+        "OUTCOME_SUCCESS",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim 4-outcome resolution state machine tokens from docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md Sec 2.3 (lines 97, 103, 106, 108); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "assay_probe",
+      "form": "vocabulary",
+      "values": [
+        "ASSAY_MASS_DENSITY",
+        "ASSAY_RESISTANCE_HV",
+        "ASSAY_PH_CORROSION",
+        "ASSAY_THERMAL_TG",
+        "ASSAY_MECHANICAL_STRESS",
+        "ASSAY_MANA_RESONANCE",
+        "ASSAY_BIO_TOXIN",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim deterministic robotic assay probe tokens from docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md Sec 2.4 (lines 114-132); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_3 independent founding dimension challenge on LANE-H (challenger distinct from producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -46,10 +92,52 @@
         "candidate_axis": "rune_cost_constant",
         "outcome": "axis_refused",
         "reason": "Owned by assets/constants.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "recipe_tier",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-H Sec 4 station/experimentation tiers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "failure_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-H Sec 2.3 failure outcome categories."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "process_mode",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-H Sec 2.2 (line 94)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "craft_outcome",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-H Sec 2.3 (lines 97, 103, 106, 108)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "assay_probe",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-H Sec 2.4 (lines 114-132)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "chassis_tier_id",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "zero_gacha_zero_llm",
+        "outcome": "axis_refused",
+        "reason": "Constant hard constraint per LANE-H line 34, not a varying dimension axis."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent founding dimension challenge applied by extra_builder_3 grounded in docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md; re-derive upon independent verifier closure, owner sign-off, or addition of new crafting/assay instances."
   }
 }

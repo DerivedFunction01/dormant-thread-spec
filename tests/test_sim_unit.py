@@ -282,3 +282,28 @@ def test_check_dt_rip_pwr_contracts_reads_ssot(monkeypatch: pytest.MonkeyPatch) 
     assert metrics["dt_rip_pwr_03_cold_sag_mwh"]["+20C"]["usable_mwh"] == 500_000
     assert metrics["dt_rip_pwr_03_cold_sag_mwh"]["+20C"]["discretionary_mwh"] == 400_000
     assert any(f.check_id == "PWR-01" for f in findings)
+
+
+def test_apply_effect_clamp_and_fail_closed() -> None:
+    """Check 9: apply_effect supports clamp(<expr>, <lo>, <hi>) and fails closed with EFFECT-PARSE-01."""
+    state = {"battery_mwh": 564_000, "battery_cap_mwh": 564_000}
+    val.apply_effect("battery_wh = clamp(battery_wh - 528.0, 0.0, 564.0)", state)
+    assert state["battery_mwh"] == 36_000
+
+    # Lower bound clamp
+    val.apply_effect("battery_wh = clamp(battery_wh - 100.0, 0.0, 564.0)", state)
+    assert state["battery_mwh"] == 0
+
+    # Upper bound clamp
+    val.apply_effect("battery_wh = clamp(battery_wh + 999.0, 0.0, 564.0)", state)
+    assert state["battery_mwh"] == 564_000
+
+    # Fail closed on malformed clamp expressions
+    for bad in (
+        "battery_wh = clamp(battery_wh - 10.0, 0.0)",
+        "battery_wh = clamp(unknown_var - 1.0, 0.0, 564.0)",
+        "battery_wh = clamp(battery_wh * 2.0, 0.0, 564.0)",
+        "battery_wh = clamp(battery_wh - 1.0, 564.0, 0.0)",
+    ):
+        with pytest.raises(ValueError, match="EFFECT-PARSE-01"):
+            val.apply_effect(bad, dict(state))

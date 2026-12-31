@@ -319,6 +319,51 @@ def apply_effect(eff: str, state: Dict[str, Any]) -> None:
     if not m:
         raise ValueError(f"EFFECT-PARSE-01: unparsed effect {eff!r}")
     key, raw_rhs = m.group(1), m.group(2).strip().strip('"').strip("'")
+    if raw_rhs.startswith("clamp("):
+        m_cl = re.match(r"^clamp\(([^,]+),\s*([^,]+),\s*([^,]+)\)$", raw_rhs)
+        if not m_cl:
+            raise ValueError(f"EFFECT-PARSE-01: unparsed clamp effect {eff!r}")
+        expr_s, lo_s, hi_s = (g.strip() for g in m_cl.groups())
+        try:
+            lo_val = float(lo_s)
+            hi_val = float(hi_s)
+        except ValueError as exc:
+            raise ValueError(f"EFFECT-PARSE-01: non-numeric clamp bounds in {eff!r}") from exc
+
+        def _resolve_num_token(tok: str) -> float:
+            tok = tok.strip()
+            if tok == "battery_wh" and "battery_mwh" in state:
+                return float(state["battery_mwh"]) / 1000.0
+            if tok == "carried_mass_kg" and "carried_g" in state:
+                return float(state["carried_g"]) / 1000.0
+            if tok == "ambient_c" and "ambient_dc" in state:
+                return float(state["ambient_dc"]) / 10.0
+            if tok == "forensic_ledger_complete" and "forensic_ledger_bps" in state:
+                return float(state["forensic_ledger_bps"]) / 10_000.0
+            if tok in state and isinstance(state[tok], (int, float)) and not isinstance(state[tok], bool):
+                return float(state[tok])
+            try:
+                return float(tok)
+            except ValueError as exc:
+                raise ValueError(f"EFFECT-PARSE-01: unknown numeric token {tok!r} in {eff!r}") from exc
+
+        m_bin = re.match(r"^([a-zA-Z0-9_.+-]+)\s*([+-])\s*([a-zA-Z0-9_.]+)$", expr_s)
+        if m_bin:
+            a_val = _resolve_num_token(m_bin.group(1))
+            b_val = _resolve_num_token(m_bin.group(3))
+            expr_val = a_val + b_val if m_bin.group(2) == "+" else a_val - b_val
+        elif re.match(r"^[+-]?[a-zA-Z0-9_.]+$", expr_s):
+            if expr_s.startswith("-"):
+                expr_val = -_resolve_num_token(expr_s[1:])
+            elif expr_s.startswith("+"):
+                expr_val = _resolve_num_token(expr_s[1:])
+            else:
+                expr_val = _resolve_num_token(expr_s)
+        else:
+            raise ValueError(f"EFFECT-PARSE-01: unparsed clamp expression {expr_s!r} in {eff!r}")
+        if lo_val > hi_val:
+            raise ValueError(f"EFFECT-PARSE-01: invalid clamp bounds ({lo_val} > {hi_val}) in {eff!r}")
+        raw_rhs = str(max(lo_val, min(hi_val, expr_val)))
     if key == "battery_wh":
         state["battery_mwh"] = max(0, min(state["battery_cap_mwh"], to_mwh(float(raw_rhs))))
     elif key == "carried_mass_kg":

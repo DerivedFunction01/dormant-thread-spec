@@ -558,3 +558,18 @@ Scope: Adds the three missing timed forms of branch discipline inside LANE-J com
 3. Scheduled Side-by-Side Branch Evaluation:
    - At each declared checkpoint tick (t_checkpoint in {entry, midpoint, pre_commit}), evaluate surviving branches side by side against the same state snapshot (energy_wh, detection_risk_bps, ammo_units, recovery_ticks) and log the delta table prior to selecting a winner.
    - Single-path assertions may only replace side-by-side evaluation after the decision_point_tick has locked.
+
+End of LANE-J-COMBAT-STEALTH-DETECTION.md.
+## Governance & Determinism Safeguard (GOV-B04)
+
+Status: implemented_unverified (extra_builder_5 producer landing; awaiting independent verifier closure).
+Scope: Addresses governance rule finding GOV-B04 inside LANE-J with deterministic validation checks (zero runtime LLM dependency).
+
+1. Source & Finding Class:
+   - Source: META-ANALYSIS-CHECKLIST-RULESET
+   - Finding Class: shallow_work
+   - Statement: Per-location unique functional asset manifest has no pairwise duplication check; a recycled generic settlement kit passes every current detector (Doc B R3 part 5); proposed landing: augmentation-depth item plus pillar_breadth_audit amendment note
+
+2. Deterministic Enforcement Contract:
+   - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with GOV-B04 before promotion from implemented_unverified to closed.
+   - Missing or silent verification records fail independent verifier review.

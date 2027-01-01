@@ -966,3 +966,31 @@ Ensures first-contact and seedbank-culture beats in `LANE-L` preserve distinct c
 
 ### Verifier Check
 - Confirm newly authored `LANE-L` encounters pass stripped-name speaker distinguishability and record a reversible or fail-forward consequence flag.
+
+## REZERO-NEW-07: Reputation Whiplash and Scapegoating Mechanics
+
+Owner ticket: `REZERO-NEW-07` (4-axis matrix: 4 x 4 x 3 x 4 = 192 states). Status: `implemented_unverified`.
+Cross-references: `REZERO-NEW-01`, `REZERO-NEW-02`, `LANE-C` (trade access lockouts), `LANE-E` (faction blame flags), `assets/coverage/factions.json`.
+
+### Orthogonal Axes and Exact Member Enums
+
+- `attribution_trigger`: `FIRST_ON_SCENE`, `FOREIGN_TECH_SIGNATURE`, `FAILED_RESCUE_OPTICS`, `POLITICAL_PATSY_FRAME`
+- `whiplash_scope`: `SINGLE_WATCH_POST`, `HOME_TOWN_WARD`, `GUILD_WIDE_BLACKLIST`, `CROSS_POLITY_BOUNTY`
+- `blame_velocity`: `SLOW_SUSPICION`, `OVERNIGHT_FLIP`, `IMMEDIATE_ARREST_ORDER`
+- `exoneration_path`: `PHYSICAL_ALIBI`, `TRUE_CULPRIT_EXPOSURE`, `PUBLIC_SACRIFICE_ACT`, `WAIT_OUT_DECAY`
+
+### Illegal-Combo Guardrails and Propagation Rules
+
+- Relay requirement: `SINGLE_WATCH_POST` cannot propagate a `CROSS_POLITY_BOUNTY` instantaneously without an explicit courier or relay link.
+- Market lockout: `IMMEDIATE_ARREST_ORDER` cannot coexist with open unescorted guild market access in the same affected ward.
+- First-contact amplifier: `FOREIGN_TECH_SIGNATURE` raises `whiplash_scope` by one tier when towns lack prior first-contact familiarity.
+- High-tier exoneration: `WAIT_OUT_DECAY` cannot clear `CROSS_POLITY_BOUNTY` without `TRUE_CULPRIT_EXPOSURE` or `PUBLIC_SACRIFICE_ACT`.
+
+### Scoped Blame Matrix
+
+| `whiplash_scope` | Access / Trade Impact | Bounty / Watch State | Minimum Exoneration |
+| --- | --- | --- | --- |
+| `SINGLE_WATCH_POST` | Local gate delay / search | Checkpoint flag only | `PHYSICAL_ALIBI` or `WAIT_OUT_DECAY` |
+| `HOME_TOWN_WARD` | Local inn/stall refusal | Ward watch alert | `PHYSICAL_ALIBI` |
+| `GUILD_WIDE_BLACKLIST` | Guild contract & market ban | Blacklist ledger entry | `TRUE_CULPRIT_EXPOSURE` |
+| `CROSS_POLITY_BOUNTY` | Inter-town travel embargo | Relay-propagated bounty | `TRUE_CULPRIT_EXPOSURE` or `PUBLIC_SACRIFICE_ACT` |

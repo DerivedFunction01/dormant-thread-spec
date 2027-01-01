@@ -1561,3 +1561,30 @@ Expands the deterministic power-mass-storage logistics loop linking Zone 0 Pod, 
 - `LOG-PMS-02`: Adding or upgrading `OUT-T1` pads never expands the Pod `10,240 MB` active working-set quota; overflow routes strictly to cold NVMe or physical dry caches.
 - `LOG-PMS-03`: Nighttime solar charging is strictly hard-gated OFF (`0.0 W` input); `OUT-T1` overnight holds draw exclusively from stored battery reserve or safe sleep.
 - `LOG-PMS-04`: Degraded/depleted outposts preserve a non-destructive abort-to-Zone-0 haul path (never soft-locking the player with stranded battery or mass).
+
+## REZERO-NEW-06: Psychological Erosion, Paranoia, and Trauma-Response Mechanics
+
+Owner ticket: `REZERO-NEW-06` (4-axis matrix: 4 x 4 x 4 x 4 = 256 states). Status: `implemented_unverified`.
+Cross-references: `REZERO-NEW-01`, `REZERO-NEW-05` (betrayal stressors), `LANE-B` (`MANA-AMMO-01`), `LANE-K` (epilogue state).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `subject_class`: `PLAYER_BOT_MODEL`, `NAMED_HUMAN_ALLY`, `LOCAL_GARRISON`, `SETTLEMENT_POPULACE`
+- `stressor_source`: `REPEATED_LOOP_LOSS`, `PROLONGED_ISOLATION`, `UNEXPLAINED_BETRAYAL`, `WITNESSED_CATASTROPHE`
+- `erosion_tier`: `BASELINE_STEADY`, `HYPERVIGILANT_BIAS`, `PARANOID_REJECTION`, `DISSOCIATED_SHUTDOWN`
+- `mitigation_channel`: `SOLO_STABILIZE`, `QUIET_CO_PRESENCE`, `EVIDENCE_GROUNDING`, `IRREVERSIBLE_REPAIR_REST`
+
+### Illegal-Combo Guardrails and Stepwise Escalation
+
+- Silicon vs human distinction: `PLAYER_BOT_MODEL` cannot accumulate human physiological shock from social gossip alone without corroborating threat logs.
+- No zero-tick recovery: `SOLO_STABILIZE` cannot instantly reset `DISSOCIATED_SHUTDOWN` to `BASELINE_STEADY` in zero ticks; `IRREVERSIBLE_REPAIR_REST` downtime ticks are required to step back to `HYPERVIGILANT_BIAS`.
+- Cooperative block: `PARANOID_REJECTION` blocks cooperative bargaining buffs until `EVIDENCE_GROUNDING` or `QUIET_CO_PRESENCE` resolves.
+
+### Escalation Drag Table (Anti-Collapse Baseline)
+
+| `erosion_tier` | Accuracy / Calibration Drag | Trust Threshold Shift | Required Recovery Path |
+| --- | --- | --- | --- |
+| `BASELINE_STEADY` | `0.00` | `0` | Nominal maintenance |
+| `HYPERVIGILANT_BIAS` | `-0.05` (false-positive spike) | `+1` proof step | `SOLO_STABILIZE` or `EVIDENCE_GROUNDING` |
+| `PARANOID_REJECTION` | `-0.12` (coop buffs blocked) | `+2` proof steps | `EVIDENCE_GROUNDING` or `QUIET_CO_PRESENCE` |
+| `DISSOCIATED_SHUTDOWN` | Action halt | Suspended | `IRREVERSIBLE_REPAIR_REST` -> `HYPERVIGILANT_BIAS` |

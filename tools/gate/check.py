@@ -1142,7 +1142,7 @@ def check_subprocesses(
     max_orphaned: int = 17,
     max_overridden: int = 8,
 ) -> None:
-    """Run blocking subprocess gates: GATE-GRAPH, GATE-SSOT."""
+    """Run blocking subprocess gates: GATE-GRAPH, GATE-SSOT, GATE-HEADLESS."""
     graph_script = root / "graph" / "validate_graph.py"
     storyline_json = root / "graph" / "storyline.json"
     if graph_script.is_file() and storyline_json.is_file():
@@ -1171,6 +1171,20 @@ def check_subprocesses(
             msg = (res.stderr or res.stdout).strip().splitlines()
             detail = msg[-1] if msg else f"exit code {res.returncode}"
             findings.append(finding("GATE-SSOT", "drift", ssot_script, root, f"dormant_thread_ssot failed (rc={res.returncode}): {detail}"))
+
+    headless_script = root / "tools" / "gate" / "run_all_headless_checks.py"
+    if headless_script.is_file():
+        res = subprocess.run(
+            [sys.executable, str(headless_script)],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode != 0:
+            msg = (res.stderr or res.stdout).strip().splitlines()
+            detail = msg[-1] if msg else f"exit code {res.returncode}"
+            findings.append(finding("GATE-HEADLESS", "drift", headless_script, root, f"run_all_headless_checks failed (rc={res.returncode}): {detail}"))
 
 def run_gate(
     root: Path,

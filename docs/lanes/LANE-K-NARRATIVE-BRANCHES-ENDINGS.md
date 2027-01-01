@@ -216,7 +216,7 @@ Every ending obeys **Gate R20**:
 ### 8.1 Canonical Day-0 Spawn State Vector (DT-SIM-01, P0, Cluster D Slice)
 
 
-- Node `N-A1-01` (`ZONE_0_CRATER`, Act 1 strictly zero sapients, zero runtime LLM): `start_wh = 564.0` (100% charged nominal 564 Wh pack at boot), `time_slot = DAWN`, `ambient_c = 12.0`, `solar_irradiance_wm2 = 400.0` (degraded Day-0 ROSA wing baseline), `faraday_integrity = 1.00` (sealed >85 dB HF E-field), `fc_chassis_wear = 0.00`, `dry_mass_kg = 37.86`, `carried_mass_kg = 0.0`, `ambient_flux_mf_m3 = 0.4`, `first_sensory_cue = "dry ceramic tap at 9.81 m/s^2 gravity and 0.4 MF/m^3 floor hum beside the cold-lockbox"`. Zero `UNSPECIFIED` fields.
+- Node `N-A1-01` (`ZONE_0_CRATER`, Act 1 strictly zero sapients, zero runtime LLM): `start_wh = 380.0` (of `564.0 Wh` pack, damaged Day-0 boot), `time_slot = DAWN`, `ambient_c = 8.0`, `solar_irradiance_wm2 = 400.0` (degraded Day-0 ROSA wing baseline), `faraday_integrity = 1.00` (sealed >85 dB HF E-field), `fc_chassis_wear = 0.00`, `dry_mass_kg = 37.86`, `carried_mass_kg = 0.0`, `ambient_flux_mf_m3 = 0.4`, `first_sensory_cue = "dry ceramic tap at 9.81 m/s^2 gravity and 0.4 MF/m^3 floor hum beside the cold-lockbox"`. Zero `UNSPECIFIED` fields.
 
 
 ### 8.2 Reconciled spare_bodies_alive and Act 1 Failure-to-Recovery Transitions (DT-SIM-04, P0, Cluster D Slice)

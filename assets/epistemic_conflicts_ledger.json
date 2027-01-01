@@ -35,6 +35,55 @@
       "source_b": "Four-second phase lag exceeds round-trip atmospheric reflection bounds.",
       "narrator_bias": "Surface crew rejects active-mirror hypothesis to avoid recall risk.",
       "physical_corroboration": "Timestamped checksum salt differs from surface transmitter seed."
+    },
+    {
+      "id": "EC-05",
+      "contradiction_pair": "C1",
+      "storyline_node": "N-A1-04",
+      "claim_topic": "RUIN-03 vs RUIN-04 claimed blight year against 28-year harvest bump",
+      "source_a": "RUIN-04 excise filing records a claimed blight year exempting the district from quota.",
+      "source_b": "RUIN-03 field storage log records a 28-year harvest bump during the same interval.",
+      "narrator_bias": "District clerks filed blight exemptions to retain grain surplus while masking the 11-year post-dated watermark seam.",
+      "physical_corroboration": "TOWN-03 Collegiate Archive agricultural excise roll carries an erased blight-exemption stamp over original pulp fiber dated 11 years earlier.",
+      "source_ref": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md#34.2",
+      "town_cross_link": "TOWN-03"
+    },
+    {
+      "id": "EC-06",
+      "contradiction_pair": "C2",
+      "storyline_node": "N-A1-06",
+      "claim_topic": "RUIN-06 factory-sealed bulkhead plaque vs RUIN-07 STOP-WORK carbon copy",
+      "source_a": "RUIN-06 brass bulkhead plaque certifies the chamber stayed factory-sealed without intervention.",
+      "source_b": "RUIN-07 STOP-WORK carbon copy dated 11 years ago orders immediate inspection and halt.",
+      "narrator_bias": "Seal re-issuance favored clean compliance records over documenting an active work stoppage.",
+      "physical_corroboration": "TOWN-03 archive vault holds Schouw Tally Plate 14B seal re-issuance records matching the exact 11-year carbon-copy offset.",
+      "source_ref": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md#34.2",
+      "town_cross_link": "TOWN-03"
+    },
+    {
+      "id": "EC-07",
+      "contradiction_pair": "C3",
+      "storyline_node": "N-A1-07",
+      "claim_topic": "RUIN-08 compass ore-drift claim vs CAMP-06 wet-mule corona logs",
+      "source_a": "RUIN-08 official survey memo dismisses bearing anomalies as local ore-drift.",
+      "source_b": "CAMP-06 wet-mule corona logs document repeated electrical discharge events on the same ridge.",
+      "narrator_bias": "Survey administrators reclassified assay anomalies as benign geology during the Y-26 audit dispute.",
+      "physical_corroboration": "Suppressed TOWN-03 Collegiate Archive assay corrections corroborate field corona-discharge notes.",
+      "source_ref": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md#34.2",
+      "town_cross_link": "TOWN-03"
+    },
+    {
+      "id": "EC-08",
+      "contradiction_pair": "C4",
+      "storyline_node": "N-A1-04",
+      "claim_topic": "RUIN-01 black-box seismic timestamps vs CAMP-01 evacuation flare log",
+      "source_a": "CAMP-01 official evacuation log timestamps the onset of danger at the flare launch.",
+      "source_b": "RUIN-01 black-box seismic record logs major tremor spikes 6 hours before the flare.",
+      "narrator_bias": "Evacuation command back-aligned the official timeline to the flare release to compress response latency.",
+      "physical_corroboration": "Unindexed marginalia slip tucked inside the TOWN-03 water-table registry notes early tremor reports preceding the flare.",
+      "source_ref": "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md#34.2",
+      "town_cross_link": "TOWN-03"
     }
-  ]
+  ],
+  "schema_note": "DT-NAR-LOGS-01-P3 (LANE-K Sec 34.2): Expanded epistemic conflicts ledger with EC-05..EC-08 cross-linking Act 1 contradiction pairs C1..C4 to TOWN-03 Collegiate Archive records; producer status implemented_unverified pending independent verifier review."
 }

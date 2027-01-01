@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Shape contract for assets/foreshadowing_payoff_ledger.json: one setup-to-payoff chain record per chain, with the prior-run and benchmark fields carried by the rows that declare them, owned as assets/ data under data/OWNERSHIP.md.",
+  "properties": {
+    "chains": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "act_payoff": {
+            "type": "string"
+          },
+          "act_setup": {
+            "type": "string"
+          },
+          "benchmark_id": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "payoff_companion_nodes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "payoff_delta": {
+            "type": "string"
+          },
+          "payoff_in_storyline_graph": {
+            "type": "boolean"
+          },
+          "payoff_node": {
+            "type": "string"
+          },
+          "prm_flags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "prm_id": {
+            "type": "string"
+          },
+          "prm_ref": {
+            "type": "string"
+          },
+          "prm_title": {
+            "type": "string"
+          },
+          "seed_cue": {
+            "type": "string"
+          },
+          "setup_companion_nodes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "setup_flags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "setup_in_storyline_graph": {
+            "type": "boolean"
+          },
+          "setup_node": {
+            "type": "string"
+          },
+          "source_ref": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "act_payoff",
+          "act_setup",
+          "id",
+          "payoff_delta",
+          "payoff_in_storyline_graph",
+          "payoff_node",
+          "seed_cue",
+          "setup_in_storyline_graph",
+          "setup_node"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "schema_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "chains",
+    "schema_note"
+  ],
+  "type": "object",
+  "x-completeness": {
+    "status": "open_enumerable",
+    "basis": "The schema closes the key set of the standing rows (additionalProperties false), including the prior-run and benchmark fields the rows that declare them carry; the row set stands open to admitted additions under docs/schema-evolution.md."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Shape contract for assets/epistemic_conflicts_ledger.json: one record per epistemic conflict, with the cross-link fields carried by the expanded rows, owned as assets/ data under data/OWNERSHIP.md.",
+  "properties": {
+    "conflicts": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "claim_topic": {
+            "type": "string"
+          },
+          "contradiction_pair": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "narrator_bias": {
+            "type": "string"
+          },
+          "physical_corroboration": {
+            "type": "string"
+          },
+          "source_a": {
+            "type": "string"
+          },
+          "source_b": {
+            "type": "string"
+          },
+          "source_ref": {
+            "type": "string"
+          },
+          "storyline_node": {
+            "type": "string"
+          },
+          "town_cross_link": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "claim_topic",
+          "id",
+          "narrator_bias",
+          "physical_corroboration",
+          "source_a",
+          "source_b",
+          "storyline_node"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "schema_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "conflicts",
+    "schema_note"
+  ],
+  "type": "object",
+  "x-completeness": {
+    "status": "open_enumerable",
+    "basis": "The schema closes the key set of the standing rows (additionalProperties false), including the cross-link fields the expanded rows carry; the row set stands open to admitted additions under docs/schema-evolution.md."
+  }
+}

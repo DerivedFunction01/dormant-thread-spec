@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
-"""Read-only probe checking narrative slices and bible files for presence, byte counts, and zero banned separators."""
+"""Read-only probe checking narrative slices and bible files for presence, byte counts, and zero banned separators.
+
+The banned set is the separator set of docs/canonical-form.md rule (k)
+as the gate's own dash scans enforce it (CE-04, L-38): em dash, en
+dash, and middot. The pipe character is not a banned separator under
+rule (k); in these Markdown surfaces it is table structure, one item
+per cell and row, which is the structural separation rule (k)
+prescribes.
+"""
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 TARGETS = sorted(list((ROOT / "data" / "slices").glob("*.md")) + list((ROOT / "data" / "slices").glob("*.json")) + list((ROOT / "docs" / "narrative_bible").glob("*.md")))
-BANNED = [("\u2014", "em_dash"), ("\u2013", "en_dash"), ("\u00b7", "middot"), ("|", "pipe")]
+BANNED = [("\u2014", "em_dash"), ("\u2013", "en_dash"), ("\u00b7", "middot")]
 
 def main() -> int:
     files = []

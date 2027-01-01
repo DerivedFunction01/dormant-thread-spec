@@ -76,6 +76,9 @@ ASSET_SCHEMA_MAP = {
     "classes.json": "class-register.schema.json",
     "protagonist.json": "protagonist.schema.json",
     "map.json": "map.schema.json",
+    "ending_epilogues.json": "ending-epilogues.schema.json",
+    "epistemic_conflicts_ledger.json": "epistemic-conflicts-ledger.schema.json",
+    "foreshadowing_payoff_ledger.json": "foreshadowing-payoff-ledger.schema.json",
 }
 
 JSONL_SCHEMA_MAP = {

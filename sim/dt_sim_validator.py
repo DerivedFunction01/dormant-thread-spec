@@ -1763,7 +1763,18 @@ def _evaluate_slice_quick(data: Dict[str, Any], live_manifest: Optional[Dict[str
     f_drift, _ = check_live_lane_drift(data, live_manifest)
     f_mach, _ = check_machinations_generalized(data)
     f_pwr, _ = check_dt_rip_pwr_contracts()
-    f_hsg, hsg_bots = run_hsg_and_bots(data, spare_bodies=1, seed=42)
+    # The seam counts this evaluation reports are evidence only when the
+    # HSG exploration completes: on a truncated run the backward
+    # reachability map is partial, so INV-L3 counts states whose exit
+    # paths were never explored. Escalate the state budget until the
+    # exploration completes or the ceiling is reached; a run still
+    # truncated at the ceiling keeps its HSG-TRUNCATED finding, which
+    # then stands as a true incompleteness report.
+    max_states = 400
+    f_hsg, hsg_bots = run_hsg_and_bots(data, spare_bodies=1, seed=42, max_states=max_states)
+    while hsg_bots["hsg"]["truncated"] and max_states < 25600:
+        max_states *= 8
+        f_hsg, hsg_bots = run_hsg_and_bots(data, spare_bodies=1, seed=42, max_states=max_states)
     all_f = f_schema + f_drift + f_mach + f_pwr + f_hsg
     p0 = sum(1 for x in all_f if x.severity == "P0")
     p1 = sum(1 for x in all_f if x.severity == "P1")

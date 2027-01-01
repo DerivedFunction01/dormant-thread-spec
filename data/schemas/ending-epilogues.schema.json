@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Shape contract for assets/ending_epilogues.json: one long-arc flaw and regret payoff record per ending, owned as assets/ data under data/OWNERSHIP.md.",
+  "properties": {
+    "endings": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "emotional_epilogue": {
+            "type": "string"
+          },
+          "ending_id": {
+            "type": "string"
+          },
+          "flaw_regret_payoff": {
+            "additionalProperties": false,
+            "properties": {
+              "epilogue_cost_line": {
+                "type": "string"
+              },
+              "grief_debt_ref": {
+                "type": "string"
+              },
+              "primary_flaw": {
+                "type": "string"
+              },
+              "protagonist_state_ref": {
+                "type": "string"
+              },
+              "regret_band_bps": {
+                "type": "string"
+              },
+              "regret_trigger": {
+                "type": "string"
+              },
+              "reparable": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "epilogue_cost_line",
+              "grief_debt_ref",
+              "primary_flaw",
+              "protagonist_state_ref",
+              "regret_band_bps",
+              "regret_trigger",
+              "reparable"
+            ],
+            "type": "object"
+          },
+          "predicate_signature": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "emotional_epilogue",
+          "ending_id",
+          "flaw_regret_payoff",
+          "predicate_signature",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "schema_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "endings",
+    "schema_note"
+  ],
+  "type": "object",
+  "x-completeness": {
+    "status": "open_enumerable",
+    "basis": "The schema closes the key set of the standing rows (additionalProperties false); the row set stands open to admitted additions under docs/schema-evolution.md, and the file's own schema_note records its content as partial and implemented_unverified."
+  }
+}

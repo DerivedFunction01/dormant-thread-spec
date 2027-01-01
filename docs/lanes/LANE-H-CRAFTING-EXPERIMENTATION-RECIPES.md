@@ -930,3 +930,51 @@ Cross-references: `GEAR-HUMAN-01` (host items), `CAST-HUMAN-01` (human biologica
 | `DERATED_DRIFT` | Reduced output, slight timing jitter | Partial hotspot along chipped groove | Light trace dress and ink touch-up |
 | `BURNOUT_SCORCHED` | Active feed locked out; passive routes at reduced margin | Elevated back-heat or recoil spike | Full groove grind and crystal swap |
 | `SCRAPPED_RE_ETCH` | Inert; zero nominal `ARC_DELIVERY` or `WARD_SCATTER` | Discontinuous path, fault-arc risk | Complete strip, re-etch, and bench proof |
+
+## BOTW-NEW-08: Companion Ration/Elixir Buff Stacking, Overwrite Precedence and Rest-Tick Decay (Multiplying 4-Axis Matrix)
+
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Cross-references: `GEAR-HUMAN-01` (`LANE-F` loadout baselines), `LANE-C` economy supply reserves, `assets/coverage/economy.json`.
+Scope guard: Human companion consumables and downtime rations/elixirs only (Act 2+ sapient companions; zero unmanned Prime Body biological digestion). Zero runtime LLM APIs; pre-code spec only.
+
+### Orthogonal Axes and Exact Member Enums (4 x 4 x 4 x 4 = 256 States)
+
+- `buff_channel`: `THERMAL_INSULATION`, `STAMINA_RECOVERY`, `STEALTH_QUIET`, `RESIST_TOXIN`
+- `input_quality_band`: `CRUDE_FIELD_MIX`, `STANDARD_RECIPE`, `REFINED_PURIFIED`, `SPOILED_RISK`
+- `stacking_policy`: `HIGHEST_TIER_WINS`, `EXTEND_DURATION_CAP`, `LATEST_OVERWRITE`, `MUTUALLY_EXCLUSIVE`
+- `time_passage_mode`: `REALTIME_ACTIVE`, `SHORT_REST_CAMP`, `FULL_SLEEP_DAWN`, `FAST_TRAVEL_JUMP`
+
+### Canonical Quality Scaling & Buff Precedence Table
+
+| `buff_channel` | `CRUDE_FIELD_MIX` (0.65x) | `STANDARD_RECIPE` (1.00x) | `REFINED_PURIFIED` (1.35x) | `SPOILED_RISK` (hazard) | Default `stacking_policy` |
+| --- | --- | --- | --- | --- | --- |
+| `THERMAL_INSULATION` | Tier 1 (+3 C margin, 900 s) | Tier 2 (+6 C margin, 1,800 s) | Tier 3 (+9 C margin, 2,700 s) | Tier 0 (no bonus; mild chill penalty) | `MUTUALLY_EXCLUSIVE` |
+| `STAMINA_RECOVERY` | Tier 1 (+10% regen, 600 s) | Tier 2 (+20% regen, 1,200 s) | Tier 3 (+30% regen, 1,800 s) | Tier 0 (-10% regen; nausea flag) | `HIGHEST_TIER_WINS` |
+| `STEALTH_QUIET` | Tier 1 (-2 dB footstep, 600 s) | Tier 2 (-4 dB footstep, 1,200 s) | Tier 3 (-6 dB footstep, 1,800 s) | Tier 0 (+2 dB cough alert risk) | `EXTEND_DURATION_CAP` |
+| `RESIST_TOXIN` | Tier 1 (+15% filter, 900 s) | Tier 2 (+30% filter, 1,800 s) | Tier 3 (+45% filter, 2,700 s) | Tier 0 (+10% toxin tick risk) | `LATEST_OVERWRITE` |
+
+### Stacking Policy Semantics (Anti-Collapse Rule)
+
+- `HIGHEST_TIER_WINS`: Overlapping buff in the same `buff_channel` retains the strictly higher tier magnitude; on tie, keeps the longer remaining duration. Zero additive or multiplicative stacking beyond a single active slot.
+- `EXTEND_DURATION_CAP`: Overlapping buff of equal or lower tier adds its remaining duration up to a hard cap of `3,600 s` (1.0 hr), never unbounded infinity.
+- `LATEST_OVERWRITE`: Newly consumed elixir replaces the prior entry in that channel deterministically (including replacing a higher tier if the player deliberately swaps formulas).
+- `MUTUALLY_EXCLUSIVE`: A channel group holds at most 1 active buff at a time; attempting to apply a second concurrent buff replaces or rejects according to the channel lock.
+
+### Proportional Rest-Tick and Fast-Travel Decay
+
+- `remaining_s_after = max(0, remaining_s_before - elapsed_ticks_seconds)` across all 4 `time_passage_mode` regimes:
+  - `REALTIME_ACTIVE`: deducts exact wall-sim elapsed seconds per base tick (`10 ms/tick`).
+  - `SHORT_REST_CAMP`: deducts `1,800 s` (30 min camp pause); expires Tier 1/2 short buffs deterministically.
+  - `FULL_SLEEP_DAWN`: deducts `21,600 s` (6.0 hr macro world tick slot); expires all standard consumables cleanly.
+  - `FAST_TRAVEL_JUMP`: deducts exact route travel duration in seconds (zero timer freeze exploit; buffs shorter than route duration arrive expired).
+
+### Illegal-Combo Guardrails
+
+- `SPOILED_RISK` cannot output `REFINED_PURIFIED` maximum tier bonus without passing an explicit decontamination recipe step first.
+- `MUTUALLY_EXCLUSIVE` channels cannot hold two active simultaneous buffs in companion state.
+- `FAST_TRAVEL_JUMP` cannot preserve `remaining_s_after == remaining_s_before` when route duration is strictly positive.
+
+### Verification Checks (Pre-Code Spec Contract)
+
+- Stacking test: consuming two `STAMINA_RECOVERY` elixirs obeys `HIGHEST_TIER_WINS` (no unbounded stacking) and `STEALTH_QUIET` obeys `EXTEND_DURATION_CAP` (`<= 3,600 s`).
+- Decay test: `FAST_TRAVEL_JUMP` with elapsed duration exceeding `remaining_s_before` transitions buff state cleanly to expired (`remaining_s_after == 0`).

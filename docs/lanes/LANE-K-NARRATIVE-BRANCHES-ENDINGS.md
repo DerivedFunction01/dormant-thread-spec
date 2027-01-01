@@ -2973,3 +2973,45 @@ Cross-references: `MANA-ECON-01` (`LANE-C` supply reserves), `GEAR-HUMAN-01` (`L
 - `DEPLETED_NO_CHALK_OR_WATER` cannot resolve `SKIRMISH_COMPUTED` at full combat efficiency.
 - Zero sapient envoys or named human mortality events may fire during Act 1.
 - Headcount and stock conservation: per off-screen tick, `headcount_after = headcount_before - casualties - retreats`, and chalk/crystal stock decrements match `MANA-ECON-01` supply draw.
+
+## REZERO-NEW-01: Rollback Knowledge Asymmetry and NPC Memory Contradiction (Multiplying 4-Axis Matrix)
+
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Cross-references: `LANE-K` Sec 33.1 (`DT-SRX32-02` epistemic provenance tags `DIRECT_SENSOR` / `PEER_ASSERTED` / `PRUNED_DIGEST`), `assets/epistemic_conflicts_ledger.json`, `docs/narrative_bible/OPENING-MATRIX-WINNING-CANDIDATES.md`.
+Scope guard: Act 2+ sapient NPC suspicion and epistemic mismatch rules only; Act 1 remains strictly zero sapient direct contact. Zero runtime LLM APIs; pre-code spec only.
+
+### Orthogonal Axes and Exact Member Enums (4 x 4 x 4 x 4 = 256 States)
+
+- `loop_memory_holder`: `BOT_ONLY`, `PREDECESSOR_BLACKBOX`, `WITNESS_INFERENCE`, `RESIDUAL_ECHO_ANOMALY`
+- `foresight_display_mode`: `UNSUPPORTED_WARNING`, `TIMELY_INTERCEPTION`, `EXACT_NAME_OR_SECRET_LEAK`, `PRE_EMPTIVE_DETOUR`
+- `corroboration_state`: `ZERO_PROOF`, `PARTIAL_PHYSICAL_TRACE`, `CORROBORATED_BEFORE_EVENT`, `POST_HOC_VINDICATION`
+- `npc_interpretation`: `LUCKY_SCOUT`, `INSIDER_INFORMANT`, `SUSPICIOUS_SPY`, `TABOO_OMEN`
+
+### Canonical State-Transition & Anti-Collapse Matrix (Representative Distinct Vectors)
+
+| Vector (`loop_memory_holder`, `foresight_display_mode`, `corroboration_state`) | Resulting `npc_interpretation` | Dialogue Branch & Ledger Flag Delta | Suspicion / Trust Delta |
+| --- | --- | --- | --- |
+| (`BOT_ONLY`, `PRE_EMPTIVE_DETOUR`, `PARTIAL_PHYSICAL_TRACE`) | `LUCKY_SCOUT` | `DLG_REZERO_SCOUT_CAUTION`: logs `npc_epistemic_note = trace_assisted_read`, asks bot to point out physical sign | `suspicion +0.05`, `trust +0.10` |
+| (`PREDECESSOR_BLACKBOX`, `TIMELY_INTERCEPTION`, `CORROBORATED_BEFORE_EVENT`) | `INSIDER_INFORMANT` | `DLG_REZERO_BLACKBOX_CREDIT`: verifies timestamped predecessor checksum (`DIRECT_SENSOR`), sets `corroboration_verified = true` | `suspicion +0.15`, `trust +0.25` |
+| (`BOT_ONLY`, `EXACT_NAME_OR_SECRET_LEAK`, `ZERO_PROOF`) | `SUSPICIOUS_SPY` | `DLG_REZERO_SPY_INTERROGATION`: refuses passive acceptance, sets `watch_alert_spy = true`, gates council trust until proof offered | `suspicion +0.60`, `trust -0.35` |
+| (`RESIDUAL_ECHO_ANOMALY`, `EXACT_NAME_OR_SECRET_LEAK`, `ZERO_PROOF`) | `TABOO_OMEN` | `DLG_REZERO_OMEN_QUARANTINE`: invokes local taboo protocol, sets `taboo_omen_flag = true`, notifies town elders/watch | `suspicion +0.45`, `trust -0.25` |
+| (`WITNESS_INFERENCE`, `UNSUPPORTED_WARNING`, `POST_HOC_VINDICATION`) | `LUCKY_SCOUT` | `DLG_REZERO_VIND_UNSUPPORTED`: asymmetric recovery (credits outcome but flags unexplained timing for future scrutiny) | `suspicion +0.10`, `trust +0.15` |
+| (`BOT_ONLY`, `PRE_EMPTIVE_DETOUR`, `POST_HOC_VINDICATION`) | `INSIDER_INFORMANT` | `DLG_REZERO_VIND_DETOUR`: stronger recovery than `UNSUPPORTED_WARNING`, sets `prior_detour_vindicated = true` | `suspicion -0.05`, `trust +0.30` |
+
+### Replay Divergence (Anti-Shallow Gate)
+
+- Under Loop 1 (`loop_index == 1`), identical hazard beats default to `UNSUPPORTED_WARNING` or physical discovery without unexplained exact-name recall; NPCs emit baseline cautious dialogue (`epistemic_loop_tag = LOOP1_BASELINE`).
+- Under Loop N (`loop_index >= 2`) when the protagonist bot uses retained failed-loop knowledge (`BOT_ONLY`) without presenting a matching physical trace, identical warning beats switch to `EXACT_NAME_OR_SECRET_LEAK` or `PRE_EMPTIVE_DETOUR` (`epistemic_loop_tag = LOOPN_ASYMMETRIC`), forcing distinct suspicion deltas and ledger flags (`watch_alert_spy` or `taboo_omen_flag`).
+- `ZERO_PROOF` leak accusations route cleanly to `SUSPICIOUS_SPY` or `TABOO_OMEN` with concrete interrogation/quarantine consequences, never collapsing into passive `LUCKY_SCOUT` acceptance.
+
+### Illegal-Combo Guardrails
+
+- `BOT_ONLY` cannot emit `CORROBORATED_BEFORE_EVENT` without an external physical clue or witness artifact (`external_evidence_flag == true`).
+- `ZERO_PROOF` cannot resolve directly to `LUCKY_SCOUT` when `foresight_display_mode == EXACT_NAME_OR_SECRET_LEAK`.
+- `WITNESS_INFERENCE` cannot assert exact failed-loop timestamps without a `RESIDUAL_ECHO_ANOMALY` or `PREDECESSOR_BLACKBOX` log anchor (`DIRECT_SENSOR` / `PRUNED_DIGEST`).
+- Zero sapient `npc_interpretation` transitions may execute during Act 1 slices (`act_2_boundary_crossed == false`).
+
+### Verification Checks (Pre-Code Spec Contract)
+
+- Illegal-combo check: reject any state vector pairing `BOT_ONLY` + `CORROBORATED_BEFORE_EVENT` when `external_evidence_flag == false`.
+- Suspicion check: assert `EXACT_NAME_OR_SECRET_LEAK` + `ZERO_PROOF` produces strictly positive suspicion delta above baseline (`+0.45` to `+0.60`) and sets `watch_alert_spy` or `taboo_omen_flag`.

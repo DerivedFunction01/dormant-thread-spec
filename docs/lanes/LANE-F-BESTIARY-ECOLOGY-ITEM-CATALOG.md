@@ -1610,3 +1610,49 @@ For `flanking_sensor_assist`, let base bearing error be `sigma_base` (degrees) a
 - `NO_SUBAGENT_ASSIST`: flanking hit bonus `0.00` (error `1.00 * sigma_base`).
 - `ONE_SUBT_SNAKE_OR_UAV`: flanking hit bonus `0.08` (error `max(sigma_floor, 0.55 * sigma_base)`).
 - `MULTI_AGENT_TRIANGULATION`: flanking hit bonus `0.15` capped hard at `0.15` (error `max(sigma_floor, 0.30 * sigma_base)`).
+
+## FRIR-NEW-03: Sentimental Keepsakes and Non-Functional Heirloom Item Class (Multiplying 4-Axis Matrix)
+
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Cross-references: `GEAR-HUMAN-01` (item catalog mass/loadout baselines above), `LANE-H` crafting/salvage rules, `assets/protagonist.json`.
+Scope guard: Non-combat heirloom item schema extension only (zero combat DPS fields required on `ZERO_STAT_VALUE` items; zero unmanned Prime Body payload limit bypass). Zero runtime LLM APIs; pre-code spec only.
+
+### Orthogonal Axes and Exact Member Enums (4 x 4 x 4 x 4 = 256 States)
+
+- `keepsake_origin`: `DEPARTED_COMPANION`, `CHILDHOOD_VILLAGE`, `FAILED_EXPEDITION`, `MUNDANE_PROMISE_TOKEN`
+- `functional_utility`: `ZERO_STAT_VALUE`, `COSMETIC_INSPECT_ONLY`, `MINOR_SENTIMENT_BUFF`, `UNLOCK_DIALOGUE_KEY`
+- `pruning_anchor`: `NEVER_AUTO_SCRAP`, `MEMORY_PRUNE_PROTECTED`, `EXPLICIT_CONSENT_DROP`, `HEIRLOOM_PASSDOWN`
+- `preservation_condition`: `INTACT_KEPT`, `WEATHER_WORN`, `REPAIRED_PATCHWORK`, `LOST_UNRECOVERABLE`
+
+### Canonical Heirloom Item Schema Extension (Distinct from Commodity Scrap)
+
+Required fields on every heirloom item record (omitting combat DPS / armor / durability-grind fields):
+- `item_class`: `"HEIRLOOM_KEEPSAKE"` (semantically distinct from `"SALVAGE_COMMODITY"` and `"UTILITY_GEAR"`).
+- `keepsake_origin`: enum member identifying narrative provenance.
+- `functional_utility`: enum member gating whether the item yields inspect text, minor downtime sentiment comfort, or late-game callback dialogue.
+- `pruning_anchor`: enum member governing automated salvage, encumbrance cleanup, and memory-pruning protection.
+- `preservation_condition`: enum member tracking physical state and inspect text parity.
+- `mass_kg`: bounded non-combat token mass (typically `0.01` to `0.25 kg`), still accounted honestly inside carrier payload limits without flattening into scrap weight.
+
+### Protection & Cross-Effect Matrix (Anti-Collapse Rule)
+
+| `pruning_anchor` | Auto-Scrap Routine Behavior | Memory-Prune Routine Behavior | Encumbrance Drop Rule |
+| --- | --- | --- | --- |
+| `NEVER_AUTO_SCRAP` | Hard skip; emits `PROTECTED_HEIRLOOM_SKIP` | Eligible for checksum compression unless flagged | Warns player explicitly; never silently dropped |
+| `MEMORY_PRUNE_PROTECTED` | Hard skip; emits `PROTECTED_HEIRLOOM_SKIP` | Hard skip; retains full provenance callback anchor | Requires explicit double-confirm override |
+| `EXPLICIT_CONSENT_DROP` | Skipped in bulk scrap sweeps | Standard retention until dismissed | Permitted only via single-item explicit action |
+| `HEIRLOOM_PASSDOWN` | Hard skip; binds to successor NPC slot | Retains lineage anchor across generational decay | Transfers on `Act 2+` camp/memorial handoff |
+
+- Cross-effect (`DEPARTED_COMPANION` + `UNLOCK_DIALOGUE_KEY`): unlocks quiet callback exchanges in late-game settlements (`TOWN-02`, `TOWN-04`, memorial cairns) provided `preservation_condition != LOST_UNRECOVERABLE`.
+- Cross-effect (`MINOR_SENTIMENT_BUFF`): grants non-combat camp morale / downtime recovery flavor only (zero combat stat inflation).
+
+### Illegal-Combo Guardrails
+
+- `ZERO_STAT_VALUE` cannot be converted into high-yield industrial salvage components.
+- `LOST_UNRECOVERABLE` cannot emit `INTACT_KEPT` inspection text (inspect output must reflect loss/absence).
+- Bulk auto-scrap and automated encumbrance cleanup cannot liquidate or silently discard any item marked `NEVER_AUTO_SCRAP` or `MEMORY_PRUNE_PROTECTED`.
+
+### Verification Checks (Pre-Code Spec Contract)
+
+- Protection test: automated salvage/scrap sweep skips `MEMORY_PRUNE_PROTECTED` and `NEVER_AUTO_SCRAP` keepsakes cleanly.
+- Schema check: `ZERO_STAT_VALUE` heirloom records validate with zero required combat DPS fields.

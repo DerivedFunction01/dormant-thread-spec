@@ -1588,3 +1588,44 @@ Cross-references: `REZERO-NEW-01`, `REZERO-NEW-05` (betrayal stressors), `LANE-B
 | `HYPERVIGILANT_BIAS` | `-0.05` (false-positive spike) | `+1` proof step | `SOLO_STABILIZE` or `EVIDENCE_GROUNDING` |
 | `PARANOID_REJECTION` | `-0.12` (coop buffs blocked) | `+2` proof steps | `EVIDENCE_GROUNDING` or `QUIET_CO_PRESENCE` |
 | `DISSOCIATED_SHUTDOWN` | Action halt | Suspended | `IRREVERSIBLE_REPAIR_REST` -> `HYPERVIGILANT_BIAS` |
+
+## SUBN-NEW-10: Battery Cycle-Life Aging, State-of-Health (SoH) Fade and Thermal-Runaway Containment (Multiplying 4-Axis Matrix)
+
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Cross-references: `LANE-A` Section `INTAKE-13-1` (`WD_RAIL_POD_BARE_SLEEP` / `WD_RAIL_BODY_MCU`), `sim/constants.py`, `data/slices/slice_05_zero_battery_failure_recovery.json`, `MANA-ECON-01`.
+Scope guard: Pre-code hardware aging and containment specification only (zero runtime LLM APIs; preserves locked `120.0 Wh` Zone 7B entry reserve floor and `444.0 Wh` nominal usable battery envelope above floor).
+
+### Orthogonal Axes and Exact Member Enums (4 x 4 x 4 x 4 = 256 States)
+
+- `soh_band`: `NEW_95_TO_100`, `AGED_75_TO_94`, `WORN_50_TO_74`, `CRITICAL_BELOW_50`
+- `thermal_charge_regime`: `TRICKLE_COLD_SAFE`, `NOMINAL_RATE`, `FAST_CHARGE_HOT`, `OVER_TEMP_STRESS`
+- `cell_fault_state`: `HEALTHY_BALANCED`, `CELL_IMBALANCE`, `VENTING_WARNING`, `THERMAL_RUNAWAY`
+- `charger_source`: `MMRTG_FLOOR_TRICKLE`, `SOLAR_ARRAY_BANK`, `SALVAGED_GENSET`, `FIELD_MANA_RECTIFIER`
+
+### Canonical SoH Capacity Fade & Fault Escalation Table
+
+| `soh_band` | Usable Capacity Multiplier (vs. Nameplate) | Relative Internal Resistance | Thermal Stress Sensitivity | Mandatory Action |
+| --- | --- | --- | --- | --- |
+| `NEW_95_TO_100` | `0.95x` to `1.00x` | `1.00x` | Baseline | Routine cycle logging |
+| `AGED_75_TO_94` | `0.75x` to `0.94x` | `1.35x` | Moderate under `FAST_CHARGE_HOT` | Periodic cell-balance trickle |
+| `WORN_50_TO_74` | `0.50x` to `0.74x` | `1.85x` | High under `FAST_CHARGE_HOT` / `OVER_TEMP_STRESS` | Derate charge rate to `NOMINAL_RATE` or `TRICKLE_COLD_SAFE` |
+| `CRITICAL_BELOW_50` | `< 0.50x` (never `1.00x` nameplate) | `>= 2.60x` | Severe; rapid `CELL_IMBALANCE` escalation | Quarantine pack; schedule pack rebuild/replacement |
+
+### Charger Source & Fault Escalation Semantics
+
+- `MMRTG_FLOOR_TRICKLE`: conservative `19.66 W` floor trickle; supports `TRICKLE_COLD_SAFE` balancing with minimal thermal rise.
+- `SOLAR_ARRAY_BANK`: follows Day 0 damaged (`400.0 W` peak / `380.0 W` throttled daylight ceiling) or intact ROSA band; nighttime eclipse hard-gates charging OFF.
+- `SALVAGED_GENSET`: enables `FAST_CHARGE_HOT` recovery windows with elevated thermal stress; requires active cooling check.
+- `FIELD_MANA_RECTIFIER`: hybrid Act 2+ charger option (exposes host to mana-surface coupling when mounted; disabled in pure-electric Option 3 mana-inert mode).
+- Deterministic Fault Ladder: `HEALTHY_BALANCED` -> `CELL_IMBALANCE` -> `VENTING_WARNING` -> `THERMAL_RUNAWAY`. Mandatory containment isolation (disconnect contactor + vent bay purge) executes on `VENTING_WARNING` / `THERMAL_RUNAWAY` to halt propagation into adjacent habitat compartments.
+
+### Illegal-Combo Guardrails
+
+- `CRITICAL_BELOW_50` cannot deliver `100%` nameplate Wh capacity under any `charger_source`.
+- `OVER_TEMP_STRESS` paired with `WORN_50_TO_74` cannot silently guarantee zero fault progression indefinitely; each sustained cycle advances fault risk toward `CELL_IMBALANCE` and `VENTING_WARNING`.
+- `THERMAL_RUNAWAY` cannot be jumped directly from `HEALTHY_BALANCED` without passing an intermediate warning/imbalance state (`VENTING_WARNING` precedes `THERMAL_RUNAWAY` under nominal telemetry).
+
+### Verification Checks (Pre-Code Spec Contract)
+
+- Capacity check: assert `WORN_50_TO_74` delivers strictly lower usable Wh than `NEW_95_TO_100` for identical nominal pack rating.
+- Safety check: assert `VENTING_WARNING` triggers before `THERMAL_RUNAWAY` and containment isolation halts adjacent-bay propagation.

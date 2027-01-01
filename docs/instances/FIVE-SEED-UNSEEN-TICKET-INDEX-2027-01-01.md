@@ -1,7 +1,7 @@
 # Five-Seed Unseen Ticket Index (2027-01-01)
 
 Index and multiplying dimensions matrix for all 59 genuinely unseen `todo` tickets filed on top of Dormant Thread commit `1212657` (`12126570544b8277cd76d2d44e3cfdb847f48bb4`).
-Strictly excludes `SUBN-NEW-12`. Zero existing ticket states modified (`closed: 164`, `implemented_unverified: 29`, `open: 6`, `todo: 138`, total `337`).
+Strictly excludes `SUBN-NEW-12`. Zero existing ticket states modified: pre-filing base was `closed: 164`, `implemented_unverified: 29`, `open: 6`, `todo: 79`, total `278`; filing all 59 `todo` tickets lifted totals to `closed: 164`, `implemented_unverified: 29`, `open: 6`, `todo: 138`, total `337`. (Superseded as a current snapshot: live register totals stand in `ledger/STATUS.md`; at correction time 385 rows total.)
 Every ticket enforces `anti_shallow_gate: true`, orthogonal enum axes, combinatorial cross-effects, illegal-combo guardrails, anti-collapse rules, and verified `path:line` anchors against `1212657`.
 
 ## Summary Totals
@@ -103,7 +103,7 @@ Every ticket enforces `anti_shallow_gate: true`, orthogonal enum axes, combinato
 ## Hygiene Attestation
 
 - `SUBN-NEW-12`: strictly excluded and absent from `ledger/defects.jsonl`.
-- Zero duplicate ticket IDs across all 337 ledger rows.
+- Zero duplicate ticket IDs across all 337 post-filing ledger rows (278 pre-filing + 59 newly filed).
 - Zero banned separators (`U+2013`, `U+2014`, `U+00B7`, `U+2022`, triple hyphens, or pipes) in added/updated repo files.
 - Zero Drive IDs or external URLs inside repo files.
 

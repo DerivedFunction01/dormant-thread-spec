@@ -994,3 +994,43 @@ Cross-references: `REZERO-NEW-01`, `REZERO-NEW-02`, `LANE-C` (trade access locko
 | `HOME_TOWN_WARD` | Local inn/stall refusal | Ward watch alert | `PHYSICAL_ALIBI` |
 | `GUILD_WIDE_BLACKLIST` | Guild contract & market ban | Blacklist ledger entry | `TRUE_CULPRIT_EXPOSURE` |
 | `CROSS_POLITY_BOUNTY` | Inter-town travel embargo | Relay-propagated bounty | `TRUE_CULPRIT_EXPOSURE` or `PUBLIC_SACRIFICE_ACT` |
+
+## REZERO-NEW-03: Non-Disclosure and Taboo-Knowledge Silence Constraints (Multiplying 4-Axis Matrix)
+
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Cross-references: `REZERO-NEW-01` (`LANE-K` rollback knowledge asymmetry), `docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md`, `docs/narrative_bible/actor_depth_profiles.md`.
+Scope guard: Act 2+ social, legal, and institutional silence boundaries only (Act 1 remains strictly zero sapient audiences). Zero runtime LLM APIs; pre-code spec only.
+
+### Orthogonal Axes and Exact Member Enums (4 x 4 x 4 x 4 = 256 States)
+
+- `forbidden_topic`: `OFFWORLD_ORIGIN`, `FAILED_LOOP_KNOWLEDGE`, `RUNE_COLLAPSE_MECHANISM`, `PREDECESSOR_COMPLICITY`
+- `disclosure_channel`: `PLAIN_DIRECT`, `ANALOGY_CIRCUMLOCUTION`, `ANON_PHYSICAL_DROP`, `SEALED_COUNCIL_EVIDENCE`
+- `audience_threshold`: `SUPERSTITIOUS_VILLAGE`, `GUILD_CENSOR`, `ACADEMY_ORTHODOX`, `WATCH_QUARANTINE`
+- `breach_penalty`: `DISMISSAL_AS_MAD`, `SOCIAL_EXCLUSION`, `IMPOUND_AND_SILENCE`, `MOB_PANIC_LOCKDOWN`
+
+### Canonical Disclosure Risk & Breach Penalty Matrix (Anti-Collapse Rule)
+
+| `forbidden_topic` | `PLAIN_DIRECT` Breach Outcome | Indirect Channel (`ANALOGY_CIRCUMLOCUTION` / `ANON_PHYSICAL_DROP` / `SEALED_COUNCIL_EVIDENCE`) | Audience Escalation Gate |
+| --- | --- | --- | --- |
+| `OFFWORLD_ORIGIN` | `MOB_PANIC_LOCKDOWN` at `SUPERSTITIOUS_VILLAGE` (sets `ward_lockdown = true`, halts trade) | `ANALOGY_CIRCUMLOCUTION` caps risk at `DISMISSAL_AS_MAD` (preserves rumor clue without mob panic) | `WATCH_QUARANTINE` escalates to `IMPOUND_AND_SILENCE` |
+| `FAILED_LOOP_KNOWLEDGE` | `DISMISSAL_AS_MAD` or `SOCIAL_EXCLUSION` depending on `REZERO-NEW-01` suspicion band | `ANON_PHYSICAL_DROP` avoids personal dismissal unless forensic trace links back to bot | `ACADEMY_ORTHODOX` logs heresy/anomaly watch flag |
+| `RUNE_COLLAPSE_MECHANISM` | `IMPOUND_AND_SILENCE` at `GUILD_CENSOR` and `ACADEMY_ORTHODOX` (confiscates notes/slates) | `SEALED_COUNCIL_EVIDENCE` requires guild/council intermediary; imposes audit cost | `GUILD_CENSOR` freezes workshop charter until review |
+| `PREDECESSOR_COMPLICITY` | `IMPOUND_AND_SILENCE` under `GUILD_CENSOR` unless externally corroborated | `SEALED_COUNCIL_EVIDENCE` enables formal dossier filing with reversible witness risk | `WATCH_QUARANTINE` seals site access (`site_sealed = true`) |
+
+### Channel-to-Audience Routing & Indirect Progression Cost
+
+- `PLAIN_DIRECT`: fastest information transfer, highest breach risk; unconditionally triggers concrete state transitions (`ward_lockdown = true`, `slate_impounded = true`, `social_excluded = true`, or `dismissed_as_mad = true`), never flavor text only.
+- `ANALOGY_CIRCUMLOCUTION`: bypasses immediate taboo lockdown while imposing comprehension delay (`trust_steps +1` to decode) and capping penalty at `DISMISSAL_AS_MAD` for low-tier audiences.
+- `ANON_PHYSICAL_DROP`: transfers corroborating physical clues without direct speaker exposure unless a forensic trace links the drop back to the bot (`sender_trace_linked == true`).
+- `SEALED_COUNCIL_EVIDENCE`: routes high-stakes topics (`RUNE_COLLAPSE_MECHANISM`, `PREDECESSOR_COMPLICITY`) through formal institutional custody (`GUILD_CENSOR`, `ACADEMY_ORTHODOX`, `WATCH_QUARANTINE`), never directly to `SUPERSTITIOUS_VILLAGE`.
+
+### Illegal-Combo Guardrails
+
+- `ANON_PHYSICAL_DROP` cannot trigger direct personal `DISMISSAL_AS_MAD` unless `sender_trace_linked == true`.
+- `SEALED_COUNCIL_EVIDENCE` cannot address `SUPERSTITIOUS_VILLAGE` directly without an institutional intermediary.
+- Unrestricted Act 1/2 `OFFWORLD_ORIGIN` confession via `PLAIN_DIRECT` cannot complete with zero penalty state transition.
+
+### Verification Checks (Pre-Code Spec Contract)
+
+- Penalty check: assert `PLAIN_DIRECT` breach of `OFFWORLD_ORIGIN` at `SUPERSTITIOUS_VILLAGE` transitions state to `MOB_PANIC_LOCKDOWN` (`ward_lockdown = true`).
+- Audience gate check: assert `SEALED_COUNCIL_EVIDENCE` requires a council/guild/academy/watch audience tier and rejects direct `SUPERSTITIOUS_VILLAGE` targeting.

@@ -2,7 +2,7 @@
 
 Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Schedule status is not repo content and stands in no inventory: its single home is the harness's own task surface.
 
-Input fingerprint: 37c49ac23845718faf8785e00fe876b0d227a9fb1ffca6daf8d332851f968f05
+Input fingerprint: 1d697de2c8690ae195ea13a372e80f1a9f9be8d0034357b4e9c5329f0a9e3a58
 
 ## Role Cadences
 

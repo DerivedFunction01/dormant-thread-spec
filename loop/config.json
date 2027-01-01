@@ -108,6 +108,13 @@
     "unextracted_bound": 2
   },
   "discovery_cadence": "every_6_rounds",
+  "reconciliation": {
+    "cadence": "every_6_rounds_and_on_every_sync",
+    "owner": "manager",
+    "register": "loop/derived-values.json",
+    "tool": "tools/reconciliation.py",
+    "adr": "docs/decisions/ADR-024-reconciliation-instance.md"
+  },
   "dimension_challenge_cadences": {
     "first_contact": "on_addition_or_every_12_rounds",
     "zones": "on_addition_or_every_24_rounds",

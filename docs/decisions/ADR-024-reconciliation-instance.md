@@ -1,0 +1,20 @@
+# ADR-024: The loop carries its own reconciliation act
+
+## Basis
+
+- Drift in this programme has recurred on the same classes of derived value: hashes carried in the core payload against the task files they name, ledger counts carried at a stale basis, generated surfaces standing unregenerated past the landings that changed their inputs, prose tallies restating counts their owning data files had moved past, and pointer copies standing in pinned form after ADR-012 ruled the dynamic form. Each instance was found by a reader noticing, and cured by hand.
+- The values at risk were nowhere enumerated. The generation register names the generated surfaces and their drift checks, and the gate's rows recompute some of the values, but no single register named every derived value the programme carries, its source of truth, and the surfaces that carry copies, across the repo, the payload, the Drive documents, and the bundle exchange.
+- The first run of the pass this record adopts convicted standing drift the gate reads clean: the schedule inventory unregenerated since the skill carriage landing changed its inputs, the tasks index and the Gemini export unregenerated across several task-body landings, one stale instance derived view, and two prose tallies in the narrative bible README that its own section heading forbids restating.
+
+## Decision
+
+- The derived-value register stands at `loop/derived-values.json`, owned by the Manager and admitted to the register table in `docs/organization.md` in this same act. Each entry names the value, its kind, its single source of truth, every surface that carries a copy, and how the value is recomputed. The register's home is `loop/` because the loop's machine-read registers stand there with their machinery (the config, the round ledger), and the register's consumer is a tool, not a reader of prose.
+- The recompute pass stands at `tools/reconciliation.py`, registered in `tools/manifest.json`. It re-derives each registered value from its source of truth and convicts drift per value; a stored value is never evidence. Payload copies are declared inputs: an absent input is reported absent, never as a pass. The pass also runs the duplication census over the standing surfaces, reporting duplicated standing values and repeated standing text of the classes the register names, each with its surfaces; a duplication on a surface no register entry names is a census conviction.
+- The trigger stands in three places, so no single surface carries it alone: `loop/config.json` declares the cadence (every 6 rounds and on every sync) in its reconciliation block; the Manager's task body carries the act as its Step 5, the Manager being chair and single integrator, the role that already reconciles landed records and owns the ledger and the register; and `tasks/SHARED-CONTRACT.md` names the pass as part of every sync in both directions, so a sync that skips it is incomplete on its face.
+- Convictions divide by cure, not by severity: a conviction whose cure is mechanical is cured in the act (regeneration through the owning tool, restatement from the source); a conviction whose cure is a ruling is recorded as a ledger ticket in the same act. Payload-carried values are restated from the tree at every sync, so a conviction on a payload copy between syncs is the standing state the next sync cures, and the pass's stale-basis conviction on the payload's ledger counts is the mechanism naming that state, not a defect of the payload's form.
+
+## Consequences
+
+- Reconciliation stops depending on a reader noticing: the pass fires on its declared cadence and on every sync, and its register is the enumeration a challenger audits against.
+- A new derived value enters the programme by entering the register; a value carried on a surface and absent from the register is what the census convicts.
+- The generic form of this act is the spec seat's to design; this record is the programme's instance of it, and the instance's surfaces are the four declared in the register: the repo, the core payload, the Drive documents, and the bundle exchange.

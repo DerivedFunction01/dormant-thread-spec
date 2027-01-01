@@ -87,6 +87,14 @@
       "name": "tasks index builder",
       "status": "implemented",
       "version": "1.0.0"
+    },
+    {
+      "command": "python3 tools/reconciliation.py",
+      "home": "tools/reconciliation.py",
+      "name": "reconciliation pass",
+      "note": "Re-derives every value registered in loop/derived-values.json from its source of truth and convicts drift, and runs the duplication census over the standing surfaces (ADR-024). Payload copies are declared inputs through --payload-dir; an absent input is reported absent, never as a pass. Fires on the cadence declared in loop/config.json and on every sync under tasks/SHARED-CONTRACT.md.",
+      "status": "implemented",
+      "version": "1.0.0"
     }
   ]
 }

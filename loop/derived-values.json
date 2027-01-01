@@ -1,0 +1,255 @@
+{
+  "adr": "docs/decisions/ADR-024-reconciliation-instance.md",
+  "census_scope": {
+    "excluded": [
+      "archive/ (retired records under ADR-018)",
+      "ledger/ (the defect ledger and its verification records are record surfaces: rows quote values as evidence, they do not carry standing copies)",
+      "ledger/verification/ (dated evidence records)",
+      "docs/instances/ dated ticket index documents (dated evidence)",
+      "exports/, ledger/STATUS.md, loop/schedule_inventory.md (generated surfaces; their drift is a recompute matter, not a census matter)",
+      "this register and the pass itself"
+    ],
+    "standing_surfaces_only": true
+  },
+  "entries": [
+    {
+      "carried_on": [
+        "ledger/STATUS.md (Total rows, By state, By finding class)"
+      ],
+      "id": "DV-01",
+      "kind": "derived",
+      "recompute": "Parse every record of ledger/defects.jsonl, count total, by state, and by finding class, and compare against the STATUS face.",
+      "source_of_truth": "ledger/defects.jsonl, counted by the same rule the ledger tool's tally verb applies (every record; state, falling back to status)",
+      "value": "Ledger tally: total record count and counts by state and by finding class"
+    },
+    {
+      "carried_on": [
+        "ledger/STATUS.md (Configuration fingerprint line)"
+      ],
+      "id": "DV-02",
+      "kind": "derived",
+      "recompute": "SHA-256 of the raw bytes of ledger/defects.jsonl, compared against the stamped fingerprint.",
+      "source_of_truth": "ledger/defects.jsonl raw bytes; the status fingerprint is the SHA-256 of those bytes, as the ledger tool computes it for the status surface",
+      "value": "Ledger configuration fingerprint stamped on the generated status surface"
+    },
+    {
+      "carried_on": [
+        "core payload: roles/builder_arbitrator/scaling_formula/last_evaluation (N_* fields)"
+      ],
+      "id": "DV-03",
+      "kind": "derived",
+      "recompute": "Tally the ledger at the named basis commit and compare the four counts; a basis that differs from the current tree head is convicted separately as a stale basis, cured by the restatement that rides every sync.",
+      "source_of_truth": "ledger/defects.jsonl at the commit the payload names (roles/builder_arbitrator/scaling_formula/last_evaluation.repo_commit in the payload)",
+      "value": "Ledger counts carried in the core payload (the arbitrator evaluation's N_closed, N_implemented_unverified, N_open, N_todo)"
+    },
+    {
+      "carried_on": [
+        "loop/schedule_inventory.md (per-role wake lines, the total and review share line, the analysis corpus count line)"
+      ],
+      "id": "DV-04",
+      "kind": "derived",
+      "recompute": "Convert each declared cadence to wakes per hour (every_30m is 2, every_1h is 1, every_2h is 0.5), sum over the roles that declare a cadence, split by layer, take the review share as a percentage at one decimal, and count the corpus manifest entries; compare against the inventory face.",
+      "source_of_truth": "loop/config.json (roles cadence and layer declarations; analysis_corpus_manifest)",
+      "value": "Schedule figures: total declared wakes per hour, review-layer wakes per hour, review share, analysis corpus count"
+    },
+    {
+      "carried_on": [
+        "loop/schedule_inventory.md (Input fingerprint line)"
+      ],
+      "id": "DV-05",
+      "kind": "derived",
+      "recompute": "SHA-256 over the config bytes, the declared separator, and the sorted skill directory paths, compared against the stamped fingerprint.",
+      "source_of_truth": "loop/config.json raw bytes and the grouped skills/ tree's SKILL.md paths, combined as tools/schedule_inventory.py compute_input_fingerprint combines them",
+      "value": "Schedule inventory input fingerprint"
+    },
+    {
+      "carried_on": [
+        "exports/tasks-index.json (per-task sha256)",
+        "bindings/gemini/export.json (per-schedule body)"
+      ],
+      "id": "DV-06",
+      "kind": "derived",
+      "recompute": "Recompute each task's body hash through the builder's own derivation and compare against the index entries; hash each export body and compare against the same derivation.",
+      "source_of_truth": "tasks/*/TASK.md, parsed and hashed as tools/tasks_index.py derives them",
+      "value": "Per-task body hashes in the generated tasks index and the Gemini export"
+    },
+    {
+      "carried_on": [
+        "core payload: roles/manager/task_md_sha256",
+        "core payload: roles/narrative/task_md_sha256",
+        "core payload: roles/playthrough/task_md_sha256",
+        "core payload: roles/sim_harness/task_md_sha256",
+        "core payload: roles/systems/task_md_sha256",
+        "core payload: roles/verifier/task_md_sha256",
+        "core payload: roles/world_merger/task_md_sha256"
+      ],
+      "id": "DV-07",
+      "kind": "derived",
+      "recompute": "SHA-256 of the raw bytes of each role's TASK.md, compared against the payload copy for that role.",
+      "source_of_truth": "tasks/<folder>/TASK.md raw bytes, one per core role",
+      "value": "Task file hashes carried in the core payload (task_md_sha256 for the seven core roles)"
+    },
+    {
+      "carried_on": [
+        "core payload: shared/shared_contract_sha256",
+        "core payload: roles/*/shared_contract_sha256 (one copy per role)",
+        "payload manifest: shared_contract_sha256"
+      ],
+      "id": "DV-08",
+      "kind": "derived",
+      "recompute": "SHA-256 of the raw bytes of tasks/SHARED-CONTRACT.md, compared against every carried copy.",
+      "source_of_truth": "tasks/SHARED-CONTRACT.md raw bytes",
+      "value": "Shared contract hash (shared_contract_sha256)"
+    },
+    {
+      "carried_on": [
+        "core payload: shared/code_enforcement_spec_sha256",
+        "payload manifest: code_enforcement_spec_sha256"
+      ],
+      "id": "DV-09",
+      "kind": "derived",
+      "recompute": "SHA-256 of the raw bytes of docs/specs/CODE-ENFORCEMENT-SPEC.md, compared against both copies.",
+      "source_of_truth": "docs/specs/CODE-ENFORCEMENT-SPEC.md raw bytes",
+      "value": "Code enforcement spec hash (code_enforcement_spec_sha256)"
+    },
+    {
+      "carried_on": [
+        "payload manifest: payloads[project = Dormant Thread] file_sha256",
+        "payload manifest: payloads[project = Dormant Thread] size_bytes"
+      ],
+      "id": "DV-10",
+      "kind": "derived",
+      "recompute": "SHA-256 and byte size of the local payload file, compared against the manifest entry.",
+      "source_of_truth": "the local core payload file's bytes (the payload copy declared as an input to the pass)",
+      "value": "Payload manifest entry for the core payload: file hash and size"
+    },
+    {
+      "carried_on": [
+        "payload manifest: payloads[project = Dormant Thread] role_hashes",
+        "payload manifest: payloads[project = Dormant Thread] role_prompt_sha256"
+      ],
+      "id": "DV-11",
+      "kind": "derived",
+      "recompute": "The two manifest maps must agree with each other and with the payload's per-role prompt_sha256 values, role by role.",
+      "source_of_truth": "core payload: roles/*/prompt_sha256, one per role",
+      "value": "Per-role prompt hashes carried in the payload manifest (role_hashes and role_prompt_sha256)"
+    },
+    {
+      "carried_on": [
+        "core payload: roles/meta_audit/benchmark_seeds (id form)",
+        "core payload: roles/meta_audit/required_seed_ids (id form)",
+        "core payload: shared/meta_audit_contract/required_benchmark_seeds (work-title form)",
+        "tasks/meta-audit/TASK.md (work-title form)",
+        "docs/narrative_bible/README.md flagship provenance line (id form)",
+        "docs/instances/adversarial_challenger.json (id form)"
+      ],
+      "id": "DV-12",
+      "kind": "declared",
+      "recompute": "Id-form copies must be set-equal, and every roster id must exist in assets/seeds.json. Title-form copies are reported by the census. The roster's composition is the declared selection: this pass convicts disagreement between copies and membership failures, never the composition itself, which changes only on the owner's ruling.",
+      "source_of_truth": "the owner's standing benchmark selection; membership is read against assets/seeds.json, the seed register",
+      "value": "Benchmark seed roster (the four benchmark seed ids)"
+    },
+    {
+      "carried_on": [
+        "graph/storyline.json counts field",
+        "exports/storyline/index.json counts",
+        "docs/narrative_bible/README.md prose tally"
+      ],
+      "id": "DV-13",
+      "kind": "derived",
+      "recompute": "Count the three arrays and compare against every carried copy, including the prose tally.",
+      "source_of_truth": "graph/storyline.json (the nodes, edges, and flags arrays)",
+      "value": "Storyline graph tallies: node, edge, and flag counts"
+    },
+    {
+      "carried_on": [
+        "docs/narrative_bible/README.md prose (zone spine count, route count)"
+      ],
+      "id": "DV-14",
+      "kind": "derived",
+      "recompute": "Count the records in each file and compare against the prose carriers.",
+      "source_of_truth": "assets/zones.jsonl and assets/routes.jsonl record counts",
+      "value": "Spatial tallies: zone and route record counts"
+    },
+    {
+      "carried_on": [
+        "tests/regression_cases_offline.json (slice_sha256 per case)",
+        "docs/instances/regression_cases.json (slice_sha256 per case)"
+      ],
+      "id": "DV-15",
+      "kind": "derived",
+      "recompute": "SHA-256 of the raw bytes of the slice file each case names, compared against the case's pin. Gate row L-35 recomputes the same values as its standing leg; this pass recomputes independently so the payload and sync faces are covered by the same act.",
+      "source_of_truth": "data/slices/*.json raw bytes, one per pinned case",
+      "value": "Slice pins (slice_sha256 in the regression case files)"
+    },
+    {
+      "carried_on": [
+        "core payload: shared/latest_checkpoint/pointer_name",
+        "core payload: shared/active_bundle_promotion_policy/active_bundle_filename",
+        "core payload: shared/canonical_prevention_checks/active_bundle_filename",
+        "core payload: shared/evaluation_contract/base_commit",
+        "payload manifest: payloads[project = Dormant Thread] base_commit",
+        "payload manifest: active_bundle",
+        "payload manifest: base_commit (top level)"
+      ],
+      "id": "DV-16",
+      "kind": "derived",
+      "recompute": "Every pointer field must carry the dynamic form (the dynamic: prefix); a pinned bundle filename or commit SHA in any pointer field is convicted. Provenance stamps (for example the payload's reconciled_at_commit) are declared provenance, not pointers, and stand outside this entry.",
+      "source_of_truth": "the dynamic-resolution rule (ADR-012, stated on the payload's own latest_checkpoint note): baseline pointers stand in dynamic form only, never as a pinned bundle name or commit",
+      "value": "Baseline pointers: the active-bundle and base-commit pointers in the payload and its manifest"
+    },
+    {
+      "carried_on": [
+        "docs/instances/*.extensions.md (one derived view per declared skill)"
+      ],
+      "id": "DV-17",
+      "kind": "derived",
+      "recompute": "tools/instance_check.py --check, invoked by the pass; a nonzero exit is convicted with the tool's output.",
+      "source_of_truth": "docs/instances/*.json instance declarations and the skill cores under skills/",
+      "value": "Instance derived views (docs/instances/*.extensions.md)"
+    },
+    {
+      "carried_on": [
+        "loop/config.json analysis_corpus_manifest/enumeration_count",
+        "loop/schedule_inventory.md analysis corpus count line (shared with DV-04)"
+      ],
+      "id": "DV-18",
+      "kind": "declared",
+      "recompute": "The enumeration count must equal the manifest's files plus non_file_surfaces entries. The commit is a declared founding pin: the census lists it, and this pass does not convict it.",
+      "source_of_truth": "loop/config.json analysis_corpus_manifest (the founding corpus identity, declared at founding)",
+      "value": "Analysis corpus pin: the founding corpus commit and its enumeration count"
+    },
+    {
+      "carried_on": [
+        "core payload: shared/builder_scaling_policy (min_builder_floor, max_builder_cap, min_schedule_floor)",
+        "core payload: roles/builder_arbitrator/scaling_formula/parameters (the same bounds, where carried)"
+      ],
+      "id": "DV-19",
+      "kind": "derived",
+      "recompute": "Equality of the three bounds across every carrier.",
+      "source_of_truth": "loop/config.json (roles.builder_arbitrator.bounds; roles.extra_builder.instances floor and cap)",
+      "value": "Builder pool bounds: builder floor, builder cap, schedule floor"
+    },
+    {
+      "carried_on": [
+        "graph/repo_graph.json",
+        "CODEOWNERS"
+      ],
+      "id": "DV-20",
+      "kind": "covered",
+      "recompute": "Gate row L-07 (regeneration diff) is the recompute of record and runs in the gate on every landing; this pass names the coverage and returns no verdict of its own, so the register's enumeration is complete without duplicating the gate's leg.",
+      "source_of_truth": "canonical data in assets/ and enums/ and the tree's imports and references, through the repo graph generator",
+      "value": "Repo graph and CODEOWNERS regeneration state"
+    }
+  ],
+  "owner": "manager",
+  "register": "derived-values",
+  "surfaces_declared": [
+    "the repo (this tree)",
+    "the core payload, through its local copies declared as inputs to the pass",
+    "the Drive documents, through the pointers and copies the payload and the binding carry",
+    "the bundle exchange, through the payload manifest that indexes it"
+  ],
+  "tool": "tools/reconciliation.py",
+  "version": "1.0.0"
+}

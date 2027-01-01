@@ -32,4 +32,4 @@ Kind: augment-item
 Anchor module: SKILL.md
 Anchor item: promotion-unanimity-and-severity-floor
 State: overridden
-Candidate core matches: SKILL.md:37
+Candidate core matches: SKILL.md:38

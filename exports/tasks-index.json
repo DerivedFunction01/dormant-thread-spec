@@ -4,42 +4,42 @@
     {
       "folder": "builder-arbitrator",
       "description": "Scale and assign the Dormant Thread extra builder pool",
-      "sha256": "535dc43bdd838572d7f29d16374332b89a66a1945fe3f8c2ddfc07e8fc49f5c6"
+      "sha256": "c05d87449c15d389a25c73dfbefdf0a7d165df3720ab5314376f1865ef0c29ab"
     },
     {
       "folder": "extra-builder",
       "description": "Execute Dormant Thread overflow tickets as an extra builder",
-      "sha256": "8901f92b9dc00b7f7a7345051d9ca7e7b23f23291663ed970d8fdb8b6a2e90d6"
+      "sha256": "39e83b634f50b0f05eab4b83f7a8e2593b16370dd700d71a0abbbcbe12996040"
     },
     {
       "folder": "manager",
       "description": "Manage Dormant Thread dispatch board",
-      "sha256": "858ef6e2f25de668bcf3cded02f9bde7475a92249f9055fed8d04a9520f1ffe1"
+      "sha256": "ab8aac4f5992ee08e6386ccd9cd12745f0962e6244f7fc9204386a72ecd32749"
     },
     {
       "folder": "meta-audit",
       "description": "Steer Dormant Thread dispatch against starvation and aged blockers",
-      "sha256": "a9d3f5eefcb34d6fc94b219376fc02e9aaee5b485efb901e9b898b94cac44849"
+      "sha256": "d4d38681c1f40043d3fb3ad90e4ca08c42e40ee94b6a1a70b1dabcd419bdbb2c"
     },
     {
       "folder": "narrative",
       "description": "Execute Dormant Thread narrative tickets",
-      "sha256": "da5b315125c103096dc6c4d423aefbe41a60a8f485855161a5754b525d029831"
+      "sha256": "487b349e3c36683d220a2da1037246ce096f1f3a640e40133ba4e9d63b242074"
     },
     {
       "folder": "playthrough",
       "description": "Run Dormant Thread simulated playthrough",
-      "sha256": "6e47a83678aadcc3fa4b29f54d11db1b165cd32a74e5cd1eecd34a3c10c2368d"
+      "sha256": "88a84bd430cff0c3366e54874dd21e7281a724c5d0a26b4dcd95d84740c4a044"
     },
     {
       "folder": "sim-harness",
       "description": "Evolve Dormant Thread sim harness",
-      "sha256": "5bbc66235d116835d6d71947058e6f40a9cd28779258e5c1e9ee6c78327137a9"
+      "sha256": "6792b9e6ebbe640787b512582888980f0be15028896dc8cdd0eab4539eae2529"
     },
     {
       "folder": "systems",
       "description": "Execute Dormant Thread systems tickets",
-      "sha256": "973403224378801770e26a2b54a55f404b54f5f11adf49f34072fb6e3b2d8e93"
+      "sha256": "c7026c173a698a9f52b43872eb4d7758211c4ba1df4ad8a67b4de7997da6798e"
     },
     {
       "folder": "verifier",
@@ -49,7 +49,7 @@
     {
       "folder": "world-merger",
       "description": "Merge addenda and world tickets",
-      "sha256": "370b019db155f483241044cdbabc0e68eaed3d43641dc9ffb19535c5fc31b6e8"
+      "sha256": "2b821ba0778536baedfc2f7a6d1ff27f826a7cbd911f34a2bea0310f92659f6d"
     }
   ]
 }

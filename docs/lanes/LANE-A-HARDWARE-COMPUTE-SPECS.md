@@ -1543,3 +1543,21 @@ Blocks self-closure waves where a ticket cites only the edited lane document its
 
 ### Verifier Check
 - Applies to all `LANE-A` hardware/compute spec closures and cross-lane governance promotions.
+
+
+## Habitat and Outpost Power-Mass-Storage Logistics Loop (GAP-SUBN-09)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Expands the deterministic power-mass-storage logistics loop linking Zone 0 Pod, forward charging halts (`CAMP-05`), and Prime Body hauling across Act 1..3 (zero runtime LLM, Act 1 strictly zero-sapient).
+
+### 1. Outpost Power-Mass-Storage Conservation Tiers
+| Outpost Tier | Power Rail & Gate | Storage Cap & Cold-Spill | Logistics Loop Action |
+| :--- | :--- | :--- | :--- |
+| `OUT-T0` (Bare Halt / Field Cache) | No fixed generation; relies on carried pack + `WD_RAIL_BODY_MCU` watchdog floor | `<= 2` sealed dry tins; exposed decay band | Drop excess mass to stay under continuous carry rating before ridge climbs |
+| `OUT-T1` (Sheltered `CAMP-05` Pad) | Portable solar mat (daylight only; night eclipse hard-gate OFF) + grounding mat | Weather-shielded crate rack (`0.50x` partial airflow decay band); zero compute quota expansion | Re-charge Prime Body pack, swap dry samples, stage haul relay legs |
+| `OUT-T2` (Zone 0 Pod / Tethered Relay) | Full ROSA + MMRTG baseline sustaining `WD_RAIL_POD_BARE_SLEEP` and Tier A/B compilation | Canonical `10,240 MB` active working-set quota + `8 TB` NVMe RAID cold spill (no double-allocation) | Batch distillation, archive pruning, cold-storage sample verification |
+
+### 2. Conservation Invariants
+- `LOG-PMS-01`: Every outpost transfer records paired source/destination deltas so `mass_out + mass_loss == mass_in` and `wh_drawn <= wh_available - hard_reserve_floor`.
+- `LOG-PMS-02`: Adding or upgrading `OUT-T1` pads never expands the Pod `10,240 MB` active working-set quota; overflow routes strictly to cold NVMe or physical dry caches.
+- `LOG-PMS-03`: Nighttime solar charging is strictly hard-gated OFF (`0.0 W` input); `OUT-T1` overnight holds draw exclusively from stored battery reserve or safe sleep.
+- `LOG-PMS-04`: Degraded/depleted outposts preserve a non-destructive abort-to-Zone-0 haul path (never soft-locking the player with stranded battery or mass).

@@ -850,3 +850,17 @@ Specifies the completeness check verifying that every registered skill carries b
 ### Amendment Boundary
 - Read-only audit contract: never modifies any `SKILL.md` file directly.
 - Proposed vendored-skill edits route through `meta_audit` approval before landing.
+
+
+## Habitat and Outpost Logistics Mass-Storage Manifest Contract (GAP-SUBN-09)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+Mirrors the `LANE-A` `OUT-T0..OUT-T2` logistics loop into mission manifest mass budgets, dry-storage spoilage polarity, and haul-vs-tether relay planning (zero duplicate constant definitions; references `dormant_thread_ssot.py` symbols and `LANE-A` typed watchdog rails).
+
+| Logistics Edge | Mass / Payload Rule | Spoilage & Vent Polarity | Act-Gating & Fallback |
+| :--- | :--- | :--- | :--- |
+| `HAUL-POD-TO-T1` | Bounded by humanoid continuous/burst payload limits; digital `model_shard` sync adds `0.0 kg` | Sealed transit tins hold `0.50x` decay band; moisture intrusion shifts to `1.00x` worst | Act 1 zero-sapient; emergency jettison leaves inspectable field cache |
+| `T1-CACHE-STORAGE` | Fixed rack volume per `CAMP-05` pad tier; no silent infinite chest expansion | Open high-elevation airflow = `0.25x` (best), partial/dust-choked = `0.50x`, damp/sealed = `1.00x` (worst) | Vent-clog clear restores airflow band; player-written history only |
+| `T1-TO-ZONE7A-RELAY` | Preserves `20.0 kg` starter lockbox + `760.0 kg` Hydroponic/Seed Vault split (`780.0 kg` total) | Cold-storage sample viability checked prior to transfer commit | Act 2+ human salvage crews barred from encroaching on `player_claim_stake == true` caches |
+
+### Verifier Check
+- Confirm zero inverted spoilage polarity, zero double-allocated mass/quota, and explicit parity with `LANE-A` `LOG-PMS-01..04`.

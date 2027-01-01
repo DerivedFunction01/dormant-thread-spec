@@ -1539,3 +1539,37 @@ Prohibits closing multiple worldbuilding or ecology records with identical repea
 
 ### Verifier Check
 - Reject any `PROP-CHK-09` closure set where normalized evidence strings collide across two or more distinct ticket IDs.
+
+
+## Regional Calamity Ecology and Dynamic Decay/Reset State Machine (GAP-BOTW-12)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Defines the deterministic regional ecology stress, calamity trigger, depletion decay, and recovery/reset state machine across the Three-Weir Marches (Act 1 strictly zero-sapient; `ZONE_6M_RIDGE_SCREE` locked uninhabited; zero runtime LLM).
+
+### 1. Canonical Ecology State Machine
+Each active ecological zone maintains a single discrete state `eco_state`, a continuous pressure score `stress_idx` in `[0.0, 1.0]`, and a cycle counter `recovery_ticks` aligned to the 120-day seasonal year and 30-day Schouw cadence (referenced by convention from `LANE-E` / `LANE-L`, zero restated constants).
+
+| State | Entry Predicate | Active Ecological Effect | Exit / Reset Transition |
+| :--- | :--- | :--- | :--- |
+| `NOMINAL` | `stress_idx < 0.35` and `recovery_ticks == 0` | Baseline fauna patrols, standard flora/salt yield (`1.0x`), predictable habitat signs | Advance to `PRESSURED` when `stress_idx >= 0.35` |
+| `PRESSURED` | `0.35 <= stress_idx < 0.70` | Elevated field-sign density (tracks, molt, residue), grazing shifts uphill, yield `0.85x` | Return to `NOMINAL` if `stress_idx < 0.25` for 10 ticks; escalate to `CALAMITY_ACTIVE` at `stress_idx >= 0.70` |
+| `CALAMITY_ACTIVE` | `stress_idx >= 0.70` | Hazard surge active for zone profile below, aggressive territorial displacement, harvest yield `0.40x` (minimum `1` fallback cue node preserved) | Transition to `SCARRED_RECOVERY` after calamity peak expires (`duration_ticks`) or player completes zone relief action |
+| `SCARRED_RECOVERY` | Post-calamity transition | Permanent forensic scar recorded in zone trace log; flora regrows at `0.60x` -> `0.90x` over `recovery_ticks` | Transition to `RESET_STABILIZED` when `recovery_ticks == 0` and `stress_idx < 0.35` |
+| `RESET_STABILIZED` | `recovery_ticks == 0` post-scar | Baseline yield restored (`1.0x`), predator routes re-anchored, historical scar sign remains inspectable | Merge back to `NOMINAL` on next 30-day seasonal boundary |
+
+### 2. Regional Calamity Ecology Profiles (Disjoint Zone Contracts)
+| Zone | Calamity Profile ID | Trigger Drivers | Observable Field Sign (Pre-Peak) | Post-Reset Persistent Scar |
+| :--- | :--- | :--- | :--- | :--- |
+| Zone 1 | `CAL-Z1-SILT` (Basin Silting Bloom) | Heavy thaw runoff + over-harvested bank reeds | Cloudy ochre ditch pools, displaced burrow mounds | Fresh silt lens over old stone markers |
+| Zone 2 | `CAL-Z2-SPORE` (Acid-Mist Spore Surge) | Warm-wet humidity + sustained culvert disturbance | Amber crusting on lower bark, silent insect chorus | Bleached lichen rings around vents and plinths |
+| Zone 3 | `CAL-Z3-ARC` (Conduit-Arc Displacement) | Wet terrain grounding faults + repeated shunt draws | Static-matted fur clumps, charred root fibrils | Vitrified soil halos and abandoned den scrapes |
+| Zone 4 | `CAL-Z4-FROST` (Pass Frost-Dieback & Incursion) | Sub-zero cold snap + depleted trail carrion | Frozen scat lines, clustered ridge-edge claw marks | Split timber blinds and wind-scoured scree tracks |
+
+### 3. Anti-Soft-Lock and Reset Invariants
+- `ECO-RST-01`: No calamity or decay cycle may reduce a zone's progression-critical clue node count below `1` observable fallback sign.
+- `ECO-RST-02`: `RESET_STABILIZED` restores harvestable resources and safe travel baselines without erasing prior forensic scars, ensuring returning observers perceive chronological change.
+- `ECO-RST-03`: Act 1 runs strictly zero-sapient; any faction-level response (trade tariff shifts, patrol reroutes, warning notices) fires exclusively when `act_2_boundary_crossed == true`.
+- `ECO-RST-04`: `ZONE_6M_RIDGE_SCREE` remains locked uninhabited across all 5 ecology states (abiotic hazard only; zero fauna nesting or reset spawns).
+
+### 4. Verifier Acceptance Check
+- Confirm each zone profile defines a unique `Calamity Profile ID`, pre-peak observable sign, and persistent post-reset scar with zero duplicate normalized strings.
+- Confirm state transitions are strictly deterministic with explicit hysteresis (`0.35` entry vs `0.25` return from `PRESSURED`) and zero runtime LLM calls.

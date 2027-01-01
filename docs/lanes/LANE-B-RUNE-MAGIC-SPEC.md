@@ -2250,3 +2250,42 @@ Surgical audit fixes applied in-place from ADVERSARIAL-AUDIT-SYSTEMS-2026-12-27.
 \- F-06 \[P1\] (Section 24.2): Updated BirdNET+ V3.0 pruned delta to exact 64-byte aligned 1,191,168 B (1.1360 MB, 18,612 blocks of 64 B) yielding 1,191,232 B total pack size.  
 \- F-08 \[P1\] (Section PROP-PERC-04): Specified explicit integer watchdog trigger thresholds for SAFE\_FALLBACK\_PRIOR\_BACKBONE (field\_rsi\_step\_k \>= 4, unverified\_fault\_count \>= 3 per macro\_world\_tick, crc32\_mismatch\_count \>= 1, or sha256\_commit\_ok \== false).  
 Zero runtime LLM; G-SCOPE-01 honored; zero banned formatting separators.
+## Hard-Magic Capability Cost Curve and Irreversible Social Stakes Contract (GAP-MUSH-10)
+
+Status: implemented_unverified (extra_builder_2 producer landing; awaiting independent verifier closure).
+Scope: Couples the hard-magic / rune-channel capability cost curve inside LANE-B to irreversible social stakes across narrative passes (zero runtime LLM dependency, zero visual/audio asset contracts, preserves Option 3 mana-inert start and 2-tick contactor fallback).
+
+### 1. Tiered Capability Cost Curve (Bounded Deterministic Tiers)
+
+Every rune-assisted capability operates across four escalating authority tiers governed strictly by bounded energy draw, acoustic/EM signature, and witness exposure state (`witness_class`):
+
+| Tier | Capability Class | Physical Cost Floor | Trace / Witness Signature | Reversible Recovery Path |
+| --- | --- | --- | --- | --- |
+| `T0_DOMESTIC` | Low-draw utility (warmth, drying, local lamp trim) | Minimal Wh; zero acoustic spike | Private / background noise floor | Full local reset on cooldown |
+| `T1_CRAFT` | Workshop shaping, latch release, minor impulse (e.g., 12 J `Palm Shove`) | Moderate Wh; audible clank / heat plume | Inspectable physical mark for 12 turns | Repairable or explainable as standard tooling |
+| `T2_COERCIVE` | Long-range force, ward override, sensor blinding, curfew bypass | High Wh + capacitor sag | Persistent EM/residue trace + `witness_class >= LOCAL_PATROL` | Fine, confiscation, or debt bond only; trust ledger penalty persists |
+| `T3_SOVEREIGN` | Structural breach, relay seizure, zone-boundary forcing | Peak rail draw + thermal lockout risk | Permanent site record + faction-wide alert propagation | Irreversible social flag; no reload-free reversal inside active run |
+
+### 2. Irreversible Social Stake Coupling Rules
+
+Capability escalation cannot remain socially free. Crossing into `T2_COERCIVE` or `T3_SOVEREIGN` inside populated or observed zones (Act 2+ after `act_2_boundary_crossed == true`) deterministically writes immutable state transitions to the social ledger:
+
+1. **Witness Escalation Gate:** Using `T2_COERCIVE` within active line-of-sight or acoustic range of a `GUILD_OBSERVER`, `CIVIL_MAGISTRATE`, or `CHECKPOINT_SENTRY` increments `suspicion_tier` and locks the affected settlement out of baseline barter discounts until formal restitution is logged.
+2. **Institutional Memory Persistence:** `T3_SOVEREIGN` invocations append an irreversible `civic_breach_token` keyed by `(zone_id, pass_index, capability_tier)`. Even after physical cooldown completes, downstream dialogue trees and patrol postures read `civic_breach_token` and refuse neutral fallback greetings.
+3. **Collateral Cost Floor (Anti-Trivialization):** No `T3_SOVEREIGN` action may resolve with zero third-party friction. Every resolution specifies at least one non-combat social consequence: revoked access credential, displaced bystander obligation, increased curfew density, or mandatory mediation debt.
+4. **Act 1 Preservation Rule:** While `act_2_boundary_crossed == false`, social stake mutations queue zero sapient-witness events and preserve the Act 1 zero-sapient invariant; only physical wear, residue, and machine-log traces persist forward to be read if the player revisits the site after crossing.
+
+### 3. Cross-Pass Escalation Schedule
+
+Across iterative playthrough passes, social consequences compound deterministically rather than resetting to a blank slate:
+
+- **Pass 1 (Local Precedent):** First observed `T2_COERCIVE` triggers warning, fine, or non-lethal arrest recovery (`LANE-J` confiscation hook).
+- **Pass 2 (Institutional Adaptation):** Repeated breach in the same district raises baseline checkpoint scrutiny (`+1` detection band) and converts previously open workshops to restricted-hours access.
+- **Pass 3+ (Civic Countermeasure):** Unreconciled `civic_breach_token` entries across 2 or more districts trigger hardened ward seals, forcing negotiation, diversion, or low-tier `T0_DOMESTIC`/`T1_CRAFT` workarounds rather than brute-force escalation.
+
+### 4. Deterministic Validation Invariants (HMS-01..04)
+
+- `HMS-01` (No Free Escalation): Every `T2_COERCIVE` and `T3_SOVEREIGN` spec entry must declare at least one nonzero social stake field (`suspicion_delta`, `trust_penalty`, or `civic_breach_token`).
+- `HMS-02` (Irreversibility Guarantee): Once written in Act 2+, a `civic_breach_token` cannot be cleared by waiting, sleeping, or zone reload alone; clearance requires an explicit restitution or mediation action record.
+- `HMS-03` (Act 1 Isolation): Pre-crossing `act_2_boundary_crossed == false` runs must emit zero sapient witness escalations while still recording deterministic physical traces for future revisiting.
+- `HMS-04` (Pure-State Determinism): All cost-to-stake couplings evaluate strictly from bounded integer counters, witness flags, and pass indices with zero runtime LLM calls and zero ungrounded UI/audio dependencies.

@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [01] (exchange_mode BARTER, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [01] (exchange_mode BARTER, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Direct mass-for-utility swap; no credit overhang or ledger debt allowed. Scarcity: Surplus margin funds preventive maintenance and spare-part caching.]",
       "contradiction": "Economy friction [01] (exchange_mode BARTER, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [01] (exchange_mode BARTER, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [02] (exchange_mode BARTER, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [02] (exchange_mode BARTER, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Direct mass-for-utility swap; no credit overhang or ledger debt allowed. Scarcity: Inflow matches baseline draw; small detours trigger minor restock lag.]",
       "contradiction": "Economy friction [02] (exchange_mode BARTER, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [02] (exchange_mode BARTER, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [03] (exchange_mode BARTER, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [03] (exchange_mode BARTER, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Direct mass-for-utility swap; no credit overhang or ledger debt allowed. Scarcity: Reserve buffer thin; discretionary swaps require explicit trade-off sign-off.]",
       "contradiction": "Economy friction [03] (exchange_mode BARTER, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [03] (exchange_mode BARTER, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [04] (exchange_mode BARTER, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [04] (exchange_mode BARTER, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Direct mass-for-utility swap; no credit overhang or ledger debt allowed. Scarcity: Emergency floor active; non-essential outflow halted until inflow recovers.]",
       "contradiction": "Economy friction [04] (exchange_mode BARTER, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [04] (exchange_mode BARTER, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -69,7 +69,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode SCRIP governs settlement and credit risk. Scarcity: Surplus margin funds preventive maintenance and spare-part caching.]",
       "contradiction": "Economy friction [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [07] (exchange_mode SCRIP, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [07] (exchange_mode SCRIP, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode SCRIP governs settlement and credit risk. Scarcity: Inflow matches baseline draw; small detours trigger minor restock lag.]",
       "contradiction": "Economy friction [07] (exchange_mode SCRIP, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [07] (exchange_mode SCRIP, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [08] (exchange_mode SCRIP, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [08] (exchange_mode SCRIP, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode SCRIP governs settlement and credit risk. Scarcity: Reserve buffer thin; discretionary swaps require explicit trade-off sign-off.]",
       "contradiction": "Economy friction [08] (exchange_mode SCRIP, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [08] (exchange_mode SCRIP, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -105,7 +105,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [09] (exchange_mode SCRIP, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [09] (exchange_mode SCRIP, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode SCRIP governs settlement and credit risk. Scarcity: Emergency floor active; non-essential outflow halted until inflow recovers.]",
       "contradiction": "Economy friction [09] (exchange_mode SCRIP, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [09] (exchange_mode SCRIP, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -129,7 +129,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode CREDIT_LEDGER governs settlement and credit risk. Scarcity: Surplus margin funds preventive maintenance and spare-part caching.]",
       "contradiction": "Economy friction [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -141,7 +141,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode CREDIT_LEDGER governs settlement and credit risk. Scarcity: Inflow matches baseline draw; small detours trigger minor restock lag.]",
       "contradiction": "Economy friction [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -153,7 +153,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode CREDIT_LEDGER governs settlement and credit risk. Scarcity: Reserve buffer thin; discretionary swaps require explicit trade-off sign-off.]",
       "contradiction": "Economy friction [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -165,7 +165,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode CREDIT_LEDGER governs settlement and credit risk. Scarcity: Emergency floor active; non-essential outflow halted until inflow recovers.]",
       "contradiction": "Economy friction [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -189,7 +189,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode FAVOR_DEBT governs settlement and credit risk. Scarcity: Surplus margin funds preventive maintenance and spare-part caching.]",
       "contradiction": "Economy friction [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -201,7 +201,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode FAVOR_DEBT governs settlement and credit risk. Scarcity: Inflow matches baseline draw; small detours trigger minor restock lag.]",
       "contradiction": "Economy friction [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -213,7 +213,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode FAVOR_DEBT governs settlement and credit risk. Scarcity: Reserve buffer thin; discretionary swaps require explicit trade-off sign-off.]",
       "contradiction": "Economy friction [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -225,7 +225,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Economy entry [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode FAVOR_DEBT governs settlement and credit risk. Scarcity: Emergency floor active; non-essential outflow halted until inflow recovers.]",
       "contradiction": "Economy friction [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Economy pruning note [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },

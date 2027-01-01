@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [01] (detection_state UNSEEN, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [01] (detection_state UNSEEN, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Pure-text cues note wind direction, footprint spacing, and distant patrol rhythm before contact. Deterrence: Noise discipline and shadow timing bypass engagement at zero direct damage.]",
       "contradiction": "Combat friction [01] (detection_state UNSEEN, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [01] (detection_state UNSEEN, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [02] (detection_state SUSPICIOUS, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [02] (detection_state SUSPICIOUS, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Changed vocal cadence, paused lantern sweep, and raised posture telegraph imminent search. Deterrence: Noise discipline and shadow timing bypass engagement at zero direct damage.]",
       "contradiction": "Combat friction [02] (detection_state SUSPICIOUS, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [02] (detection_state SUSPICIOUS, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [03] (detection_state ALERTED, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [03] (detection_state ALERTED, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Active line-of-sight callouts and swept chokepoints bound remaining retreat windows. Deterrence: Noise discipline and shadow timing bypass engagement at zero direct damage.]",
       "contradiction": "Combat friction [03] (detection_state ALERTED, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [03] (detection_state ALERTED, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [04] (detection_state COMMITTED, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [04] (detection_state COMMITTED, engagement_mode STEALTH_AVOID): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Full commitment locks exit lanes; only pre-staged deterrence or terrain break ends pursuit. Deterrence: Noise discipline and shadow timing bypass engagement at zero direct damage.]",
       "contradiction": "Combat friction [04] (detection_state COMMITTED, engagement_mode STEALTH_AVOID): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [04] (detection_state COMMITTED, engagement_mode STEALTH_AVOID): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -69,7 +69,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [06] (detection_state UNSEEN, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [06] (detection_state UNSEEN, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Pure-text cues note wind direction, footprint spacing, and distant patrol rhythm before contact. Deterrence: Non-lethal snare or blinding flare buys disengagement margin before escalation.]",
       "contradiction": "Combat friction [06] (detection_state UNSEEN, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [06] (detection_state UNSEEN, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [07] (detection_state SUSPICIOUS, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [07] (detection_state SUSPICIOUS, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Changed vocal cadence, paused lantern sweep, and raised posture telegraph imminent search. Deterrence: Non-lethal snare or blinding flare buys disengagement margin before escalation.]",
       "contradiction": "Combat friction [07] (detection_state SUSPICIOUS, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [07] (detection_state SUSPICIOUS, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [08] (detection_state ALERTED, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [08] (detection_state ALERTED, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Active line-of-sight callouts and swept chokepoints bound remaining retreat windows. Deterrence: Non-lethal snare or blinding flare buys disengagement margin before escalation.]",
       "contradiction": "Combat friction [08] (detection_state ALERTED, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [08] (detection_state ALERTED, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -105,7 +105,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [09] (detection_state COMMITTED, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [09] (detection_state COMMITTED, engagement_mode AMBUSH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Full commitment locks exit lanes; only pre-staged deterrence or terrain break ends pursuit. Deterrence: Non-lethal snare or blinding flare buys disengagement margin before escalation.]",
       "contradiction": "Combat friction [09] (detection_state COMMITTED, engagement_mode AMBUSH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [09] (detection_state COMMITTED, engagement_mode AMBUSH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -129,7 +129,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [11] (detection_state UNSEEN, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [11] (detection_state UNSEEN, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Pure-text cues note wind direction, footprint spacing, and distant patrol rhythm before contact. Deterrence: Engagement mode OPEN_SKIRMISH supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [11] (detection_state UNSEEN, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [11] (detection_state UNSEEN, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -141,7 +141,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [12] (detection_state SUSPICIOUS, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [12] (detection_state SUSPICIOUS, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Changed vocal cadence, paused lantern sweep, and raised posture telegraph imminent search. Deterrence: Engagement mode OPEN_SKIRMISH supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [12] (detection_state SUSPICIOUS, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [12] (detection_state SUSPICIOUS, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -153,7 +153,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [13] (detection_state ALERTED, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [13] (detection_state ALERTED, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Active line-of-sight callouts and swept chokepoints bound remaining retreat windows. Deterrence: Engagement mode OPEN_SKIRMISH supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [13] (detection_state ALERTED, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [13] (detection_state ALERTED, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -165,7 +165,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [14] (detection_state COMMITTED, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [14] (detection_state COMMITTED, engagement_mode OPEN_SKIRMISH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Full commitment locks exit lanes; only pre-staged deterrence or terrain break ends pursuit. Deterrence: Engagement mode OPEN_SKIRMISH supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [14] (detection_state COMMITTED, engagement_mode OPEN_SKIRMISH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [14] (detection_state COMMITTED, engagement_mode OPEN_SKIRMISH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -189,7 +189,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [16] (detection_state UNSEEN, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [16] (detection_state UNSEEN, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Pure-text cues note wind direction, footprint spacing, and distant patrol rhythm before contact. Deterrence: Engagement mode ATTRITION supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [16] (detection_state UNSEEN, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [16] (detection_state UNSEEN, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -201,7 +201,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [17] (detection_state SUSPICIOUS, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [17] (detection_state SUSPICIOUS, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Changed vocal cadence, paused lantern sweep, and raised posture telegraph imminent search. Deterrence: Engagement mode ATTRITION supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [17] (detection_state SUSPICIOUS, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [17] (detection_state SUSPICIOUS, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -213,7 +213,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [18] (detection_state ALERTED, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [18] (detection_state ALERTED, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Active line-of-sight callouts and swept chokepoints bound remaining retreat windows. Deterrence: Engagement mode ATTRITION supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [18] (detection_state ALERTED, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [18] (detection_state ALERTED, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -225,7 +225,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [19] (detection_state COMMITTED, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [19] (detection_state COMMITTED, engagement_mode ATTRITION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Full commitment locks exit lanes; only pre-staged deterrence or terrain break ends pursuit. Deterrence: Engagement mode ATTRITION supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [19] (detection_state COMMITTED, engagement_mode ATTRITION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [19] (detection_state COMMITTED, engagement_mode ATTRITION): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [21] (detection_state UNSEEN, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [21] (detection_state UNSEEN, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Pure-text cues note wind direction, footprint spacing, and distant patrol rhythm before contact. Deterrence: Engagement mode RETREAT supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [21] (detection_state UNSEEN, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [21] (detection_state UNSEEN, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [22] (detection_state SUSPICIOUS, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [22] (detection_state SUSPICIOUS, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Changed vocal cadence, paused lantern sweep, and raised posture telegraph imminent search. Deterrence: Engagement mode RETREAT supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [22] (detection_state SUSPICIOUS, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [22] (detection_state SUSPICIOUS, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [23] (detection_state ALERTED, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [23] (detection_state ALERTED, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Active line-of-sight callouts and swept chokepoints bound remaining retreat windows. Deterrence: Engagement mode RETREAT supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [23] (detection_state ALERTED, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [23] (detection_state ALERTED, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -285,7 +285,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Combat entry [24] (detection_state COMMITTED, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Combat entry [24] (detection_state COMMITTED, engagement_mode RETREAT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 signaling: Full commitment locks exit lanes; only pre-staged deterrence or terrain break ends pursuit. Deterrence: Engagement mode RETREAT supports non-lethal deterrence or break-contact.]",
       "contradiction": "Combat friction [24] (detection_state COMMITTED, engagement_mode RETREAT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Combat pruning note [24] (detection_state COMMITTED, engagement_mode RETREAT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },

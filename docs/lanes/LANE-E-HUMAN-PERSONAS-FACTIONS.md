@@ -1578,3 +1578,26 @@ Blocks ledger promotion to `closed-verified` whenever the cited live lane docume
 
 ### Verifier Check
 - Applies to all worldbuilding lane closures across `LANE-E` and sibling lanes before counting a ticket toward completion metrics.
+
+
+## Autonomous Off-Screen NPC and Faction Agency Contract (GAP-MUSH-06)
+Status: `implemented_unverified` (producer session `extra_builder_1`, pending independent verifier review).
+Defines deterministic off-screen NPC and faction routines that advance world state between player visits in Act 2+ (strictly gated by `act_2_boundary_crossed == true`; Act 1 strictly zero-sapient; zero runtime LLM).
+
+### 1. Canonical Off-Screen Faction Agency Loops
+| Agency ID | Faction / Order | Deterministic Cadence | Off-Screen State Delta | Observable Aftermath Trace |
+| :--- | :--- | :--- | :--- | :--- |
+| `OFF-WEIR` | `WEIR_GUILD` (Order of the Still Weir) | 30-day Schouw cycle | Advances silt-gauge audit queue, shifts valve-crew assignment, updates tithe-dispute pressure | Chalked audit tallies, fresh grease on sluice pins, locked hearing notices |
+| `OFF-CHOIR` | `COLLEGIATE_ARCHIVE` (Choir of the Unbroken Glass) | Seasonal Day 75 auction + 15-day audit | Rotates archive clerks out of posts, updates pamphlet-suppression flags, adjusts assay strictness | Empty auction desks, scorched margin discards, fresh wax-seal inventory slips |
+| `OFF-MARCH` | `RED_FORD_MARCH` Banner-Vow | 2 d mounted / 4 d unmounted dispatch | Moves warrant patrols across checkpoints, rotates caravan escort assignments, updates gate stance | Posted warrant stubs, fresh hoof-churned verges, relocated lantern barricades |
+| `OFF-FRINGE` | `OUTER_FREEHOLDS` / `OUTLAW_SHUNT` | 10-day salvage & trade cycle | Dispatches 2-person strip crews to unsealed wrecks (`player_claim_stake == false`), shifts smuggler routes | Freshly pried rivets, moved ash bowls, altered crate stacks at town perimeters |
+
+### 2. Agency Invariants and Anti-Soft-Lock Fallbacks
+- `OFF-AG-01`: Off-screen NPC relocation never deletes or soft-locks a required quest handoff; an absent actor leaves a deterministic desk-deputy, sealed dispatch, or posted schedule note providing the same flag transition.
+- `OFF-AG-02`: Off-screen salvage crews never strip caches or wrecks marked `player_claim_stake == true`; contested encroachment triggers a formal mediation dispute rather than silent item loss.
+- `OFF-AG-03`: Every off-screen tick runs strictly on discrete calendar boundaries (zero background LLM calls, zero probabilistic soft-locks).
+- `OFF-AG-04`: While `act_2_boundary_crossed == false`, all four agency loops remain suspended (`0` active sapient actors inside Act 1 Zones 0 to 4).
+
+### 3. Verifier Check
+- Confirm each agency loop defines a unique `Agency ID`, finite deterministic cadence, explicit state delta, and observable physical aftermath trace.
+- Confirm `OFF-AG-01..04` preserve Act 1 zero-sapient purity and player claim-stake integrity.

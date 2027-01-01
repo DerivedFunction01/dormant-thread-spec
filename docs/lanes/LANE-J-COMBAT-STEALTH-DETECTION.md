@@ -691,3 +691,54 @@ Scope: Addresses governance rule finding INTAKE-ADVSTORY-1 inside LANE-J with de
 2. Deterministic Enforcement Contract:
    - Every LANE-J encounter spec revision MUST explicitly verify and record compliance with INTAKE-ADVSTORY-1 before promotion from implemented_unverified to closed.
    - Missing or silent verification records fail independent verifier review.
+## Asymmetric Threat Signaling and Non-Lethal Deterrence Contract (GAP-SUBN-11)
+
+Status: implemented_unverified (extra_builder_1 producer landing; awaiting independent verifier closure).
+Scope: Deepens pure-text asymmetric threat signaling and non-lethal deterrence rules inside LANE-J with deterministic validation checks (zero runtime LLM dependency, zero audio/visual asset contracts, zero numeric UI leak requirements).
+
+### 1. Asymmetric Threat Class Taxonomy (Pure-Text Tiers)
+
+Encounters distinguish three asymmetric threat classes so players read danger through concrete sensory prose rather than hit-point bars:
+
+- `APEX_UNDETERRED`: Territorial leviathan-scale fauna or autonomous heavy units where frontal melee or standard projectile damage yields `E_raw < 0.6 * E_req` (Deflect / Scuff). Survival requires early read, acoustic discipline, decoy redirection, or timed boundary exit.
+- `PACK_PRESSURE`: Coordinated low-mass swarm or sensor-relay scouts whose danger comes from additive detection and flanking convergence rather than single-hit lethality. Breaking relay lock or emitting wide-band masking resets pack vectors.
+- `CURFEW_ENFORCER`: Act 2+ human patrol or restricted-zone sentinel operating under non-lethal arrest escalation first (`threat_pts < 80`) and lethal engagement only on armed resistance or repeated trespass.
+
+### 2. Pure-Text Graduated Signaling Ladder (4 Cue Bands)
+
+Each threat emits at least two distinct non-visual or plain-text sensory channels before `Stage 4: Commit / Attack`, mapped onto the existing bounded `threat_pts` counter (0 to 100) in Section 5.1:
+
+| Band | `threat_pts` | Distance Lead (Text) | Required Pure-Text Cue Pair | Actionable Escape / Deterrent Window |
+| --- | --- | --- | --- | --- |
+| `AMBIENT_TRACE` | 0 to 19 | Far / off-axis | Environmental silence drop + physical trace (scratched casing, warm vent plume, crushed reed line) | Reroute silently or mask thermal/acoustic floor before line-of-contact |
+| `ORIENTING` | 20 to 49 | Mid / sweeping | Directional bearing cue + cadence shift (clicking interval halves, floodlight sweep stalls, low rumble repeats) | Drop active emissives, crouch behind hard cover, or stage directional decoy |
+| `THREAT_DISPLAY` | 50 to 79 | Close / flanking | Aggressive posture text + high-SPL warning call (84 to 92 dB class) or laser/RF lock buzz | Mandatory minimum 1 full decision turn before lunge; deploy deterrent or break LOS |
+| `COMMIT` | 80 to 100 | Contact / lunge | Unambiguous vector commitment prose naming limb/turret/mouth opening and exact exit direction | Non-lethal counter-deterrent or sprint to narrow aperture / boundary line |
+
+No `COMMIT` event may fire directly from `AMBIENT_TRACE` without passing through at least one `ORIENTING` or `THREAT_DISPLAY` turn unless the player initiates direct contact or triggers a scripted trap.
+
+### 3. Non-Lethal Deterrence Matrix
+
+All deterrents resolve deterministically against threat class, environment masking floor, and prior exposure count (`habituation_n`):
+
+| Deterrent Tool / Action | Primary Channel | `APEX_UNDETERRED` | `PACK_PRESSURE` | `CURFEW_ENFORCER` | Cost / Side Effect |
+| --- | --- | --- | --- | --- | --- |
+| Chalk Fork-Bomb flare (95 dB @ 1 m) | Acoustic + thermal spike | Redirects once for 2 turns; ignores after `habituation_n >= 2` | Breaks pack vector for 3 turns | Draws secondary patrol within 150 m | Consumes 1 flare; raises local noise floor |
+| Mechanical wind-up bell (82 dB @ 1 m) | Acoustic lure | Low pull; ignored if wind/rain masks above 75 dB | Splits 1 to 2 scouts off trail | Triggers `ORIENTING` inspection at bell coordinates | Reusable; requires retrieval or loss |
+| Radio/comm kill + crouch (`EM_SILENT`) | RF + posture drop | Halts `threat_pts` growth; enables `-4/s` decay after 6 s | Prevents relay triangulation | Prevents trespass ID upgrade if outside LOS | Zero remote telemetry / map ping while active |
+| Narrow-aperture retreat (`COVER_SEAL`) | Geometry / mass gate | Forces disengage when threat width exceeds aperture | Bottlenecks pack to single-file | Escalates to containment call if spotted entering | Limits player flank options to 1 exit |
+| Low-tier `Palm Shove` (12 J default) | Short impulse | No stun; minor recoil warning | Knocks back single scout 1 step | Counts as resistance; escalates non-lethal to grapple | Costs energy/focus; audible clank |
+| Surrender / weapon-stow (`YIELD`) | Social compliance (Act 2+) | Not applicable (no sapient parse) | Not applicable | Triggers non-lethal arrest & confiscation recovery hook | Temporary gear hold in Zone 6 recovery loop |
+
+### 4. Habituation and Anti-Spam Decay
+
+- Each repeated deployment of the same deterrent signature against the same threat entity within 10 turns increments `habituation_n` by 1.
+- Effectiveness duration decays as `max(0, base_turns - habituation_n)` so identical flare-loop cheese collapses deterministically to 0 turns at `habituation_n >= base_turns`.
+- `habituation_n` resets by 1 per 20 quiet turns (`threat_pts < 20` and zero deterrent emission in the zone).
+
+### 5. Deterministic Validation Invariants (ATD-01..04)
+
+- `ATD-01` (No Silent Ambush): Every `APEX_UNDETERRED` and `PACK_PRESSURE` encounter spec must define at least 2 distinct plain-text cues in `ORIENTING` and `THREAT_DISPLAY` before `COMMIT` is reachable.
+- `ATD-02` (Minimum Decision Window): `THREAT_DISPLAY` must always expose at least 1 valid non-lethal action (`redirect`, `mask`, `retreat`, or `yield`) that does not require high-tier combat damage.
+- `ATD-03` (Habituation Monotonicity): Repeated identical deterrent use against the same target within the cooldown window must never increase deterrence duration (`dur(n+1) <= dur(n)`).
+- `ATD-04` (Pure-Text Determinism): Signaling prose and deterrent resolution must run solely from bounded state counters, geometry flags, and channel values with zero runtime LLM calls and zero mandatory visual/audio asset cues.

@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [01] (discovery_state UNKNOWN, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [01] (discovery_state UNKNOWN, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z1-A): Out-of-order entry grants orientation fragment only; no prior log required. Risk band: Baseline Wh margin; single-slot halt safe.]",
       "contradiction": "Exploration friction [01] (discovery_state UNKNOWN, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [01] (discovery_state UNKNOWN, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [02] (discovery_state UNKNOWN, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [02] (discovery_state UNKNOWN, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z1-B): Out-of-order entry grants orientation fragment only; no prior log required. Risk band: Requires spare cell or daylight crossing to avoid reserve dip.]",
       "contradiction": "Exploration friction [02] (discovery_state UNKNOWN, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [02] (discovery_state UNKNOWN, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [03] (discovery_state UNKNOWN, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [03] (discovery_state UNKNOWN, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z2-A): Out-of-order entry grants orientation fragment only; no prior log required. Risk band: Mandates pre-scouted retreat marker and thermal/hazard check.]",
       "contradiction": "Exploration friction [03] (discovery_state UNKNOWN, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [03] (discovery_state UNKNOWN, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [04] (discovery_state UNKNOWN, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [04] (discovery_state UNKNOWN, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z2-B): Out-of-order entry grants orientation fragment only; no prior log required. Risk band: Late-loop commitment only; abort threshold must remain live.]",
       "contradiction": "Exploration friction [04] (discovery_state UNKNOWN, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [04] (discovery_state UNKNOWN, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -69,7 +69,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [06] (discovery_state RUMORED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [06] (discovery_state RUMORED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z3-A): Partial rumor anchor pairs with any adjacent LOG-Z1..Z3 fragment to open route choice. Risk band: Baseline Wh margin; single-slot halt safe.]",
       "contradiction": "Exploration friction [06] (discovery_state RUMORED, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [06] (discovery_state RUMORED, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [07] (discovery_state RUMORED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [07] (discovery_state RUMORED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z3-B): Partial rumor anchor pairs with any adjacent LOG-Z1..Z3 fragment to open route choice. Risk band: Requires spare cell or daylight crossing to avoid reserve dip.]",
       "contradiction": "Exploration friction [07] (discovery_state RUMORED, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [07] (discovery_state RUMORED, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [08] (discovery_state RUMORED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [08] (discovery_state RUMORED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z1-A): Partial rumor anchor pairs with any adjacent LOG-Z1..Z3 fragment to open route choice. Risk band: Mandates pre-scouted retreat marker and thermal/hazard check.]",
       "contradiction": "Exploration friction [08] (discovery_state RUMORED, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [08] (discovery_state RUMORED, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -105,7 +105,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [09] (discovery_state RUMORED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [09] (discovery_state RUMORED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z1-B): Partial rumor anchor pairs with any adjacent LOG-Z1..Z3 fragment to open route choice. Risk band: Late-loop commitment only; abort threshold must remain live.]",
       "contradiction": "Exploration friction [09] (discovery_state RUMORED, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [09] (discovery_state RUMORED, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -129,7 +129,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [11] (discovery_state SCOUTED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [11] (discovery_state SCOUTED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z2-A): Physical breadcrumb confirms bearing and cross-links prior logs without forcing linear order. Risk band: Baseline Wh margin; single-slot halt safe.]",
       "contradiction": "Exploration friction [11] (discovery_state SCOUTED, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [11] (discovery_state SCOUTED, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -141,7 +141,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [12] (discovery_state SCOUTED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [12] (discovery_state SCOUTED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z2-B): Physical breadcrumb confirms bearing and cross-links prior logs without forcing linear order. Risk band: Requires spare cell or daylight crossing to avoid reserve dip.]",
       "contradiction": "Exploration friction [12] (discovery_state SCOUTED, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [12] (discovery_state SCOUTED, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -153,7 +153,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [13] (discovery_state SCOUTED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [13] (discovery_state SCOUTED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z3-A): Physical breadcrumb confirms bearing and cross-links prior logs without forcing linear order. Risk band: Mandates pre-scouted retreat marker and thermal/hazard check.]",
       "contradiction": "Exploration friction [13] (discovery_state SCOUTED, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [13] (discovery_state SCOUTED, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -165,7 +165,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [14] (discovery_state SCOUTED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [14] (discovery_state SCOUTED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z3-B): Physical breadcrumb confirms bearing and cross-links prior logs without forcing linear order. Risk band: Late-loop commitment only; abort threshold must remain live.]",
       "contradiction": "Exploration friction [14] (discovery_state SCOUTED, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [14] (discovery_state SCOUTED, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -189,7 +189,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [16] (discovery_state MAPPED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [16] (discovery_state MAPPED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z1-A): Stable tally peg and distance post support safe return loops and secondary salvage. Risk band: Baseline Wh margin; single-slot halt safe.]",
       "contradiction": "Exploration friction [16] (discovery_state MAPPED, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [16] (discovery_state MAPPED, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -201,7 +201,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [17] (discovery_state MAPPED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [17] (discovery_state MAPPED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z1-B): Stable tally peg and distance post support safe return loops and secondary salvage. Risk band: Requires spare cell or daylight crossing to avoid reserve dip.]",
       "contradiction": "Exploration friction [17] (discovery_state MAPPED, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [17] (discovery_state MAPPED, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -213,7 +213,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [18] (discovery_state MAPPED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [18] (discovery_state MAPPED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z2-A): Stable tally peg and distance post support safe return loops and secondary salvage. Risk band: Mandates pre-scouted retreat marker and thermal/hazard check.]",
       "contradiction": "Exploration friction [18] (discovery_state MAPPED, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [18] (discovery_state MAPPED, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -225,7 +225,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [19] (discovery_state MAPPED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [19] (discovery_state MAPPED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z2-B): Stable tally peg and distance post support safe return loops and secondary salvage. Risk band: Late-loop commitment only; abort threshold must remain live.]",
       "contradiction": "Exploration friction [19] (discovery_state MAPPED, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [19] (discovery_state MAPPED, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [21] (discovery_state EXHAUSTED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [21] (discovery_state EXHAUSTED, traversal_risk LOW): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z3-A): Non-linear discovery state EXHAUSTED accepts out-of-order log entry. Risk band: Baseline Wh margin; single-slot halt safe.]",
       "contradiction": "Exploration friction [21] (discovery_state EXHAUSTED, traversal_risk LOW): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [21] (discovery_state EXHAUSTED, traversal_risk LOW): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [22] (discovery_state EXHAUSTED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [22] (discovery_state EXHAUSTED, traversal_risk MODERATE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z3-B): Non-linear discovery state EXHAUSTED accepts out-of-order log entry. Risk band: Requires spare cell or daylight crossing to avoid reserve dip.]",
       "contradiction": "Exploration friction [22] (discovery_state EXHAUSTED, traversal_risk MODERATE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [22] (discovery_state EXHAUSTED, traversal_risk MODERATE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [23] (discovery_state EXHAUSTED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [23] (discovery_state EXHAUSTED, traversal_risk HIGH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z1-A): Non-linear discovery state EXHAUSTED accepts out-of-order log entry. Risk band: Mandates pre-scouted retreat marker and thermal/hazard check.]",
       "contradiction": "Exploration friction [23] (discovery_state EXHAUSTED, traversal_risk HIGH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [23] (discovery_state EXHAUSTED, traversal_risk HIGH): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -285,7 +285,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Exploration entry [24] (discovery_state EXHAUSTED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Exploration entry [24] (discovery_state EXHAUSTED, traversal_risk EXTREME): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-07 pacing (LOG-Z1-B): Non-linear discovery state EXHAUSTED accepts out-of-order log entry. Risk band: Late-loop commitment only; abort threshold must remain live.]",
       "contradiction": "Exploration friction [24] (discovery_state EXHAUSTED, traversal_risk EXTREME): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Exploration pruning note [24] (discovery_state EXHAUSTED, traversal_risk EXTREME): removing this marker strips the causal link between field state and settlement rumor propagation."
     },

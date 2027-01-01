@@ -874,3 +874,31 @@ Replaces dispatch-share proxy metrics with structural post-closure scope checks 
 | `PCS-01` | Ticket dispatch share or wake count | Non-empty diff touching the ticket's declared target path | Reopen ticket as unfulfilled |
 | `PCS-02` | Raw commit or line count | Change lands strictly inside authorized role lane scope | Flag cross-lane scope drift |
 | `PCS-03` | Producer self-declared pass string | Matching verifier verdict anchor plus validator exit code 0 | Hold at `implemented_unverified` |
+
+
+## Multiplicative Chemistry and Physics State-Transition Matrix (GAP-BOTW-07)
+Status: `implemented_unverified` (producer session `extra_builder_3`, pending independent verifier review).
+Defines a deterministic, zero-runtime-LLM pairwise reaction matrix for crafting, improvisation, and field experimentation across `LANE-H` (compatible with Option 3 mana-inert start and Act 1 zero-sapient scope).
+
+### 1. Pairwise Material / Stimulus Transition Matrix
+State tokens: `DRY`, `WET`, `OIL_COATED`, `ENERGIZED`, `FROZEN`, `CHARRED`. Stimuli evaluate in fixed priority order: `ARC` -> `HEAT` -> `COLD` -> `WATER` -> `FORCE`.
+
+| Current State | Stimulus | Resulting State | Deterministic Effect / Hazard Multiplier |
+| :--- | :--- | :--- | :--- |
+| `DRY` | `WATER` | `WET` | Suppresses ignition; lowers electrical resistance for subsequent `ARC` |
+| `WET` | `ARC` | `ENERGIZED` | Multiplies arc/short fault hazard by `3.0x`; flashes minor steam puff |
+| `WET` | `COLD` | `FROZEN` | Rigidly locks moving latches/valves; increases brittle shatter susceptibility (`1.5x` `FORCE`) |
+| `OIL_COATED` | `HEAT` | `CHARRED` | Sustains rapid burn cycle; emits dense soot plume masking sightline |
+| `OIL_COATED` | `WATER` | `OIL_COATED` | Hydrophobic separation; runoff spreads flammable slick downslope |
+| `FROZEN` | `HEAT` | `WET` | Thaw transition; releases trapped valve pin after latent-heat delay tick |
+| `FROZEN` | `FORCE` | `DRY` (fractured) | Brittle fracture; cracks ceramic/timber seal without high torque |
+| `ENERGIZED` | `WATER` (grounded) | `DRY` (quenched) | Safe discharge only when copper ground strap is bonded; otherwise spikes `ARC` |
+
+### 2. Conservation and Determinism Invariants
+- `CHEM-MX-01`: Every reaction consumes a measurable stimulus delta (Wh, heat ticks, force impulse, or reagent mass); zero net energy gain or perpetual-motion loops.
+- `CHEM-MX-02`: Ambiguous simultaneous stimuli resolve strictly by fixed precedence (`ARC` > `HEAT` > `COLD` > `WATER` > `FORCE`), guaranteeing identical outputs across platforms.
+- `CHEM-MX-03`: Unlisted `(State, Stimulus)` pairs remain explicit no-ops leaving material state unchanged and emitting a concise diegetic feedback cue.
+- `CHEM-MX-04`: Reactions operate purely on physical/chemical state tags (`0` mana draw on Option 3 player chassis; zero runtime LLM).
+
+### 3. Verifier Check
+- Confirm every row in the transition table specifies a distinct `(Current State, Stimulus)` key, concrete `Resulting State`, and deterministic hazard/effect rule with zero banned separators.

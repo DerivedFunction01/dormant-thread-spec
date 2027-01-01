@@ -25,11 +25,45 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-E backstory disclosure tiers; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "knowledge_tier",
+      "form": "vocabulary",
+      "values": [
+        "T0_FOLK_ZERO_REVEAL",
+        "T1_BLACK_BOX_SWAPPER",
+        "T2_INITIATED_PARTNER",
+        "T3_FULL_INSIDER",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim four-tier caretaker knowledge ladder from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md Sec 31.1 (lines 1101-1104); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "anomaly_taxon_tag",
+      "form": "vocabulary",
+      "values": [
+        "TAXON_WEATHER_EFFECT",
+        "TAXON_DORMANT_CONSTRUCT",
+        "TAXON_MIMIC_BOUNDARY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim persona interpretation tags for unconcluded anomalies from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md Sec 24.1 (lines 1025-1027); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "role_tier",
+      "form": "vocabulary",
+      "values": [
+        "REGIONAL_RESIDENT_ADJUNCT",
+        "EXTERNAL_POLITY_ADJUNCT",
+        "TRIBUNAL_ADJUNCT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim adjunct role tiers from docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md Sec 36.3 and Sec 36.7 (lines 1477, 1520, 1530); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_1 independent founding dimension challenge on LANE-E (challenger distinct from producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -46,10 +80,52 @@
         "candidate_axis": "retired_npc_count",
         "outcome": "axis_refused",
         "reason": "Owned by assets/constants.json and sim/dormant_thread_ssot.py."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "origin_tier",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-E NPC origin classes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "secret_sensitivity",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-E backstory disclosure tiers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "knowledge_tier",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-E Sec 31.1 (lines 1101-1104)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "anomaly_taxon_tag",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-E Sec 24.1 (lines 1025-1027)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "role_tier",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-E Sec 36.3 and Sec 36.7 (lines 1477, 1520, 1530)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "grief_and_recovery",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/personas.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "legal_status",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/factions.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent founding dimension challenge applied by extra_builder_1 grounded in docs/lanes/LANE-E-HUMAN-PERSONAS-FACTIONS.md; re-derive upon independent verifier closure, owner sign-off, or addition of new NPC backstory instances."
   }
 }

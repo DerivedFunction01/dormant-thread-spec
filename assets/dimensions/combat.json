@@ -50,6 +50,51 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived in Round 1 from LANE-J Sec 0.2 Strict Act-Gating Invariant (Act 1 fauna/sentinels vs. Act 2+ human guards/curfews); pending owner sign-off."
+    },
+    {
+      "axis_id": "rim_safety_band",
+      "form": "vocabulary",
+      "values": [
+        "SAFE_INTERIOR",
+        "RIM_WARNING_TALUS",
+        "RIM_HARD_SCRIM",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md Section 11.1 (lines 257-261); Minute-0 Zone 0 acoustic slip terrain bands."
+    },
+    {
+      "axis_id": "discharge_mode",
+      "form": "vocabulary",
+      "values": [
+        "WIRED_STUN_UNISOLATED",
+        "WIRED_STUN_OPTO_ISOLATED",
+        "DETACHED_CAP_SPIKE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md Section 13.1 (lines 311, 318, 325); wired discharge self-EMI coupling modes."
+    },
+    {
+      "axis_id": "swarm_field_state",
+      "form": "vocabulary",
+      "values": [
+        "EM_CLEAR",
+        "EM_SPOOF_MASKED",
+        "EM_ACTIVE_TRIGGER",
+        "EM_QUARANTINE_EXIT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md Section 12.2 (lines 282-294); non-sentient EM-defense detection gate sensor states."
+    },
+    {
+      "axis_id": "tension_phase",
+      "form": "vocabulary",
+      "values": [
+        "TENSION_ACTIVE",
+        "RECOVERY_COOLDOWN",
+        "QUIET_REFLECTIVE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md Section 20.1 (lines 518-520); deterministic fail-forward pacing states."
     }
   ],
   "challenge": {
@@ -101,6 +146,54 @@
         "candidate_axis": "flora_growth_phase",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/flora.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "engagement_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-J combat and stealth modes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "detection_state",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-J detection ladder."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "rim_safety_band",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-J Section 11.1 (lines 257-261)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "discharge_mode",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-J Section 13.1 (lines 311, 318, 325)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "swarm_field_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-J Section 12.2 (lines 282-294)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "tension_phase",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-J Section 20.1 (lines 518-520)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "chassis_tier_id",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "tool_allocation_class",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/missions.json (single-owner rule)."
       }
     ]
   },

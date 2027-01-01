@@ -13,7 +13,7 @@
         "LANDMARK",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-I site archetypes; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-I site archetypes (Categories 1..2 and 4); pending owner sign-off."
     },
     {
       "axis_id": "occupancy_state",
@@ -25,12 +25,74 @@
         "ACTIVE",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-I occupancy states; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-I occupancy states (Act 1 abandoned frontier sites vs. Act 2+ regions); pending owner sign-off."
+    },
+    {
+      "axis_id": "act_envelope",
+      "form": "vocabulary",
+      "values": [
+        "ACT_1_ZERO_SAPIENT",
+        "ACT_2_PLUS_SAPIENT",
+        "HAZARD_EXCLUSION_ALL_ACTS",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-I Section 0.3 Act-Gating Contract (Zones 0..4 zero live sapients, Act 2+ sapient regions, Zone 6M radioactive exclusion); pending owner sign-off."
+    },
+    {
+      "axis_id": "environmental_hazard_class",
+      "form": "vocabulary",
+      "values": [
+        "NONE",
+        "STRUCTURAL_COLLAPSE",
+        "HYDROLOGIC_FLOOD",
+        "THERMAL_SULFUR",
+        "RADIATION_BREACH",
+        "BIO_CHEMICAL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-I site hazard profiles (Section 0.3 Zone 6M breach, RUIN-02/03/05/06, ECO-01 sulfurous basins, and Section 11 collapse triggers); pending owner sign-off."
+    },
+    {
+      "axis_id": "region_id",
+      "form": "vocabulary",
+      "values": [
+        "REGION_FRONTIER_HAMLETS",
+        "REGION_GUILD_CITY",
+        "REGION_ACADEMY_ENCLAVE",
+        "REGION_AFTERMATH_CAMP",
+        "REGION_CONTESTED_MARCH",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim region identifiers from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md Sec 0.3 (lines 25-29); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "pass_overload_state",
+      "form": "vocabulary",
+      "values": [
+        "PASS_CAUTION",
+        "PASS_RESTRICTED",
+        "OVERLOAD_WARN",
+        "OVERLOAD_FAIL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim bridge/pier pass and overload state tokens from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md (lines 448, 826, 831, 837); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "observance_phase",
+      "form": "vocabulary",
+      "values": [
+        "WAX_BREAKING",
+        "HEARTH_LEDGER_VIGIL",
+        "CARAVAN_UNSEALING",
+        "SALT_CLOSING",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim 120-day seasonal civic observance phases from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md Sec 36 (lines 1339, 1344, 1349, 1354); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_4-2026-12-31-97c8963 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,10 +109,82 @@
         "candidate_axis": "settlement_governance",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/settlements.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "site_archetype",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-I site categories (RUIN-01..09, CAMP-01..07, ECO-01..12)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "occupancy_state",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-I Act 1 abandonment and Act 2+ regional occupancy states."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "act_envelope",
+        "outcome": "axis_adopted",
+        "reason": "Encodes LANE-I Section 0.3 Act-Gating Contract (zero-sapient Act 1, sapient Act 2+, and all-act Zone 6M exclusion)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "environmental_hazard_class",
+        "outcome": "axis_adopted",
+        "reason": "Captures LANE-I physical hazard classes across RUIN-01..09, ECO-01..12, Zone 6M, and Section 11 collapse triggers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "structural_repair_bom",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/civil_engineering.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "site_archetype",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-I TOWN/RUIN/CAMP site archetypes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "occupancy_state",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-I occupancy and ruin/camp states."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "region_id",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-I Sec 0.3 (lines 25-29)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "pass_overload_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-I (lines 448, 826, 831, 837)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "observance_phase",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-I Sec 36 (lines 1339, 1344, 1349, 1354)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "board_id",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/factions.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "role_tier",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/npc_backstory.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed against docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md (pending owner sign-off); re-derive upon owner sign-off, subsequent challenge round, or addition of new site instances."
   }
 }

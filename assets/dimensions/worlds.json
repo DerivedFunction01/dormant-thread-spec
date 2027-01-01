@@ -13,7 +13,7 @@
         "VOLCANIC",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-C world climate bands; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-C Section 1 and Section 24.1 zone environmental profiles; pending owner sign-off."
     },
     {
       "axis_id": "habitable_index",
@@ -25,12 +25,38 @@
         "RICH",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-C habitability tiers; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-C Section 1 and Section 24.1 habitability and biome drift bands; pending owner sign-off."
+    },
+    {
+      "axis_id": "storm_band_state",
+      "form": "vocabulary",
+      "values": [
+        "CLEAR",
+        "BUILDING",
+        "SEVERE",
+        "SHIFTING",
+        "DISSIPATING",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-C Section 8.2 (DT-WORLD-SIM-03) outer-perimeter biome-storm band state machine; pending owner sign-off."
+    },
+    {
+      "axis_id": "epoch_burnin_stage",
+      "form": "vocabulary",
+      "values": [
+        "GEO_ECO_FORMATION",
+        "EARLY_SAPIENT_ECO",
+        "PRECURSOR_WAVE_DRIFT",
+        "RECENT_POLITY_ABANDONMENT",
+        "WAKEUP_HANDOFF",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-C Section 15.1 (DT-WLD-SILENT-01) pre_wakeup_epoch_v1 5-stage deterministic offset-origin burn-in; pending owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_5-2026-12-31-97c8963 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,10 +73,40 @@
         "candidate_axis": "zone_adjacency",
         "outcome": "axis_refused",
         "reason": "Owned by assets/zones.jsonl and graph/storyline.json."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "climate_band",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-C Section 1 and Section 24.1 zone environmental profiles."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "habitable_index",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-C Section 1 and Section 24.1 habitability bands."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "storm_band_state",
+        "outcome": "axis_adopted",
+        "reason": "Encodes LANE-C Section 8.2 (DT-WORLD-SIM-03) outer-perimeter biome-storm band state machine."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "epoch_burnin_stage",
+        "outcome": "axis_adopted",
+        "reason": "Encodes LANE-C Section 15.1 (DT-WLD-SILENT-01) pre_wakeup_epoch_v1 5-stage deterministic burn-in."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "flora_growth_phase",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/flora.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed against docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Sections 1, 8.2, 15.1, and 24.1 (pending owner sign-off); re-derive upon owner sign-off, subsequent challenge round, or addition of new world instances."
   }
 }

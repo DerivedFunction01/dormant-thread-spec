@@ -26,11 +26,59 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-M mission priority tiers; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "tool_allocation_class",
+      "form": "vocabulary",
+      "values": [
+        "CHEMICAL_PAYLOAD",
+        "CAPACITOR_PULSE",
+        "MECH_LAUNCHER",
+        "DEPLOYABLE_TRAP",
+        "MANA_RELIC",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim asymmetric tool locker classes from docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md Sec 17.1 (lines 653-657); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "clearance_tier",
+      "form": "vocabulary",
+      "values": [
+        "ENDPOINT_FULL",
+        "HOP_BLIND_CTRL_ONLY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim control-plane clearance tiers from docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md Sec 22.1 (line 763); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "pod_quota_slot",
+      "form": "vocabulary",
+      "values": [
+        "PINNED_OS_FW_SCHEMA",
+        "PINNED_ACTIVE_ZONE_STATE",
+        "QUARANTINE_MANA_RELAY",
+        "LRU_RECENT_LOGS_INDEX",
+        "DISTILL_SCRATCH_BUFFER",
+        "STAGED_MODEL_SHARD_LIB",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim Tier 0 Pod working-set quota slots from docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md Sec 25.1 (lines 806-811); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "distill_job_class",
+      "form": "vocabulary",
+      "values": [
+        "CLASS_S",
+        "CLASS_M",
+        "CLASS_L",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim power-budgeted distillation job classes from docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md Sec 25.2 (lines 824-826); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_2 independent founding dimension challenge on LANE-M (challenger distinct from producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,10 +95,58 @@
         "candidate_axis": "act_endings_matrix",
         "outcome": "axis_refused",
         "reason": "Owned by data/slices/slice_06_act3_endings_matrix_r20.json."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "objective_kind",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-M mission manifest categories."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "priority_tier",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-M CORE/OPT manifest priority tiers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "tool_allocation_class",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-M Sec 17.1 (lines 653-657)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "clearance_tier",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-M Sec 22.1 (line 763)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "pod_quota_slot",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-M Sec 25.1 (lines 806-811)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "distill_job_class",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-M Sec 25.2 (lines 824-826)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "connector_standard",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "ip_rating",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent founding dimension challenge applied by extra_builder_2 grounded in docs/lanes/LANE-M-MISSION-MANIFEST-ISRU.md; re-derive upon independent verifier closure, owner sign-off, or addition of new mission manifest instances."
   }
 }

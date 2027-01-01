@@ -128,11 +128,32 @@
         "seasonal"
       ],
       "admission_basis": "Adopted at the founding dimension challenge: TOWN-07 (Lane I) is inhabited only in the dry-season trade months and mothballed the rest of the year, against permanent populations for TOWN-01..06, and the caravanserai seed supplies the same seasonal form independently; route activity and watch strength change with the value, so coverage and prices move when the axis is added."
+    },
+    {
+      "axis_id": "storage_rh_band",
+      "form": "vocabulary",
+      "values": [
+        "dry_low_rh",
+        "moderate_rh",
+        "humid_high_rh"
+      ],
+      "admission_basis": "Adopted in Round 1 independent challenge from LANE-I Section 35.6 (DT-SRX20-01) and LANE-C Section 25: granary relative-humidity storage-decay bands vary independently across TOWN-01..07 (<= 40% / 0.25x for TOWN-03 and TOWN-07; 45 to 60% / 0.50x for TOWN-02, TOWN-04, TOWN-06; > 60% / 1.00x for TOWN-01 and TOWN-05) with direct spoilage and reserve-pricing consequences; pending owner sign-off."
+    },
+    {
+      "axis_id": "observance_window",
+      "form": "multi_value_set",
+      "values": [
+        "wax_breaking",
+        "hearth_ledger_vigil",
+        "caravan_unsealing",
+        "salt_closing"
+      ],
+      "admission_basis": "Adopted in Round 1 independent challenge from LANE-I Section 36 (120-day seasonal civic and religious observance calendar): four non-overlapping calendar windows map across TOWN-01..07 (Days 1..15 Wax-Breaking, Days 35..48 Hearth-Ledger Vigil, Days 61..74 Caravan Unsealing, Days 105..120 Salt-Closing) independently of occupancy_seasonality, with toll, trade, and civic-standing consequences; pending owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "founding dimension challenge (begin-programme coordinator's challenge lane; a challenger other than the World-Merger maintainer, per docs/expansion.md)",
+    "last_round": 1,
+    "challenger": "extra_builder_6-2026-12-31-97c8963 (independent Round 1 follow-on dimension challenge over founding round 0 record; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -267,10 +288,46 @@
         "candidate_axis": "size_tier: depot",
         "outcome": "axis_refused",
         "reason": "Refused. 'Depot' names TOWN-07's function/founding (a caravan trade post, already a founding_reason value), not its size; its peak population of 180 to 220 (Lane I :1156) is hamlet-band. Same conflation defect as 'enclave' above."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "size_tier",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-I Section 9.1 and LANE-C Section 25..27 TOWN-01..07 settlement profiles."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "commons_governance",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-I Section 35.6 baseline levies and LANE-C Section 25 tithe rules."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "occupancy_seasonality",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-I Section 36.3 (TOWN-07 90-day seasonal closure vs. permanent TOWN-01..06)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "storage_rh_band",
+        "outcome": "axis_adopted",
+        "reason": "Covers LANE-I Section 35.6 and LANE-C Section 25 granary relative-humidity spoilage bands (<=40%, 45..60%, >60%) with direct decay_bps_per_30d consequence."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "observance_window",
+        "outcome": "axis_adopted",
+        "reason": "Covers LANE-I Section 36 four non-overlapping 120-day civic/religious observance windows across TOWN-01..07 independently of occupancy_seasonality."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "combat_threat_tier",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/combat.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Derived at the founding dimension challenge from the class's instances and seed rows (the record stands in the challenge block). Re-derive thereafter on the cadence declared for this class in loop config (dimension_challenge_cadences), and on any addition to the class."
+    "rederivation_trigger": "Round 1 independent challenge completed against LANE-I Sections 35.6 and 36 and LANE-C Sections 25..31 (pending owner sign-off); re-derive thereafter on the cadence declared in loop config (dimension_challenge_cadences) and on any addition to the settlements class."
   }
 }

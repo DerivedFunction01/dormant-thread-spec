@@ -13,7 +13,7 @@
         "FORTIFICATION",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-I site infrastructure archetypes; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-I Section 9 (TOWN-01..07, RUIN-01..09, CAMP-01..07) structure typologies; pending owner sign-off."
     },
     {
       "axis_id": "integrity_state",
@@ -25,12 +25,36 @@
         "RUINED",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-I structural condition bands; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-I Sections 9..11 structural condition bands and collapse triggers; pending owner sign-off."
+    },
+    {
+      "axis_id": "stratigraphy_layer",
+      "form": "vocabulary",
+      "values": [
+        "LAYER_1_PRECURSOR",
+        "LAYER_2_COLLAPSED_CIVIC",
+        "LAYER_3_ACTIVE_POLITY",
+        "MULTI_LAYER_COMPOSITE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-I Section 9 (DT-WLD-ARCH-01) 3-Layer Stratigraphy Legend (Y-140..Y-124 precursor, Y-96..Y-0.5 collapsed civic, Act 2+ active polity); pending owner sign-off."
+    },
+    {
+      "axis_id": "maintenance_tier",
+      "form": "vocabulary",
+      "values": [
+        "UNPROTECTED_TIER_0",
+        "TEMPORARY_SHORING",
+        "IMPROVED_MODULE",
+        "FULL_PERMANENT_REPAIR",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-I Sections 11..12 (DT-WLD-ARCH-01-P3/P4) shoring/full-repair BOMs and CAMP-05 module ladder against the 1,200 kg/pier ceiling; pending owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_8-2026-12-31-97c8963 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,10 +71,40 @@
         "candidate_axis": "settlement_population",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/settlements.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "structure_class",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-I Section 9 structure typologies."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "integrity_state",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-I Sections 9..11 structural condition bands and collapse triggers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "stratigraphy_layer",
+        "outcome": "axis_adopted",
+        "reason": "Encodes LANE-I Section 9 3-Layer Stratigraphy Legend separating precursor, collapsed civic, and Act 2+ polity layers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "maintenance_tier",
+        "outcome": "axis_adopted",
+        "reason": "Captures LANE-I Sections 11..12 unprotected Tier 0, temporary shoring, improved modules, and permanent restoration tiers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "crafting_recipe_cost",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/crafting.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed against docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md Sections 9..12 (pending owner sign-off); re-derive upon owner sign-off, subsequent challenge round, or addition of new structural instances."
   }
 }

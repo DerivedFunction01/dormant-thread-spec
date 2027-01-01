@@ -13,7 +13,7 @@
         "GLIDE",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-D locomotion modes; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-D locomotion modes; pending owner sign-off."
     },
     {
       "axis_id": "terrain_rating",
@@ -26,12 +26,35 @@
         "AQUATIC",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-D terrain compatibility; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-D terrain compatibility; pending owner sign-off."
+    },
+    {
+      "axis_id": "propulsion_energy_basis",
+      "form": "vocabulary",
+      "values": [
+        "ELECTRIC_WH_PER_KM",
+        "FAUNA_METABOLIC_KCAL_DAY",
+        "TOWED_WINCH",
+        "HUMAN_HIRED_SERVICE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-D Sec 0.2-0.3 energy pricing schema (Wh/km vs. fauna kcal/day+water, towed/winch, hired services); pending owner sign-off."
+    },
+    {
+      "axis_id": "act_unlock_tier",
+      "form": "vocabulary",
+      "values": [
+        "ACT1_SOLO_OR_SALVAGE",
+        "ACT2_HIRED_CARAVAN_GUILD",
+        "DEFERRED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-D Act-gating invariant (hired carts/guild mounts strictly Act 2+); pending owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_8-2026-12-31-97c8963 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -48,10 +71,40 @@
         "candidate_axis": "prime_body_biped_rule",
         "outcome": "axis_refused",
         "reason": "Owned by assets/protagonist.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "locomotion_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-D locomotion scope."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "terrain_rating",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-D terrain limits."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "propulsion_energy_basis",
+        "outcome": "axis_adopted",
+        "reason": "Captures LANE-D Sec 0.2-0.3 energy pricing basis (Wh/km vs. fauna kcal/day)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "act_unlock_tier",
+        "outcome": "axis_adopted",
+        "reason": "Enforces LANE-D Act-gating invariant (hired carts/mounts strictly Act 2+)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "combat_detection_state",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/combat.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed by extra_builder_8 against docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md (Sec 0.2-0.3, Act-gating invariant); re-derive upon owner sign-off or addition of new mobility instances."
   }
 }

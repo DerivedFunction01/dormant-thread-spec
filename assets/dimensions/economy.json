@@ -12,7 +12,7 @@
         "FAVOR_DEBT",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-C exchange modes; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-C exchange modes; pending owner sign-off."
     },
     {
       "axis_id": "scarcity_band",
@@ -24,12 +24,36 @@
         "CRITICAL",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-C resource scarcity bands; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-C resource scarcity bands; pending owner sign-off."
+    },
+    {
+      "axis_id": "coinage_denomination",
+      "form": "vocabulary",
+      "values": [
+        "CT_COPPER_TALLY",
+        "BM_BRASS_MARK",
+        "SC_SILVER_CROWN",
+        "NON_MONETARY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-C canonical CT/BM/SC coinage ledger (e.g., 4 BM to 2 SC fines, 6 SC 8 BM rebuilds); pending owner sign-off."
+    },
+    {
+      "axis_id": "trade_legality_tier",
+      "form": "vocabulary",
+      "values": [
+        "LEGITIMATE",
+        "RESTRICTED_TARIFF",
+        "CONTRABAND",
+        "MONOPOLY_SANCTIONED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from LANE-C trade-link and contraband/monopoly-threat rules (Sec 31); pending owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_4-2026-12-31-f433462 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -46,10 +70,40 @@
         "candidate_axis": "ep_slot_count",
         "outcome": "axis_refused",
         "reason": "Owned by assets/constants.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "exchange_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-C exchange modes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "scarcity_band",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-C scarcity bands."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "coinage_denomination",
+        "outcome": "axis_adopted",
+        "reason": "Captures canonical CT/BM/SC denomination tiers used across LANE-C pricing and fines."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "trade_legality_tier",
+        "outcome": "axis_adopted",
+        "reason": "Captures LANE-C contraband trade and monopoly-threat sanction tiers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "rune_physical_medium",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/rune_magic.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed by extra_builder_4 against docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md (Sec 27.1, Sec 31); re-derive upon owner sign-off or addition of new economy instances."
   }
 }

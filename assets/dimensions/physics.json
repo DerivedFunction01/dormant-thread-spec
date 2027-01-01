@@ -13,7 +13,7 @@
         "MATERIAL_STRESS",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-A physical constraints; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-A physical constraints; pending owner sign-off."
     },
     {
       "axis_id": "coupling_strength",
@@ -25,12 +25,71 @@
         "HARD_LIMIT",
         "OPEN_FORM_EXT"
       ],
-      "admission_basis": "Derived from LANE-A constraint coupling; pending independent challenger and owner sign-off."
+      "admission_basis": "Confirmed in Round 1 independent challenge against LANE-A constraint coupling; pending owner sign-off."
+    },
+    {
+      "axis_id": "em_shielding_regime",
+      "form": "vocabulary",
+      "values": [
+        "UNSHIELDED",
+        "FARADAY_HF_85DB",
+        "MU_METAL_LF_COIL",
+        "MLI_THERMAL_ONLY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from canonical MLI vs. Faraday HF (>85 dB, 400 MHz-40 GHz) vs. LF coil induction separation; pending owner sign-off."
+    },
+    {
+      "axis_id": "derating_regime",
+      "form": "vocabulary",
+      "values": [
+        "NOMINAL_15_TO_35C",
+        "COLD_0C_88PCT",
+        "FREEZE_NEG15C_68PCT",
+        "HOT_ZONE_LOW_DENSITY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Derived in Round 1 from PowerThermalSpec and UN 38.3 temperature derating / ideal-gas hot-zone density bands; pending owner sign-off."
+    },
+    {
+      "axis_id": "thermal_drawdown_state",
+      "form": "vocabulary",
+      "values": [
+        "OPERATIONAL",
+        "DRAWDOWN_DRY",
+        "BREACHED_ISOLATED",
+        "REFILL_PRESSURIZE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md Section 10 (lines 1101-1105); deterministic thermal/hydraulic trunk drawdown FSM."
+    },
+    {
+      "axis_id": "aquatic_boundary_tier",
+      "form": "vocabulary",
+      "values": [
+        "TIER1_SHALLOW_IN",
+        "TIER2_DEEP_LOCKED_ROV_IP68",
+        "TIER3_OCEAN_HARD_LOCK",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md Section 17.6 (lines 984-986); 3-tier hydrostatic and aquatic boundary matrix."
+    },
+    {
+      "axis_id": "physical_fault_mode",
+      "form": "vocabulary",
+      "values": [
+        "FROST_JAM_LATCH",
+        "MAST_STOW_FAULT",
+        "STRANDED_LOW_SOC",
+        "HYGROSCOPIC_SALT_FOULING",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md Sections 10.2 and 17.4 (lines 677, 681, 686, 980); environmental physics fault modes."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_5-2026-12-31-97c8963 (independent Round 1 founding dimension challenge over producer-2026-12-28-pass2 proposal; pending owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -47,10 +106,82 @@
         "candidate_axis": "rune_school",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/rune_magic.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "constraint_domain",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-A physical domains."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "coupling_strength",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independent Round 1 challenge confirmed against LANE-A coupling tiers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "em_shielding_regime",
+        "outcome": "axis_adopted",
+        "reason": "Separates MLI thermal blankets, Faraday HF E-field (>85 dB), and LF mu-metal coil shielding."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "derating_regime",
+        "outcome": "axis_adopted",
+        "reason": "Captures canonical UN 38.3 temperature derating and hot-zone atmospheric density regimes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "mobility_terrain_rating",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/mobility.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "constraint_domain",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-A physical constraints."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "coupling_strength",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-A constraint coupling."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "thermal_drawdown_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-A Section 10 (lines 1101-1105)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "aquatic_boundary_tier",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-A Section 17.6 (lines 984-986)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "physical_fault_mode",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-A Sections 10.2 and 17.4 (lines 677, 681, 686, 980)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "subsystem_class",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "engagement_mode",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/combat.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent challenge completed by extra_builder_5 against docs/lanes/LANE-A-HARDWARE-COMPUTE-SPECS.md and sim/dormant_thread_ssot.py (PowerThermalSpec); re-derive upon owner sign-off or addition of new physics constraints."
   }
 }

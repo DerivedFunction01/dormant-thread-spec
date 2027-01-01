@@ -6,36 +6,48 @@
         "climate_band": "FROZEN",
         "habitable_index": "HOSTILE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "FROZEN/HOSTILE world regime (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw requires IP67 crawl or thermal shielding during SEVERE storm ticks.",
+      "contradiction": "FROZEN/HOSTILE world friction: cold-snap MEMS drift; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "FROZEN/HOSTILE trace pruning: ice-sealed culvert; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "FROZEN",
         "habitable_index": "MARGINAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "FROZEN/MARGINAL world regime (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw supports bounded sorties with explicit 8.0 kg continuous payload triage.",
+      "contradiction": "FROZEN/MARGINAL world friction: cold-snap MEMS drift; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "FROZEN/MARGINAL trace pruning: ice-sealed culvert; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "FROZEN",
         "habitable_index": "WORKABLE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "FROZEN/WORKABLE world regime (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw sustains permanent logistics depots and steady non-story haulage cycles.",
+      "contradiction": "FROZEN/WORKABLE world friction: cold-snap MEMS drift; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "FROZEN/WORKABLE trace pruning: ice-sealed culvert; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "FROZEN",
         "habitable_index": "RICH"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "FROZEN/RICH world regime (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw drives surplus biotic recovery up to 0.65 * K within 90-day windows.",
+      "contradiction": "FROZEN/RICH world friction: cold-snap MEMS drift; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "FROZEN/RICH trace pruning: ice-sealed culvert; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {
@@ -51,36 +63,48 @@
         "climate_band": "TEMPERATE",
         "habitable_index": "HOSTILE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "TEMPERATE/HOSTILE world regime (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology requires IP67 crawl or thermal shielding during SEVERE storm ticks.",
+      "contradiction": "TEMPERATE/HOSTILE world friction: spring-melt surge; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "TEMPERATE/HOSTILE trace pruning: silted weir mark; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "TEMPERATE",
         "habitable_index": "MARGINAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "TEMPERATE/MARGINAL world regime (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology supports bounded sorties with explicit 8.0 kg continuous payload triage.",
+      "contradiction": "TEMPERATE/MARGINAL world friction: spring-melt surge; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "TEMPERATE/MARGINAL trace pruning: silted weir mark; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "TEMPERATE",
         "habitable_index": "WORKABLE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "TEMPERATE/WORKABLE world regime (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology sustains permanent logistics depots and steady non-story haulage cycles.",
+      "contradiction": "TEMPERATE/WORKABLE world friction: spring-melt surge; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "TEMPERATE/WORKABLE trace pruning: silted weir mark; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "TEMPERATE",
         "habitable_index": "RICH"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "TEMPERATE/RICH world regime (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology drives surplus biotic recovery up to 0.65 * K within 90-day windows.",
+      "contradiction": "TEMPERATE/RICH world friction: spring-melt surge; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "TEMPERATE/RICH trace pruning: silted weir mark; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {
@@ -96,36 +120,48 @@
         "climate_band": "ARID",
         "habitable_index": "HOSTILE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ARID/HOSTILE world regime (LANE-C Sec 8.2, 15.2): rain-shadow evaporation requires IP67 crawl or thermal shielding during SEVERE storm ticks.",
+      "contradiction": "ARID/HOSTILE world friction: dust fouling; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "ARID/HOSTILE trace pruning: alkali salt crust; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "ARID",
         "habitable_index": "MARGINAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ARID/MARGINAL world regime (LANE-C Sec 8.2, 15.2): rain-shadow evaporation supports bounded sorties with explicit 8.0 kg continuous payload triage.",
+      "contradiction": "ARID/MARGINAL world friction: dust fouling; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "ARID/MARGINAL trace pruning: alkali salt crust; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "ARID",
         "habitable_index": "WORKABLE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ARID/WORKABLE world regime (LANE-C Sec 8.2, 15.2): rain-shadow evaporation sustains permanent logistics depots and steady non-story haulage cycles.",
+      "contradiction": "ARID/WORKABLE world friction: dust fouling; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "ARID/WORKABLE trace pruning: alkali salt crust; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "ARID",
         "habitable_index": "RICH"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ARID/RICH world regime (LANE-C Sec 8.2, 15.2): rain-shadow evaporation drives surplus biotic recovery up to 0.65 * K within 90-day windows.",
+      "contradiction": "ARID/RICH world friction: dust fouling; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "ARID/RICH trace pruning: alkali salt crust; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {
@@ -141,36 +177,48 @@
         "climate_band": "TROPICAL",
         "habitable_index": "HOSTILE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "TROPICAL/HOSTILE world regime (LANE-C Sec 8.2, 15.2): monsoon canopy humidity requires IP67 crawl or thermal shielding during SEVERE storm ticks.",
+      "contradiction": "TROPICAL/HOSTILE world friction: fungal rot acceleration; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "TROPICAL/HOSTILE trace pruning: spore-coated masonry; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "TROPICAL",
         "habitable_index": "MARGINAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "TROPICAL/MARGINAL world regime (LANE-C Sec 8.2, 15.2): monsoon canopy humidity supports bounded sorties with explicit 8.0 kg continuous payload triage.",
+      "contradiction": "TROPICAL/MARGINAL world friction: fungal rot acceleration; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "TROPICAL/MARGINAL trace pruning: spore-coated masonry; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "TROPICAL",
         "habitable_index": "WORKABLE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "TROPICAL/WORKABLE world regime (LANE-C Sec 8.2, 15.2): monsoon canopy humidity sustains permanent logistics depots and steady non-story haulage cycles.",
+      "contradiction": "TROPICAL/WORKABLE world friction: fungal rot acceleration; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "TROPICAL/WORKABLE trace pruning: spore-coated masonry; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "TROPICAL",
         "habitable_index": "RICH"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "TROPICAL/RICH world regime (LANE-C Sec 8.2, 15.2): monsoon canopy humidity drives surplus biotic recovery up to 0.65 * K within 90-day windows.",
+      "contradiction": "TROPICAL/RICH world friction: fungal rot acceleration; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "TROPICAL/RICH trace pruning: spore-coated masonry; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {
@@ -186,36 +234,48 @@
         "climate_band": "VOLCANIC",
         "habitable_index": "HOSTILE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "VOLCANIC/HOSTILE world regime (LANE-C Sec 8.2, 15.2): geothermal vent cycling requires IP67 crawl or thermal shielding during SEVERE storm ticks.",
+      "contradiction": "VOLCANIC/HOSTILE world friction: acid-rain pH 3.8 to 4.4 corrosion; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "VOLCANIC/HOSTILE trace pruning: slag-encrusted conduit; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "VOLCANIC",
         "habitable_index": "MARGINAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "VOLCANIC/MARGINAL world regime (LANE-C Sec 8.2, 15.2): geothermal vent cycling supports bounded sorties with explicit 8.0 kg continuous payload triage.",
+      "contradiction": "VOLCANIC/MARGINAL world friction: acid-rain pH 3.8 to 4.4 corrosion; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "VOLCANIC/MARGINAL trace pruning: slag-encrusted conduit; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "VOLCANIC",
         "habitable_index": "WORKABLE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "VOLCANIC/WORKABLE world regime (LANE-C Sec 8.2, 15.2): geothermal vent cycling sustains permanent logistics depots and steady non-story haulage cycles.",
+      "contradiction": "VOLCANIC/WORKABLE world friction: acid-rain pH 3.8 to 4.4 corrosion; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "VOLCANIC/WORKABLE trace pruning: slag-encrusted conduit; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "VOLCANIC",
         "habitable_index": "RICH"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "VOLCANIC/RICH world regime (LANE-C Sec 8.2, 15.2): geothermal vent cycling drives surplus biotic recovery up to 0.65 * K within 90-day windows.",
+      "contradiction": "VOLCANIC/RICH world friction: acid-rain pH 3.8 to 4.4 corrosion; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "VOLCANIC/RICH trace pruning: slag-encrusted conduit; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {

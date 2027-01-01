@@ -27,11 +27,56 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived from LANE-K relational delta bands; pending independent challenger and owner sign-off."
+    },
+    {
+      "axis_id": "register_voice",
+      "form": "vocabulary",
+      "values": [
+        "ROBOT_TELEMETRY",
+        "FOLK_PROVERB",
+        "GUILD_FORMAL",
+        "ACADEMY_TECHNICAL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim discourse register enums from docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md (line 583); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "vote_outcome",
+      "form": "vocabulary",
+      "values": [
+        "SECRET_BALLOT_FLIP",
+        "UNANIMOUS_PASS",
+        "HUNG_DEFERRED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim council voting outcome tokens from docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md (line 570); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "interlock_state",
+      "form": "vocabulary",
+      "values": [
+        "ARMED_REVERSIBLE",
+        "ABORTED_SAFE",
+        "COMMITTED_IRREVERSIBLE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim two-step interlock state tokens from docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md (line 679); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "blame_attribution",
+      "form": "vocabulary",
+      "values": [
+        "NATURAL_SYSTEMIC",
+        "PREDECESSOR_FAULT",
+        "SABOTAGE_CONFIRMED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim failure attribution tokens from docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md (line 686); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 0,
-    "challenger": "BEGIN-05 producer proposal (producer_session_id: producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier challenge and owner sign-off)",
+    "last_round": 1,
+    "challenger": "extra_builder_1 independent founding dimension challenge on LANE-K (challenger distinct from producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -48,10 +93,58 @@
         "candidate_axis": "fc_catalyst_type",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/first_contact.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "interaction_channel",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-K interaction channel taxonomy."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "trust_delta_band",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-K relational delta bands."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "register_voice",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-K (line 583)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "vote_outcome",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-K (line 570)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "interlock_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-K (line 679)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "blame_attribution",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-K (line 686)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "region_id",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/sites.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "player_window_disposition",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/personas.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Round 1 independent founding dimension challenge applied by extra_builder_1 grounded in docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md; re-derive upon independent verifier closure, owner sign-off, or addition of new interaction instances."
   }
 }

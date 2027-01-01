@@ -49,6 +49,52 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived in Round 1 from LANE-G native Species 01..24 vs. Earth introduced Vectors 1..4; pending owner sign-off."
+    },
+    {
+      "axis_id": "bio_quarantine_state",
+      "form": "vocabulary",
+      "values": [
+        "AIRLOCK_CULTURED",
+        "BREACH_TRACE",
+        "LOCALIZED_OUTBREAK",
+        "SYSTEMIC_BLIGHT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim quarantine state machine enums from docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md Sec 3.1 (lines 471-474); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "drawdown_phase",
+      "form": "vocabulary",
+      "values": [
+        "PRE_DRAWDOWN",
+        "DRAWDOWN_DRY",
+        "REFILL_PURGE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim seasonal drawdown FSM states from docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md Sec 27.2 (lines 977-978); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "ration_regime",
+      "form": "vocabulary",
+      "values": [
+        "RATION_OPEN",
+        "RATION_WATCH",
+        "RATION_STRICT",
+        "RATION_CRISIS",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim grain reserve coupling enums from docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md Sec 33.3 (lines 1167-1170); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "field_handling_state",
+      "form": "vocabulary",
+      "values": [
+        "STASH_LOCAL_ONLY",
+        "STAGED_CACHE",
+        "PRUNE_DESTROY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Verbatim specimen caching/pruning tokens from docs/lanes/LANE-G-SYSTEMIC-FLORA-ECOLOGY.md (lines 702, 855, 862); admitted at Round 1 independent challenge, pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
@@ -100,6 +146,54 @@
         "candidate_axis": "combat_damage_profile",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/combat.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "growth_phase",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-G flora lifecycle specs."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "utility_role",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Independently verified against LANE-G Species 01..24 utility categories."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "bio_quarantine_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-G Sec 3.1 (lines 471-474)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "drawdown_phase",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-G Sec 27.2 (lines 977-978)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "ration_regime",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-G Sec 33.3 (lines 1167-1170)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "field_handling_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-G (lines 702, 855, 862)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "chassis_tier_id",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "act_1_zero_human_contact",
+        "outcome": "axis_refused",
+        "reason": "Constant hard invariant per LANE-G Sec 0.2 (line 49), not a varying flora dimension axis."
       }
     ]
   },

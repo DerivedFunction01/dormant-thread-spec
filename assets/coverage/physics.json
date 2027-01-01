@@ -6,36 +6,48 @@
         "constraint_domain": "THERMAL",
         "coupling_strength": "WEAK"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "THERMAL/WEAK: ambient -9 C squall to +135 C sulfur plume envelope and 80 W Zone 7B geo tap; first-order advisory offset logged cleanly on macro_world_tick.",
+      "contradiction": "THERMAL/WEAK friction: thermal rise triggers IMU drift multiplier or servo derating; sensor noise briefly masks the offset until averaged over consecutive ticks.",
+      "memory_pruning": "THERMAL/WEAK pruning: clearing the telemetry flag restores nominal baseline with zero physical loss."
     },
     {
       "cell": {
         "constraint_domain": "THERMAL",
         "coupling_strength": "MODERATE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "THERMAL/MODERATE: ambient -9 C squall to +135 C sulfur plume envelope and 80 W Zone 7B geo tap; bounded performance derate that forces route or pacing adjustment.",
+      "contradiction": "THERMAL/MODERATE friction: thermal rise triggers IMU drift multiplier or servo derating; measured drift diverges from open-loop dead-reckoning priors.",
+      "memory_pruning": "THERMAL/MODERATE pruning: removing the intermediate warning note drops only derived trend history."
     },
     {
       "cell": {
         "constraint_domain": "THERMAL",
         "coupling_strength": "STRONG"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "THERMAL/STRONG: ambient -9 C squall to +135 C sulfur plume envelope and 80 W Zone 7B geo tap; dominant constraint shaping loadout, shelter-seal, or repair BOM choices.",
+      "contradiction": "THERMAL/STRONG friction: thermal rise triggers IMU drift multiplier or servo derating; competing logs disagree on whether margin threshold was crossed.",
+      "memory_pruning": "THERMAL/STRONG pruning: deleting the constraint record breaks downstream energy or load accounting."
     },
     {
       "cell": {
         "constraint_domain": "THERMAL",
         "coupling_strength": "HARD_LIMIT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "THERMAL/HARD_LIMIT: ambient -9 C squall to +135 C sulfur plume envelope and 80 W Zone 7B geo tap; fail-closed physical cutoff enforced unconditionally with zero bypass.",
+      "contradiction": "THERMAL/HARD_LIMIT friction: thermal rise triggers IMU drift multiplier or servo derating; unverified override attempt raises deterministic fault state.",
+      "memory_pruning": "THERMAL/HARD_LIMIT pruning: stripping the hard-limit marker invalidates safety invariant proofs."
     },
     {
       "cell": {
@@ -51,36 +63,48 @@
         "constraint_domain": "GRAVITY",
         "coupling_strength": "WEAK"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "GRAVITY/WEAK: g_local = 9.81 m/s^2 (1.00 g Earth standard, 2.637x Mars standard); first-order advisory offset logged cleanly on macro_world_tick.",
+      "contradiction": "GRAVITY/WEAK friction: payload mass margin shifts slope traction and drop-impact energy; sensor noise briefly masks the offset until averaged over consecutive ticks.",
+      "memory_pruning": "GRAVITY/WEAK pruning: clearing the telemetry flag restores nominal baseline with zero physical loss."
     },
     {
       "cell": {
         "constraint_domain": "GRAVITY",
         "coupling_strength": "MODERATE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "GRAVITY/MODERATE: g_local = 9.81 m/s^2 (1.00 g Earth standard, 2.637x Mars standard); bounded performance derate that forces route or pacing adjustment.",
+      "contradiction": "GRAVITY/MODERATE friction: payload mass margin shifts slope traction and drop-impact energy; measured drift diverges from open-loop dead-reckoning priors.",
+      "memory_pruning": "GRAVITY/MODERATE pruning: removing the intermediate warning note drops only derived trend history."
     },
     {
       "cell": {
         "constraint_domain": "GRAVITY",
         "coupling_strength": "STRONG"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "GRAVITY/STRONG: g_local = 9.81 m/s^2 (1.00 g Earth standard, 2.637x Mars standard); dominant constraint shaping loadout, shelter-seal, or repair BOM choices.",
+      "contradiction": "GRAVITY/STRONG friction: payload mass margin shifts slope traction and drop-impact energy; competing logs disagree on whether margin threshold was crossed.",
+      "memory_pruning": "GRAVITY/STRONG pruning: deleting the constraint record breaks downstream energy or load accounting."
     },
     {
       "cell": {
         "constraint_domain": "GRAVITY",
         "coupling_strength": "HARD_LIMIT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "GRAVITY/HARD_LIMIT: g_local = 9.81 m/s^2 (1.00 g Earth standard, 2.637x Mars standard); fail-closed physical cutoff enforced unconditionally with zero bypass.",
+      "contradiction": "GRAVITY/HARD_LIMIT friction: payload mass margin shifts slope traction and drop-impact energy; unverified override attempt raises deterministic fault state.",
+      "memory_pruning": "GRAVITY/HARD_LIMIT pruning: stripping the hard-limit marker invalidates safety invariant proofs."
     },
     {
       "cell": {
@@ -96,36 +120,48 @@
         "constraint_domain": "ATMOSPHERE",
         "coupling_strength": "WEAK"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ATMOSPHERE/WEAK: rho_0 = 1.225 kg/m^3 dry-air ISA baseline (LANE-C Sec 0, LANE-I Sec 0.1); first-order advisory offset logged cleanly on macro_world_tick.",
+      "contradiction": "ATMOSPHERE/WEAK friction: pressure or particulate fouling shifts drag and optical visibility; sensor noise briefly masks the offset until averaged over consecutive ticks.",
+      "memory_pruning": "ATMOSPHERE/WEAK pruning: clearing the telemetry flag restores nominal baseline with zero physical loss."
     },
     {
       "cell": {
         "constraint_domain": "ATMOSPHERE",
         "coupling_strength": "MODERATE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ATMOSPHERE/MODERATE: rho_0 = 1.225 kg/m^3 dry-air ISA baseline (LANE-C Sec 0, LANE-I Sec 0.1); bounded performance derate that forces route or pacing adjustment.",
+      "contradiction": "ATMOSPHERE/MODERATE friction: pressure or particulate fouling shifts drag and optical visibility; measured drift diverges from open-loop dead-reckoning priors.",
+      "memory_pruning": "ATMOSPHERE/MODERATE pruning: removing the intermediate warning note drops only derived trend history."
     },
     {
       "cell": {
         "constraint_domain": "ATMOSPHERE",
         "coupling_strength": "STRONG"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ATMOSPHERE/STRONG: rho_0 = 1.225 kg/m^3 dry-air ISA baseline (LANE-C Sec 0, LANE-I Sec 0.1); dominant constraint shaping loadout, shelter-seal, or repair BOM choices.",
+      "contradiction": "ATMOSPHERE/STRONG friction: pressure or particulate fouling shifts drag and optical visibility; competing logs disagree on whether margin threshold was crossed.",
+      "memory_pruning": "ATMOSPHERE/STRONG pruning: deleting the constraint record breaks downstream energy or load accounting."
     },
     {
       "cell": {
         "constraint_domain": "ATMOSPHERE",
         "coupling_strength": "HARD_LIMIT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ATMOSPHERE/HARD_LIMIT: rho_0 = 1.225 kg/m^3 dry-air ISA baseline (LANE-C Sec 0, LANE-I Sec 0.1); fail-closed physical cutoff enforced unconditionally with zero bypass.",
+      "contradiction": "ATMOSPHERE/HARD_LIMIT friction: pressure or particulate fouling shifts drag and optical visibility; unverified override attempt raises deterministic fault state.",
+      "memory_pruning": "ATMOSPHERE/HARD_LIMIT pruning: stripping the hard-limit marker invalidates safety invariant proofs."
     },
     {
       "cell": {
@@ -141,36 +177,48 @@
         "constraint_domain": "ENERGY_CONSERVATION",
         "coupling_strength": "WEAK"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ENERGY_CONSERVATION/WEAK: 1 MU = 1.0 J strict energetic parity across electrical, thermal, and rune channels; first-order advisory offset logged cleanly on macro_world_tick.",
+      "contradiction": "ENERGY_CONSERVATION/WEAK friction: parasitic conversion loss creates discrepancy against nominal Wh budget; sensor noise briefly masks the offset until averaged over consecutive ticks.",
+      "memory_pruning": "ENERGY_CONSERVATION/WEAK pruning: clearing the telemetry flag restores nominal baseline with zero physical loss."
     },
     {
       "cell": {
         "constraint_domain": "ENERGY_CONSERVATION",
         "coupling_strength": "MODERATE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ENERGY_CONSERVATION/MODERATE: 1 MU = 1.0 J strict energetic parity across electrical, thermal, and rune channels; bounded performance derate that forces route or pacing adjustment.",
+      "contradiction": "ENERGY_CONSERVATION/MODERATE friction: parasitic conversion loss creates discrepancy against nominal Wh budget; measured drift diverges from open-loop dead-reckoning priors.",
+      "memory_pruning": "ENERGY_CONSERVATION/MODERATE pruning: removing the intermediate warning note drops only derived trend history."
     },
     {
       "cell": {
         "constraint_domain": "ENERGY_CONSERVATION",
         "coupling_strength": "STRONG"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ENERGY_CONSERVATION/STRONG: 1 MU = 1.0 J strict energetic parity across electrical, thermal, and rune channels; dominant constraint shaping loadout, shelter-seal, or repair BOM choices.",
+      "contradiction": "ENERGY_CONSERVATION/STRONG friction: parasitic conversion loss creates discrepancy against nominal Wh budget; competing logs disagree on whether margin threshold was crossed.",
+      "memory_pruning": "ENERGY_CONSERVATION/STRONG pruning: deleting the constraint record breaks downstream energy or load accounting."
     },
     {
       "cell": {
         "constraint_domain": "ENERGY_CONSERVATION",
         "coupling_strength": "HARD_LIMIT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ENERGY_CONSERVATION/HARD_LIMIT: 1 MU = 1.0 J strict energetic parity across electrical, thermal, and rune channels; fail-closed physical cutoff enforced unconditionally with zero bypass.",
+      "contradiction": "ENERGY_CONSERVATION/HARD_LIMIT friction: parasitic conversion loss creates discrepancy against nominal Wh budget; unverified override attempt raises deterministic fault state.",
+      "memory_pruning": "ENERGY_CONSERVATION/HARD_LIMIT pruning: stripping the hard-limit marker invalidates safety invariant proofs."
     },
     {
       "cell": {
@@ -186,36 +234,48 @@
         "constraint_domain": "MATERIAL_STRESS",
         "coupling_strength": "WEAK"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "MATERIAL_STRESS/WEAK: 8.0 kg continuous / 14.0 kg burst payload and 1,200 kg/pier structural ceiling; first-order advisory offset logged cleanly on macro_world_tick.",
+      "contradiction": "MATERIAL_STRESS/WEAK friction: cyclic fatigue or corrosion narrows remaining shear margin; sensor noise briefly masks the offset until averaged over consecutive ticks.",
+      "memory_pruning": "MATERIAL_STRESS/WEAK pruning: clearing the telemetry flag restores nominal baseline with zero physical loss."
     },
     {
       "cell": {
         "constraint_domain": "MATERIAL_STRESS",
         "coupling_strength": "MODERATE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "MATERIAL_STRESS/MODERATE: 8.0 kg continuous / 14.0 kg burst payload and 1,200 kg/pier structural ceiling; bounded performance derate that forces route or pacing adjustment.",
+      "contradiction": "MATERIAL_STRESS/MODERATE friction: cyclic fatigue or corrosion narrows remaining shear margin; measured drift diverges from open-loop dead-reckoning priors.",
+      "memory_pruning": "MATERIAL_STRESS/MODERATE pruning: removing the intermediate warning note drops only derived trend history."
     },
     {
       "cell": {
         "constraint_domain": "MATERIAL_STRESS",
         "coupling_strength": "STRONG"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "MATERIAL_STRESS/STRONG: 8.0 kg continuous / 14.0 kg burst payload and 1,200 kg/pier structural ceiling; dominant constraint shaping loadout, shelter-seal, or repair BOM choices.",
+      "contradiction": "MATERIAL_STRESS/STRONG friction: cyclic fatigue or corrosion narrows remaining shear margin; competing logs disagree on whether margin threshold was crossed.",
+      "memory_pruning": "MATERIAL_STRESS/STRONG pruning: deleting the constraint record breaks downstream energy or load accounting."
     },
     {
       "cell": {
         "constraint_domain": "MATERIAL_STRESS",
         "coupling_strength": "HARD_LIMIT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "MATERIAL_STRESS/HARD_LIMIT: 8.0 kg continuous / 14.0 kg burst payload and 1,200 kg/pier structural ceiling; fail-closed physical cutoff enforced unconditionally with zero bypass.",
+      "contradiction": "MATERIAL_STRESS/HARD_LIMIT friction: cyclic fatigue or corrosion narrows remaining shear margin; unverified override attempt raises deterministic fault state.",
+      "memory_pruning": "MATERIAL_STRESS/HARD_LIMIT pruning: stripping the hard-limit marker invalidates safety invariant proofs."
     },
     {
       "cell": {

@@ -214,6 +214,8 @@ def build_initial_fixed_state(
                 state[vname] = round(float(iv), 6)
             except (TypeError, ValueError):
                 pass
+        elif isinstance(iv, (dict, list)):
+            raise ValueError(f"ERR_STRUCTURED_INITIAL_VALUE: {vname}")
         else:
             state[vname] = str(iv)
 

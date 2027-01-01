@@ -1,11 +1,18 @@
 #!/usr/bin/env python3
-"""Reusable cross-lane entity uniqueness ledger and duplicate-ID probe (INTAKE-12-2)."""
+"""Reusable cross-lane entity uniqueness ledger and duplicate-ID probe (INTAKE-12-2).
+
+Read-only by default: the run recomputes the ledger and compares it against the
+tracked copy, reporting staleness as a failure, and never writes. Regeneration
+is an explicit act: pass --write to rewrite docs/world/entity_uniqueness_ledger.json.
+"""
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 
 def main() -> int:
+    write = "--write" in sys.argv[1:]
     seen = {}
     dups = []
 
@@ -53,14 +60,20 @@ def main() -> int:
         "total_entities": len(seen),
         "duplicates": dups,
     }
-    out_p.write_text(json.dumps(ledger_doc, indent=2) + "\n", encoding="utf-8")
-    ok = len(dups) == 0
+    rendered = json.dumps(ledger_doc, indent=2) + "\n"
+    if write:
+        out_p.write_text(rendered, encoding="utf-8")
+        ledger_matches = True
+    else:
+        ledger_matches = out_p.exists() and out_p.read_text(encoding="utf-8") == rendered
+    ok = len(dups) == 0 and ledger_matches
     print(json.dumps({
         "zones": len(zone_ids),
         "story_nodes": len(node_ids),
         "persona_cells": len(persona_ids),
         "total_entities": len(seen),
         "duplicates_count": len(dups),
+        "ledger_matches": ledger_matches,
         "status": "PASS" if ok else "FAIL",
     }, indent=2))
     return 0 if ok else 1

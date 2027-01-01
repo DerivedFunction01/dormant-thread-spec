@@ -39,11 +39,49 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Adopted from SEED-SUBNAUTICA-DATABANK depth-gated mystery ladder (ticket WT-fce863ca8234, implemented_unverified); maps escalating physical access gates to assets/routes.jsonl route_state.ip_rating_min and entry_power_floor_wh."
+    },
+    {
+      "axis_id": "abandonment_phase",
+      "form": "vocabulary",
+      "values": [
+        "PHASE_A",
+        "PHASE_B",
+        "PHASE_C",
+        "PHASE_D",
+        "PHASE_E",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md site abandonment Phase A through Phase E stratigraphy; distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "cache_exposure_regime",
+      "form": "vocabulary",
+      "values": [
+        "BASELINE_SHELTERED",
+        "ZONE2_FUNGAL_ROT",
+        "ZONE4_ACID_RAIN",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md Sec 11.2 outdoor player-cache salvage degradation timers (integrity_fp/day); distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "corridor_surface_type",
+      "form": "vocabulary",
+      "values": [
+        "BARGE_CANAL",
+        "PAVED_GUILD_ROAD",
+        "CLIMBING_SWITCHBACK",
+        "PLATEAU_ROPE_HOIST",
+        "THERMAL_SOUTH_TRACK",
+        "EASTERN_MARGIN_TRACK",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md Sec 34.2 inter-town trade-route graph (Routes R1 to R6); distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 1,
-    "challenger": "WT-fce863ca8234 world-seeds sprint (implemented_unverified; pending independent verifier challenge and owner sign-off)",
+    "last_round": 2,
+    "challenger": "extra_builder_2 independent founding dimension challenge Round 2 on LANE-I (distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -66,10 +104,58 @@
         "candidate_axis": "depth_hazard_gate",
         "outcome": "axis_adopted",
         "reason": "Adopted at round 1 (status: implemented_unverified): anchors non-linear clue discovery to physical IP/EMI/power-floor gates in assets/routes.jsonl."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "discovery_state",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed verbatim against LANE-I exploration progression; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "traversal_risk",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed verbatim against LANE-I route risk bands; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "depth_hazard_gate",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed against LANE-I physical IP/EMI/power-floor access gates; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "abandonment_phase",
+        "outcome": "axis_adopted",
+        "reason": "Adopted from LANE-I Phase A through Phase E site abandonment stratigraphy."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "cache_exposure_regime",
+        "outcome": "axis_adopted",
+        "reason": "Adopted from LANE-I Sec 11.2 outdoor cache degradation timers (Zone 2 fungal-rot, Zone 4 acid-rain)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "corridor_surface_type",
+        "outcome": "axis_adopted",
+        "reason": "Adopted from LANE-I Sec 34.2 inter-town trade-route graph (Routes R1 to R6)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "site_archetype",
+        "outcome": "axis_refused",
+        "reason": "Already owned by assets/dimensions/sites.json (single-owner rule)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "hazard_profile",
+        "outcome": "axis_refused",
+        "reason": "Already owned by assets/dimensions/zones.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Grounded in docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md (Round 2 independent challenge by extra_builder_2 on 2027-01-01); re-derive upon independent verifier closure, owner sign-off, or addition of new class instances."
   }
 }

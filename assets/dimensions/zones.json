@@ -38,11 +38,47 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Adopted from SEED-BOTW-CAPTURED-MEMORIES and SEED-MUSHOKU-TENSEI-CORE headless worldbuilding benchmark (ticket WT-fce863ca8234, implemented_unverified); grounds non-visual landmark pull and C_rr/slope travel friction across assets/routes.jsonl and docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md."
+    },
+    {
+      "axis_id": "disaster_event",
+      "form": "vocabulary",
+      "values": [
+        "NONE",
+        "DROUGHT",
+        "ASHFALL_PLUME",
+        "FLOOD_SURGE",
+        "SEISMIC_SLIP",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge verbatim from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md macro_world_tick disaster_event enum; distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "corridor_debris_tier",
+      "form": "vocabulary",
+      "values": [
+        "CLEAR",
+        "ELEVATED",
+        "CRITICAL_LOCK",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge verbatim from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md corridor_debris_tier enum; distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "ration_tier",
+      "form": "vocabulary",
+      "values": [
+        "RATION_OPEN",
+        "RATION_WATCH",
+        "RATION_STRICT",
+        "RATION_CRISIS",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge verbatim from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Sec 19-20 ration_tier enum; distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 1,
-    "challenger": "WT-fce863ca8234 world-seeds sprint (implemented_unverified; pending independent verifier challenge and owner sign-off)",
+    "last_round": 2,
+    "challenger": "extra_builder_1 independent founding dimension challenge Round 2 on LANE-C (distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -65,10 +101,58 @@
         "candidate_axis": "route_friction_and_sightline_tokens",
         "outcome": "axis_adopted",
         "reason": "Adopted at round 1 (status: implemented_unverified): headless replacement for visual-only landmarks and flat traversal; verified across all 9 zones in assets/zones.jsonl and 11 symmetric routes in assets/routes.jsonl."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "hazard_profile",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed verbatim against LANE-C zone hazard classes; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "resource_density",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed verbatim against LANE-C zone resource density bands; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "route_friction_and_sightline_tokens",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed against LANE-C C_rr/slope travel friction and non-visual sightline tokens; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "disaster_event",
+        "outcome": "axis_adopted",
+        "reason": "Adopted verbatim from LANE-C disaster_event enum (NONE, DROUGHT, ASHFALL_PLUME, FLOOD_SURGE, SEISMIC_SLIP)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "corridor_debris_tier",
+        "outcome": "axis_adopted",
+        "reason": "Adopted verbatim from LANE-C corridor_debris_tier enum (CLEAR, ELEVATED, CRITICAL_LOCK)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "ration_tier",
+        "outcome": "axis_adopted",
+        "reason": "Adopted verbatim from LANE-C Sec 19-20 ration_tier enum (RATION_OPEN, RATION_WATCH, RATION_STRICT, RATION_CRISIS)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "scarcity_band",
+        "outcome": "axis_refused",
+        "reason": "Already owned by assets/dimensions/economy.json (single-owner rule)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "discovery_state",
+        "outcome": "axis_refused",
+        "reason": "Already owned by assets/dimensions/exploration.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Grounded in docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md (Round 2 independent challenge by extra_builder_1 on 2027-01-01); re-derive upon independent verifier closure, owner sign-off, or addition of new class instances."
   }
 }

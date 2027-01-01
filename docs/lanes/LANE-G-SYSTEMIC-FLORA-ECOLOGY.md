@@ -1481,3 +1481,33 @@ Each completed zone event logs an immutable `resolution_tag` that drives differe
 - `ROA-02` (Zero Frozen Revisits): Every site carrying a `resolution_tag` must expose distinct observable prose deltas across at least `FRESH_WAKE`, `PIONEER_GROWTH`, and `OVERGROWN_ARCHIVE`.
 - `ROA-03` (Act 1 Ecological Purity): Pre-crossing `act_2_boundary_crossed == false` decay evaluations must emit zero sapient faction echoes or human repair-crew spawns.
 - `ROA-04` (Pure-State Determinism): Decay band transitions compute solely from integer `delta_days`, `resolution_tag`, `biome_moisture_class`, and maintenance flags with zero runtime LLM calls.
+
+## OPEN-WAKE-MATRIX-01: Parametric Day-0 Wakeup Matrix (Pre-Act 1 Elapsed Burn-In)
+
+Owner ticket: `OPEN-WAKE-MATRIX-01` (9-axis matrix: 4 x 4 x 4 x 4 x 4 x 4 x 4 x 3 x 5 = 245760 states). Status: `implemented_unverified`.
+Cross-references: `OPEN-PREOP-01` (`LANE-D`), `STL-A1-WAKE-01` baseline seed (`380.0 / 564.0 Wh`, `8.0 C`, `tilted_damaged`, `none_alone`, wet shale rain) treated strictly as one baseline realization, never a collapsed canonical opening. Zero live human or sapient contact in Act 1 (`wake_agent` bots are non-sapient auxiliary units).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `elapsed_time_band`: `IMMEDIATE_T0`, `DAYS`, `MONTHS`, `YEARS`
+- `landing_integrity`: `PRISTINE_SOFT`, `TILTED_DAMAGED`, `SPLIT_HULL_SCATTERED`, `SUBMERGED_OR_BURIED`
+- `local_world_pressure`: `QUIET_BASELINE`, `FAUNA_ENCROACHING`, `STORM_WINDOW`, `TABOO_BOUNDARY_HOT`
+- `mana_discovery_origin`: `UNSEEN`, `RUMORED_ANOMALIES`, `PREDECESSOR_PARTIAL`, `PREDECESSOR_SEEDED`
+- `memory_partition_at_wake`: `INTACT_FULL`, `TRIMMED_FOR_COMPUTE`, `MISSION_ONLY`, `LOCKED_VAULT`
+- `pod_link_proximity`: `LOCAL_DOCK`, `MID_RELAY`, `DISTANT_DARK`, `INTERMITTENT_BLACKOUT`
+- `precursor_network_state`: `UNBUILT`, `PARTIAL_RELAYS`, `MESH_ACTIVE`, `DEGRADED_GRAVEYARD`
+- `rig_survivor_mode`: `STANDARD`, `DEGRADED_PEER`, `HARDCORE_LAST_FULL`
+- `wake_agent`: `NONE_ALONE`, `INTACT_COMPANION_BOT`, `DAMAGED_BOT_LOOP`, `RELAY_PING_ONLY`, `COMPETING_ORDERS`
+
+### Excluded Zero-Tension Default Anti-Pattern
+
+Default generation MUST reject the exact vector: `landing_integrity=PRISTINE_SOFT`, `local_world_pressure=QUIET_BASELINE`, `mana_discovery_origin=PREDECESSOR_SEEDED`, `memory_partition_at_wake=INTACT_FULL`, `pod_link_proximity=LOCAL_DOCK`, `wake_agent=INTACT_COMPANION_BOT`.
+
+### Winning Regression Vectors (Anti-Collapse Baseline)
+
+| Vector | Key Axes | Deterministic Derived Opening State |
+| --- | --- | --- |
+| `FALSE_NOMINAL_CRASH` | `IMMEDIATE_T0`, `TILTED_DAMAGED`, `NOMINAL_WASHED`, `DISTANT_DARK`, `NONE_ALONE`, `HARDCORE_LAST_FULL` | Full Day-0 burn-in starts fresh; mismatch vs nominal Pod log triggers distrust clue |
+| `GRAVEYARD_RELAY` | `YEARS`, `PREDECESSOR_PARTIAL`, `TRIMMED_FOR_COMPUTE`, `MID_RELAY`, `DEGRADED_GRAVEYARD`, `DAMAGED_BOT_LOOP` | Aged precursor relay wreckage active; damaged auxiliary bot holds partial log |
+| `HOT_BOUNDARY` | `DAYS`, `TABOO_BOUNDARY_HOT`, `CONFLICTING_DUAL_LOGS`, `PARTIAL_RELAYS`, `STANDARD`, `RELAY_PING_ONLY` | Dual-log conflict unlocked at wake under elevated local pressure |
+| `PREDECESSOR_INHERITANCE` | `YEARS`, `PREDECESSOR_SEEDED`, `LOCKED_VAULT`, `DISTANT_DARK`, `HARDCORE_LAST_FULL`, `THERMAL_THROTTLE`, `NONE_ALONE` | Pre-seeded mana traces present; locked vault gates predecessor telemetry |

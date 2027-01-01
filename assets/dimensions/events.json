@@ -36,11 +36,43 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Adopted from SEED-SUBNAUTICA-DATABANK diegetic log pacing curve (ticket WT-fce863ca8234, implemented_unverified); tracks inter-event pacing across DAWN/DAY/DUSK/NIGHT 6-hour slots from assets/constants.json."
+    },
+    {
+      "axis_id": "loop_reset_partition",
+      "form": "vocabulary",
+      "values": [
+        "PERSISTS_ACROSS_LOOP",
+        "RESETS_ON_LOOP",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge from docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md Sec 10.1 A (Flag_Ledger Loop_Reset_Partition enum); distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "council_resolution_state",
+      "form": "vocabulary",
+      "values": [
+        "OPEN",
+        "SECRET_BALLOT_FLIP",
+        "UNANIMOUS_PASS",
+        "HUNG_DEFERRED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge from docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md Sec 13.1 (council_resolution_state state machine); distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
+    },
+    {
+      "axis_id": "check_class",
+      "form": "vocabulary",
+      "values": [
+        "WHITE",
+        "RED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Admitted in Round 2 independent challenge from docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md Sec 26.3 (White vs. Red check taxonomy, fail-forward nodes); distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; pending verifier closure and owner sign-off."
     }
   ],
   "challenge": {
-    "last_round": 1,
-    "challenger": "WT-fce863ca8234 world-seeds sprint (implemented_unverified; pending independent verifier challenge and owner sign-off)",
+    "last_round": 2,
+    "challenger": "extra_builder_3 independent founding dimension challenge Round 2 on LANE-K (distinct from WT-fce863ca8234 and producer-2026-12-28-pass2; IMPLEMENTED_UNVERIFIED pending independent verifier closure and owner sign-off)",
     "records": [
       {
         "round": 0,
@@ -69,10 +101,58 @@
         "candidate_axis": "ending_predicate_band",
         "outcome": "axis_refused",
         "reason": "Endings register is not a standalone file under assets/dimensions/; disjoint ending predicates and ending_ids remain owned by graph/storyline.json and assets/constants.json (single-owner rule; ticket WT-fce863ca8234)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "trigger_kind",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed verbatim against LANE-K event triggers; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "reversibility",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed verbatim against LANE-K branch permanence; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "inter_event_pacing_band",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed against LANE-K 6-hour DAWN/DAY/DUSK/NIGHT slots and pacing cadence; unchanged."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "loop_reset_partition",
+        "outcome": "axis_adopted",
+        "reason": "Adopted verbatim from LANE-K Sec 10.1 A (PERSISTS_ACROSS_LOOP, RESETS_ON_LOOP)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "council_resolution_state",
+        "outcome": "axis_adopted",
+        "reason": "Adopted verbatim from LANE-K Sec 13.1 (OPEN, SECRET_BALLOT_FLIP, UNANIMOUS_PASS, HUNG_DEFERRED)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "check_class",
+        "outcome": "axis_adopted",
+        "reason": "Adopted verbatim from LANE-K Sec 26.3 (WHITE, RED check taxonomy)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "interlock_state",
+        "outcome": "axis_refused",
+        "reason": "Already owned by assets/dimensions/interactions.json (single-owner rule)."
+      },
+      {
+        "round": 2,
+        "candidate_axis": "player_window_disposition",
+        "outcome": "axis_refused",
+        "reason": "Already owned by assets/dimensions/personas.json (single-owner rule)."
       }
     ]
   },
   "enumeration_currency": {
-    "rederivation_trigger": "Grounded in docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md during BEGIN-05 producer pass; re-derive upon independent challenger review, owner sign-off, or addition of new class instances."
+    "rederivation_trigger": "Grounded in docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md (Round 2 independent challenge by extra_builder_3 on 2027-01-01); re-derive upon independent verifier closure, owner sign-off, or addition of new class instances."
   }
 }

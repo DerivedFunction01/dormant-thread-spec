@@ -816,7 +816,7 @@ All distillation runs operate strictly inside the Tier 0 Pod 180 W idle / 650 W 
 * Day 0 Damaged ROSA (400 W, 2.5 m^2) + MMRTG conservative floor (19.66 W, vs. 45.35 W optimistic eMMRTG) = 419.66 W total daylight supply. Throttled distillation mode caps Pod DC at 380 W (200 W marginal compute) to avoid the -230.34 W peak deficit. Nighttime/eclipse (19.66 W, -160.34 W vs. idle) hard-gates distillation OFF.
 * Intact ROSA (1,600 W nominal, 1,200 to 1,800 W band, 10 m^2) + MMRTG floor (19.66 W) = 1,219.66 W low-band supply, sustaining full 650 W peak DC distillation with 569.66 W surplus.
 Two-Tier Compilation and Distillation Table (mirrored from LANE-A Sec 25.3 and LANE-B Sec 24.3; macro_world_tick = 2,160,000 ticks = 6.0 hr):
-* Tier A: Fast LoRA-Only Consolidation Passes (650 W Peak DC vs Day 0 380 W Throttled; distinct from Tier B full distillation by 12.00x to 15.00x):
+* Tier A: Fast LoRA-Only Consolidation Passes (650 W Peak DC vs Day 0 380 W Throttled; distinct from Tier B full distillation by 11.99x to 15.00x (exact: 65.0/5.42 = 11.99x, 260.0/21.67 = 12.00x, 650.0/43.33 = 15.00x; matches LANE-A INTAKE-13-1)):
    * Rank-2 Quick Patch (MobileFaceNet ArcFace): 30 s (5.42 Wh wall / 3.92 Wh marginal) at 650 W; 70.5 s (7.44 Wh wall) at 380 W throttled.
    * Rank-8 Standard Consolidation (BirdNET+ V3.0 pruned): 120 s (21.67 Wh wall / 15.67 Wh marginal) at 650 W; 282.0 s (29.77 Wh wall) at 380 W throttled.
    * Rank-16 Deep Merge (BioCLIP ViT-B/16): 240 s (43.33 Wh wall / 31.33 Wh marginal) at 650 W; 564.0 s (59.53 Wh wall) at 380 W throttled.
@@ -827,6 +827,14 @@ Two-Tier Compilation and Distillation Table (mirrored from LANE-A Sec 25.3 and L
 25.3 Mass and Sync Accounting (Zero Prime Body Mass Delta)
 * Pod-to-Player and Pod-to-Tier-2-Aux sync transfers signed model_shard binaries digitally during dock or tether windows (0.0 kg added mass to Pod 850.0 kg baseline or HUMANOID Prime Body 33.8 kg unshielded / 37.86 kg shielded, preserving 8.0 kg cont / 14.0 kg burst payload ratings).
 * 100 Rank-8 adapter swaps on Tier 1 consume 0.1528 Wh gross (0.034% of 444.0 Wh usable battery above the 120.0 Wh hard reserve floor), introducing zero manifest mass or battery-pack expansion requirement.
+25.4 GAP-FRIR-10: Pod Quota Double-Allocation Lock, Compilation Drift Reconciliation, and Domestic Folk-Rune Tier (2027-01-01, extra_builder_2, implemented_unverified)
+Status: implemented_unverified (single-lane manifest and parity update owned by extra_builder_2; zero production code or runtime LLM APIs; awaiting independent verifier closure).
+* Pod Quota Double-Allocation Lock (INTAKE-13-1 parity with LANE-A Sec ADVERSARIAL-AUDIT-FIX-2026-12-27, LANE-C, and LANE-H Sec 8.2): Confirms the single non-overlapping 10,240 MB (10.0 GB binary MiB) Tier 0 Pod active indexed working-set allocation with zero 2.0x double-counting across lanes: PINNED_OS_FW_SCHEMA (1,024 MB) + PINNED_ACTIVE_ZONE_STATE (2,048 MB) + QUARANTINE_MANA_RELAY (1,024 MB) + LRU_RECENT_LOGS_INDEX (2,048 MB) + DISTILL_SCRATCH_BUFFER (2,048 MB) + STAGED_MODEL_SHARD_LIB (2,048 MB) = 10,240 MB exact. Any cold provenance archive or shard overflow spills strictly to the 8 TB physical NVMe RAID outside the hot working-set quota.
+* Compilation Drift Reconciliation (LANE-A Sec 25.3 and LANE-B Sec 24.3 parity): Aligns the Tier A vs Tier B wall-energy ratio band in Section 25.2 to 11.99x to 15.00x (Rank-2 5.42 Wh vs CLASS_S 65.0 Wh = 11.99x; Rank-8 21.67 Wh vs CLASS_M 260.0 Wh = 12.00x; Rank-16 43.33 Wh vs CLASS_L 650.0 Wh = 15.00x). Both tiers enforce the Day 0 Damaged ROSA 380 W throttled daylight compute ceiling (400.0 W damaged solar peak + 19.66 W MMRTG conservative floor = 419.66 W supply) and nighttime eclipse hard-gate OFF.
+* Domestic Folk-Rune Tier (TIER_0_DOMESTIC_FOLK, cross-referenced to LANE-E Sec 5.5 and LANE-L Sec 1.3 HEARTH_MEND): Adds an explicit non-combat domestic folk-rune tier for manifest, power, and storage accounting using existing Rune VM opcodes with zero added Pod mass (0.0 kg), zero added battery pack mass, and zero expansion beyond the 10,240 MB hot working-set quota (stored inside STAGED_MODEL_SHARD_LIB with cold fallback to the 8 TB NVMe RAID).
+  - Canonical 6 Circuits: BRASS_DEOXIDIZER (corrosion maintenance), RAIN_CURTAIN_UMBRELLA (hydrophobic air-sheet for manuals), SPICE_WARMTH_COASTER (15.0 W steady thermal mug pad during hearth tea downtime), LOST_KEY_RESONANCE_PING (low-power acoustic locator), FLOWER_BLOOM_MOISTURE_TRIGGER (dew condensation for memorial cairns), and LULLABY_ACOUSTIC_CHIME (3-tone harmonic stabilization loop).
+  - Manifest & Energy Envelope: Act 2+ only (zero Act 1 sapient actors; act_2_boundary_crossed == true for social/hearth deployment). Each domestic folk-rune circuit is capped at <= 15.0 W continuous thermal/acoustic draw (SPICE_WARMTH_COASTER bound), yields immediately to Dock Cold Scrub (360 W) and Tier-4 protected reserve floor (120.0 Wh), and compiles under Tier A fast LoRA-only budgets (<= 5.42 Wh wall unthrottled / 7.44 Wh throttled) with zero Tier B full-distillation overhead.
+  - Cultural & ISRU Guardrail: Preserving TIER_0_DOMESTIC_FOLK circuits alongside formal Academy/Earth diagrams keeps local folk craft legible (supporting LANE-K teaching_balance in [-39, +39] and local_lore_preserved == true) with zero unbounded free consumables (maintenance inputs still draw from existing salvage/ISRU pools).
 Section: ADVERSARIAL-AUDIT-FIX-2026-12-27
 Audit reconciliation note (2026-12-27, verifier_25_55 queued): Addressed surgical items F-01 (reconciled Pod 10,240 MB working-set partition sum to canonical 6-part allocation with NVMe cold spill), F-02 (aligned Section 25.2 compilation table to two-tier structure distinguishing Tier A fast LoRA passes from Tier B full distillation), and F-14 (replaced informal qualifiers in Sections 1, 2.1 with exact bounds and intervals). Status: implemented-unverified pending verifier_25_55 review.
 Section 26: Cross-Lane Reconciliation Notes on ECLSS/Medical Bay, Capsule 14 Split & Act 2+ Human Salvage Crews (RECON-2026-12-27, Additive Supersession)
@@ -864,3 +872,31 @@ Mirrors the `LANE-A` `OUT-T0..OUT-T2` logistics loop into mission manifest mass 
 
 ### Verifier Check
 - Confirm zero inverted spoilage polarity, zero double-allocated mass/quota, and explicit parity with `LANE-A` `LOG-PMS-01..04`.
+
+## REZERO-NEW-08: Unfair / Ambiguous Information Fog and Adversarial Testimony
+
+Owner ticket: `REZERO-NEW-08` (4-axis matrix: 4 x 4 x 4 x 4 = 256 states). Status: `implemented_unverified`.
+Cross-references: `REZERO-NEW-01`, `assets/epistemic_conflicts_ledger.json`, `tools/gate/check_epistemic_conflicts.py`, `LANE-K` (epistemic conflict branches).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `distortion_origin`: `HONEST_MISPERCEPTION`, `FEAR_DRIVEN_OMISSION`, `COMPETENT_FORGERY`, `SENSOR_ALIASING_ARTIFACT`
+- `evidence_channel`: `EYEWITNESS_ACCOUNT`, `PAPER_LEDGER`, `PHYSICAL_SITE_TRACE`, `BOT_TELEMETRY_LOG`
+- `resolvability_window`: `PRE_DECISION_CHECKABLE`, `REQUIRES_RISKY_ENTRY`, `POST_CONSEQUENCE_ONLY`, `PERMANENTLY_AMBIGUOUS`
+- `stakes_of_error`: `WASTED_WH_TIME`, `WRONG_ALLY_ALIENATED`, `FALSE_ACCUSED_PUNISHED`, `UNSTOPPED_CRISIS_TRIGGER`
+
+### Illegal-Combo Guardrails and Cross-Check Rules
+
+- `PERMANENTLY_AMBIGUOUS` cannot carry a guaranteed `PRE_DECISION_CHECKABLE` contradiction flag.
+- `SENSOR_ALIASING_ARTIFACT` cannot originate inside uninstrumented pure eyewitness gossip without a sensor node.
+- `COMPETENT_FORGERY` inside a `PAPER_LEDGER` defeats casual dialogue checks and requires `PHYSICAL_SITE_TRACE` or `BOT_TELEMETRY_LOG` parity.
+- `SENSOR_ALIASING_ARTIFACT` paired with `REQUIRES_RISKY_ENTRY` prevents risk-free remote certainty.
+
+### Distortion Forensic Matrix
+
+| `distortion_origin` | Primary Channel | Counter-Check Channel | Premature Action Failure Cost |
+| --- | --- | --- | --- |
+| `HONEST_MISPERCEPTION` | `EYEWITNESS_ACCOUNT` | `PHYSICAL_SITE_TRACE` | `WASTED_WH_TIME` |
+| `FEAR_DRIVEN_OMISSION` | `EYEWITNESS_ACCOUNT` | `BOT_TELEMETRY_LOG` | `WRONG_ALLY_ALIENATED` |
+| `COMPETENT_FORGERY` | `PAPER_LEDGER` | `PHYSICAL_SITE_TRACE` or `BOT_TELEMETRY_LOG` | `FALSE_ACCUSED_PUNISHED` |
+| `SENSOR_ALIASING_ARTIFACT` | `BOT_TELEMETRY_LOG` | On-site `REQUIRES_RISKY_ENTRY` probe | `UNSTOPPED_CRISIS_TRIGGER` |

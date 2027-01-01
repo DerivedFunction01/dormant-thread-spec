@@ -761,3 +761,34 @@ Any transit corridor longer than 3 traversal steps without a confirmed objective
 - `QTD-02` (Zero Silent Long Corridors): Any corridor spanning `>= 3` transit steps must place at least 1 grounded physical breadcrumb every `<= 2` nodes.
 - `QTD-03` (Stash Persistence Floor): `CACHE_STASH_PIN` bundles placed at cleared waymarks must remain retrievable for at least `7` in-game days without silent despawn.
 - `QTD-04` (Pure-State Anti-Stall): Stall-timer hints, load bands, and `DEPLETED` tags execute purely from bounded integer counters and node flags with zero runtime LLM calls and zero mandatory graphical/audio assets.
+
+## OPEN-PREOP-01: Pre-Opener Forced Shutdown and Mid-Diagnosis Countdown
+
+Owner ticket: `OPEN-PREOP-01` (5-axis matrix: 5 x 6 x 3 x 4 x 4 = 1440 states). Status: `implemented_unverified`.
+Transition target: playable `<= 60` second Mars-approach beat cutting directly into the branched Day-0 wakeup (`STL-A1-WAKE-01` baseline seed: `380.0 / 564.0 Wh`, `8.0 C`, `9.81 m/s^2`, `8.0 / 14.0 kg` payload, `tilted_damaged`, `none_alone`, wet shale rain). Non-default vectors branch starting state, spawn energy/weather, Pod condition, wakeup presence, and opening clues without collapsing back to the baseline seed. Zero runtime LLM APIs; zero live human contact.
+
+### Orthogonal Axes and Exact Member Enums
+
+- `shutdown_trigger`: `POWER_SAVE`, `FAULT_CLEAR`, `EDL_WATCHDOG`, `THERMAL_THROTTLE`, `REMOTE_KILL_COMMAND`
+- `last_anomaly_seen`: `BAROMETRIC_SPIKE`, `GRAVITY_DELTA`, `ACOUSTIC_HUM`, `THERMAL_FLOOR`, `RELAY_SILENCE`, `PHANTOM_MASS_ECHO`
+- `diagnosis_state`: `ABORTED_BLIND`, `PARTIAL_FLAG_SAVED`, `CHECKSUM_MISMATCH_LOGGED`
+- `override_outcome`: `HARD_DENIED`, `DEFERRED_COUNTDOWN`, `PARTIAL_FLAG_SAVED`, `EMERGENCY_DUMP_SENT`
+- `log_trust_state`: `NOMINAL_WASHED`, `TRUNCATED_TAIL`, `CORRUPTED_STAMP`, `CONFLICTING_DUAL_LOGS`
+
+### Telemetry and Day-0 Opening State Predicates (Anti-Collapse)
+
+| `log_trust_state` | Telemetry / Log Artifact Written | Day-0 Opening Clue / Flag |
+| --- | --- | --- |
+| `NOMINAL_WASHED` | Clean synthetic nominal summary | `flag_nominal_mismatch = True` (seeds distrust on first wet-shale sensor mismatch) |
+| `TRUNCATED_TAIL` | Missing final `N` EDL frames | `flag_edl_tail_gap = True` (blocks unverified landing-vector claim) |
+| `CORRUPTED_STAMP` | Non-monotonic epoch header | `flag_clock_drift_suspect = True` (forces independent elapsed-burn-in check) |
+| `CONFLICTING_DUAL_LOGS` | Primary vs watchdog hash mismatch | `flag_dual_log_conflict = True` (unlocks forensic diff verb on Day-0 wakeup) |
+
+### Override Outcome Matrix
+
+| `override_outcome` | Pre-Opener Action Result | Carried Day-0 State Delta |
+| --- | --- | --- |
+| `HARD_DENIED` | Autonomy locks command bus immediately | `preop_override_denied = True`, zero saved register |
+| `DEFERRED_COUNTDOWN` | Countdown extends `<= 15` s before hard cut | `preop_extra_frame_captured = True` |
+| `PARTIAL_FLAG_SAVED` | Single anomaly tag persists in NVRAM | `preop_anomaly_tag = last_anomaly_seen` |
+| `EMERGENCY_DUMP_SENT` | Burst packet queued before shutdown | `preop_dump_emitted = True` (seeds future relay clue) |

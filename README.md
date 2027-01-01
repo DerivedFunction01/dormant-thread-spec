@@ -19,3 +19,7 @@ This repo is the local home of the dormant loop: its contracts, canonical data, 
 - `graph/`: the repo graph (generated) and the storyline graph validator. The storyline graph itself is seeded at conversion from the predecessor corpus.
 - `tests/`: the gate tests and the planted fixtures the founding gate's rehearsal names.
 - `docs/lanes/`, `exports/`, and `archive/` stand as declared homes; each directory's `OWNERSHIP.md` states what lands there, from what source, and under which contract.
+
+## Operating model
+
+The GitHub repository on `master` is the single system of record for contracts, typed data, checklists, tools, and schedules (`tasks/` and `bindings/`), governed by `AGENTS.md` and `tasks/SHARED-CONTRACT.md`. Automated worker runs clone and fetch pull-only (`no_push`, never `git push`) and submit verified standalone git bundles with matching `.sha256` sidecars and `.meta.json` commit markers through the flat intake flow for single-integrator merge onto `master`. Dated design drafts in `archive/` (including `archive/DORMANT-THREAD-DESIGN-DRAFT-2026-12-27.md`) stand strictly as historical evidence and no living surface follows them.

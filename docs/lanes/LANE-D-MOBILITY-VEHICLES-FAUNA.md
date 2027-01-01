@@ -792,3 +792,30 @@ Transition target: playable `<= 60` second Mars-approach beat cutting directly i
 | `DEFERRED_COUNTDOWN` | Countdown extends `<= 15` s before hard cut | `preop_extra_frame_captured = True` |
 | `PARTIAL_FLAG_SAVED` | Single anomaly tag persists in NVRAM | `preop_anomaly_tag = last_anomaly_seen` |
 | `EMERGENCY_DUMP_SENT` | Burst packet queued before shutdown | `preop_dump_emitted = True` (seeds future relay clue) |
+
+## BOTW-NEW-02: Weather-Coupled Climbing Slip, Anchor Pitons and Rope-Bail Economy (4 x 4 x 4 x 4 = 256 States)
+
+This specification couples slope grade, rock moisture, and grip mitigations (pitons, chalk, rope bail) to deterministic slip chance and fall energy loss so rain and ice materially alter climbability without soft-locking alternate dry or detour paths.
+
+### Climbing Slip and Rope-Bail Axes (BOTW-NEW-02)
+
+- `grade_class`: `GENTLE_SCRAMBLE`, `STEEP_FACE`, `VERTICAL_CHIMNEY`, `OVERHANG_CEILING`
+- `rock_moisture_state`: `DRY_HIGH_GRIP`, `DEW_PATCHY`, `WET_SLICK`, `ICE_GLAZED`
+- `grip_mitigation_mode`: `BARE_HANDS`, `CHALK_OR_TACK`, `PITON_ANCHOR_LINE`, `ROPE_BAIL_ABORT`
+- `slip_resolution`: `CLEAN_HOLD`, `MICRO_SLIDE_STAMINA`, `ARRESTED_ANCHOR_CATCH`, `UNCONTROLLED_FALL`
+
+### Slip Interval and Anchor Conservation Rules (BOTW-NEW-02)
+
+- `grade_class` x `rock_moisture_state` scales stamina drain and slip interval deterministically: `DRY_HIGH_GRIP` (`0.00` base slip), `DEW_PATCHY` (`0.12`), `WET_SLICK` (`0.38`), `ICE_GLAZED` (`0.52`).
+- `PITON_ANCHOR_LINE` converts `UNCONTROLLED_FALL` into `ARRESTED_ANCHOR_CATCH` while consuming finite piton stock by 1 per anchor placement; `CHALK_OR_TACK` consumes finite chalk charges to offset `DEW_PATCHY` and `WET_SLICK` stamina ticks.
+- `ROPE_BAIL_ABORT` executes a downward-only rappel preserving `target_elevation <= current_anchor_elevation`.
+
+### Illegal-Combo Guardrails (BOTW-NEW-02)
+
+- `OVERHANG_CEILING` + `ICE_GLAZED` + `BARE_HANDS` cannot yield guaranteed `CLEAN_HOLD` across extended climbs.
+- `ROPE_BAIL_ABORT` cannot deposit the actor higher than their current anchor elevation.
+
+### Climbing Verification Checks (BOTW-NEW-02)
+
+- Moisture check: confirms `WET_SLICK` strictly increases slip rate over `DRY_HIGH_GRIP` on `STEEP_FACE`.
+- Elevation check: verifies `ROPE_BAIL_ABORT` preserves the downward-only elevation invariant.

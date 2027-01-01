@@ -2710,7 +2710,7 @@
             "value": 10.0
           },
           {
-            "node_visited": "N-A1-04",
+            "node_visited": "N-A1-03",
             "cmp": "==",
             "value": true
           }
@@ -2718,7 +2718,7 @@
         "deny_bypass": true,
         "guard_class": "act_1_resource_and_zone_lock",
         "edge_ref": "E-05",
-        "source_entry_condition": "N-A1-04 complete"
+        "source_entry_condition": "N-A1-03 complete"
       }
     },
     {

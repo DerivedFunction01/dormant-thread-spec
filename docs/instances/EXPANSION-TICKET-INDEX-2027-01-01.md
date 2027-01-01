@@ -107,6 +107,18 @@ Each domain ticket defines orthogonal enum axes, combinatorial cross-effects, il
 ### `OPEN-MATRIX-P2-01`
 - Scope: Closes the 4 minor P2 notes carried forward from Round 3 Critic on `616f1b2` (`README.md:23` Round 3 label, contiguous `elapsed_time_band` brackets closing days 7 to 30 and months 11 to 12, explicit `flag.mana_compute_origin` writes in Candidate #3 and Candidate #4 `flag_delta`, and Candidate #3 multi-year duty-cycle sleep-draw parameter).
 
+## Mana-Combat Gear Entries (Cross-Seed, Anchor Cure)
+
+### `MANA-AMMO-01`
+- Scope: Swappable crystal-core munitions (quartz-core bolts, thermal/exothermic capsules, arc-core darts, endothermic/frost sinks, kinetic impulse shells) fired via mechanical or electric primer instead of internal mana-pool casting (deps: `MANA-ECON-01`, `GEAR-HUMAN-01`, `BOTW-NEW-01`).
+- Orthogonal axes (4): `casing_shielding` (4), `payload_element` (4), `primer_trigger` (4), `shot_resolution` (4).
+- Lane anchors: `docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md:306`, `docs/lanes/LANE-J-COMBAT-STEALTH-DETECTION.md:532`, `assets/coverage/rune_magic.json:1`.
+
+### `RUNE-ENCHANT-01`
+- Scope: Etched or bolted-on rune circuitry on handheld weapons and armor separating passive geometry routing from active crystal-fed inlays with finite charge, burnout, and re-etch maintenance (deps: `GEAR-HUMAN-01`, `CAST-HUMAN-01`, `MANA-ECON-01`).
+- Orthogonal axes (4): `circuit_function` (4), `host_item_class` (4), `inlay_mode` (4), `wear_state` (4).
+- Lane anchors: `docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md:67`, `docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md:2152`, `docs/lanes/LANE-H-CRAFTING-EXPERIMENTATION-RECIPES.md:833`.
+
 ## Execution Wave Order and Dependency Graph
 
 1. Wave 1 (Foundations, Zero Blockers): `GATE-XWIRE-01`, `MANA-DISC-01` (after `OPEN-PREOP-01` and `OPEN-WAKE-MATRIX-01`), `OPEN-MATRIX-P2-01`

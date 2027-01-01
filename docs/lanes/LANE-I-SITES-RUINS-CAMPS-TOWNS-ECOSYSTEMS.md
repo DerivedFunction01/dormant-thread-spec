@@ -1530,3 +1530,26 @@ Cross-references: `BESTIARY-WIRE-01` (slice trails), `NOISE-SIG-01` (detection f
 | (`ASSOCIATIVE_PACK`, `TERRITORIAL_PACK`, `SYMBIOTIC_CARRIER`, `PREDATORY_AMBUSH`) | Crystal seeps | Coordinated flank around active mana emitters; ignores bare inert traversal |
 | (`IMITATIVE_MIMIC`, `SOLITARY`, `PASSIVE_GRAZER`, `CURIOUS_SCAVENGER`) | Ruin margins | Replays short acoustic chirp cues to bait loot drop; flees direct beam |
 | (`PROTO_TOOL_USER`, `MATED_PAIR`, `INERT_AVOIDER`, `TAMEABLE_UTILITY`) | Sheltered scree overhangs | Stacks dry stone windbreaks; accepts non-active food scrap over time |
+
+## Prop-Anchored Diegetic RUIN and CAMP Artifacts (GAP-FRIR-08)
+
+This contract replaces rule-echoed `RUIN` and `CAMP` log prose (text that merely restates validator constraints or abstract flag names) with physical, prop-anchored diegetic artifacts discoverable in the world. Every artifact preserves exact mechanical traceability in structured metadata while presenting only observable wear, material marks, and human habit to the reader.
+
+### Canonical Diegetic Prop Catalog
+
+- **Ruin Cable Tally (`PROP_RUIN_CABLE_TALLY`, `RUIN` class)**: Replaces abstract power-drain rules with a stripped length of braided copper marked in grease pencil notches inside a junction collar. Three notches are rubbed shiny where hands kept recounting the remaining margin before stepping into the dark bay.
+- **Ruin Hatch Chalk Strip (`PROP_RUIN_CHALK_STRIP`, `RUIN` class)**: Replaces abstract lockout-state notes with a smudged strip of white slate chalk across the inner lintel, crossed once in blue wax where an earlier occupant verified the seal stayed shut through a wet squall.
+- **Camp Tin-Cup Ring (`PROP_CAMP_TIN_RING`, `CAMP` class)**: Replaces dry camp-rest rules with a scorched metal mug resting beside gray hearth ash and a folded canvas patch weighed down by a flat river stone so wind cannot pull it across the firepit.
+- **Camp Knotted Twine Line (`PROP_CAMP_TWINE_LINE`, `CAMP` class)**: Replaces abstract perimeter-watch notes with two parallel hemp lines strung knee-high between bent scrub stakes, hung with three flattened tin lids positioned to rattle in an uphill draft before footsteps reach the tarp.
+- **Ruin Bent-Pin Slate (`PROP_RUIN_SLATE`, `RUIN` class)**: Replaces bare checksum-gap messages with a cracked pocket slate whose stylus cord snapped and was retied with yellow wire, leaving the last two lines scratched deeper than the rest before the battery line fades out.
+
+### Anti-Echo and Traceability Guardrails (GAP-FRIR-08)
+
+- Player-facing `RUIN` and `CAMP` artifact prose may never quote internal validator names, snake_case flag keys, or abstract rule labels (`deny_bypass`, `battery_wh`, `PRUNED_DIGEST`); those remain strictly in structured metadata fields.
+- Every prop entry names one material surface, one wear or environmental trace, and one observable inference a traveler can make without omniscient exposition.
+- No two adjacent `RUIN` or `CAMP` sites may reuse the exact same prop identifier without distinct wear-state variation.
+
+### Diegetic Artifact Verification Checks (GAP-FRIR-08)
+
+- Anti-echo check: confirm zero internal snake_case rule flags leak inside player-facing `PROP_*` diegetic descriptions.
+- Material-anchor check: assert each `PROP_*` artifact names a physical substrate and visible wear cue.

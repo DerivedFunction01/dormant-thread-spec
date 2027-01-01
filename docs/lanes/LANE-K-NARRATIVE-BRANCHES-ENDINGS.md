@@ -3015,3 +3015,35 @@ Scope guard: Act 2+ sapient NPC suspicion and epistemic mismatch rules only; Act
 
 - Illegal-combo check: reject any state vector pairing `BOT_ONLY` + `CORROBORATED_BEFORE_EVENT` when `external_evidence_flag == false`.
 - Suspicion check: assert `EXACT_NAME_OR_SECRET_LEAK` + `ZERO_PROOF` produces strictly positive suspicion delta above baseline (`+0.45` to `+0.60`) and sets `watch_alert_spy` or `taboo_omen_flag`.
+
+## Autonomous Non-Quest Traveler Ambience and Road Encounters (GAP-BOTW-10)
+
+This contract binds the autonomous non-quest traveler ambience rows indexed in `assets/coverage/events.json` (`GAP-BOTW-10`) into canonical Act 2+ narrative prose, encounter cadence, and consequence bounds. All encounters execute without quest gating (`quest_required = false`) and respect the Act 1 zero-sapient rule (`act_2_boundary_crossed == true`).
+
+### Encounter Archetypes by Trigger Kind and Reversibility
+
+- `TIME_BASED` (`REVERSIBLE`): Dusk/dawn courier swaps, bell-shift crossings, and lantern-oil peddlers pass without quest gating. Outcome yields non-binding local chatter; ignoring leaves schedule unchanged.
+- `TIME_BASED` (`PARTIAL_LOCK`): Timed detour or roadside spare-part trade ahead of curfew bell. Outcome alters follow-on road rumor variant for the current cycle.
+- `TIME_BASED` (`IRREVERSIBLE`): One-shot convoy passage or bridge closure tally. Outcome commits a permanent route-board tally update.
+- `LOCATION_ENTRY` (`REVERSIBLE`): Waystation travelers shelter briefly at lintels, sharing weather or trail-wear remarks on approach. Outcome yields non-binding local chatter; ignoring leaves schedule unchanged.
+- `LOCATION_ENTRY` (`PARTIAL_LOCK`): Sheltered scout trading a shortcut chalk-mark or spare wick. Outcome updates cycle-local detour option without spawning a quest.
+- `LOCATION_ENTRY` (`IRREVERSIBLE`): Last-wagon evacuation or collapsed-culvert notice posted on lintel. Outcome writes a permanent route-board entry affecting subsequent crossings.
+- `FLAG_THRESHOLD` (`REVERSIBLE`): Autonomous traveler reacting to visible scarcity or patrol shifts. Outcome is ambient bark reflecting current world state with zero quest lock.
+- `FLAG_THRESHOLD` (`PARTIAL_LOCK`): Barter rate or detour hint shifting across `scarcity_regime` bands. Outcome sets temporary rumor and trade-margin variant for current cycle.
+- `FLAG_THRESHOLD` (`IRREVERSIBLE`): Closed toll-post or re-routed caravan marker after threshold breach. Outcome records a permanent road-network status update on the regional route board.
+- `NPC_INTERACTION` (`REVERSIBLE`): Voluntary passing greeting, cargo check, or shared shelter fire. Outcome provides non-binding persona voice color matching settlement register.
+- `NPC_INTERACTION` (`PARTIAL_LOCK`): Optional rumor exchange or minor favor with passing courier. Outcome alters next-meeting familiarity line and cycle rumor variant.
+- `NPC_INTERACTION` (`IRREVERSIBLE`): Witnessed road handoff or final departure notice. Outcome records a permanent note on traveler status and route-board history.
+
+### Voice, Autonomy, and Anti-Collapse Guardrails
+
+- Travelers move on their own daily cadence (dawn tally open, midday work-shift rotation, dusk shutter-lock) regardless of whether the protagonist engages.
+- Zero sapient road travelers spawn while `act_2_boundary_crossed == false`; Act 1 travel uses strictly environmental, fauna, and inert ruin-sign ambience.
+- `REVERSIBLE` encounters never gate story progression, endings, or resource survival floors; ignoring them produces zero penalty beyond missed color.
+- `IRREVERSIBLE` encounters record an explicit route-board or traveler-status note so returning players observe downstream continuity rather than reset loops.
+
+### Traveler Ambience Verification Checks (GAP-BOTW-10)
+
+- Coverage parity check: all 12 `(trigger_kind, reversibility)` entries in this section align with the `GAP-BOTW-10` rows in `assets/coverage/events.json`.
+- Zero-sapient check: assert zero road-traveler dialogue hooks trigger when `act_2_boundary_crossed == false`.
+- Non-quest autonomy check: assert ignoring `REVERSIBLE` encounters leaves storyline reachability and ending gates unchanged.

@@ -3,7 +3,12 @@
     {
       "file": "ledger/defects.jsonl",
       "key": "owner",
-      "min_share": 0.211
+      "min_share": 0.488,
+      "denominator": "all_rows",
+      "basis": "Floored to 3 decimals from current ledger/defects.jsonl owner-populated share (193 of 395 rows = 0.4886; previous 0.211 was fitted to 42 of 199 rows). Matches tools/gate/check.py L-31 denominator (populated / len(rows)).",
+      "measured_populated": 193,
+      "measured_total_rows": 395,
+      "measured_share": 0.4886
     }
   ]
 }

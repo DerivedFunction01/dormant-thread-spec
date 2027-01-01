@@ -1,6 +1,6 @@
 # Founding gate checklist
 
-The founding gate is struck under ADR-019: this checklist binds nothing, and no round, dispatch, or directive waits on any item here. Its items and their evidence stand as the founding record. The item recorded implemented_unverified continues as ordinary ledger work under BEGIN-05.
+The founding gate is struck under ADR-019: this checklist binds nothing, and no round, dispatch, or directive waits on any item here. Its items and their evidence stand as the founding record. The item recorded implemented_unverified continues as ordinary ledger work under BEGIN-05. Under AGENTS.md and canonical-form rule (i), this living checklist uses the amending form only: no dated addendum section is retained here (MERGE-03 dispositioned; every closure stands inline on its checklist item).
 
 ## Definition artefacts
 

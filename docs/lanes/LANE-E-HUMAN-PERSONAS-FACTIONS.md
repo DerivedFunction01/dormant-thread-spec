@@ -1630,3 +1630,28 @@ Cross-references: `MANA-ECON-01` (`LANE-C` substrate cost table), `GAP-FRIR-10` 
 | (`GUILD_STANDARD_CIRCLE`, `SPOKEN_CHANT_TIMED`, `STRAINED_CADENCE_DRIFT`) | Timed cadence; jitter grows | Moderate bio fatigue + crystal sip | Timing slip vents minor waste heat |
 | (`ACADEMY_FORMAL_PROOF`, `BATCH_VALIDATED_RELAY`, `BURNOUT_IMPAIRMENT`) | Long staged proof check | High external substrate draw + rest debt | Validation abort locks relay latch |
 | (`IMPROVISED_FIELD_PATCH`, `SHARD_ASSISTED_BUFFERED`, `HARD_COLLAPSE_LOCKOUT`) | Emergency splice blocked | Bio casts barred until rest completes | Induced arc scorch if forced |
+
+## Predecessor Human Survivor Voice Registers (GAP-SUBN-08)
+
+This contract replaces bare fault-code-only predecessor log stubs with distinct, repeatable human survivor voice registers while preserving exact underlying telemetry checksums and epistemic provenance (`DIRECT_SENSOR`, `PRUNED_DIGEST`, `WITNESS_INFERENCE`). Real character names remain assigned in the roster SSOT; each register below defines cadence, vocabulary, stress shift, and information limits by role.
+
+### Canonical Survivor Voice Registers
+
+- **Field Engineer (`REG_FIELD_ENG`)**: Replaces raw bus-fault tags with clipped shop-floor shorthand, wrench-and-seal metaphors, and immediate workaround triage. Opens with what broke and what tape/splice bought the next hour. Under low battery or thermal stress, sentences drop subjects and quantify margin in minutes rather than prose. Example transformation: `ERR_BUS_THERM_SHUNT_OPEN` becomes "Shunt popped cold. Jumper is holding on borrow wire, good for maybe forty minutes if nobody touches the relay."
+- **Mission Archivist (`REG_ARCHIVIST`)**: Replaces bare checksum mismatch codes with dry, measured accounting that still reveals fatigue in parenthetical self-corrections. Anchors every claim to timestamp and record completeness (`PRUNED_DIGEST` flagged explicitly whenever a prior block was trimmed). Example transformation: `ERR_LOG_CHECKSUM_TRUNC` becomes "Day fourteen tape has a two-minute gap after the hatch alarm. I wrote what I remember before the battery dipped; treat the timing as approximate."
+- **Bioprocess / Seedbank Lead (`REG_SEED_LEAD`)**: Replaces numeric yield-drop alerts with sensory, care-oriented language about humidity, mold, salt crust, and quiet impatience with rationing math. Distinguishes living stock loss from hardware loss without sentimentality. Example transformation: `WARN_LOT_MOISTURE_HIGH` becomes "Tray four smells sweet and wrong. Sealed it off from the dry line, though losing the rye lot means tighter winters if anyone finds this bay."
+- **Recon / Salvage Scout (`REG_SCOUT`)**: Replaces coordinate-only landmark flags with brisk trail notes, acoustic cues, wind-direction warnings, and skepticism toward intact-looking ruins. Always names one physical sign a later traveler can verify on foot. Example transformation: `MARK_CAIRN_UNVERIFIED` becomes "Stacked stones look fresh at the fork, too neat for wind. Don't cut the ravine after dusk; follow the scuffed ridge and listen for sheet metal."
+- **Emergency Duty Officer (`REG_DUTY_OFF`)**: Replaces generic protocol-halt codes with calm, procedural orders layered over audible restraint. Keeps crew morale in view even while executing irreversible lockouts. Example transformation: `LOCKOUT_MODE_A_ENTERED` becomes "Taking the bay down to bare watch before we lose the clock. If you wake up reading this, check the chalk strip on the lintel before you trust the lamps."
+
+### Differentiation and Epistemic Guardrails (GAP-SUBN-08)
+
+- Every rewritten predecessor log pairs its human voice line with its immutable machine fault code in structured metadata so automated tooling keeps exact fault traceability while player-facing prose reads as distinct human voices.
+- Zero two registers may share identical boilerplate openers, apology phrasing, or punctuation cadence across consecutive logs in the same ruin site.
+- Predecessor voices may never assert future-loop events, unlogged player actions, or sapient contact details absent from their recorded timestamp (`DIRECT_SENSOR` / `PRUNED_DIGEST` boundary).
+- Thin dry-code-only stubs (`word_count < 8` with zero human-register marker) fail voice-register completeness review.
+
+### Predecessor Voice Verification Checks (GAP-SUBN-08)
+
+- Register-tag parity check: verify every rewritten predecessor log carries one canonical `REG_*` tag alongside its machine fault code.
+- Anti-boilerplate check: confirm consecutive logs at the same site use distinct `REG_*` cadence markers and do not collapse back to bare fault codes.
+- Provenance check: assert no `REG_*` voice line claims knowledge newer than its log timestamp.

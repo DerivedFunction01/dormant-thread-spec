@@ -1034,3 +1034,26 @@ Scope guard: Act 2+ social, legal, and institutional silence boundaries only (Ac
 
 - Penalty check: assert `PLAIN_DIRECT` breach of `OFFWORLD_ORIGIN` at `SUPERSTITIOUS_VILLAGE` transitions state to `MOB_PANIC_LOCKDOWN` (`ward_lockdown = true`).
 - Audience gate check: assert `SEALED_COUNCIL_EVIDENCE` requires a council/guild/academy/watch audience tier and rejects direct `SUPERSTITIOUS_VILLAGE` targeting.
+
+## Isolation-to-Contact Emotional Cadence Beats (GAP-SUBN-12)
+
+This contract structures the emotional shift from prolonged solo survival in Act 1 ruins to guarded first human contact in Act 2 seedbank settlements. Each beat governs prose density, sensory restraint, and silence pacing so contact lands with earned weight rather than abrupt exposition.
+
+### Canonical Cadence Arc
+
+- **Beat 1, Operational Solitude (`CAD_SOLITUDE`, `N-A1-01` to `N-A1-03`)**: Soundscape is mechanical, weather-driven, and repetitive (relay clicks, wind in scrap, boot grit). Prose stays tight and task-bound, measuring comfort through intact seals and battery margin rather than companionship.
+- **Beat 2, Human Trace Friction (`CAD_TRACE`, `N-A1-04` to `N-A1-06`)**: First proof that other hands passed through recently: fresh chalk tallies, repaired twine, warm ash, or handwritten margin corrections over machine tags. Sentences slow down slightly and register small domestic anomalies before the mind jumps to conclusions.
+- **Beat 3, Acoustic Threshold (`CAD_THRESHOLD`, `N-A1-07` to `N-A1-08`)**: Distant voice cadence, smoke scent, or shuttered lantern light observed from cover before speaking. Player agency pauses on whether to announce presence plainly, leave a physical sign, or hold back to listen.
+- **Beat 4, Guarded Exchange (`CAD_EXCHANGE`, `N-FC-01` to `N-FC-03`)**: First live words stay brief, literal, and miscalibrated in register (accents, idioms, pauses for breath that automated logs never had). Physical props (salt, dry chalk, tin cup, rope coil) absorb tension while both sides test whether the other poses danger.
+- **Beat 5, Lingering Recalibration (`CAD_AFTERSHOCK`, `N-FC-04` onward)**: Even after safe entry, quiet rooms feel unnaturally loud and solo habits persist (checking latches twice, keeping pack straps tight). Emotional relief emerges through mundane cooperation rather than sweeping speeches.
+
+### Pacing and Thin-Prose Guardrails (GAP-SUBN-12)
+
+- First-contact transition scenes (`CAD_THRESHOLD` and `CAD_EXCHANGE`) may never jump directly from bare sensor readout to full lore dump inside one beat; at least one concrete physical-environment cue must anchor each spoken turn.
+- Every thin Act 1 or early Act 2 slice description (`word_count < 20`) flagged during review must be enriched with one sensory anchor and one cadence tag (`CAD_*`) without introducing unlogged facts outside epistemic bounds.
+- Zero two consecutive beats may share the same emotional temperature (pressure must step, pause, or pivot rather than flatline across scenes).
+
+### Isolation-to-Contact Verification Checks (GAP-SUBN-12)
+
+- Cadence-sequence check: assert first-contact slice transitions pass through `CAD_TRACE` and `CAD_THRESHOLD` before reaching `CAD_EXCHANGE`.
+- Sensory-anchor check: confirm each `CAD_*` beat prose block names at least one concrete physical or acoustic cue.

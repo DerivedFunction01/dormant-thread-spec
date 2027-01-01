@@ -152,6 +152,16 @@
       "challenged_classes_in_round"
     ],
     "class_id_source": "assets/classes.json",
-    "per_class_additions_form": "dict[class_id, list[str]] (empty dict {} when zero additions in round)"
+    "per_class_additions_form": "dict[class_id, list[str]] (empty dict {} when zero additions in round)",
+    "effective_from": "post_founding_rounds",
+    "predecessor_records_outside_scope": {
+      "legacy_round_key_entries": 11,
+      "legacy_round_range": "S155-55..VG-SYNC-0920",
+      "founding_firing_exempt_ids": [
+        "FOUNDING-F11",
+        "FOUNDING-F12"
+      ],
+      "rationale": "Predecessor and founding-firing entries predate F11 per-class telemetry fields; preserved unaltered rather than backfilled with fabricated values."
+    }
   }
 }

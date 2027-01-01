@@ -978,3 +978,29 @@ Scope guard: Human companion consumables and downtime rations/elixirs only (Act 
 
 - Stacking test: consuming two `STAMINA_RECOVERY` elixirs obeys `HIGHEST_TIER_WINS` (no unbounded stacking) and `STEALTH_QUIET` obeys `EXTEND_DURATION_CAP` (`<= 3,600 s`).
 - Decay test: `FAST_TRAVEL_JUMP` with elapsed duration exceeding `remaining_s_before` transitions buff state cleanly to expired (`remaining_s_after == 0`).
+
+## SUBN-NEW-05: Partial Fragment-Scan State, Scan-Exposure Risk and Duplicate-to-Salvage Conversion (4 x 4 x 4 x 4 = 256 States)
+
+Models multi-part blueprint fragment scanning where incomplete scans carry partial knowledge, scanning exposes the bot to hazards, and duplicates yield salvage.
+
+### Fragment-Scan and Salvage Axes (SUBN-NEW-05)
+
+- `exposure_profile`: `SAFE_SHELTERED`, `LOW_PATROL_RISK`, `ACTIVE_HAZARD_TICK`, `LINE_OF_SIGHT_AMBUSH`
+- `fragment_integrity`: `INTACT_CLEAN`, `SCORCHED_PARTIAL`, `CORRODED_FRAGILE`, `SEALED_OBSTRUCTED`
+- `recovery_disposition`: `LOG_ONLY_CLUE`, `PARTIAL_BLUEPRINT`, `FULL_RECIPE_UNLOCK`, `DUPLICATE_TO_SALVAGE`
+- `scan_completion_band`: `UNSCANNED_0`, `PARTIAL_33_TO_66`, `NEAR_COMPLETE_90`, `UNLOCKED_100`
+
+### Cross-Axis Mechanics and Guardrails (SUBN-NEW-05)
+
+- fragment_integrity x scan_completion_band determines how many physical fragments complete a blueprint.
+- DUPLICATE_TO_SALVAGE prevents redundant late-game scans from feeling dead by yielding bounded precursor material.
+
+### Illegal-Combo Guardrails (SUBN-NEW-05)
+
+- UNSCANNED_0 cannot grant FULL_RECIPE_UNLOCK without completing required fragment threshold.
+- SEALED_OBSTRUCTED cannot complete high-speed silent scanning under zero tool prep.
+
+### Fragment-Scan Verification Checks (SUBN-NEW-05)
+
+- State test confirms duplicate scan after UNLOCKED_100 emits DUPLICATE_TO_SALVAGE.
+- Exposure test verifies ACTIVE_HAZARD_TICK progresses during scan channel.

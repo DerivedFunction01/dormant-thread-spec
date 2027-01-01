@@ -1629,3 +1629,30 @@ Scope guard: Pre-code hardware aging and containment specification only (zero ru
 
 - Capacity check: assert `WORN_50_TO_74` delivers strictly lower usable Wh than `NEW_95_TO_100` for identical nominal pack rating.
 - Safety check: assert `VENTING_WARNING` triggers before `THERMAL_RUNAWAY` and containment isolation halts adjacent-bay propagation.
+
+## SUBN-NEW-09: Predecessor Voice-Log Forensics (4 x 4 x 4 x 4 = 256 States)
+
+This specification adds inspectable forensic metadata to predecessor audio and telemetry logs so players reconstruct true event chronologies and detect spoofed or replayed transponders rather than taking every transcript at face value.
+
+### Forensic Log Axes and Exact Member Enums (SUBN-NEW-09)
+
+- `signal_integrity`: `CLEAR_LOSSLESS`, `BANDLIMITED_STATIC`, `DROPOUT_SPLICED`, `CORRUPTED_HEADER`
+- `clock_alignment`: `SYNCED_EPOCH`, `DRIFTED_MINOR`, `EPOCH_RESET_SKEW`, `UNKNOWN_RELATIVE`
+- `authenticity_state`: `VERIFIED_SIGNATURE`, `UNSIGNED_FIELD_MEMO`, `REPLAYED_LOOP_ECHO`, `SPOOFED_TRANSPONDER`
+- `verification_step`: `RAW_PLAYBACK_ONLY`, `CROSS_CHECK_BEACON`, `CHECKSUM_DECRYPT`, `PHYSICAL_SITE_MATCH`
+
+### Cross-Check Workflow and Spoof/Skew Pair (SUBN-NEW-09)
+
+- `SPOOFED_TRANSPONDER` passes `RAW_PLAYBACK_ONLY` with plausible spoken text, but fails `CHECKSUM_DECRYPT` (signature mismatch) and `PHYSICAL_SITE_MATCH` (beacon hardware fingerprint absent).
+- `EPOCH_RESET_SKEW` logs show raw integer timestamps reset near zero after a power-cycle outage; sorting naively by raw timestamp reverses true causal order until `CROSS_CHECK_BEACON` applies the recorded clock offset.
+- Reference forensic test pair: Log A (`SYNCED_EPOCH`, `VERIFIED_SIGNATURE`, `CLEAR_LOSSLESS`, site beacon match) vs Log B (`EPOCH_RESET_SKEW`, `SPOOFED_TRANSPONDER`, `DROPOUT_SPLICED`, raw integer timestamp smaller than Log A despite originating after a relay reset).
+
+### Illegal-Combo Guardrails (SUBN-NEW-09)
+
+- `EPOCH_RESET_SKEW` logs cannot be sorted naively by raw integer timestamp without explicit offset correction.
+- `SPOOFED_TRANSPONDER` cannot carry `VERIFIED_SIGNATURE` authentic cryptographic proof.
+
+### Forensic Verification Checks (SUBN-NEW-09)
+
+- Authenticity check: verifies `CHECKSUM_DECRYPT` flags `SPOOFED_TRANSPONDER` even when `RAW_PLAYBACK_ONLY` appears intact.
+- Chronology check: catches naive integer sorting of `EPOCH_RESET_SKEW` entries prior to offset alignment.

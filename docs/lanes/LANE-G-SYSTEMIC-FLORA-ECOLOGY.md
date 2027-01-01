@@ -1511,3 +1511,29 @@ Default generation MUST reject the exact vector: `landing_integrity=PRISTINE_SOF
 | `GRAVEYARD_RELAY` | `YEARS`, `PREDECESSOR_PARTIAL`, `TRIMMED_FOR_COMPUTE`, `MID_RELAY`, `DEGRADED_GRAVEYARD`, `DAMAGED_BOT_LOOP` | Aged precursor relay wreckage active; damaged auxiliary bot holds partial log |
 | `HOT_BOUNDARY` | `DAYS`, `TABOO_BOUNDARY_HOT`, `CONFLICTING_DUAL_LOGS`, `PARTIAL_RELAYS`, `STANDARD`, `RELAY_PING_ONLY` | Dual-log conflict unlocked at wake under elevated local pressure |
 | `PREDECESSOR_INHERITANCE` | `YEARS`, `PREDECESSOR_SEEDED`, `LOCKED_VAULT`, `DISTANT_DARK`, `HARDCORE_LAST_FULL`, `THERMAL_THROTTLE`, `NONE_ALONE` | Pre-seeded mana traces present; locked vault gates predecessor telemetry |
+
+## BOTW-NEW-10: Shared 2D Wind-Vector Propagation for Fire, Smoke, Scent and Rain Masking (4 x 4 x 4 x 4 = 256 States)
+
+Unifies fire spread, smoke drift, predator scent plumes, and rain masking onto one shared 2D wind-vector field.
+
+### Wind-Vector Propagation Axes (BOTW-NEW-10)
+
+- `carried_medium`: `BRUSH_FIRE`, `SIGNAL_SMOKE`, `PREY_SCENT_PLUME`, `SPORE_OR_ASH`
+- `propagation_effect`: `LOCAL_CONTAINED`, `LEEWARD_CORRIDOR`, `WIDE_PLUME_DISPERSE`, `RAIN_WASH_MASKED`
+- `wind_bearing_sector`: `CALM_OMNI`, `NORTH_DOWNWIND`, `EAST_CROSSWIND`, `SHIFTING_GUST`
+- `wind_speed_band`: `STILL_0_TO_2`, `BREEZE_3_TO_8`, `GALE_9_TO_18`, `STORM_18_PLUS`
+
+### Cross-Axis Mechanics (BOTW-NEW-10)
+
+- wind_bearing_sector x carried_medium propagates identical vector fields to fire hazard, stealth scent detection, and thermal updrafts.
+- RAIN_WASH_MASKED compresses scent and smoke detection radii consistently across receiver classes.
+
+### Illegal-Combo Guardrails (BOTW-NEW-10)
+
+- STILL_0_TO_2 cannot emit extreme long-range LEEWARD_CORRIDOR fire jump distances.
+- BRUSH_FIRE cannot expand unchecked under heavy STORM_18_PLUS rain-wash suppression without sheltered fuel.
+
+### Wind-Vector Verification Checks (BOTW-NEW-10)
+
+- Vector parity test confirms flipping wind bearing flips downwind scent and fire tiles identically.
+- Suppression test verifies rain masks PREY_SCENT_PLUME radius.

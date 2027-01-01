@@ -1564,3 +1564,36 @@ Cross-references: `MANA-DISC-01` (discovery origin), `LANE-B` (`MANA-AMMO-01` ca
 ### Source-Transform-Pool-Sink Conservation Equation
 
 Net substrate delta per tick equals `extraction_mine_yield - refining_loss - transit_spoilage_or_raid_loss - ward_relay_spell_sink`. Every unit consumed by `LANE-B` cartridges (`MANA-AMMO-01`) or `LANE-H` rune re-etching (`RUNE-ENCHANT-01`) debits this single table rather than duplicating authoritative unit constants.
+
+## SALVAGE-ECON-01: Salvage, Mining and Precursor Scarcity Loop (4 x 4 x 4 x 4 = 256 States)
+
+This specification extends `MANA-ECON-01` by separating non-renewable precursor salvage from renewable mineral and biological mana extraction, enforcing explicit repair bottlenecks, and scaling convoy ambush risk into effective delivered resource price and faction contention across mines, ports, and markets.
+
+### Salvage Economic Axes and Exact Member Enums (SALVAGE-ECON-01)
+
+- `resource_class`: `NON_RENEWABLE_PRECURSOR_SALVAGE`, `RENEWABLE_MINERAL_ORE`, `RENEWABLE_BIOLOGICAL_RESIN`, `SCARCE_CALIBRATED_COMPONENT`
+- `extraction_site_type`: `RUIN_VAULT`, `MINE_SHAFT`, `PORT_WAREHOUSE`, `MARKET_DISASSEMBLY_YARD`
+- `bottleneck_type`: `TOOL_WEAR_REPAIR`, `POWER_OR_THERMAL_CAP`, `SPECIALIST_LABOR_QUEUE`, `PAYLOAD_MASS_LIMIT`
+- `route_risk_band`: `SECURED_GUILD_CONVOY`, `CONTESTED_FRONTIER_TRACK`, `AMBUSH_PRONE_PASS`, `ISOLATED_SOLO_CARRY`
+
+### Depletion and Recovery Equations (Anti-Collapse Baseline)
+
+- **Precursor pool (`NON_RENEWABLE_PRECURSOR_SALVAGE`)**: `stock_next = max(0, stock_curr - extracted_units)`. Regeneration rate is locked strictly to `0.0` per cycle; depleted `RUIN_VAULT` sites never restock and push faction pressure outward toward `MINE_SHAFT` and `PORT_WAREHOUSE` choke points.
+- **Renewable mineral/biological pools (`RENEWABLE_MINERAL_ORE`, `RENEWABLE_BIOLOGICAL_RESIN`)**: `stock_next = clamp(stock_curr + regen_rate - extracted_units, 0, carrying_cap)`. Sustainable steady-state holds only when `extracted_units <= regen_rate`.
+- **Calibrated components (`SCARCE_CALIBRATED_COMPONENT`)**: Require non-zero `specialist_labor_hours`, `spare_parts`, or `wh_cost` during assembly or refurbishment at a `MARKET_DISASSEMBLY_YARD` or equipped workshop.
+- **Effective delivered price**: `delivered_price = base_extraction_cost * (1 + route_risk_premium) + repair_bottleneck_overhead`.
+  - `SECURED_GUILD_CONVOY`: `route_risk_premium = 0.12`, low raid loss, guild toll overhead.
+  - `CONTESTED_FRONTIER_TRACK`: `route_risk_premium = 0.35`, elevated patrol tension across adjacent mines and ports.
+  - `AMBUSH_PRONE_PASS`: `route_risk_premium = 0.75`, high raid-loss variance triggering market price spikes.
+  - `ISOLATED_SOLO_CARRY`: `route_risk_premium = 0.25`, hard capped at chassis payload kg limit with zero convoy escort buffer.
+
+### Illegal-Combo Guardrails (SALVAGE-ECON-01)
+
+- `NON_RENEWABLE_PRECURSOR_SALVAGE` cannot regenerate after extraction completes (`regen_rate == 0.0` invariant).
+- `ISOLATED_SOLO_CARRY` cannot exceed chassis payload kg limit without shedding cargo or adding hauler capacity.
+- Zero zero-cost repair loops may restore damaged tools to full stock without consuming spare parts, Wh, or specialist labor hours.
+
+### Verification Checks (SALVAGE-ECON-01)
+
+- Conservation check: multi-cycle drawdown asserts `stock_next <= stock_curr` monotonically for `NON_RENEWABLE_PRECURSOR_SALVAGE` while `RENEWABLE_*` pools converge under bounded extraction.
+- Pricing check: verifies higher `route_risk_band` strictly raises `delivered_price` and escort overhead when base extraction cost is held constant.

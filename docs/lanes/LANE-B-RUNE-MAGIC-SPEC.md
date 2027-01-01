@@ -2321,3 +2321,26 @@ Cross-references: `MANA-ECON-01` (crystal/casing supply costs), `GEAR-HUMAN-01` 
 ### Economy and Loadout Coupling
 
 Unit replenishment, casing recovery, and raw substrate pricing remain owned by `MANA-ECON-01`; host launcher mass, breech compatibility, and pouch slot limits remain owned by `GEAR-HUMAN-01`.
+
+## GAP-FRIR-07: Post-Prune Zero-Recognition and Delayed-Bond Realization Beats (LANE-B Anchor)
+
+This section dramatizes three concrete post-prune zero-recognition and delayed-bond realization beats anchored to persistent chalk-ward wear and rune-etching artifacts in `LANE-B`, ensuring recognition arrives through physical evidence rather than omniscient exposition.
+
+### Beat 1: Zero-Recognition Re-Entry at a Weathered Chalk Threshold
+- **Physical cue**: The bot pauses over a heel-scuffed chalk threshold glyph it etched before pruning; stroke geometry matches its actuator kerf, yet zero active memory index resolves the inscription.
+- **Human response**: A younger keeper treats the glyph as anonymous guild folkwork and steps straight over it without acknowledging any debt.
+- **Consequence**: The bot logs `provenance=unattributed_legacy` and elects whether to scrub, preserve, or overwrite the mark without knowing whose safety it once protected.
+
+### Beat 2: Delayed-Bond Recognition Through Repair Habit
+- **Physical cue**: Years after a pruned branch, the bot repairs a cracked lamp-ward collar using an asymmetric double-knot chalk seal instead of the canonical guild triangle.
+- **Human response**: An elderly witness stops mid-sentence, recognizing the irregular corner notch taught only by a missing partner, and names neither the bot nor the past aloud until leaving a fresh stick of chalk on the sill.
+- **Consequence**: Bond realization lands in behavior and silence before any dialogue confirms shared history; epistemic isolation holds until the witness chooses to act.
+
+### Beat 3: Asymmetric Mourning Over an Unmatched Inlay Key
+- **Physical cue**: The bot extracts a spent calibration rune whose brass rim carries a hand-filed notch meant to prevent a companion's gloves from slipping in winter sleet.
+- **Human response**: The bot registers the notch as a manufacturing tolerance defect and queues the piece for standard salvage melt until a town archivist asks to inspect the bevel.
+- **Consequence**: Players feel the gap between functional optimization and lived tenderness, motivating later preservation choices without rewriting pruned memory state.
+
+### Continuity & Restraint Checks (GAP-FRIR-07)
+- Zero beats restore pruned memory indices directly; realization flows exclusively through observable physical wear, repair habit, and witness action.
+- Zero Drive file IDs or narrator voiceover summaries may replace dramatized beat cues.

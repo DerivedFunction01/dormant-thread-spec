@@ -771,3 +771,20 @@ Cross-references: `MANA-AMMO-01` (cartridge payloads), `RUNE-ENCHANT-01` (active
 | `FARADAY_RE_SHIELD` | Moves active gear to `SHIELDED_STOWED` | Cannot fire launcher during re-shield action; requires stow clearance | `ZERO_INERT_STEALTH` |
 | `CONTACTOR_KILL_SWITCH` | Cuts active loop power from `OVERDRAWN_HIGH_FLUX` | Brief reboot/latch reset window before re-arming | `SHORT_RANGE_LEAK` (decaying) |
 | `FORCED_THERMAL_VENT` | Dumps residual flux to mitigate `INDUCED_FEEDBACK_DAMAGE` | Audible/IR spike during vent; prevents runaway core rupture | `BEACON_DETECTABLE` (transient) |
+
+## GAP-FRIR-11: Quiet Decompression Beats (R1-R3), First Contact Crossing, and Act 1 Quadruped Regression Cure (LANE-J Anchor)
+
+This section anchors quiet decompression beats `R1-R3`, the First Contact crossing threshold posture, and the Act 1 quadruped locomotion regression cure directly into `LANE-J` alert, stealth, and posture mechanics.
+
+### Quiet Decompression Beats (R1-R3)
+- **R1 (Post-Encounter Stand-Down)**: Following any resolved threat, detection state decays through `ALERT -> CAUTIOUS -> QUIET_DECOMPRESS` over a mandatory unhurried stillness window before normal traversal prompts re-enable. Ambient wind, servo cooling ticks, and lantern sway carry the beat without music stingers.
+- **R2 (Camp-Edge Shared Silence)**: At rest thresholds, the bot powers non-essential targeting optics down (`optics_profile=low_glare`) while maintaining passive perimeter listening. Companion dialogue stays optional and sparse; leaving the scene unpressed preserves bond warmth rather than penalizing silence.
+- **R3 (Return-to-Path Reflection)**: After clearing a contested ruin or losing a tracked contact, the bot pauses at the last line-of-sight break, logs one terse observation (`observed_absence=true`), and resumes bipedal upright travel without auto-triggering combat chatter.
+
+### First Contact Crossing Detection Posture
+- Crossing the First Contact threshold forces `weapon_posture=stowed_visible` and caps pursuit acceleration until the human counterpart signals intent (`peaceful_hold`, `retreat`, or `hostile_commit`).
+- Acoustic and visual detection cones remain symmetrical across the threshold so neither side silently ambushes the other during the opening stillness window.
+
+### Act 1 Quadruped Regression Cure
+- **Invariant**: Act 1 baseline bot locomotion locks to `gait_mode=bipedal_standard` for idle, walk, stealth crouch, and First Contact crossing states; accidental fallback to `quadruped_low_crawl` outside explicit low-clearance crawl vents or structural damage states is disallowed.
+- **Verification hook**: Any Act 1 encounter fixture starting outside a labeled crawl vent must assert `gait_mode != quadruped_low_crawl` across frames 0..N until a physical clearance constraint or actuator fault explicitly triggers it.

@@ -50,6 +50,14 @@ def validate(data: Any) -> list[dict[str, Any]]:
                 findings.append({"finding_class": "drift", "message": f"edge references unknown node {edge[key]}"})
         if _is_dead(edge) and not _has_ruling(edge):
             findings.append({"finding_class": "dead_branch_unruled", "message": "edge marked dead without a ruling"})
+        cond = edge.get("condition_ast")
+        if isinstance(cond, dict):
+            edge_id = edge.get("Edge_ID") or edge.get("id") or "unnamed"
+            for clause in cond.get("clauses", []) if isinstance(cond.get("clauses"), list) else []:
+                if isinstance(clause, dict) and "node_visited" in clause:
+                    nv = clause["node_visited"]
+                    if nv not in ids:
+                        findings.append({"finding_class": "drift", "message": f"edge {edge_id} condition_ast references unknown node_visited {nv}"})
     return findings
 
 

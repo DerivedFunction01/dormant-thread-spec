@@ -5,7 +5,7 @@
       "files": [
         "ledger/ledger.py"
       ],
-      "pattern": "^\\s+\"(\\w+)\",$",
+      "pattern": "^\\s+\"(\\w[\\w-]*)\",$",
       "register": "ledger/defects.jsonl"
     }
   ],
@@ -14,7 +14,7 @@
       "files": [
         "tools/manifest.json"
       ],
-      "mandate_pattern": "ledger\\.py (\\w+)",
+      "mandate_pattern": "ledger\\.py (\\w[\\w-]*)",
       "roots": [
         "tasks",
         "bindings",
@@ -24,7 +24,7 @@
         "tests"
       ],
       "tool": "ledger/ledger.py",
-      "verb_pattern": "add_parser\\(\"(\\w+)\""
+      "verb_pattern": "add_parser\\(\"(\\w[\\w-]*)\""
     }
   ]
 }

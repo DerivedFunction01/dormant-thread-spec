@@ -2289,3 +2289,35 @@ Across iterative playthrough passes, social consequences compound deterministica
 - `HMS-02` (Irreversibility Guarantee): Once written in Act 2+, a `civic_breach_token` cannot be cleared by waiting, sleeping, or zone reload alone; clearance requires an explicit restitution or mediation action record.
 - `HMS-03` (Act 1 Isolation): Pre-crossing `act_2_boundary_crossed == false` runs must emit zero sapient witness escalations while still recording deterministic physical traces for future revisiting.
 - `HMS-04` (Pure-State Determinism): All cost-to-stake couplings evaluate strictly from bounded integer counters, witness flags, and pass indices with zero runtime LLM calls and zero ungrounded UI/audio dependencies.
+
+## MANA-AMMO-01: Elemental Cartridge Projectiles Catalog and Primer Physics
+
+Owner ticket: `MANA-AMMO-01` (4-axis matrix: 4 x 4 x 4 x 4 = 256 states). Status: `implemented_unverified`.
+Cross-references: `MANA-ECON-01` (crystal/casing supply costs), `GEAR-HUMAN-01` (host weapon frames), `BOTW-NEW-01` (wet-surface conductive arc coupling).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `payload_element`: `EXOTHERMIC_FIRE`, `CONDUCTIVE_ARC`, `ENDOTHERMIC_FROST`, `KINETIC_IMPULSE`
+- `primer_trigger`: `MECHANICAL_PERCUSSION`, `ELECTRIC_SPARK`, `SALINE_BREAK_SEAL`, `HUMAN_BIOLOGICAL_SPARK`
+- `casing_shielding`: `UNPRIMED_FARADAY_POUCH`, `PRIMED_CHAMBERED`, `EXPOSED_BARE_CORE`, `CRACKED_LEAKING`
+- `shot_resolution`: `NOMINAL_DISCHARGE`, `THERMAL_BURNOUT_DUD`, `MISFIRE_SCRAP`, `SYMPATHETIC_DETONATION`
+
+### Deterministic State Rules and Illegal Transitions
+
+- Hybrid lock: an Option 3 player bot actor has zero internal biological mana pool and cannot trigger `HUMAN_BIOLOGICAL_SPARK`; it uses `MECHANICAL_PERCUSSION`, `ELECTRIC_SPARK`, or `SALINE_BREAK_SEAL` primers only.
+- Chamber gate: `UNPRIMED_FARADAY_POUCH` cannot resolve as `NOMINAL_DISCHARGE` without first transitioning to `PRIMED_CHAMBERED`.
+- Wet-condition hazard: `EXPOSED_BARE_CORE` carried in wet or rain-soaked conditions incurs non-zero `MISFIRE_SCRAP` and conductive arc-leak risk governed by `BOTW-NEW-01`.
+- Sympathetic risk: `CRACKED_LEAKING` paired with `EXOTHERMIC_FIRE` or `CONDUCTIVE_ARC` elevates `SYMPATHETIC_DETONATION` risk inside unshielded pouches or adjacent ammo racks.
+
+### Distinct Resolution Vectors (Anti-Collapse Baseline)
+
+| Vector (`payload_element`, `primer_trigger`, `casing_shielding`, `shot_resolution`) | Discharge Behavior | Salvage Yield | Bystander Hazard Radius |
+| --- | --- | --- | --- |
+| (`EXOTHERMIC_FIRE`, `MECHANICAL_PERCUSSION`, `PRIMED_CHAMBERED`, `NOMINAL_DISCHARGE`) | Directed thermal flash and scorch cone; consumes full capsule core | Spent brass/ceramic collar only | 1.5 m forward cone |
+| (`CONDUCTIVE_ARC`, `ELECTRIC_SPARK`, `PRIMED_CHAMBERED`, `NOMINAL_DISCHARGE`) | High-voltage arc dart; chains across wet surfaces per `BOTW-NEW-01` | Recoverable copper sleeve | 2.5 m wet-surface ring |
+| (`ENDOTHERMIC_FROST`, `SALINE_BREAK_SEAL`, `EXPOSED_BARE_CORE`, `THERMAL_BURNOUT_DUD`) | Rapid frost sink stall; brittle ice glaze forms on breech | Fractured quartz shard | 0.5 m cold-burn contact |
+| (`KINETIC_IMPULSE`, `MECHANICAL_PERCUSSION`, `CRACKED_LEAKING`, `SYMPATHETIC_DETONATION`) | Uncontrolled casing rupture inside rack or pouch | Zero intact casing (scrap dust) | 3.0 m shrapnel/impulse burst |
+
+### Economy and Loadout Coupling
+
+Unit replenishment, casing recovery, and raw substrate pricing remain owned by `MANA-ECON-01`; host launcher mass, breech compatibility, and pouch slot limits remain owned by `GEAR-HUMAN-01`.

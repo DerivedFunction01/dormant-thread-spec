@@ -4,14 +4,14 @@ Canonical anchor: `docs/narrative_bible/README.md`. Spatial SSOT: `assets/routes
 
 Each route records its verified identifier, endpoints, `hazard_class`, `sightline_cue`, and a **pending databank-reveal slot** aligned to `SEED-SUBNAUTICA-DATABANK` (graduated headless discovery without exposition dumps).
 
-- `None`; `ZONE_0_CRATER`; `ZONE_1_APPROACH`; `LOW_EXPOSED_RIDGE`; Heading from Zone 0 Crater (Pod Crash Anchor) toward Zone 1 Approach Ridge (headless landmark anchor); pending authored log
-- `None`; `ZONE_1_APPROACH`; `ZONE_2`; `LOW_BASIN_TERRAIN`; Heading from Zone 1 Approach Ridge toward Zone 2 Lower Basin (headless landmark anchor); pending authored log
-- `None`; `ZONE_2`; `ZONE_3`; `MODERATE_WEIR_CHANNEL`; Heading from Zone 2 Lower Basin toward Zone 3 Weir Valley (headless landmark anchor); pending authored log
-- `None`; `ZONE_3`; `ZONE_4`; `MODERATE_RIDGE_EXPOSURE`; Heading from Zone 3 Weir Valley toward Zone 4 Ridge Pass (headless landmark anchor); pending authored log
-- `None`; `ZONE_4`; `ZONE_5`; `MODERATE_PLATEAU_ISOLATION`; Heading from Zone 4 Ridge Pass toward Zone 5 Archive Plateau (headless landmark anchor); pending authored log
-- `None`; `ZONE_5`; `ZONE_6`; `HIGH_SCREE_INSTABILITY`; Heading from Zone 5 Archive Plateau toward Zone 6 Outer Scree Margin (headless landmark anchor); pending authored log
-- `None`; `ZONE_6`; `ZONE_7A_APPROACH`; `HIGH_THERMAL_APPROACH`; Heading from Zone 6 Outer Scree Margin toward Zone 7A Caldera Approach (headless landmark anchor); pending authored log
-- `None`; `ZONE_7A_APPROACH`; `ZONE_7B_CALDERA`; `EXTREME_ACTIVE_CALDERA`; Heading from Zone 7A Caldera Approach toward Zone 7B Active Caldera (headless landmark anchor); pending authored log
+- `None`; `ZONE_0_CRATER`; `ZONE_1_APPROACH`; `LOW_EXPOSED_RIDGE`; Heading from Zone 0 Crater (Pod Crash Anchor) toward Zone 1 Approach Ridge (headless landmark anchor); LOG-R01 [ROUTE_Z0_Z1_RIM | POD_FALSE_FAULT_SWEEP | NOISE_FLOOR_AMBIGUOUS | HARDWARE_DRIFT]: Watchdog logs repeating 3.4 kHz chassis ripple along the rim scree with zero live voice traffic; actuator stays UNSET_ACT1 pending bench check.
+- `None`; `ZONE_1_APPROACH`; `ZONE_2`; `LOW_BASIN_TERRAIN`; Heading from Zone 1 Approach Ridge toward Zone 2 Lower Basin (headless landmark anchor); LOG-R02 [ROUTE_Z1_Z2_BASIN | PIEZO_QUARTZ_COUPLING | REPEATABLE_LAB_DELTA | ENVIRONMENTAL_ANOMALY]: Unloaded quartz splinter produces repeatable voltage drift across wet basalt seams after wind gusts; zero sapient contact logged.
+- `None`; `ZONE_2`; `ZONE_3`; `MODERATE_WEIR_CHANNEL`; Heading from Zone 2 Lower Basin toward Zone 3 Weir Valley (headless landmark anchor); LOG-R03 [ROUTE_Z2_Z3_WEIR | SHARD_BUS_CONTACT | REPEATABLE_LAB_DELTA | PREDECESSOR_ARTIFACT]: Corroded weir bus lug passes bounded low-current pulse only when dry salt crust clears; secondary sensor check required before promotion.
+- `None`; `ZONE_3`; `ZONE_4`; `MODERATE_RIDGE_EXPOSURE`; Heading from Zone 3 Weir Valley toward Zone 4 Ridge Pass (headless landmark anchor); LOG-R04 [ROUTE_Z3_Z4_RIDGE | FAUNA_DISCHARGE_TRACE | NOISE_FLOOR_AMBIGUOUS | NON_HUMAN_FIELD]: Ridge fauna avoid wet copper pins during barometric drop; residual static tracks storm band rather than relay beacon.
+- `None`; `ZONE_4`; `ZONE_5`; `MODERATE_PLATEAU_ISOLATION`; Heading from Zone 4 Ridge Pass toward Zone 5 Archive Plateau (headless landmark anchor); LOG-R05 [ROUTE_Z4_Z5_PLATEAU | PIEZO_QUARTZ_COUPLING | CROSS_SENSOR_CONFIRMED | ENVIRONMENTAL_ANOMALY]: Paired magnetometer and coil readings confirm repeating flux contour around plateau survey cairns across two dry passes.
+- `None`; `ZONE_5`; `ZONE_6`; `HIGH_SCREE_INSTABILITY`; Heading from Zone 5 Archive Plateau toward Zone 6 Outer Scree Margin (headless landmark anchor); LOG-R06 [ROUTE_Z5_Z6_SCREE | SHARD_BUS_CONTACT | REPEATABLE_LAB_DELTA | PREDECESSOR_ARTIFACT]: Insulated scree junction leaks attenuated chirp under thermal flex; unshielded bare cores flagged for misfire risk.
+- `None`; `ZONE_6`; `ZONE_7A_APPROACH`; `HIGH_THERMAL_APPROACH`; Heading from Zone 6 Outer Scree Margin toward Zone 7A Caldera Approach (headless landmark anchor); LOG-R07 [ROUTE_Z6_Z7A_APPROACH | POD_FALSE_FAULT_SWEEP | CROSS_SENSOR_CONFIRMED | HARDWARE_DRIFT]: Thermal vent harmonic couples directly into Pod telemetry bus; shielding toggle drops induced noise floor to baseline.
+- `None`; `ZONE_7A_APPROACH`; `ZONE_7B_CALDERA`; `EXTREME_ACTIVE_CALDERA`; Heading from Zone 7A Caldera Approach toward Zone 7B Active Caldera (headless landmark anchor); LOG-R08 [ROUTE_Z7A_Z7B_CALDERA | FAUNA_DISCHARGE_TRACE | CROSS_SENSOR_CONFIRMED | NON_HUMAN_FIELD]: High-flux caldera plume forces active-gear containment lockout; bare inert traversal keeps passive ward triggers dark.
 
 ## Tension and Decompression Beats
 
@@ -54,3 +54,9 @@ Players may enter Zones 1 to 3 via alternate ridges or bypass `CAMP-*` markers. 
 - `DPC-02` (Out-of-Order Integrity): No log in `LOG-Z1-A..Z3-B` may contain a dangling pronoun or required prerequisite that makes it unintelligible when discovered first.
 - `DPC-03` (Decompression Pairing): At least one `Low` or `Decompression` beat (`LOG-Z1-A`, `LOG-Z2-B`) must sit between every two escalating conflict/warning logs on the primary spine (`ZONE_0_CRATER` to `ZONE_3`).
 - `DPC-04` (Pure-Text Headless Parity): Discovery flags and log availability resolve from node visitation booleans and physical state checks with zero runtime LLM calls and zero mandatory graphical/audio assets.
+
+## MANA-DISC-01: Hybrid Mana Discovery 5-Axis Origin Note
+
+Owner ticket: `MANA-DISC-01` (5-axis matrix: 4 x 3 x 4 x 4 x 8 = 1536 theoretical states). Status: `implemented_unverified`.
+Unified origin default: `UNSET_ACT1` across `mana_discovery_origin` and `flag.mana_compute_origin` (eliminating `UNSET` vs `UNSET_ACT1` drift; zero live sapient contact in Act 1 discovery beats; zero runtime LLM APIs).
+Axes: `discovery_channel` (`POD_FALSE_FAULT_SWEEP`, `PIEZO_QUARTZ_COUPLING`, `SHARD_BUS_CONTACT`, `FAUNA_DISCHARGE_TRACE`), `signal_confidence` (`NOISE_FLOOR_AMBIGUOUS`, `REPEATABLE_LAB_DELTA`, `CROSS_SENSOR_CONFIRMED`), `attribution_frame` (`HARDWARE_DRIFT`, `ENVIRONMENTAL_ANOMALY`, `NON_HUMAN_FIELD`, `PREDECESSOR_ARTIFACT`), `origin_flag_target` (`UNSET_ACT1`, `PLAYER_FULL`, `PLAYER_PARTIAL`, `PREDECESSOR_SEEDED`), `route_slot_reveal` (`ROUTE_Z0_Z1_RIM`..`ROUTE_Z7A_Z7B_CALDERA`).

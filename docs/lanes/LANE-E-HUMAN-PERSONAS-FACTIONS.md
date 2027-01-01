@@ -1601,3 +1601,32 @@ Defines deterministic off-screen NPC and faction routines that advance world sta
 ### 3. Verifier Check
 - Confirm each agency loop defines a unique `Agency ID`, finite deterministic cadence, explicit state delta, and observable physical aftermath trace.
 - Confirm `OFF-AG-01..04` preserve Act 1 zero-sapient purity and player claim-stake integrity.
+
+## CAST-HUMAN-01: Human Hybrid Casting Mechanics, Fatigue/Burnout, and Folk-vs-Guild Parity
+
+Owner ticket: `CAST-HUMAN-01` (6-axis matrix, owner lock strictly `HYBRID`). Status: `implemented_unverified`.
+Cross-references: `MANA-ECON-01` (`LANE-C` substrate cost table), `GAP-FRIR-10` (domestic folk-rune tier), `LANE-B` (`MANA-AMMO-01` cross-lane interface: Economy `LANE-C`, Combat/Stealth `LANE-J`, First Contact `LANE-L`, Narrative/Endings `LANE-K`).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `tradition_tier`: `COZY_FOLK_RUNE`, `GUILD_STANDARD_CIRCLE`, `ACADEMY_FORMAL_PROOF`, `IMPROVISED_FIELD_PATCH`
+- `execution_mode`: `SPOKEN_CHANT_TIMED`, `CHALK_INSCRIBED_STATIC`, `SHARD_ASSISTED_BUFFERED`, `BATCH_VALIDATED_RELAY`
+- `casting_driver_source`: `INTERNAL_BIO_LOW_OUTPUT`, `EXTERNAL_CRYSTAL_CHALK_ONLY`, `HYBRID_BIO_PLUS_EXTERNAL`
+- `fatigue_band`: `FRESH_BASELINE`, `STRAINED_CADENCE_DRIFT`, `BURNOUT_IMPAIRMENT`, `HARD_COLLAPSE_LOCKOUT`
+- `age_curve_band`: `APPRENTICE_YOUTH`, `PRIME_PRACTITIONER`, `VETERAN_SCARRED`, `ELDER_HIGH_EFFICIENCY`
+- `substrate_condition`: `CLEAN_SEALED_CRYSTAL`, `DAMP_DEGRADED_CHALK`, `OVERHEATED_THERMAL_NEAR_LIMIT`, `CONTAMINATED_RESIDUE`
+
+### Illegal Combo Guardrails
+
+- Option 3 player bot lock: bot stays strictly mana-inert with zero internal biological pool and cannot draw from `INTERNAL_BIO_LOW_OUTPUT` or `HYBRID_BIO_PLUS_EXTERNAL`; allowed `EXTERNAL_CRYSTAL_CHALK_ONLY` circuit interfaces only.
+- Folk-vs-guild ceiling: `COZY_FOLK_RUNE` cannot trigger `ACADEMY_FORMAL_PROOF` high-energy output without escalating `tradition_tier` and paying external crystal/chalk substrate costs billed under `MANA-ECON-01`.
+- Lockout recovery gate: `HARD_COLLAPSE_LOCKOUT` blocks further `SPOKEN_CHANT_TIMED` internal bio casts until explicit rest recovery completes.
+
+### Distinct Tradition x Fatigue Outcomes (Anti-Collapse Baseline)
+
+| Triple (`tradition_tier`, `execution_mode`, `fatigue_band`) | Chant / Prep Window | Cost & Burnout Impact | Failure Mode |
+| --- | --- | --- | --- |
+| (`COZY_FOLK_RUNE`, `CHALK_INSCRIBED_STATIC`, `FRESH_BASELINE`) | Short domestic prep | Low chalk mass; zero bio-pool drain | Harmless line smudge on damp wall |
+| (`GUILD_STANDARD_CIRCLE`, `SPOKEN_CHANT_TIMED`, `STRAINED_CADENCE_DRIFT`) | Timed cadence; jitter grows | Moderate bio fatigue + crystal sip | Timing slip vents minor waste heat |
+| (`ACADEMY_FORMAL_PROOF`, `BATCH_VALIDATED_RELAY`, `BURNOUT_IMPAIRMENT`) | Long staged proof check | High external substrate draw + rest debt | Validation abort locks relay latch |
+| (`IMPROVISED_FIELD_PATCH`, `SHARD_ASSISTED_BUFFERED`, `HARD_COLLAPSE_LOCKOUT`) | Emergency splice blocked | Bio casts barred until rest completes | Induced arc scorch if forced |

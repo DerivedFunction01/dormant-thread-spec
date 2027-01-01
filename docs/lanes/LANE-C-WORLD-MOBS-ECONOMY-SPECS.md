@@ -1530,3 +1530,37 @@ In observed Act 2+ settlements (`act_2_boundary_crossed == true`), civic obligat
 - `CCO-02` (Act 1 Zero-Tax Isolation): Slices with `act_2_boundary_crossed == false` (`slice_01` to `slice_03`) must emit zero civic tax, bond, or tithe obligations.
 - `CCO-03` (Non-Lethal Liquidity Recovery): Every mandatory Act 2+ seasonal obligation must expose a valid zero-coin fallback (`labor-day credit`, `grace window`, or `civic stipend >= 288 CT/hr`) preventing economic soft-lock in `slice_05`.
 - `CCO-04` (Single Coinage Anchor): No slice or table may redefine the `12 CT = 1 BM`, `12 BM = 1 SC = 144 CT` ratio; downstream faces reference Section 20 and Section 37 by sentinel only.
+
+## MANA-ECON-01: Hybrid Mana Model (Owner-Locked) and Supply-Line Economy
+
+Owner ticket: `MANA-ECON-01` (6-axis matrix, owner lock strictly `HYBRID_LOCKED_OWNER_RULING`). Status: `implemented_unverified`.
+Cross-references: `MANA-DISC-01` (discovery origin), `LANE-B` (`MANA-AMMO-01` cartridge substrate demand), `LANE-H` (`RUNE-ENCHANT-01` re-etch substrate demand).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `mana_architecture_model`: `HYBRID_LOCKED_OWNER_RULING` (zero open fork between external-only vs internal-only)
+- `actor_class`: `GUILD_CARTEL`, `POOR_VILLAGE_COMMONS`, `CARAVAN_BROKER`, `MANA_INERT_BOT`
+- `driver_channel`: `HUMAN_INTERNAL_BIO_DRIVER`, `EXTERNAL_MINED_CRYSTAL_CIRCUIT`, `HYBRID_BIO_IGNITED_EXTERNAL`
+- `logistics_stage`: `EXTRACTION_MINE`, `REFINING_MILL`, `CARAVAN_TRANSIT`, `MARKET_EXCHANGE`, `WARD_OR_RELAY_SINK`
+- `scarcity_regime`: `SURPLUS_GLUT`, `BALANCED_RATION`, `BOTTLENECK_SHORTAGE`, `EMBARGO_OR_SABOTAGE`
+- `substrate_form`: `RAW_ORE_CRYSTAL`, `REFINED_INSCRIBED_CHALK`, `LIQUID_FLUX_CELL`, `BIOLOGICAL_STAMINA_NODE`
+
+### Owner Lock and Illegal Transitions
+
+- Strictly hybrid: humans and sapients pair a small internal biological driver (`HUMAN_INTERNAL_BIO_DRIVER`, fatigue/burnout capped) with external mined crystals, chalk/ink substrates, and rune circuits (`EXTERNAL_MINED_CRYSTAL_CIRCUIT` / `HYBRID_BIO_IGNITED_EXTERNAL`).
+- Option 3 player bot invariant: `MANA_INERT_BOT` cannot pair with `HUMAN_INTERNAL_BIO_DRIVER` or `BIOLOGICAL_STAMINA_NODE` under any condition; it draws exclusively from external substrates or electrical sources.
+- No open fork: `OPEN_FORK_EXTERNAL_ONLY` and `OPEN_FORK_INTERNAL_ONLY` are illegal post owner lock.
+- No perpetual wards: `WARD_OR_RELAY_SINK` cannot consume zero substrate cost in any `scarcity_regime`.
+
+### Canonical Supply-Line Cost Multipliers (Anti-Collapse Baseline)
+
+| `scarcity_regime` | Cost Multiplier | Guild / Village / Caravan / Bot Consequence |
+| --- | --- | --- |
+| `SURPLUS_GLUT` | `0.8x` | Guild expands stockpiles; villages run full perimeter wards; bot buys spares cheaply |
+| `BALANCED_RATION` | `1.0x` | Steady mine-to-relay conservation; scheduled chalk re-etch cadence holds |
+| `BOTTLENECK_SHORTAGE` | `1.8x` | Guild prioritizes core relays; poor villages brown out outer wards; bot stalls non-essential active inlays |
+| `EMBARGO_OR_SABOTAGE` | `3.2x` | Caravan sabotage spikes transit surcharge; villages drop to manual defense; bot falls back to bare inert stealth |
+
+### Source-Transform-Pool-Sink Conservation Equation
+
+Net substrate delta per tick equals `extraction_mine_yield - refining_loss - transit_spoilage_or_raid_loss - ward_relay_spell_sink`. Every unit consumed by `LANE-B` cartridges (`MANA-AMMO-01`) or `LANE-H` rune re-etching (`RUNE-ENCHANT-01`) debits this single table rather than duplicating authoritative unit constants.

@@ -742,3 +742,32 @@ All deterrents resolve deterministically against threat class, environment maski
 - `ATD-02` (Minimum Decision Window): `THREAT_DISPLAY` must always expose at least 1 valid non-lethal action (`redirect`, `mask`, `retreat`, or `yield`) that does not require high-tier combat damage.
 - `ATD-03` (Habituation Monotonicity): Repeated identical deterrent use against the same target within the cooldown window must never increase deterrence duration (`dur(n+1) <= dur(n)`).
 - `ATD-04` (Pure-Text Determinism): Signaling prose and deterrent resolution must run solely from bounded state counters, geometry flags, and channel values with zero runtime LLM calls and zero mandatory visual/audio asset cues.
+
+## MANA-SURFACE-01: Option 3 Inert-Immunity Tradeoff and Active-Mana Attack Surface
+
+Owner ticket: `MANA-SURFACE-01` (4-axis matrix: 4 x 4 x 4 x 4 = 256 states). Status: `implemented_unverified`.
+Cross-references: `MANA-AMMO-01` (cartridge payloads), `RUNE-ENCHANT-01` (active rune inlays), `NOISE-SIG-01` (shared emitter signature fields).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `mount_state`: `BARE_INERT_DEFAULT`, `SHIELDED_STOWED`, `MOUNTED_ACTIVE_LOW`, `OVERDRAWN_HIGH_FLUX`
+- `signature_exposure`: `ZERO_INERT_STEALTH`, `SHORT_RANGE_LEAK`, `BEACON_DETECTABLE`, `WARD_TRIGGER_LOCK`
+- `threat_interaction`: `BYPASSES_SENSOR`, `DRAWS_FAUNA_AGGRO`, `DISRUPTED_BY_NULL_FIELD`, `INDUCED_FEEDBACK_DAMAGE`
+- `shed_recovery_mode`: `DROP_OR_JETTISON`, `FARADAY_RE_SHIELD`, `CONTACTOR_KILL_SWITCH`, `FORCED_THERMAL_VENT`
+
+### Anti-Collapse Law and Illegal Transitions
+
+- Default immunity: `BARE_INERT_DEFAULT` and `SHIELDED_STOWED` preserve `ZERO_INERT_STEALTH` and `BYPASSES_SENSOR` immunity against passive mana sensors and ward locks.
+- Active surface: `MOUNTED_ACTIVE_LOW` and `OVERDRAWN_HIGH_FLUX` dynamically raise `NOISE-SIG-01` mana-flux emission above zero, activating `DRAWS_FAUNA_AGGRO`, `DISRUPTED_BY_NULL_FIELD`, and `INDUCED_FEEDBACK_DAMAGE` exposure.
+- Illegal combo 1: `OVERDRAWN_HIGH_FLUX` cannot retain `ZERO_INERT_STEALTH` simultaneously.
+- Illegal combo 2: `BARE_INERT_DEFAULT` with zero mounted mana gear cannot suffer `DISRUPTED_BY_NULL_FIELD` or `INDUCED_FEEDBACK_DAMAGE` from active mana loops.
+- Illegal combo 3: `FARADAY_RE_SHIELD` cannot run simultaneously while firing an active `OVERDRAWN_HIGH_FLUX` launcher.
+
+### Recovery Modes (Reclaiming Inert Immunity)
+
+| `shed_recovery_mode` | Effect on `mount_state` | Recovery Cost / Tradeoff | Resulting `signature_exposure` |
+| --- | --- | --- | --- |
+| `DROP_OR_JETTISON` | Instant return to `BARE_INERT_DEFAULT` | Temporarily abandons active `MANA-AMMO-01` or `RUNE-ENCHANT-01` gear on ground | `ZERO_INERT_STEALTH` |
+| `FARADAY_RE_SHIELD` | Moves active gear to `SHIELDED_STOWED` | Cannot fire launcher during re-shield action; requires stow clearance | `ZERO_INERT_STEALTH` |
+| `CONTACTOR_KILL_SWITCH` | Cuts active loop power from `OVERDRAWN_HIGH_FLUX` | Brief reboot/latch reset window before re-arming | `SHORT_RANGE_LEAK` (decaying) |
+| `FORCED_THERMAL_VENT` | Dumps residual flux to mitigate `INDUCED_FEEDBACK_DAMAGE` | Audible/IR spike during vent; prevents runaway core rupture | `BEACON_DETECTABLE` (transient) |

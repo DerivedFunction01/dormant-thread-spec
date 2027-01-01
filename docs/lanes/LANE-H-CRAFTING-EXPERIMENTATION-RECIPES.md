@@ -902,3 +902,31 @@ State tokens: `DRY`, `WET`, `OIL_COATED`, `ENERGIZED`, `FROZEN`, `CHARRED`. Stim
 
 ### 3. Verifier Check
 - Confirm every row in the transition table specifies a distinct `(Current State, Stimulus)` key, concrete `Resulting State`, and deterministic hazard/effect rule with zero banned separators.
+
+## RUNE-ENCHANT-01: Weapon and Armor Rune-Inlay Enchantment System
+
+Owner ticket: `RUNE-ENCHANT-01` (4-axis matrix: 4 x 4 x 4 x 4 = 256 states). Status: `implemented_unverified`.
+Cross-references: `GEAR-HUMAN-01` (host items), `CAST-HUMAN-01` (human biological spark vs bot external crystal feed), `MANA-ECON-01` (crystal, chalk, and mineral ink substrate costs).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `circuit_function`: `THERMAL_ROUTING`, `ARC_DELIVERY`, `SHOCK_DAMPING`, `WARD_SCATTER`
+- `host_item_class`: `BOT_TOOL_MELEE`, `HUMAN_WEAPON`, `ARMOR_PLATE_SHIELD`, `BOOTS_OR_RIG_FRAME`
+- `inlay_mode`: `PASSIVE_GEOMETRY`, `ACTIVE_CRYSTAL_FED`, `HYBRID_SPARK_ASSISTED`, `OVERCLOCKED_SINGLE_USE`
+- `wear_state`: `FRESH_ETCHED`, `DERATED_DRIFT`, `BURNOUT_SCORCHED`, `SCRAPPED_RE_ETCH`
+
+### Deterministic Mode Separation and Illegal Transitions
+
+- Passive vs active budgets: `PASSIVE_GEOMETRY` routes thermal, shock, or interference flux purely via trace geometry with zero finite charge drain and graceful degradation under nicking, whereas `ACTIVE_CRYSTAL_FED` draws finite crystal charge per activation and falls back to inert metal when depleted.
+- Hybrid spark parity: `BOT_TOOL_MELEE` cannot execute `HYBRID_SPARK_ASSISTED` via an internal biological spark; bot-mounted inlays run on external crystal or electric feed only (Option 3 mana-inert lock).
+- Overclock transition: `OVERCLOCKED_SINGLE_USE` cannot remain `FRESH_ETCHED` after firing its single overclock discharge; it transitions deterministically to `BURNOUT_SCORCHED` or `SCRAPPED_RE_ETCH`.
+- Scrapped gate: `SCRAPPED_RE_ETCH` cannot deliver nominal active `ARC_DELIVERY` or `WARD_SCATTER` output prior to bench re-etch maintenance billed under `MANA-ECON-01`.
+
+### Wear Cycle Progression (Anti-Shallow Baseline)
+
+| `wear_state` | Performance & Routing | Heat / Shock Coupling | Maintenance Action (`MANA-ECON-01`) |
+| --- | --- | --- | --- |
+| `FRESH_ETCHED` | 100% nominal circuit efficiency | Tight bleed path, minimal stray arc | Routine chalk wipe and dry check |
+| `DERATED_DRIFT` | Reduced output, slight timing jitter | Partial hotspot along chipped groove | Light trace dress and ink touch-up |
+| `BURNOUT_SCORCHED` | Active feed locked out; passive routes at reduced margin | Elevated back-heat or recoil spike | Full groove grind and crystal swap |
+| `SCRAPPED_RE_ETCH` | Inert; zero nominal `ARC_DELIVERY` or `WARD_SCATTER` | Discontinuous path, fault-arc risk | Complete strip, re-etch, and bench proof |

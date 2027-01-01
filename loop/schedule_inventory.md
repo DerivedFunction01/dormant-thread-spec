@@ -2,7 +2,7 @@
 
 Generated from `loop/config.json` and the current grouped `skills/` tree (ADR-012, pin-free). Schedule status is not repo content and stands in no inventory: its single home is the harness's own task surface.
 
-Input fingerprint: 3bd8fe5056c26ab5080e98805dd0ae2c48caea9ff0416b03dbc0b5c31fed1bf5
+Input fingerprint: 37c49ac23845718faf8785e00fe876b0d227a9fb1ffca6daf8d332851f968f05
 
 ## Role Cadences
 
@@ -49,6 +49,8 @@ Layer declarations and the budget stand in `loop/config.json` (the roles' `layer
 - `skills/completeness_audit`
 - `skills/design/deterministic_scenario_walkthrough`
 - `skills/design/narrative_architecture`
+- `skills/design/progression_design`
+- `skills/design/structural_reference_extraction`
 - `skills/design/systemic_balance_and_limits`
 - `skills/dimension_challenge`
 - `skills/representation_audit`

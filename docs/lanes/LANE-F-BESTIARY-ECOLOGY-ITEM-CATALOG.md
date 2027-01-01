@@ -1573,3 +1573,40 @@ Each active ecological zone maintains a single discrete state `eco_state`, a con
 ### 4. Verifier Acceptance Check
 - Confirm each zone profile defines a unique `Calamity Profile ID`, pre-peak observable sign, and persistent post-reset scar with zero duplicate normalized strings.
 - Confirm state transitions are strictly deterministic with explicit hysteresis (`0.35` entry vs `0.25` return from `PRESSURED`) and zero runtime LLM calls.
+
+## GEAR-HUMAN-01: Human Ally/Enemy Combat Loadouts, Party Bounds, and Flanking Triangulation
+
+Owner ticket: `GEAR-HUMAN-01` (6-axis matrix: 4 x 4 x 4 x 4 x 4 x 3 = 3072 loadout-context states). Status: `implemented_unverified`.
+Cross-references: `WORLD-SIM-MORTALITY-01`, `NOISE-SIG-01`, `MANA-AMMO-01` (cartridge host frames), `RUNE-ENCHANT-01` (rune-inlay host items).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `actor_role`: `GUARD_SPEARMAN`, `RAIDER_SKIRMISHER`, `SCOUT_TRACKER`, `NAMED_ALLY_PERSONA`
+- `weapon_class`: `BLADED_MELEE`, `POLEARM_REACH`, `MISSILE_PROJECTILE`, `IMPROVISED_TOOL_OR_CHALK_WARD`
+- `protection_class`: `UNARMORED_CLOTH`, `LEATHER_BRIGANDINE`, `SHIELDED_PLATE_KIT`, `SHIELD_WALL_RIG`
+- `consumable_loadout`: `NONE_BARE`, `STABILIZER_RATION`, `CHALK_WARD_POUCH`, `SMOKE_OR_FLARE_KIT`
+- `party_deployment_mode`: `SOLO_INTACT`, `PAIR_SCOUT_ESCORT`, `SQUAD_MAX_CAP`, `RESERVE_HUB_GARRISON`
+- `flanking_sensor_assist`: `NO_SUBAGENT_ASSIST`, `ONE_SUBT_SNAKE_OR_UAV`, `MULTI_AGENT_TRIANGULATION`
+
+### Role Loadout Baselines (Distinct from Bot `TOOL-01..14` / `ARM-01..04`)
+
+| `actor_role` | Default `weapon_class` | Default `protection_class` | Kit Mass (kg) | Durability | Mitigation | Base Cost (units) |
+| --- | --- | --- | --- | --- | --- | --- |
+| `GUARD_SPEARMAN` | `POLEARM_REACH` | `SHIELDED_PLATE_KIT` | `14.5` | `120` | `0.38` | `42` |
+| `RAIDER_SKIRMISHER` | `BLADED_MELEE` | `LEATHER_BRIGANDINE` | `8.2` | `85` | `0.22` | `26` |
+| `SCOUT_TRACKER` | `MISSILE_PROJECTILE` | `UNARMORED_CLOTH` | `5.6` | `60` | `0.08` | `22` |
+| `NAMED_ALLY_PERSONA` | `IMPROVISED_TOOL_OR_CHALK_WARD` | `LEATHER_BRIGANDINE` | `9.4` | `100` | `0.26` | `35` |
+
+### Party Bounds and Illegal-Combo Guardrails
+
+- Typed integer bound: `max_party_size = 4` (`SQUAD_MAX_CAP` active field limit; `PAIR_SCOUT_ESCORT = 2`; `SOLO_INTACT = 1`).
+- Illegal combo 1: `UNARMORED_CLOTH` cannot combine with `SHIELD_WALL_RIG` mobility penalties.
+- Illegal combo 2: `SOLO_INTACT` cannot deploy with `SQUAD_MAX_CAP` or `PAIR_SCOUT_ESCORT` active inside the restricted ending zone.
+- Illegal combo 3: `MULTI_AGENT_TRIANGULATION` cannot grant unbounded accuracy past explicit sensor noise floors.
+
+### Bounded Acoustic Triangulation Flanking Formula
+
+For `flanking_sensor_assist`, let base bearing error be `sigma_base` (degrees) and noise floor be `sigma_floor = 2.0`:
+- `NO_SUBAGENT_ASSIST`: flanking hit bonus `0.00` (error `1.00 * sigma_base`).
+- `ONE_SUBT_SNAKE_OR_UAV`: flanking hit bonus `0.08` (error `max(sigma_floor, 0.55 * sigma_base)`).
+- `MULTI_AGENT_TRIANGULATION`: flanking hit bonus `0.15` capped hard at `0.15` (error `max(sigma_floor, 0.30 * sigma_base)`).

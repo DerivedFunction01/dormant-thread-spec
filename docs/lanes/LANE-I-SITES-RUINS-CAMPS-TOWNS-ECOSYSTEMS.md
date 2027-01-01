@@ -1504,3 +1504,29 @@ Disambiguation rules:
 - `Phase A..E` and `Era A..E` map 1-to-1 to the exact `Y-XX` spans above across `LANE-I`, `LANE-K`, and `LANE-L`.
 - Section 37 `LOG-Z2-A` (`RUIN-05`) and `LOG-Z3-B` (`CAMP-06`) Site Phase cells are aligned to `Phase D (Y-9 to Y-3)` matching lines 589-590 above.
 
+## MOB-SOC-01: Sub-Intelligent and Social Mob Ecology Dimensions
+
+Owner ticket: `MOB-SOC-01` (4-axis matrix: 4 x 5 x 5 x 5 = 500 social-ecology cells). Status: `implemented_unverified`.
+Cross-references: `BESTIARY-WIRE-01` (slice trails), `NOISE-SIG-01` (detection fields), `SITE-ARCH-01` (mine tunnels, flooded ports, crystal seeps).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `cognition_tier`: `REFLEX_SWARM`, `ASSOCIATIVE_PACK`, `IMITATIVE_MIMIC`, `PROTO_TOOL_USER`
+- `social_structure`: `SOLITARY`, `MATED_PAIR`, `TERRITORIAL_PACK`, `HIVE_COLONY`, `MIGRATORY_HERD`
+- `mana_relation`: `INERT_AVOIDER`, `PASSIVE_GRAZER`, `SYMBIOTIC_CARRIER`, `ACTIVE_MANIPULATOR`, `RELAY_PARASITE`
+- `player_interaction`: `INDIFFERENT`, `CURIOUS_SCAVENGER`, `TERRITORIAL_DETER`, `TAMEABLE_UTILITY`, `PREDATORY_AMBUSH`
+
+### Illegal-Combo Guardrails
+
+- Strict Act 1 zero-sapient rule: no `cognition_tier` may emit full language-bearing civilizations, written treaties, or human-speech lore in Act 1.
+- `REFLEX_SWARM` cannot pair with `SOLITARY` social structure.
+- `TAMEABLE_UTILITY` cannot pair with `PREDATORY_AMBUSH` in the same unconditioned baseline state.
+
+### Distinct Ecological Vectors (Anti-Collapse Baseline)
+
+| Vector (`cognition_tier`, `social_structure`, `mana_relation`, `player_interaction`) | Habitat (`SITE-ARCH-01`) | `NOISE-SIG-01` Reaction / AI Routine |
+| --- | --- | --- |
+| (`REFLEX_SWARM`, `HIVE_COLONY`, `RELAY_PARASITE`, `TERRITORIAL_DETER`) | Mine tunnels / flooded ports | Clusters on leaking junction hum; disperses under sharp impulse flash |
+| (`ASSOCIATIVE_PACK`, `TERRITORIAL_PACK`, `SYMBIOTIC_CARRIER`, `PREDATORY_AMBUSH`) | Crystal seeps | Coordinated flank around active mana emitters; ignores bare inert traversal |
+| (`IMITATIVE_MIMIC`, `SOLITARY`, `PASSIVE_GRAZER`, `CURIOUS_SCAVENGER`) | Ruin margins | Replays short acoustic chirp cues to bait loot drop; flees direct beam |
+| (`PROTO_TOOL_USER`, `MATED_PAIR`, `INERT_AVOIDER`, `TAMEABLE_UTILITY`) | Sheltered scree overhangs | Stacks dry stone windbreaks; accepts non-active food scrap over time |

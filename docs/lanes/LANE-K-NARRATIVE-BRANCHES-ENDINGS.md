@@ -2945,3 +2945,31 @@ Prevents historical tickets carrying bare legacy baseline evidence strings from 
 
 End of LANE-K-NARRATIVE-BRANCHES-ENDINGS.md.
 
+## WORLD-SIM-MORTALITY-01: Off-Screen World Simulation and Mortality Reconciliation
+
+Owner ticket: `WORLD-SIM-MORTALITY-01` (5-axis matrix: 3 x 4 x 3 x 4 x 4 = 576 simulation states). Status: `implemented_unverified`.
+Cross-references: `MANA-ECON-01` (`LANE-C` supply reserves), `GEAR-HUMAN-01` (`LANE-F` loadout baselines), `LANE-E` (reconciling `FORCED_RETREAT_ENVOY` vs `PERMANENT_LOSS_GRIMGAR` by deployment context).
+
+### Orthogonal Axes and Exact Member Enums
+
+- `mortality_regime`: `PERMANENT_LOSS_GRIMGAR`, `FORCED_RETREAT_ENVOY`, `CONDITIONAL_EVAC_OR_DEATH`
+- `deployment_context`: `PLAYER_LED_SORTIE`, `UNSUPERVISED_PATROL`, `HAZARD_CANOPY_ENVOY`, `HUB_GARRISON_DEFENSE`
+- `supply_reserve_band`: `FULL_PROVISIONS`, `LOW_RATION_STABILIZER`, `DEPLETED_NO_CHALK_OR_WATER`
+- `calamity_tick_state`: `CALM_BASELINE`, `FAUNA_BLOOM_SURGE`, `CARAVAN_BLOCKADE`, `SEVERE_STORM_WINDOW`
+- `offscreen_tick_resolution`: `SKIRMISH_COMPUTED`, `DEPLETION_APPLIED`, `MIGRATION_OR_RETREAT`, `GRIEF_STAGE_ADVANCE`
+
+### Canonical Mortality Reconciliation Table (Scoped by Context)
+
+| `deployment_context` | Governing `mortality_regime` | Rule & Warning Gate |
+| --- | --- | --- |
+| `PLAYER_LED_SORTIE` | `PERMANENT_LOSS_GRIMGAR` | Direct witness/command context; named-ally loss fires `GRIEF_STAGE_ADVANCE` (`SHOCK` -> `WITHDRAWAL` -> `BLAME_OR_BARGAINING` -> `MEMORIAL_PENDING`). |
+| `HAZARD_CANOPY_ENVOY` | `FORCED_RETREAT_ENVOY` | At `envoy_capacity_slots == 0`, forces medical retreat; zero silent off-screen permadeath without player-visible warning or failed evac threshold. |
+| `UNSUPERVISED_PATROL` | `CONDITIONAL_EVAC_OR_DEATH` | Computes attrition from actual `GEAR-HUMAN-01` loadouts and `supply_reserve_band`; logs retreat or casualty cause explicitly. |
+| `HUB_GARRISON_DEFENSE` | `CONDITIONAL_EVAC_OR_DEATH` | Defense holds under `FULL_PROVISIONS`; escalates to `MIGRATION_OR_RETREAT` when chalk/water reserves hit `DEPLETED_NO_CHALK_OR_WATER`. |
+
+### Illegal-Combo Guardrails and Tick Conservation
+
+- `HAZARD_CANOPY_ENVOY` cannot trigger silent permadeath off-screen without an explicit player-visible warning or failed evacuation threshold.
+- `DEPLETED_NO_CHALK_OR_WATER` cannot resolve `SKIRMISH_COMPUTED` at full combat efficiency.
+- Zero sapient envoys or named human mortality events may fire during Act 1.
+- Headcount and stock conservation: per off-screen tick, `headcount_after = headcount_before - casualties - retreats`, and chalk/crystal stock decrements match `MANA-ECON-01` supply draw.

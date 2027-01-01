@@ -730,3 +730,34 @@ Cluster C1 mobility and towing/rigging slice; sibling Lanes A and B remain pendi
 * Slip State Behavior: When measured line tension exceeds 1,350 N, the brake disengages into controlled payout slip rather than transmitting destructive shock load into the frame or snapping the trunk. Payout speed clamps safely until operator input or tension drops below the re-engage band.
 * Grapple and Recovery Integration: Buoyed abandoned-line grappling uses the same tension-limited drum contract during raise-and-splice operations so salvage rigs can recover legacy trunks into dual-trunk redundant corridors without risking catastrophic cable loss during transient pull spikes.
 * Determinism: Force checks, brake slip state, and safety margin calculations execute strictly in deterministic fixed-point physics with zero random cable-snap rolls.
+
+## 20. Hauling-Loop Friction and Breadcrumb-Starvation Quit-Trigger Defenses (GAP-SUBN-10)
+
+Status: implemented_unverified (extra_builder_2 producer landing; awaiting independent verifier closure).
+Scope: Tunes deterministic quit-trigger defenses for hauling-loop inventory friction and breadcrumb starvation along mobility/transit corridors inside `LANE-D` (zero runtime LLM dependency, zero visual/audio asset contracts, preserves calibrated 1,350 N payout slip threshold and OPEN-window safety cutoffs).
+
+### 20.1 Hauling-Loop Inventory Friction Caps
+
+Repeated back-and-forth hauling without visible progress is a primary mid-run quit trigger. Mobility rigs, sleds, and pack frames enforce bounded friction caps:
+
+| Friction Vector | Failure Mode | Deterministic Defense / Cap | Required Player-Readable Cue |
+| --- | --- | --- | --- |
+| `OVERLOAD_CRAWL` | Small over-capacity trips double commute duration | Step-function load bands (`LIGHT <= 60%`, `NOMINAL 61%..90%`, `HEAVY 91%..100%`, `LOCKED > 100%`); single-item drop prompt at `LOCKED` without unpacking whole rig | Exact mass delta (`kg over cap`) + projected ETA shift before departure |
+| `SHORT_TRIP_CHURN` | Leaving 1 to 2 critical units forces a full extra round trip | `CACHE_STASH_PIN`: player may drop a tagged waterproof bundle at any cleared waymark (`LANE-I`) with zero decay for 7 in-game days and auto-mark on corridor log | Confirmed stash tag + remaining safe retrieval days |
+| `EMPTY_RETURN_DEAD_TIME` | Inbound return leg yields zero agency or reward | Return legs expose 1 optional low-mass salvage or assay pickup (`<= 2.0 kg`) on existing cleared edge without delaying OPEN-window return cutoff | Single optional stop line; zero forced detour |
+| `BREAKDOWN_STRANDING` | Single snapped line or drained pack forces restart | Calibrated `1,350 N` slip brake (Section 19.2) plus `EMERGENCY_LIGHTEN` jettison preserving tools/logs before losing bulk ore | Non-punitive recovery path back to last commissioned shelter |
+
+### 20.2 Breadcrumb-Starvation Defenses (Dead-Zone Anti-Stall)
+
+Any transit corridor longer than 3 traversal steps without a confirmed objective update triggers deterministic breadcrumb pacing:
+
+1. **Guaranteed Spacing Ceiling:** No playable route edge between hubs may span more than `2` consecutive silent nodes without emitting at least 1 grounded physical trace (drag mark, dropped fastener, cold-chisel tally, heat vent shift, or weathered cairn).
+2. **Stall-Timer Hint Escalation (Zero Hand-Holding):** If the player completes `4` consecutive transit steps inside the same zone with zero new discovery flags or inventory progress, the next node surfaces one directional diegetic sign (`bearing` + `distance band`) tied to an unresolved physical trace rather than a glowing waypoint arrow.
+3. **False-Positive Pruning:** Exhausted caches and already-looted nodes explicitly record `DEPLETED` state text on revisit so players never re-run a dry hauling corridor expecting fresh yield.
+
+### 20.3 Deterministic Validation Invariants (QTD-01..04)
+
+- `QTD-01` (Bounded Load Bands): Every rig and pack spec must map mass utilization onto discrete deterministic speed bands with pre-departure ETA delta reporting.
+- `QTD-02` (Zero Silent Long Corridors): Any corridor spanning `>= 3` transit steps must place at least 1 grounded physical breadcrumb every `<= 2` nodes.
+- `QTD-03` (Stash Persistence Floor): `CACHE_STASH_PIN` bundles placed at cleared waymarks must remain retrievable for at least `7` in-game days without silent despawn.
+- `QTD-04` (Pure-State Anti-Stall): Stall-timer hints, load bands, and `DEPLETED` tags execute purely from bounded integer counters and node flags with zero runtime LLM calls and zero mandatory graphical/audio assets.

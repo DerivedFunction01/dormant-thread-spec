@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "POWER/NOMINAL (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; operates inside factory tolerance with scheduled preventive checks.",
+      "offscreen_goal": "POWER/NOMINAL (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; operates inside factory tolerance with scheduled preventive checks. [GAP-SUBN-09 hardware: Bus load-shed priority preserves thermal/comms core before auxiliary tools. Wear: Baseline spec; log routine cycle count only.]",
       "contradiction": "POWER/NOMINAL friction: state-of-charge telemetry diverges from integrated Wh draw ledger; minor sensor rounding obscures early wear onset.",
       "memory_pruning": "POWER/NOMINAL pruning: clearing the nominal inspection pin drops only redundant green-light logs."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "POWER/WORN (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; minor efficiency loss tracked on macro_world_tick with repair BOM queued.",
+      "offscreen_goal": "POWER/WORN (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; minor efficiency loss tracked on macro_world_tick with repair BOM queued. [GAP-SUBN-09 hardware: Bus load-shed priority preserves thermal/comms core before auxiliary tools. Wear: Early efficiency loss; queue preventive spare on next bench pass.]",
       "contradiction": "POWER/WORN friction: state-of-charge telemetry diverges from integrated Wh draw ledger; wear counter lags behind cumulative sortie hours.",
       "memory_pruning": "POWER/WORN pruning: pruning the wear note removes only non-blocking trend history."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "POWER/DEGRADED (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; reduced duty cycle or output cap forcing route/loadout triage.",
+      "offscreen_goal": "POWER/DEGRADED (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; reduced duty cycle or output cap forcing route/loadout triage. [GAP-SUBN-09 hardware: Bus load-shed priority preserves thermal/comms core before auxiliary tools. Wear: Derated output active; enforce reduced duty cycle until refurbished.]",
       "contradiction": "POWER/DEGRADED friction: state-of-charge telemetry diverges from integrated Wh draw ledger; degraded mode fallback disagrees with cached mission duration estimate.",
       "memory_pruning": "POWER/DEGRADED pruning: dropping the degraded tag masks derate constraints from planners."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "POWER/CRITICAL (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; imminent cutoff; safe-mode or immediate field swap required before failure.",
+      "offscreen_goal": "POWER/CRITICAL (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; imminent cutoff; safe-mode or immediate field swap required before failure. [GAP-SUBN-09 hardware: Bus load-shed priority preserves thermal/comms core before auxiliary tools. Wear: Single-fault margin left; isolate non-essential branch and stage backup.]",
       "contradiction": "POWER/CRITICAL friction: state-of-charge telemetry diverges from integrated Wh draw ledger; competing fault flags mask whether thermal or mechanical limit trips first.",
       "memory_pruning": "POWER/CRITICAL pruning: removing the critical alert invalidates safety interlock audit trail."
     },
@@ -57,7 +57,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "POWER/FAILED (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; hard offline state with deterministic manual/salvage recovery path only.",
+      "offscreen_goal": "POWER/FAILED (LANE-A): 19.66 W decayed MMRTG baseline, 400 W solar array, and 80 W Zone 7B geo tap; hard offline state with deterministic manual/salvage recovery path only. [GAP-SUBN-09 hardware: Bus load-shed priority preserves thermal/comms core before auxiliary tools. Wear: Offline hard-lock; safe bypass or full unit swap required before restart.]",
       "contradiction": "POWER/FAILED friction: state-of-charge telemetry diverges from integrated Wh draw ledger; post-failure log lacks causal link to upstream overload tick.",
       "memory_pruning": "POWER/FAILED pruning: clearing the failed-state record severs salvage BOM and wreck-recovery accounting."
     },
@@ -78,7 +78,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPUTE/NOMINAL (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; operates inside factory tolerance with scheduled preventive checks.",
+      "offscreen_goal": "COMPUTE/NOMINAL (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; operates inside factory tolerance with scheduled preventive checks. [GAP-SUBN-09 hardware: Subsystem COMPUTE enforces fault isolation and spares priority. Wear: Baseline spec; log routine cycle count only.]",
       "contradiction": "COMPUTE/NOMINAL friction: checkpoint hash or latency spike diverges from nominal step budget; minor sensor rounding obscures early wear onset.",
       "memory_pruning": "COMPUTE/NOMINAL pruning: clearing the nominal inspection pin drops only redundant green-light logs."
     },
@@ -90,7 +90,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPUTE/WORN (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; minor efficiency loss tracked on macro_world_tick with repair BOM queued.",
+      "offscreen_goal": "COMPUTE/WORN (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; minor efficiency loss tracked on macro_world_tick with repair BOM queued. [GAP-SUBN-09 hardware: Subsystem COMPUTE enforces fault isolation and spares priority. Wear: Early efficiency loss; queue preventive spare on next bench pass.]",
       "contradiction": "COMPUTE/WORN friction: checkpoint hash or latency spike diverges from nominal step budget; wear counter lags behind cumulative sortie hours.",
       "memory_pruning": "COMPUTE/WORN pruning: pruning the wear note removes only non-blocking trend history."
     },
@@ -102,7 +102,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPUTE/DEGRADED (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; reduced duty cycle or output cap forcing route/loadout triage.",
+      "offscreen_goal": "COMPUTE/DEGRADED (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; reduced duty cycle or output cap forcing route/loadout triage. [GAP-SUBN-09 hardware: Subsystem COMPUTE enforces fault isolation and spares priority. Wear: Derated output active; enforce reduced duty cycle until refurbished.]",
       "contradiction": "COMPUTE/DEGRADED friction: checkpoint hash or latency spike diverges from nominal step budget; degraded mode fallback disagrees with cached mission duration estimate.",
       "memory_pruning": "COMPUTE/DEGRADED pruning: dropping the degraded tag masks derate constraints from planners."
     },
@@ -114,7 +114,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPUTE/CRITICAL (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; imminent cutoff; safe-mode or immediate field swap required before failure.",
+      "offscreen_goal": "COMPUTE/CRITICAL (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; imminent cutoff; safe-mode or immediate field swap required before failure. [GAP-SUBN-09 hardware: Subsystem COMPUTE enforces fault isolation and spares priority. Wear: Single-fault margin left; isolate non-essential branch and stage backup.]",
       "contradiction": "COMPUTE/CRITICAL friction: checkpoint hash or latency spike diverges from nominal step budget; competing fault flags mask whether thermal or mechanical limit trips first.",
       "memory_pruning": "COMPUTE/CRITICAL pruning: removing the critical alert invalidates safety interlock audit trail."
     },
@@ -126,7 +126,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPUTE/FAILED (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; hard offline state with deterministic manual/salvage recovery path only.",
+      "offscreen_goal": "COMPUTE/FAILED (LANE-A): Pod active working set inside 10 GB index ceiling with deterministic tick budget; hard offline state with deterministic manual/salvage recovery path only. [GAP-SUBN-09 hardware: Subsystem COMPUTE enforces fault isolation and spares priority. Wear: Offline hard-lock; safe bypass or full unit swap required before restart.]",
       "contradiction": "COMPUTE/FAILED friction: checkpoint hash or latency spike diverges from nominal step budget; post-failure log lacks causal link to upstream overload tick.",
       "memory_pruning": "COMPUTE/FAILED pruning: clearing the failed-state record severs salvage BOM and wreck-recovery accounting."
     },
@@ -147,7 +147,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ACTUATION/NOMINAL (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; operates inside factory tolerance with scheduled preventive checks.",
+      "offscreen_goal": "ACTUATION/NOMINAL (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; operates inside factory tolerance with scheduled preventive checks. [GAP-SUBN-09 hardware: Torque drop and bearing play cap hoist/hatch cycle rate under load. Wear: Baseline spec; log routine cycle count only.]",
       "contradiction": "ACTUATION/NOMINAL friction: torque backlash or thermal derate diverges from clean-bench spec; minor sensor rounding obscures early wear onset.",
       "memory_pruning": "ACTUATION/NOMINAL pruning: clearing the nominal inspection pin drops only redundant green-light logs."
     },
@@ -159,7 +159,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ACTUATION/WORN (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; minor efficiency loss tracked on macro_world_tick with repair BOM queued.",
+      "offscreen_goal": "ACTUATION/WORN (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; minor efficiency loss tracked on macro_world_tick with repair BOM queued. [GAP-SUBN-09 hardware: Torque drop and bearing play cap hoist/hatch cycle rate under load. Wear: Early efficiency loss; queue preventive spare on next bench pass.]",
       "contradiction": "ACTUATION/WORN friction: torque backlash or thermal derate diverges from clean-bench spec; wear counter lags behind cumulative sortie hours.",
       "memory_pruning": "ACTUATION/WORN pruning: pruning the wear note removes only non-blocking trend history."
     },
@@ -171,7 +171,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ACTUATION/DEGRADED (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; reduced duty cycle or output cap forcing route/loadout triage.",
+      "offscreen_goal": "ACTUATION/DEGRADED (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; reduced duty cycle or output cap forcing route/loadout triage. [GAP-SUBN-09 hardware: Torque drop and bearing play cap hoist/hatch cycle rate under load. Wear: Derated output active; enforce reduced duty cycle until refurbished.]",
       "contradiction": "ACTUATION/DEGRADED friction: torque backlash or thermal derate diverges from clean-bench spec; degraded mode fallback disagrees with cached mission duration estimate.",
       "memory_pruning": "ACTUATION/DEGRADED pruning: dropping the degraded tag masks derate constraints from planners."
     },
@@ -183,7 +183,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ACTUATION/CRITICAL (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; imminent cutoff; safe-mode or immediate field swap required before failure.",
+      "offscreen_goal": "ACTUATION/CRITICAL (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; imminent cutoff; safe-mode or immediate field swap required before failure. [GAP-SUBN-09 hardware: Torque drop and bearing play cap hoist/hatch cycle rate under load. Wear: Single-fault margin left; isolate non-essential branch and stage backup.]",
       "contradiction": "ACTUATION/CRITICAL friction: torque backlash or thermal derate diverges from clean-bench spec; competing fault flags mask whether thermal or mechanical limit trips first.",
       "memory_pruning": "ACTUATION/CRITICAL pruning: removing the critical alert invalidates safety interlock audit trail."
     },
@@ -195,7 +195,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ACTUATION/FAILED (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; hard offline state with deterministic manual/salvage recovery path only.",
+      "offscreen_goal": "ACTUATION/FAILED (LANE-A): two-arm Humanoid actuators rated 8.0 kg continuous / 14.0 kg burst; hard offline state with deterministic manual/salvage recovery path only. [GAP-SUBN-09 hardware: Torque drop and bearing play cap hoist/hatch cycle rate under load. Wear: Offline hard-lock; safe bypass or full unit swap required before restart.]",
       "contradiction": "ACTUATION/FAILED friction: torque backlash or thermal derate diverges from clean-bench spec; post-failure log lacks causal link to upstream overload tick.",
       "memory_pruning": "ACTUATION/FAILED pruning: clearing the failed-state record severs salvage BOM and wreck-recovery accounting."
     },
@@ -216,7 +216,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "SENSING/NOMINAL (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; operates inside factory tolerance with scheduled preventive checks.",
+      "offscreen_goal": "SENSING/NOMINAL (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; operates inside factory tolerance with scheduled preventive checks. [GAP-SUBN-09 hardware: Subsystem SENSING enforces fault isolation and spares priority. Wear: Baseline spec; log routine cycle count only.]",
       "contradiction": "SENSING/NOMINAL friction: fouling percentage or EMF yaw error exceeds open-loop drift prior; minor sensor rounding obscures early wear onset.",
       "memory_pruning": "SENSING/NOMINAL pruning: clearing the nominal inspection pin drops only redundant green-light logs."
     },
@@ -228,7 +228,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "SENSING/WORN (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; minor efficiency loss tracked on macro_world_tick with repair BOM queued.",
+      "offscreen_goal": "SENSING/WORN (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; minor efficiency loss tracked on macro_world_tick with repair BOM queued. [GAP-SUBN-09 hardware: Subsystem SENSING enforces fault isolation and spares priority. Wear: Early efficiency loss; queue preventive spare on next bench pass.]",
       "contradiction": "SENSING/WORN friction: fouling percentage or EMF yaw error exceeds open-loop drift prior; wear counter lags behind cumulative sortie hours.",
       "memory_pruning": "SENSING/WORN pruning: pruning the wear note removes only non-blocking trend history."
     },
@@ -240,7 +240,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "SENSING/DEGRADED (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; reduced duty cycle or output cap forcing route/loadout triage.",
+      "offscreen_goal": "SENSING/DEGRADED (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; reduced duty cycle or output cap forcing route/loadout triage. [GAP-SUBN-09 hardware: Subsystem SENSING enforces fault isolation and spares priority. Wear: Derated output active; enforce reduced duty cycle until refurbished.]",
       "contradiction": "SENSING/DEGRADED friction: fouling percentage or EMF yaw error exceeds open-loop drift prior; degraded mode fallback disagrees with cached mission duration estimate.",
       "memory_pruning": "SENSING/DEGRADED pruning: dropping the degraded tag masks derate constraints from planners."
     },
@@ -252,7 +252,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "SENSING/CRITICAL (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; imminent cutoff; safe-mode or immediate field swap required before failure.",
+      "offscreen_goal": "SENSING/CRITICAL (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; imminent cutoff; safe-mode or immediate field swap required before failure. [GAP-SUBN-09 hardware: Subsystem SENSING enforces fault isolation and spares priority. Wear: Single-fault margin left; isolate non-essential branch and stage backup.]",
       "contradiction": "SENSING/CRITICAL friction: fouling percentage or EMF yaw error exceeds open-loop drift prior; competing fault flags mask whether thermal or mechanical limit trips first.",
       "memory_pruning": "SENSING/CRITICAL pruning: removing the critical alert invalidates safety interlock audit trail."
     },
@@ -264,7 +264,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "SENSING/FAILED (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; hard offline state with deterministic manual/salvage recovery path only.",
+      "offscreen_goal": "SENSING/FAILED (LANE-A): passive stereo, 10 s LiDAR scan (-2.0 Wh), IMU, and magnetometer stack; hard offline state with deterministic manual/salvage recovery path only. [GAP-SUBN-09 hardware: Subsystem SENSING enforces fault isolation and spares priority. Wear: Offline hard-lock; safe bypass or full unit swap required before restart.]",
       "contradiction": "SENSING/FAILED friction: fouling percentage or EMF yaw error exceeds open-loop drift prior; post-failure log lacks causal link to upstream overload tick.",
       "memory_pruning": "SENSING/FAILED pruning: clearing the failed-state record severs salvage BOM and wreck-recovery accounting."
     },
@@ -285,7 +285,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMMS/NOMINAL (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; operates inside factory tolerance with scheduled preventive checks.",
+      "offscreen_goal": "COMMS/NOMINAL (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; operates inside factory tolerance with scheduled preventive checks. [GAP-SUBN-09 hardware: Attenuation rise narrows relay window; fall back to local cairn or low-baud ping. Wear: Baseline spec; log routine cycle count only.]",
       "contradiction": "COMMS/NOMINAL friction: hop echo timeout logs conflict with nominal range table; minor sensor rounding obscures early wear onset.",
       "memory_pruning": "COMMS/NOMINAL pruning: clearing the nominal inspection pin drops only redundant green-light logs."
     },
@@ -297,7 +297,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMMS/WORN (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; minor efficiency loss tracked on macro_world_tick with repair BOM queued.",
+      "offscreen_goal": "COMMS/WORN (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; minor efficiency loss tracked on macro_world_tick with repair BOM queued. [GAP-SUBN-09 hardware: Attenuation rise narrows relay window; fall back to local cairn or low-baud ping. Wear: Early efficiency loss; queue preventive spare on next bench pass.]",
       "contradiction": "COMMS/WORN friction: hop echo timeout logs conflict with nominal range table; wear counter lags behind cumulative sortie hours.",
       "memory_pruning": "COMMS/WORN pruning: pruning the wear note removes only non-blocking trend history."
     },
@@ -309,7 +309,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMMS/DEGRADED (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; reduced duty cycle or output cap forcing route/loadout triage.",
+      "offscreen_goal": "COMMS/DEGRADED (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; reduced duty cycle or output cap forcing route/loadout triage. [GAP-SUBN-09 hardware: Attenuation rise narrows relay window; fall back to local cairn or low-baud ping. Wear: Derated output active; enforce reduced duty cycle until refurbished.]",
       "contradiction": "COMMS/DEGRADED friction: hop echo timeout logs conflict with nominal range table; degraded mode fallback disagrees with cached mission duration estimate.",
       "memory_pruning": "COMMS/DEGRADED pruning: dropping the degraded tag masks derate constraints from planners."
     },
@@ -321,7 +321,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMMS/CRITICAL (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; imminent cutoff; safe-mode or immediate field swap required before failure.",
+      "offscreen_goal": "COMMS/CRITICAL (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; imminent cutoff; safe-mode or immediate field swap required before failure. [GAP-SUBN-09 hardware: Attenuation rise narrows relay window; fall back to local cairn or low-baud ping. Wear: Single-fault margin left; isolate non-essential branch and stage backup.]",
       "contradiction": "COMMS/CRITICAL friction: hop echo timeout logs conflict with nominal range table; competing fault flags mask whether thermal or mechanical limit trips first.",
       "memory_pruning": "COMMS/CRITICAL pruning: removing the critical alert invalidates safety interlock audit trail."
     },
@@ -333,7 +333,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMMS/FAILED (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; hard offline state with deterministic manual/salvage recovery path only.",
+      "offscreen_goal": "COMMS/FAILED (LANE-A): out-of-band relay hops, RF link budget, and Zone 3 RF blackout handling; hard offline state with deterministic manual/salvage recovery path only. [GAP-SUBN-09 hardware: Attenuation rise narrows relay window; fall back to local cairn or low-baud ping. Wear: Offline hard-lock; safe bypass or full unit swap required before restart.]",
       "contradiction": "COMMS/FAILED friction: hop echo timeout logs conflict with nominal range table; post-failure log lacks causal link to upstream overload tick.",
       "memory_pruning": "COMMS/FAILED pruning: clearing the failed-state record severs salvage BOM and wreck-recovery accounting."
     },

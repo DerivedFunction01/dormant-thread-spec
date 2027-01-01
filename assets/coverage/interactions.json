@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction VERBAL [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction VERBAL [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Direct spoken exchange; tone, hesitation, and verbatim promise set memory weight. Delta: Breaks standing pact; restricts shelter/info access until restitution proven.]",
       "contradiction": "interaction VERBAL [SEVERE_LOSS]: immediate rapport or concession gained through VERBAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction VERBAL [SEVERE_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected VERBAL acknowledgements."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction VERBAL [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction VERBAL [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Direct spoken exchange; tone, hesitation, and verbatim promise set memory weight. Delta: Introduces skepticism; tightens verification checks on next request.]",
       "contradiction": "interaction VERBAL [MINOR_LOSS]: immediate rapport or concession gained through VERBAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction VERBAL [MINOR_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected VERBAL acknowledgements."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction VERBAL [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction VERBAL [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Direct spoken exchange; tone, hesitation, and verbatim promise set memory weight. Delta: Holds baseline standing; refreshes rumor timestamp without tier change.]",
       "contradiction": "interaction VERBAL [NEUTRAL]: immediate rapport or concession gained through VERBAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction VERBAL [NEUTRAL]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected VERBAL acknowledgements."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction VERBAL [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction VERBAL [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Direct spoken exchange; tone, hesitation, and verbatim promise set memory weight. Delta: Unlocks informal heads-up on hazards or short-window barter swap.]",
       "contradiction": "interaction VERBAL [MINOR_GAIN]: immediate rapport or concession gained through VERBAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction VERBAL [MINOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected VERBAL acknowledgements."
     },
@@ -57,7 +57,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction VERBAL [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction VERBAL [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Direct spoken exchange; tone, hesitation, and verbatim promise set memory weight. Delta: Grants vouch/key access, escort priority, or confidential map detail.]",
       "contradiction": "interaction VERBAL [MAJOR_GAIN]: immediate rapport or concession gained through VERBAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction VERBAL [MAJOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected VERBAL acknowledgements."
     },
@@ -78,7 +78,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction GESTURAL [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction GESTURAL [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel GESTURAL sets verification friction and memory persistence. Delta: Breaks standing pact; restricts shelter/info access until restitution proven.]",
       "contradiction": "interaction GESTURAL [SEVERE_LOSS]: immediate rapport or concession gained through GESTURAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction GESTURAL [SEVERE_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected GESTURAL acknowledgements."
     },
@@ -90,7 +90,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction GESTURAL [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction GESTURAL [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel GESTURAL sets verification friction and memory persistence. Delta: Introduces skepticism; tightens verification checks on next request.]",
       "contradiction": "interaction GESTURAL [MINOR_LOSS]: immediate rapport or concession gained through GESTURAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction GESTURAL [MINOR_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected GESTURAL acknowledgements."
     },
@@ -102,7 +102,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction GESTURAL [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction GESTURAL [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel GESTURAL sets verification friction and memory persistence. Delta: Holds baseline standing; refreshes rumor timestamp without tier change.]",
       "contradiction": "interaction GESTURAL [NEUTRAL]: immediate rapport or concession gained through GESTURAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction GESTURAL [NEUTRAL]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected GESTURAL acknowledgements."
     },
@@ -114,7 +114,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction GESTURAL [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction GESTURAL [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel GESTURAL sets verification friction and memory persistence. Delta: Unlocks informal heads-up on hazards or short-window barter swap.]",
       "contradiction": "interaction GESTURAL [MINOR_GAIN]: immediate rapport or concession gained through GESTURAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction GESTURAL [MINOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected GESTURAL acknowledgements."
     },
@@ -126,7 +126,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction GESTURAL [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction GESTURAL [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel GESTURAL sets verification friction and memory persistence. Delta: Grants vouch/key access, escort priority, or confidential map detail.]",
       "contradiction": "interaction GESTURAL [MAJOR_GAIN]: immediate rapport or concession gained through GESTURAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction GESTURAL [MAJOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected GESTURAL acknowledgements."
     },
@@ -147,7 +147,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction SIGNAL_DEVICE [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction SIGNAL_DEVICE [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel SIGNAL_DEVICE sets verification friction and memory persistence. Delta: Breaks standing pact; restricts shelter/info access until restitution proven.]",
       "contradiction": "interaction SIGNAL_DEVICE [SEVERE_LOSS]: immediate rapport or concession gained through SIGNAL_DEVICE conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction SIGNAL_DEVICE [SEVERE_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected SIGNAL_DEVICE acknowledgements."
     },
@@ -159,7 +159,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction SIGNAL_DEVICE [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction SIGNAL_DEVICE [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel SIGNAL_DEVICE sets verification friction and memory persistence. Delta: Introduces skepticism; tightens verification checks on next request.]",
       "contradiction": "interaction SIGNAL_DEVICE [MINOR_LOSS]: immediate rapport or concession gained through SIGNAL_DEVICE conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction SIGNAL_DEVICE [MINOR_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected SIGNAL_DEVICE acknowledgements."
     },
@@ -171,7 +171,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction SIGNAL_DEVICE [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction SIGNAL_DEVICE [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel SIGNAL_DEVICE sets verification friction and memory persistence. Delta: Holds baseline standing; refreshes rumor timestamp without tier change.]",
       "contradiction": "interaction SIGNAL_DEVICE [NEUTRAL]: immediate rapport or concession gained through SIGNAL_DEVICE conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction SIGNAL_DEVICE [NEUTRAL]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected SIGNAL_DEVICE acknowledgements."
     },
@@ -183,7 +183,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction SIGNAL_DEVICE [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction SIGNAL_DEVICE [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel SIGNAL_DEVICE sets verification friction and memory persistence. Delta: Unlocks informal heads-up on hazards or short-window barter swap.]",
       "contradiction": "interaction SIGNAL_DEVICE [MINOR_GAIN]: immediate rapport or concession gained through SIGNAL_DEVICE conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction SIGNAL_DEVICE [MINOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected SIGNAL_DEVICE acknowledgements."
     },
@@ -195,7 +195,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction SIGNAL_DEVICE [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction SIGNAL_DEVICE [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel SIGNAL_DEVICE sets verification friction and memory persistence. Delta: Grants vouch/key access, escort priority, or confidential map detail.]",
       "contradiction": "interaction SIGNAL_DEVICE [MAJOR_GAIN]: immediate rapport or concession gained through SIGNAL_DEVICE conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction SIGNAL_DEVICE [MAJOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected SIGNAL_DEVICE acknowledgements."
     },
@@ -216,7 +216,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction TRANSACTION [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction TRANSACTION [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel TRANSACTION sets verification friction and memory persistence. Delta: Breaks standing pact; restricts shelter/info access until restitution proven.]",
       "contradiction": "interaction TRANSACTION [SEVERE_LOSS]: immediate rapport or concession gained through TRANSACTION conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction TRANSACTION [SEVERE_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected TRANSACTION acknowledgements."
     },
@@ -228,7 +228,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction TRANSACTION [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction TRANSACTION [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel TRANSACTION sets verification friction and memory persistence. Delta: Introduces skepticism; tightens verification checks on next request.]",
       "contradiction": "interaction TRANSACTION [MINOR_LOSS]: immediate rapport or concession gained through TRANSACTION conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction TRANSACTION [MINOR_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected TRANSACTION acknowledgements."
     },
@@ -240,7 +240,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction TRANSACTION [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction TRANSACTION [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel TRANSACTION sets verification friction and memory persistence. Delta: Holds baseline standing; refreshes rumor timestamp without tier change.]",
       "contradiction": "interaction TRANSACTION [NEUTRAL]: immediate rapport or concession gained through TRANSACTION conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction TRANSACTION [NEUTRAL]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected TRANSACTION acknowledgements."
     },
@@ -252,7 +252,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction TRANSACTION [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction TRANSACTION [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel TRANSACTION sets verification friction and memory persistence. Delta: Unlocks informal heads-up on hazards or short-window barter swap.]",
       "contradiction": "interaction TRANSACTION [MINOR_GAIN]: immediate rapport or concession gained through TRANSACTION conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction TRANSACTION [MINOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected TRANSACTION acknowledgements."
     },
@@ -264,7 +264,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction TRANSACTION [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction TRANSACTION [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel TRANSACTION sets verification friction and memory persistence. Delta: Grants vouch/key access, escort priority, or confidential map detail.]",
       "contradiction": "interaction TRANSACTION [MAJOR_GAIN]: immediate rapport or concession gained through TRANSACTION conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction TRANSACTION [MAJOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected TRANSACTION acknowledgements."
     },
@@ -285,7 +285,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction ENVIRONMENTAL [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction ENVIRONMENTAL [SEVERE_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel ENVIRONMENTAL sets verification friction and memory persistence. Delta: Breaks standing pact; restricts shelter/info access until restitution proven.]",
       "contradiction": "interaction ENVIRONMENTAL [SEVERE_LOSS]: immediate rapport or concession gained through ENVIRONMENTAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction ENVIRONMENTAL [SEVERE_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected ENVIRONMENTAL acknowledgements."
     },
@@ -297,7 +297,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction ENVIRONMENTAL [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction ENVIRONMENTAL [MINOR_LOSS]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel ENVIRONMENTAL sets verification friction and memory persistence. Delta: Introduces skepticism; tightens verification checks on next request.]",
       "contradiction": "interaction ENVIRONMENTAL [MINOR_LOSS]: immediate rapport or concession gained through ENVIRONMENTAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction ENVIRONMENTAL [MINOR_LOSS]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected ENVIRONMENTAL acknowledgements."
     },
@@ -309,7 +309,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction ENVIRONMENTAL [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction ENVIRONMENTAL [NEUTRAL]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel ENVIRONMENTAL sets verification friction and memory persistence. Delta: Holds baseline standing; refreshes rumor timestamp without tier change.]",
       "contradiction": "interaction ENVIRONMENTAL [NEUTRAL]: immediate rapport or concession gained through ENVIRONMENTAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction ENVIRONMENTAL [NEUTRAL]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected ENVIRONMENTAL acknowledgements."
     },
@@ -321,7 +321,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction ENVIRONMENTAL [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction ENVIRONMENTAL [MINOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel ENVIRONMENTAL sets verification friction and memory persistence. Delta: Unlocks informal heads-up on hazards or short-window barter swap.]",
       "contradiction": "interaction ENVIRONMENTAL [MINOR_GAIN]: immediate rapport or concession gained through ENVIRONMENTAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction ENVIRONMENTAL [MINOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected ENVIRONMENTAL acknowledgements."
     },
@@ -333,7 +333,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "interaction ENVIRONMENTAL [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol.",
+      "offscreen_goal": "interaction ENVIRONMENTAL [MAJOR_GAIN]: resolve exchange intent offscreen to update relationship posture without breaching channel protocol. [GAP-SUBN-11 interaction: Channel ENVIRONMENTAL sets verification friction and memory persistence. Delta: Grants vouch/key access, escort priority, or confidential map detail.]",
       "contradiction": "interaction ENVIRONMENTAL [MAJOR_GAIN]: immediate rapport or concession gained through ENVIRONMENTAL conflicts with long-term credibility or faction leverage.",
       "memory_pruning": "interaction ENVIRONMENTAL [MAJOR_GAIN]: retain trust-inflection commitments, betrayals, and proof tokens; prune routine uninflected ENVIRONMENTAL acknowledgements."
     },

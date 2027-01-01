@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-PUBLIC; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (PUBLIC disclosure tier).",
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-PUBLIC; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (PUBLIC disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to seasonal land rights, cistern lineages, and local landmark oral history. Gate: Share openly on first polite query; logs baseline provenance without trust gate.]",
       "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with PUBLIC trigger predicate.",
       "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-GUARDED; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (GUARDED disclosure tier).",
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-GUARDED; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (GUARDED disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to seasonal land rights, cistern lineages, and local landmark oral history. Gate: Hold behind neutral trust check or reciprocal favor; deflect direct pressing cleanly.]",
       "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with GUARDED trigger predicate.",
       "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-SENSITIVE; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (SENSITIVE disclosure tier).",
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-SENSITIVE; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (SENSITIVE disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to seasonal land rights, cistern lineages, and local landmark oral history. Gate: Withhold until verified vouch or shared crisis; false rumor triggers lasting cool-off.]",
       "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with SENSITIVE trigger predicate.",
       "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
@@ -69,7 +69,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-PUBLIC; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (PUBLIC disclosure tier).",
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-PUBLIC; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (PUBLIC disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to salvage manifests, worn insignia, and fading survey-log bearings. Gate: Share openly on first polite query; logs baseline provenance without trust gate.]",
       "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with PUBLIC trigger predicate.",
       "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-GUARDED; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (GUARDED disclosure tier).",
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-GUARDED; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (GUARDED disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to salvage manifests, worn insignia, and fading survey-log bearings. Gate: Hold behind neutral trust check or reciprocal favor; deflect direct pressing cleanly.]",
       "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with GUARDED trigger predicate.",
       "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-SENSITIVE; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (SENSITIVE disclosure tier).",
+      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-SENSITIVE; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (SENSITIVE disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to salvage manifests, worn insignia, and fading survey-log bearings. Gate: Withhold until verified vouch or shared crisis; false rumor triggers lasting cool-off.]",
       "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with SENSITIVE trigger predicate.",
       "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
     },

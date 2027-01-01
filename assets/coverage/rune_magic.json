@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Static glyph trace carved into stone or timber draws directly from the local mana reservoir at 1 MU = 1.0 J parity (LANE-B Sec 1-2).",
+      "offscreen_goal": "Static glyph trace carved into stone or timber draws directly from the local mana reservoir at 1 MU = 1.0 J parity (LANE-B Sec 1-2). [GAP-SUBN-11 rune: Fixed geometry resists drift; chip or moisture break halts circuit cleanly. Cost: Draws bounded reservoir; recharge lag gates rapid back-to-back activations.]",
       "contradiction": "Mismatch between inscribed stroke resistance and ambient flux causes partial discharge, fouling the substrate edge.",
       "memory_pruning": "Shattering the inscribed slab severs the circuit cleanly and leaves an inert mineral trace rather than residual magic."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Inscribed lookup ring offloads branching logic to Pod active working set within the 10 GB index ceiling (LANE-B Sec 2.1, LANE-A parity).",
+      "offscreen_goal": "Inscribed lookup ring offloads branching logic to Pod active working set within the 10 GB index ceiling (LANE-B Sec 2.1, LANE-A parity). [GAP-SUBN-11 rune: Fixed geometry resists drift; chip or moisture break halts circuit cleanly. Cost: Shares working-set ceiling; preempts non-critical index queries while active.]",
       "contradiction": "Unbounded recursion inside a static chalk or ink glyph exceeds frame compute budget and drops to safe no-op fault.",
       "memory_pruning": "Clearing the glyph index entry forces manual mechanical fallback without silent memory leak."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Chalk, mineral ink, or copper-bearing paste is consumed proportional to stroke perimeter and medium durability (LANE-B Sec 1.2).",
+      "offscreen_goal": "Chalk, mineral ink, or copper-bearing paste is consumed proportional to stroke perimeter and medium durability (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Fixed geometry resists drift; chip or moisture break halts circuit cleanly. Cost: Hard stock gate; spent paste/ink logs exact gram delta to bench tally.]",
       "contradiction": "Low-purity quarry chalk shifts line impedance, forcing either thicker pass redraw or reduced output yield.",
       "memory_pruning": "Weathering washes soluble inks away within rain cycles, preserving only carved baseline grooves."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Precision two-arm engraving or continuous chalk scribing consumes actor stamina proportional to surface hardness (LANE-B Sec 1.2).",
+      "offscreen_goal": "Precision two-arm engraving or continuous chalk scribing consumes actor stamina proportional to surface hardness (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Fixed geometry resists drift; chip or moisture break halts circuit cleanly. Cost: Stamina strain accrues per stroke/hold; mandatory rest prevents slip error.]",
       "contradiction": "Rushed inscription under fatigue introduces stroke-gap defects that trigger misfire or high-resistance heating.",
       "memory_pruning": "Halting inscription mid-glyph pauses safely at an inert partial trace with zero phantom drain."
     },
@@ -66,7 +66,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Continuous directed conduit stream routes stored mana in real time across linked nodes with ohmic line loss (LANE-B Sec 2.1, Sec 3).",
+      "offscreen_goal": "Continuous directed conduit stream routes stored mana in real time across linked nodes with ohmic line loss (LANE-B Sec 2.1, Sec 3). [GAP-SUBN-11 rune: Continuous lock required; distraction or tremor triggers immediate bleed-off. Cost: Draws bounded reservoir; recharge lag gates rapid back-to-back activations.]",
       "contradiction": "Upstream supply sag collapses channeled pressure below latch threshold, dropping downstream nodes to passive state.",
       "memory_pruning": "Opening the disconnect switch drains the active channel cleanly to ground."
     },
@@ -78,7 +78,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Live sensor-coupled channeling continuously polls environmental feedback within deterministic tick budget (LANE-B Sec 3-4).",
+      "offscreen_goal": "Live sensor-coupled channeling continuously polls environmental feedback within deterministic tick budget (LANE-B Sec 3-4). [GAP-SUBN-11 rune: Continuous lock required; distraction or tremor triggers immediate bleed-off. Cost: Shares working-set ceiling; preempts non-critical index queries while active.]",
       "contradiction": "Sensor noise or dust fouling spikes polling retries and triggers deterministic fallback to open-loop fixed rate.",
       "memory_pruning": "Terminating the polling loop reverts the relay to static hold."
     },
@@ -90,7 +90,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "High-flux channeling ablates sacrificial crystal or metallic filament tips according to cumulative joules transferred (LANE-B Sec 1.2).",
+      "offscreen_goal": "High-flux channeling ablates sacrificial crystal or metallic filament tips according to cumulative joules transferred (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Continuous lock required; distraction or tremor triggers immediate bleed-off. Cost: Hard stock gate; spent paste/ink logs exact gram delta to bench tally.]",
       "contradiction": "Depleted filament tip raises contact temperature, demanding reagent swap before thermal cutoff trips.",
       "memory_pruning": "Removing the spent tip leaves measurable slag mass matching the energy ledger."
     },
@@ -102,7 +102,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Holding a manual focusing rod or mechanical deadman lever during active channeling taxes actor grip and thermal tolerance (LANE-B Sec 3).",
+      "offscreen_goal": "Holding a manual focusing rod or mechanical deadman lever during active channeling taxes actor grip and thermal tolerance (LANE-B Sec 3). [GAP-SUBN-11 rune: Continuous lock required; distraction or tremor triggers immediate bleed-off. Cost: Stamina strain accrues per stroke/hold; mandatory rest prevents slip error.]",
       "contradiction": "Release under grip fatigue drops the deadman latch immediately, interrupting the stream with zero runaway.",
       "memory_pruning": "Disengaging releases tension on the lever and logs elapsed strain cleanly."
     },
@@ -123,7 +123,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Passive harvester array couples to regional ambient flux (0.4 MF/m^3 Zone 0 vs. higher Zone 3..4 density) with zero startup draw (LANE-B Sec 2).",
+      "offscreen_goal": "Passive harvester array couples to regional ambient flux (0.4 MF/m^3 Zone 0 vs. higher Zone 3..4 density) with zero startup draw (LANE-B Sec 2). [GAP-SUBN-11 rune: Couples to local flux band; output fluctuates sharply with storm/barometric shift. Cost: Draws bounded reservoir; recharge lag gates rapid back-to-back activations.]",
       "contradiction": "Low ambient flux in rain-shadow depressions starves resonance pickup below minimum keeper current.",
       "memory_pruning": "Detuning the crystal resonator returns ambient field density to baseline."
     },
@@ -135,7 +135,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Automated harmonic lock tracks slow ambient flux drift across macro_world_tick intervals without heavy active compute (LANE-B Sec 4).",
+      "offscreen_goal": "Automated harmonic lock tracks slow ambient flux drift across macro_world_tick intervals without heavy active compute (LANE-B Sec 4). [GAP-SUBN-11 rune: Couples to local flux band; output fluctuates sharply with storm/barometric shift. Cost: Shares working-set ceiling; preempts non-critical index queries while active.]",
       "contradiction": "Sudden storm-band flux shift breaks harmonic lock until a bounded rescan window completes.",
       "memory_pruning": "Disabling auto-lock leaves the collector parked on its last valid frequency bin."
     },
@@ -147,7 +147,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Resonant crystal or foil plates accumulate micro-fractures under sustained harmonic cycling, requiring periodic replacement (LANE-B Sec 1.2).",
+      "offscreen_goal": "Resonant crystal or foil plates accumulate micro-fractures under sustained harmonic cycling, requiring periodic replacement (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Couples to local flux band; output fluctuates sharply with storm/barometric shift. Cost: Hard stock gate; spent paste/ink logs exact gram delta to bench tally.]",
       "contradiction": "Thermal cycling in sulfur vents accelerates micro-fracture drift relative to temperate baseline.",
       "memory_pruning": "Swapping fractured plates recovers rated pickup efficiency with spent shards retained as salvage."
     },
@@ -159,7 +159,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Manual tripod siting and directional angle tuning for ambient pickup incurs bounded setup effort during field deployment (LANE-B Sec 2).",
+      "offscreen_goal": "Manual tripod siting and directional angle tuning for ambient pickup incurs bounded setup effort during field deployment (LANE-B Sec 2). [GAP-SUBN-11 rune: Couples to local flux band; output fluctuates sharply with storm/barometric shift. Cost: Stamina strain accrues per stroke/hold; mandatory rest prevents slip error.]",
       "contradiction": "Poorly anchored tripod slips in wind gusts, detuning capture angle until re-staked.",
       "memory_pruning": "Packing the tripod folds cleanly into carry load with no residual resonance effect."
     },
@@ -180,7 +180,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Pre-charged sealed glyph plate buffers discrete mana packets for deferred single-shot release at 1 MU = 1.0 J parity (LANE-B Sec 1, Sec 4).",
+      "offscreen_goal": "Pre-charged sealed glyph plate buffers discrete mana packets for deferred single-shot release at 1 MU = 1.0 J parity (LANE-B Sec 1, Sec 4). [GAP-SUBN-11 rune: Single-discharge charge; shelf-life decays gently under thermal cycling. Cost: Draws bounded reservoir; recharge lag gates rapid back-to-back activations.]",
       "contradiction": "Self-discharge leakage over unattended days reduces stored packet energy below activation threshold.",
       "memory_pruning": "Discharging a stored glyph zeroes its packet counter and reverts it to blank reusable plate."
     },
@@ -192,7 +192,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Compiled Stage 4/5 memory latch or patch glyph executes pre-validated bytecode within strict per-tick step ceiling (LANE-B Sec 4).",
+      "offscreen_goal": "Compiled Stage 4/5 memory latch or patch glyph executes pre-validated bytecode within strict per-tick step ceiling (LANE-B Sec 4). [GAP-SUBN-11 rune: Single-discharge charge; shelf-life decays gently under thermal cycling. Cost: Shares working-set ceiling; preempts non-critical index queries while active.]",
       "contradiction": "Malformed patch header fails pre-execution checksum verification and quarantines the plate without running.",
       "memory_pruning": "Evicting the cached glyph frees its active working-set slot immediately."
     },
@@ -204,7 +204,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Sealed wax, lead, or crystal ampoule encases reactive ink or dust until physical break-seal actuation (LANE-B Sec 1.2).",
+      "offscreen_goal": "Sealed wax, lead, or crystal ampoule encases reactive ink or dust until physical break-seal actuation (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Single-discharge charge; shelf-life decays gently under thermal cycling. Cost: Hard stock gate; spent paste/ink logs exact gram delta to bench tally.]",
       "contradiction": "Moisture ingress past a degraded wax seal prematurely spoils the internal reagent before activation.",
       "memory_pruning": "Breaking the seal leaves an empty casing and single-use consumption entry."
     },
@@ -216,7 +216,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "Carrying, positioning, and manually tripping weighted stored-glyph plates consumes actor carry capacity and setup time (LANE-B Sec 4).",
+      "offscreen_goal": "Carrying, positioning, and manually tripping weighted stored-glyph plates consumes actor carry capacity and setup time (LANE-B Sec 4). [GAP-SUBN-11 rune: Single-discharge charge; shelf-life decays gently under thermal cycling. Cost: Stamina strain accrues per stroke/hold; mandatory rest prevents slip error.]",
       "contradiction": "Overloading above the 8.0 kg continuous safe payload increases thermal and fatigue strain on approach.",
       "memory_pruning": "Stashing spent or uncharged plates in a field cache restores mobility margin immediately."
     },

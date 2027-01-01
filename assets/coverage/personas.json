@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "PRAGMATIC/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "offscreen_goal": "PRAGMATIC/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; prioritizes workable repairs, clear coin settlement, and repeatable upkeep. [GAP-SUBN-11 persona: Weights verifiable margin and schedule cost over faction rhetoric before committing. Role: Reads spoor, wind, and cairn state; flags route drift early with minimal gear load.]",
       "contradiction": "PRAGMATIC/SCOUT friction: field estimates drift from official guild map distances; shortcuts trim safety margin when repair BOM supplies run thin.",
       "memory_pruning": "PRAGMATIC/SCOUT pruning: strips ideological backstory while keeping verified cost ratios."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "PRAGMATIC/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "offscreen_goal": "PRAGMATIC/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; prioritizes workable repairs, clear coin settlement, and repeatable upkeep. [GAP-SUBN-11 persona: Weights verifiable margin and schedule cost over faction rhetoric before committing. Role: Judges quality by joint fit, wear trace, and spare stock; rejects hasty patchwork.]",
       "contradiction": "PRAGMATIC/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; shortcuts trim safety margin when repair BOM supplies run thin.",
       "memory_pruning": "PRAGMATIC/ARTISAN pruning: strips ideological backstory while keeping verified cost ratios."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "PRAGMATIC/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "offscreen_goal": "PRAGMATIC/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; prioritizes workable repairs, clear coin settlement, and repeatable upkeep. [GAP-SUBN-11 persona: Weights verifiable margin and schedule cost over faction rhetoric before committing. Role: Translates competing claims into enforceable barter terms and neutral handoff points.]",
       "contradiction": "PRAGMATIC/MEDIATOR friction: neutral wording masks conflicting private leverage notes; shortcuts trim safety margin when repair BOM supplies run thin.",
       "memory_pruning": "PRAGMATIC/MEDIATOR pruning: strips ideological backstory while keeping verified cost ratios."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "PRAGMATIC/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "offscreen_goal": "PRAGMATIC/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; prioritizes workable repairs, clear coin settlement, and repeatable upkeep. [GAP-SUBN-11 persona: Weights verifiable margin and schedule cost over faction rhetoric before committing. Role: Tracks pantry RH, water head, and ledger tallies; enforces ration and rest cadence.]",
       "contradiction": "PRAGMATIC/STEWARD friction: stockpile ledgers diverge from informal household barter; shortcuts trim safety margin when repair BOM supplies run thin.",
       "memory_pruning": "PRAGMATIC/STEWARD pruning: strips ideological backstory while keeping verified cost ratios."
     },
@@ -57,7 +57,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "PRAGMATIC/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "offscreen_goal": "PRAGMATIC/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; prioritizes workable repairs, clear coin settlement, and repeatable upkeep. [GAP-SUBN-11 persona: Weights verifiable margin and schedule cost over faction rhetoric before committing. Role: Cross-checks field datums against archive records; flags stale or contradictory notes.]",
       "contradiction": "PRAGMATIC/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; shortcuts trim safety margin when repair BOM supplies run thin.",
       "memory_pruning": "PRAGMATIC/SCHOLAR pruning: strips ideological backstory while keeping verified cost ratios."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAUTIOUS/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; verifies written seals and dual witnesses before committing.",
+      "offscreen_goal": "CAUTIOUS/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; verifies written seals and dual witnesses before committing. [GAP-SUBN-11 persona: Demands fallback egress, dry reserve, and witness sign-off prior to high-risk steps. Role: Reads spoor, wind, and cairn state; flags route drift early with minimal gear load.]",
       "contradiction": "CAUTIOUS/SCOUT friction: field estimates drift from official guild map distances; hesitation slows handoff under storm or scarcity deadlines.",
       "memory_pruning": "CAUTIOUS/SCOUT pruning: drops speculative rumors unless backed by two independent logs."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAUTIOUS/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; verifies written seals and dual witnesses before committing.",
+      "offscreen_goal": "CAUTIOUS/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; verifies written seals and dual witnesses before committing. [GAP-SUBN-11 persona: Demands fallback egress, dry reserve, and witness sign-off prior to high-risk steps. Role: Judges quality by joint fit, wear trace, and spare stock; rejects hasty patchwork.]",
       "contradiction": "CAUTIOUS/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; hesitation slows handoff under storm or scarcity deadlines.",
       "memory_pruning": "CAUTIOUS/ARTISAN pruning: drops speculative rumors unless backed by two independent logs."
     },
@@ -105,7 +105,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAUTIOUS/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; verifies written seals and dual witnesses before committing.",
+      "offscreen_goal": "CAUTIOUS/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; verifies written seals and dual witnesses before committing. [GAP-SUBN-11 persona: Demands fallback egress, dry reserve, and witness sign-off prior to high-risk steps. Role: Translates competing claims into enforceable barter terms and neutral handoff points.]",
       "contradiction": "CAUTIOUS/MEDIATOR friction: neutral wording masks conflicting private leverage notes; hesitation slows handoff under storm or scarcity deadlines.",
       "memory_pruning": "CAUTIOUS/MEDIATOR pruning: drops speculative rumors unless backed by two independent logs."
     },
@@ -117,7 +117,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAUTIOUS/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; verifies written seals and dual witnesses before committing.",
+      "offscreen_goal": "CAUTIOUS/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; verifies written seals and dual witnesses before committing. [GAP-SUBN-11 persona: Demands fallback egress, dry reserve, and witness sign-off prior to high-risk steps. Role: Tracks pantry RH, water head, and ledger tallies; enforces ration and rest cadence.]",
       "contradiction": "CAUTIOUS/STEWARD friction: stockpile ledgers diverge from informal household barter; hesitation slows handoff under storm or scarcity deadlines.",
       "memory_pruning": "CAUTIOUS/STEWARD pruning: drops speculative rumors unless backed by two independent logs."
     },
@@ -129,7 +129,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAUTIOUS/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; verifies written seals and dual witnesses before committing.",
+      "offscreen_goal": "CAUTIOUS/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; verifies written seals and dual witnesses before committing. [GAP-SUBN-11 persona: Demands fallback egress, dry reserve, and witness sign-off prior to high-risk steps. Role: Cross-checks field datums against archive records; flags stale or contradictory notes.]",
       "contradiction": "CAUTIOUS/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; hesitation slows handoff under storm or scarcity deadlines.",
       "memory_pruning": "CAUTIOUS/SCHOLAR pruning: drops speculative rumors unless backed by two independent logs."
     },
@@ -153,7 +153,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CURIOUS/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; probes anomalous traces and asks follow-on diagnostic questions.",
+      "offscreen_goal": "CURIOUS/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; probes anomalous traces and asks follow-on diagnostic questions. [GAP-SUBN-11 persona: Trades minor buffer for primary readings, archive tags, or unmapped trail rumors. Role: Reads spoor, wind, and cairn state; flags route drift early with minimal gear load.]",
       "contradiction": "CURIOUS/SCOUT friction: field estimates drift from official guild map distances; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
       "memory_pruning": "CURIOUS/SCOUT pruning: retains anomaly markers even after routine task closure."
     },
@@ -165,7 +165,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CURIOUS/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; probes anomalous traces and asks follow-on diagnostic questions.",
+      "offscreen_goal": "CURIOUS/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; probes anomalous traces and asks follow-on diagnostic questions. [GAP-SUBN-11 persona: Trades minor buffer for primary readings, archive tags, or unmapped trail rumors. Role: Judges quality by joint fit, wear trace, and spare stock; rejects hasty patchwork.]",
       "contradiction": "CURIOUS/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
       "memory_pruning": "CURIOUS/ARTISAN pruning: retains anomaly markers even after routine task closure."
     },
@@ -177,7 +177,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CURIOUS/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; probes anomalous traces and asks follow-on diagnostic questions.",
+      "offscreen_goal": "CURIOUS/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; probes anomalous traces and asks follow-on diagnostic questions. [GAP-SUBN-11 persona: Trades minor buffer for primary readings, archive tags, or unmapped trail rumors. Role: Translates competing claims into enforceable barter terms and neutral handoff points.]",
       "contradiction": "CURIOUS/MEDIATOR friction: neutral wording masks conflicting private leverage notes; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
       "memory_pruning": "CURIOUS/MEDIATOR pruning: retains anomaly markers even after routine task closure."
     },
@@ -189,7 +189,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CURIOUS/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; probes anomalous traces and asks follow-on diagnostic questions.",
+      "offscreen_goal": "CURIOUS/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; probes anomalous traces and asks follow-on diagnostic questions. [GAP-SUBN-11 persona: Trades minor buffer for primary readings, archive tags, or unmapped trail rumors. Role: Tracks pantry RH, water head, and ledger tallies; enforces ration and rest cadence.]",
       "contradiction": "CURIOUS/STEWARD friction: stockpile ledgers diverge from informal household barter; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
       "memory_pruning": "CURIOUS/STEWARD pruning: retains anomaly markers even after routine task closure."
     },
@@ -201,7 +201,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CURIOUS/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; probes anomalous traces and asks follow-on diagnostic questions.",
+      "offscreen_goal": "CURIOUS/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; probes anomalous traces and asks follow-on diagnostic questions. [GAP-SUBN-11 persona: Trades minor buffer for primary readings, archive tags, or unmapped trail rumors. Role: Cross-checks field datums against archive records; flags stale or contradictory notes.]",
       "contradiction": "CURIOUS/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
       "memory_pruning": "CURIOUS/SCHOLAR pruning: retains anomaly markers even after routine task closure."
     },
@@ -225,7 +225,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "DEFENSIVE/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; protects local kin, charter boundaries, and buffer reserves first.",
+      "offscreen_goal": "DEFENSIVE/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; protects local kin, charter boundaries, and buffer reserves first. [GAP-SUBN-11 persona: Prioritizes perimeter integrity, gate locks, and known allies over outside bids. Role: Reads spoor, wind, and cairn state; flags route drift early with minimal gear load.]",
       "contradiction": "DEFENSIVE/SCOUT friction: field estimates drift from official guild map distances; defensive posture rejects outside help during marginal shortages.",
       "memory_pruning": "DEFENSIVE/SCOUT pruning: clears non-essential contact notes while preserving threat boundaries."
     },
@@ -237,7 +237,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "DEFENSIVE/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; protects local kin, charter boundaries, and buffer reserves first.",
+      "offscreen_goal": "DEFENSIVE/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; protects local kin, charter boundaries, and buffer reserves first. [GAP-SUBN-11 persona: Prioritizes perimeter integrity, gate locks, and known allies over outside bids. Role: Judges quality by joint fit, wear trace, and spare stock; rejects hasty patchwork.]",
       "contradiction": "DEFENSIVE/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; defensive posture rejects outside help during marginal shortages.",
       "memory_pruning": "DEFENSIVE/ARTISAN pruning: clears non-essential contact notes while preserving threat boundaries."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "DEFENSIVE/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; protects local kin, charter boundaries, and buffer reserves first.",
+      "offscreen_goal": "DEFENSIVE/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; protects local kin, charter boundaries, and buffer reserves first. [GAP-SUBN-11 persona: Prioritizes perimeter integrity, gate locks, and known allies over outside bids. Role: Translates competing claims into enforceable barter terms and neutral handoff points.]",
       "contradiction": "DEFENSIVE/MEDIATOR friction: neutral wording masks conflicting private leverage notes; defensive posture rejects outside help during marginal shortages.",
       "memory_pruning": "DEFENSIVE/MEDIATOR pruning: clears non-essential contact notes while preserving threat boundaries."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "DEFENSIVE/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; protects local kin, charter boundaries, and buffer reserves first.",
+      "offscreen_goal": "DEFENSIVE/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; protects local kin, charter boundaries, and buffer reserves first. [GAP-SUBN-11 persona: Prioritizes perimeter integrity, gate locks, and known allies over outside bids. Role: Tracks pantry RH, water head, and ledger tallies; enforces ration and rest cadence.]",
       "contradiction": "DEFENSIVE/STEWARD friction: stockpile ledgers diverge from informal household barter; defensive posture rejects outside help during marginal shortages.",
       "memory_pruning": "DEFENSIVE/STEWARD pruning: clears non-essential contact notes while preserving threat boundaries."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "DEFENSIVE/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; protects local kin, charter boundaries, and buffer reserves first.",
+      "offscreen_goal": "DEFENSIVE/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; protects local kin, charter boundaries, and buffer reserves first. [GAP-SUBN-11 persona: Prioritizes perimeter integrity, gate locks, and known allies over outside bids. Role: Cross-checks field datums against archive records; flags stale or contradictory notes.]",
       "contradiction": "DEFENSIVE/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; defensive posture rejects outside help during marginal shortages.",
       "memory_pruning": "DEFENSIVE/SCHOLAR pruning: clears non-essential contact notes while preserving threat boundaries."
     },
@@ -297,7 +297,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OPPORTUNISTIC/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; prices leverage from scarcity, timing, and asymmetric information.",
+      "offscreen_goal": "OPPORTUNISTIC/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; prices leverage from scarcity, timing, and asymmetric information. [GAP-SUBN-11 persona: Leverages asymmetric timing, salvage lead, or scarcity window while hedging risk. Role: Reads spoor, wind, and cairn state; flags route drift early with minimal gear load.]",
       "contradiction": "OPPORTUNISTIC/SCOUT friction: field estimates drift from official guild map distances; self-interest clashes with collective maintenance or tithe obligations.",
       "memory_pruning": "OPPORTUNISTIC/SCOUT pruning: prunes altruistic obligations once immediate barter settles."
     },
@@ -309,7 +309,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OPPORTUNISTIC/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; prices leverage from scarcity, timing, and asymmetric information.",
+      "offscreen_goal": "OPPORTUNISTIC/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; prices leverage from scarcity, timing, and asymmetric information. [GAP-SUBN-11 persona: Leverages asymmetric timing, salvage lead, or scarcity window while hedging risk. Role: Judges quality by joint fit, wear trace, and spare stock; rejects hasty patchwork.]",
       "contradiction": "OPPORTUNISTIC/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; self-interest clashes with collective maintenance or tithe obligations.",
       "memory_pruning": "OPPORTUNISTIC/ARTISAN pruning: prunes altruistic obligations once immediate barter settles."
     },
@@ -321,7 +321,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OPPORTUNISTIC/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; prices leverage from scarcity, timing, and asymmetric information.",
+      "offscreen_goal": "OPPORTUNISTIC/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; prices leverage from scarcity, timing, and asymmetric information. [GAP-SUBN-11 persona: Leverages asymmetric timing, salvage lead, or scarcity window while hedging risk. Role: Translates competing claims into enforceable barter terms and neutral handoff points.]",
       "contradiction": "OPPORTUNISTIC/MEDIATOR friction: neutral wording masks conflicting private leverage notes; self-interest clashes with collective maintenance or tithe obligations.",
       "memory_pruning": "OPPORTUNISTIC/MEDIATOR pruning: prunes altruistic obligations once immediate barter settles."
     },
@@ -333,7 +333,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OPPORTUNISTIC/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; prices leverage from scarcity, timing, and asymmetric information.",
+      "offscreen_goal": "OPPORTUNISTIC/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; prices leverage from scarcity, timing, and asymmetric information. [GAP-SUBN-11 persona: Leverages asymmetric timing, salvage lead, or scarcity window while hedging risk. Role: Tracks pantry RH, water head, and ledger tallies; enforces ration and rest cadence.]",
       "contradiction": "OPPORTUNISTIC/STEWARD friction: stockpile ledgers diverge from informal household barter; self-interest clashes with collective maintenance or tithe obligations.",
       "memory_pruning": "OPPORTUNISTIC/STEWARD pruning: prunes altruistic obligations once immediate barter settles."
     },
@@ -345,7 +345,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OPPORTUNISTIC/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; prices leverage from scarcity, timing, and asymmetric information.",
+      "offscreen_goal": "OPPORTUNISTIC/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; prices leverage from scarcity, timing, and asymmetric information. [GAP-SUBN-11 persona: Leverages asymmetric timing, salvage lead, or scarcity window while hedging risk. Role: Cross-checks field datums against archive records; flags stale or contradictory notes.]",
       "contradiction": "OPPORTUNISTIC/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; self-interest clashes with collective maintenance or tithe obligations.",
       "memory_pruning": "OPPORTUNISTIC/SCHOLAR pruning: prunes altruistic obligations once immediate barter settles."
     },

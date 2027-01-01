@@ -20,3 +20,37 @@ Act 1 (Zones 0 to 2): Low tension at first sight, rising through curiosity and m
 Act 2 (Zones 3 to 5): Sustained mid-to-high tension driven by competing local agendas, seal integrity anomalies, and rising Wh heat-loss constraints. Decompression beat sits inside the dry relay station rest between ridge deliveries, letting contradictory rumors settle without combat pressure.
 
 Act 3 (Zones 6 to 7B): High tension compressing toward irreversible memory-pruning decisions and the thermal vent window. Final decompression beat occurs only if the player preserves the intact withdrawal margin (`N-END-SOLO`), leaving silence over a settled tally board rather than triumphal noise.
+
+## Out-of-Order Discovery Pacing and `LOG-Z1-A..Z3-B` Site-to-Log Mapping (GAP-SUBN-07)
+
+Status: implemented_unverified (extra_builder_2 producer landing; awaiting independent verifier closure).
+Scope: Replaces pending databank-reveal placeholders with a deterministic, out-of-order-safe site-to-log mapping (`LOG-Z1-A` through `LOG-Z3-B`) inside `docs/narrative_bible/discovery_pacing_curve.md` (zero runtime LLM dependency, zero visual/audio asset contracts, preserves Act 1 zero-sapient invariant).
+
+### 1. Site-to-Log Mapping Table (`LOG-Z1-A..Z3-B`)
+
+Every log entry carries an explicit site anchor, era/phase anchor, physical discovery medium, and standalone meaning if read out of sequence:
+
+| Log ID | Zone / Site Anchor | Era / Phase | Physical Medium & Clue Anchor | Tension Band | Standalone Out-of-Order Reading |
+| --- | --- | --- | --- | --- | --- |
+| `LOG-Z1-A` | `ZONE_1_APPROACH` (`CAMP-01`) | Era 1 (Pre-crossing drift) | Cold-stamped aluminum tally tag beside windbreak pin | Low / Curiosity | Establishes that an earlier survey team measured wind shear and left abruptly without dismantling the anchor |
+| `LOG-Z1-B` | `ZONE_1_APPROACH` (`RUIN-01`) | Era 1 (Survey cache) | Wax-sealed maintenance card inside cracked junction box | Low / Friction | Notes a missing spindle bolt and warns future runners not to trust the ridge barometer during mist |
+| `LOG-Z2-A` | `ZONE_2` (`RUIN-02`) | Era 1 (Basin extraction) | Stenciled crate manifest & charcoal tally on slate wall | Low-Mid / Anomaly | Reveals quarry output stopped mid-shift while dry storage stayed locked from the inside |
+| `LOG-Z2-B` | `ZONE_2` (`CAMP-02`) | Era 1 (Basin withdrawal) | Etched slate cairn wedge plus empty battery sleeve | Mid / Decompression | Gives a quiet human logistics note: two extra days of pack draw saved by retreating before floodwater |
+| `LOG-Z3-A` | `ZONE_3` (`RUIN-03`) | Era 2 (Weir construction) | Brass sluice plate stamped with water-level datum ticks | Mid / Conflict | Documents competing calibration marks where two repair shifts disagreed on safe gate clearance |
+| `LOG-Z3-B` | `ZONE_3` (`CAMP-03`) | Era 2 (Weir isolation) | Dry-stored graphite rubbing of valve torque log | Mid-High / Warning | Confirms the weir relay tripped intentionally to preserve lower-basin seals rather than failing from wear |
+
+### 2. Out-of-Order Discovery Matrix (Zero Soft-Lock Guarantees)
+
+Players may enter Zones 1 to 3 via alternate ridges or bypass `CAMP-*` markers. Each sequence handles missing prerequisites deterministically:
+
+- **Late-First (`LOG-Z3-B` before `LOG-Z1-A`):** The valve torque rubbing stands as an intriguing engineering mystery; finding `LOG-Z1-A` later retroactively frames the earlier wind-shear withdrawal as the same storm season.
+- **Pair-Inverted (`LOG-Z2-B` before `LOG-Z2-A`):** Seeing the empty battery sleeve and retreat note first turns the locked quarry manifest into a forensic check rather than an exposition dump.
+- **Single-Log Minimum (`1 of 6` found):** No main-route gate requires collecting all 6 logs. Route progression hinges on physical affordance (`ROUTE_PULL`, `SHELTER_ANCHOR`) while logs supply forensic context and risk foresight.
+- **Zero-Exposition Rule:** Every log delivers concrete physical measurements, dates/shifts, or tool states rather than narrator summaries explaining the broader plot.
+
+### 3. Pacing Rhythm and Invariants (`DPC-01..04`)
+
+- `DPC-01` (Anchored Logs): Every `LOG-Z*` entry must bind both a site token (`ZONE_*` plus `RUIN-*` or `CAMP-*`) and an era/phase label.
+- `DPC-02` (Out-of-Order Integrity): No log in `LOG-Z1-A..Z3-B` may contain a dangling pronoun or required prerequisite that makes it unintelligible when discovered first.
+- `DPC-03` (Decompression Pairing): At least one `Low` or `Decompression` beat (`LOG-Z1-A`, `LOG-Z2-B`) must sit between every two escalating conflict/warning logs on the primary spine (`ZONE_0_CRATER` to `ZONE_3`).
+- `DPC-04` (Pure-Text Headless Parity): Discovery flags and log availability resolve from node visitation booleans and physical state checks with zero runtime LLM calls and zero mandatory graphical/audio assets.

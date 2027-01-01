@@ -1444,3 +1444,40 @@ Results:
 - assets/zones.jsonl (9 lines): 0 log/site marker lines scanned, 0 unanchored orphan log lines.
 Total unanchored orphan log lines across owned lanes: 0.
 Proposed companion repo-wide check: promote this anchor scan regex check into checklists/drift-checks.md under the owning governance lane.
+
+## Returning-Observer Aftermath and Ecological Post-Quest Decay System (GAP-FRIR-06)
+
+Status: implemented_unverified (extra_builder_3 producer landing; awaiting independent verifier closure).
+Scope: Defines a deterministic returning-observer aftermath and post-quest decay model anchored in flora succession, surface reclamation, and zone/faction state drift inside `LANE-G` (zero runtime LLM dependency, zero visual/audio asset contracts, preserves Act 1 zero-sapient invariant).
+
+### 1. Elapsed-Time Decay Bands (Deterministic Revisit Windows)
+
+Whenever a player returns to a previously resolved or altered node after elapsed time `delta_days`, the site computes its aftermath state strictly from `(resolution_tag, delta_days, biome_moisture_class)`:
+
+| Decay Band | Elapsed `delta_days` | Ecological Reclamation State | Physical Trace Persistence | Faction / Social Echo (Act 2+ Only) |
+| --- | --- | --- | --- | --- |
+| `FRESH_WAKE` | 0 to 6 | Disturbed soil, crushed stem lines, warm ash or fresh cut faces | 100% tool marks & intact cairns | Immediate rumor or repair crew staging |
+| `PIONEER_GROWTH` | 7 to 29 | Fast lichen/moss crust, wind-blown pioneer shoots over scorched ground | Tool marks softened; open casings oxidize | Local memory active; temporary checkpoint posture |
+| `OVERGROWN_ARCHIVE` | 30 to 89 | Woody runners, fungal mats, sediment fill inside trenches and doorways | Heavy debris shifts; buried caches require probe | Oral paraphrase replaces exact record; plaques weather |
+| `NATURALIZED_SCAR` | 90+ | Mature canopy/mat cover masking original breach silhouette | Only stone/alloy anomalies & stratigraphy layer survive | Institutional forgetting unless pinned by `civic_breach_token` |
+
+### 2. Post-Quest Zone State Transitions (Revisit Delta Table)
+
+Each completed zone event logs an immutable `resolution_tag` that drives different observable aftermath on revisit:
+
+- `CLEARED_SALVAGE`: Unbolted mounts oxidize, pioneer flora colonizes oil-free soil first, and rainwater pools in removed foundation pits (`PIONEER_GROWTH` -> `OVERGROWN_ARCHIVE`).
+- `CONTAINED_HAZARD`: Perimeter seals collect moss along drip lines while interior vents continue muted thermal/mineral discharge; failed seal upkeep accelerates creep across adjacent edge nodes.
+- `ABANDONED_CAMP`: Ash rings turn dark-alkaline with specialized spore beds; unpinned perishables degrade deterministically to `SPOILED` after 14 days while stamped metal remains readable.
+- `RESTORED_RELAY` (Act 2+): Cleared firebreak stays trimmed only while seasonal `SPRING` maintenance holds (`LANE-C`); lapsed maintenance drops node back into `PIONEER_GROWTH` encroachment.
+
+### 3. Act 1 Preservation and Observer Separation
+
+- While `act_2_boundary_crossed == false`, aftermath updates write strictly physical, botanical, and geochemical state changes with zero sapient-observer dialogue or faction rumors.
+- On the first post-crossing revisit to an Act 1 site, the elapsed `delta_days` counter evaluates cleanly against `resolution_tag` so returning players witness authentic ecological passage of time rather than frozen snapshots.
+
+### 4. Deterministic Validation Invariants (ROA-01..04)
+
+- `ROA-01` (Monotonic Reclamation): Without an active maintenance record, increasing `delta_days` must advance or hold the decay band (`band(t2) >= band(t1)` for `t2 >= t1`), never reverting backward.
+- `ROA-02` (Zero Frozen Revisits): Every site carrying a `resolution_tag` must expose distinct observable prose deltas across at least `FRESH_WAKE`, `PIONEER_GROWTH`, and `OVERGROWN_ARCHIVE`.
+- `ROA-03` (Act 1 Ecological Purity): Pre-crossing `act_2_boundary_crossed == false` decay evaluations must emit zero sapient faction echoes or human repair-crew spawns.
+- `ROA-04` (Pure-State Determinism): Decay band transitions compute solely from integer `delta_days`, `resolution_tag`, `biome_moisture_class`, and maintenance flags with zero runtime LLM calls.

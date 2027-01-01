@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "RUIN/ABANDONED (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.]",
+      "offscreen_goal": "RUIN/ABANDONED (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.] [GAP-SUBN-11 site: Structural spall and buried conduit logs reward careful sightline reading before entry. Occupancy: Silent approach; hazard is decay/structural load rather than live patrol.]",
       "contradiction": "RUIN/ABANDONED friction: forensic abandonment span conflicts across overlapping stratigraphy layers; non-sapient traces mimic recent disturbance without living occupants.",
       "memory_pruning": "RUIN/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "RUIN/SEASONAL (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.]",
+      "offscreen_goal": "RUIN/SEASONAL (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.] [GAP-SUBN-11 site: Structural spall and buried conduit logs reward careful sightline reading before entry. Occupancy: Recent fire-ring or dry-goods wrap signals periodic return; leave trace clean.]",
       "contradiction": "RUIN/SEASONAL friction: forensic abandonment span conflicts across overlapping stratigraphy layers; off-season seal integrity contradicts opening-day inspection tally.",
       "memory_pruning": "RUIN/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "RUIN/CONTESTED (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.]",
+      "offscreen_goal": "RUIN/CONTESTED (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.] [GAP-SUBN-11 site: Structural spall and buried conduit logs reward careful sightline reading before entry. Occupancy: Dual markers or fresh boot churn warn of active claim dispute; scout rim first.]",
       "contradiction": "RUIN/CONTESTED friction: forensic abandonment span conflicts across overlapping stratigraphy layers; rival patrol logs disagree on boundary marker placement.",
       "memory_pruning": "RUIN/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "RUIN/ACTIVE (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.]",
+      "offscreen_goal": "RUIN/ACTIVE (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.] [GAP-SUBN-11 site: Structural spall and buried conduit logs reward careful sightline reading before entry. Occupancy: Live lamps, smoke, or watch schedule active; announce intent or stay out of cone.]",
       "contradiction": "RUIN/ACTIVE friction: forensic abandonment span conflicts across overlapping stratigraphy layers; routine upkeep bills lag behind observed structural wear.",
       "memory_pruning": "RUIN/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
@@ -69,7 +69,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAMP/ABANDONED (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.]",
+      "offscreen_goal": "CAMP/ABANDONED (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.] [GAP-SUBN-11 site: Site archetype CAMP anchors environmental storytelling cues. Occupancy: Silent approach; hazard is decay/structural load rather than live patrol.]",
       "contradiction": "CAMP/ABANDONED friction: drainage or roofing tier status disagrees with last rain-tick log; non-sapient traces mimic recent disturbance without living occupants.",
       "memory_pruning": "CAMP/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAMP/SEASONAL (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.]",
+      "offscreen_goal": "CAMP/SEASONAL (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.] [GAP-SUBN-11 site: Site archetype CAMP anchors environmental storytelling cues. Occupancy: Recent fire-ring or dry-goods wrap signals periodic return; leave trace clean.]",
       "contradiction": "CAMP/SEASONAL friction: drainage or roofing tier status disagrees with last rain-tick log; off-season seal integrity contradicts opening-day inspection tally.",
       "memory_pruning": "CAMP/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAMP/CONTESTED (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.]",
+      "offscreen_goal": "CAMP/CONTESTED (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.] [GAP-SUBN-11 site: Site archetype CAMP anchors environmental storytelling cues. Occupancy: Dual markers or fresh boot churn warn of active claim dispute; scout rim first.]",
       "contradiction": "CAMP/CONTESTED friction: drainage or roofing tier status disagrees with last rain-tick log; rival patrol logs disagree on boundary marker placement.",
       "memory_pruning": "CAMP/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
@@ -105,7 +105,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CAMP/ACTIVE (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.]",
+      "offscreen_goal": "CAMP/ACTIVE (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.] [GAP-SUBN-11 site: Site archetype CAMP anchors environmental storytelling cues. Occupancy: Live lamps, smoke, or watch schedule active; announce intent or stay out of cone.]",
       "contradiction": "CAMP/ACTIVE friction: drainage or roofing tier status disagrees with last rain-tick log; routine upkeep bills lag behind observed structural wear.",
       "memory_pruning": "CAMP/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
@@ -129,7 +129,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OUTPOST/ABANDONED (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.]",
+      "offscreen_goal": "OUTPOST/ABANDONED (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.] [GAP-SUBN-11 site: Watch-post sightlines, cistern level, and gate pin wear frame defensive readiness. Occupancy: Silent approach; hazard is decay/structural load rather than live patrol.]",
       "contradiction": "OUTPOST/ABANDONED friction: access-gate chain or seal state mismatches scheduled watch roster; non-sapient traces mimic recent disturbance without living occupants.",
       "memory_pruning": "OUTPOST/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
@@ -141,7 +141,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OUTPOST/SEASONAL (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.]",
+      "offscreen_goal": "OUTPOST/SEASONAL (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.] [GAP-SUBN-11 site: Watch-post sightlines, cistern level, and gate pin wear frame defensive readiness. Occupancy: Recent fire-ring or dry-goods wrap signals periodic return; leave trace clean.]",
       "contradiction": "OUTPOST/SEASONAL friction: access-gate chain or seal state mismatches scheduled watch roster; off-season seal integrity contradicts opening-day inspection tally.",
       "memory_pruning": "OUTPOST/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
@@ -153,7 +153,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OUTPOST/CONTESTED (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.]",
+      "offscreen_goal": "OUTPOST/CONTESTED (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.] [GAP-SUBN-11 site: Watch-post sightlines, cistern level, and gate pin wear frame defensive readiness. Occupancy: Dual markers or fresh boot churn warn of active claim dispute; scout rim first.]",
       "contradiction": "OUTPOST/CONTESTED friction: access-gate chain or seal state mismatches scheduled watch roster; rival patrol logs disagree on boundary marker placement.",
       "memory_pruning": "OUTPOST/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
@@ -165,7 +165,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "OUTPOST/ACTIVE (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.]",
+      "offscreen_goal": "OUTPOST/ACTIVE (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.] [GAP-SUBN-11 site: Watch-post sightlines, cistern level, and gate pin wear frame defensive readiness. Occupancy: Live lamps, smoke, or watch schedule active; announce intent or stay out of cone.]",
       "contradiction": "OUTPOST/ACTIVE friction: access-gate chain or seal state mismatches scheduled watch roster; routine upkeep bills lag behind observed structural wear.",
       "memory_pruning": "OUTPOST/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
@@ -189,7 +189,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CACHE/ABANDONED (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.]",
+      "offscreen_goal": "CACHE/ABANDONED (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.] [GAP-SUBN-11 site: Tamper wax, bolt corrosion, and ballast shift signal prior visitors and remaining stock. Occupancy: Silent approach; hazard is decay/structural load rather than live patrol.]",
       "contradiction": "CACHE/ABANDONED friction: inventory manifest count diverges from physical container contents; non-sapient traces mimic recent disturbance without living occupants.",
       "memory_pruning": "CACHE/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
@@ -201,7 +201,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CACHE/SEASONAL (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.]",
+      "offscreen_goal": "CACHE/SEASONAL (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.] [GAP-SUBN-11 site: Tamper wax, bolt corrosion, and ballast shift signal prior visitors and remaining stock. Occupancy: Recent fire-ring or dry-goods wrap signals periodic return; leave trace clean.]",
       "contradiction": "CACHE/SEASONAL friction: inventory manifest count diverges from physical container contents; off-season seal integrity contradicts opening-day inspection tally.",
       "memory_pruning": "CACHE/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
@@ -213,7 +213,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CACHE/CONTESTED (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.]",
+      "offscreen_goal": "CACHE/CONTESTED (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.] [GAP-SUBN-11 site: Tamper wax, bolt corrosion, and ballast shift signal prior visitors and remaining stock. Occupancy: Dual markers or fresh boot churn warn of active claim dispute; scout rim first.]",
       "contradiction": "CACHE/CONTESTED friction: inventory manifest count diverges from physical container contents; rival patrol logs disagree on boundary marker placement.",
       "memory_pruning": "CACHE/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
@@ -225,7 +225,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "CACHE/ACTIVE (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.]",
+      "offscreen_goal": "CACHE/ACTIVE (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.] [GAP-SUBN-11 site: Tamper wax, bolt corrosion, and ballast shift signal prior visitors and remaining stock. Occupancy: Live lamps, smoke, or watch schedule active; announce intent or stay out of cone.]",
       "contradiction": "CACHE/ACTIVE friction: inventory manifest count diverges from physical container contents; routine upkeep bills lag behind observed structural wear.",
       "memory_pruning": "CACHE/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANDMARK/ABANDONED (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.]",
+      "offscreen_goal": "LANDMARK/ABANDONED (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); passive weathering and salvage decay advance monotonically on macro_world_tick. [GAP-BOTW-06 3-layer stratigraphy: Surface: Wind-packed dust, loose warning chalk, and unlatched outer hardware. Mid: Oxidized copper shims, snapped survey pins, and dry-boxed inventory slips from the last withdrawal. Deep: Original structural fasteners, faint tool scoring, and pre-withdrawal baseline timestamps.] [GAP-SUBN-11 site: Survey cairn, wind-scoured inscription, and horizon bearing anchor overland navigation. Occupancy: Silent approach; hazard is decay/structural load rather than live patrol.]",
       "contradiction": "LANDMARK/ABANDONED friction: weathered inscription conflicts with archival coordinate tally; non-sapient traces mimic recent disturbance without living occupants.",
       "memory_pruning": "LANDMARK/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANDMARK/SEASONAL (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.]",
+      "offscreen_goal": "LANDMARK/SEASONAL (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); cyclical 120-day occupancy flips access rules, shelter load, and trade fees. [GAP-BOTW-06 3-layer stratigraphy: Surface: Stacked dry tarps, dated hearth ash, and temporary rope markers. Mid: Patch-welded brackets, layered ration tins, and cyclic maintenance stubs spanning 120-day turns. Deep: Anchor bolts seated in bedrock, older drainage notches, and pre-cycle watermark stains.] [GAP-SUBN-11 site: Survey cairn, wind-scoured inscription, and horizon bearing anchor overland navigation. Occupancy: Recent fire-ring or dry-goods wrap signals periodic return; leave trace clean.]",
       "contradiction": "LANDMARK/SEASONAL friction: weathered inscription conflicts with archival coordinate tally; off-season seal integrity contradicts opening-day inspection tally.",
       "memory_pruning": "LANDMARK/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANDMARK/CONTESTED (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.]",
+      "offscreen_goal": "LANDMARK/CONTESTED (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); dual-claim friction gates safe passage and triggers bounded detour costs. [GAP-BOTW-06 3-layer stratigraphy: Surface: Dual-ink boundary tags, pried padlock hasps, and crossed-out route notes. Mid: Overwritten seal plates, twin carbon copies, and competing claim stamps tied to the Y-26 audit. Deep: Erased pulp-fiber exemptions, prior-owner serial stamps, and buried foundation markers.] [GAP-SUBN-11 site: Survey cairn, wind-scoured inscription, and horizon bearing anchor overland navigation. Occupancy: Dual markers or fresh boot churn warn of active claim dispute; scout rim first.]",
       "contradiction": "LANDMARK/CONTESTED friction: weathered inscription conflicts with archival coordinate tally; rival patrol logs disagree on boundary marker placement.",
       "memory_pruning": "LANDMARK/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
@@ -285,7 +285,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANDMARK/ACTIVE (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.]",
+      "offscreen_goal": "LANDMARK/ACTIVE (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); Act 2+ operational maintenance and regular ledger audits refresh site integrity. [GAP-BOTW-06 3-layer stratigraphy: Surface: Fresh grease on hinges, swept thresholds, and current shift tally pegs. Mid: Calibrated gauge collars, annotated load boards, and signed handoff logs from the active crew. Deep: Commissioning plaques, sub-floor conduit runs, and original load-rating plates beneath modern shims.] [GAP-SUBN-11 site: Survey cairn, wind-scoured inscription, and horizon bearing anchor overland navigation. Occupancy: Live lamps, smoke, or watch schedule active; announce intent or stay out of cone.]",
       "contradiction": "LANDMARK/ACTIVE friction: weathered inscription conflicts with archival coordinate tally; routine upkeep bills lag behind observed structural wear.",
       "memory_pruning": "LANDMARK/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },

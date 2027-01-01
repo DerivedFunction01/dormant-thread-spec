@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [01] (growth_phase DORMANT, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [01] (growth_phase DORMANT, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Low sap/odor; minimal yield, safe probe window with low hazard trigger. Role: Calories/hydration supplement; check spoilage band before packing.]",
       "contradiction": "Flora friction [01] (growth_phase DORMANT, utility_role EDIBLE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [01] (growth_phase DORMANT, utility_role EDIBLE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [02] (growth_phase DORMANT, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [02] (growth_phase DORMANT, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Low sap/odor; minimal yield, safe probe window with low hazard trigger. Role: Salve/infusion reagent; requires clean water and bounded dose timing.]",
       "contradiction": "Flora friction [02] (growth_phase DORMANT, utility_role MEDICINAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [02] (growth_phase DORMANT, utility_role MEDICINAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [03] (growth_phase DORMANT, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [03] (growth_phase DORMANT, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Low sap/odor; minimal yield, safe probe window with low hazard trigger. Role: Fiber, resin, or bark feedstock supporting field lashings and seals.]",
       "contradiction": "Flora friction [03] (growth_phase DORMANT, utility_role MATERIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [03] (growth_phase DORMANT, utility_role MATERIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [04] (growth_phase DORMANT, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [04] (growth_phase DORMANT, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Low sap/odor; minimal yield, safe probe window with low hazard trigger. Role: Irritant sap, spore cloud, or thorn barrier requiring gloves or bypass.]",
       "contradiction": "Flora friction [04] (growth_phase DORMANT, utility_role HAZARD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [04] (growth_phase DORMANT, utility_role HAZARD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -57,7 +57,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [05] (growth_phase DORMANT, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [05] (growth_phase DORMANT, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Low sap/odor; minimal yield, safe probe window with low hazard trigger. Role: Environmental indicator tracking soil thaw, sulfur drift, or seepage.]",
       "contradiction": "Flora friction [05] (growth_phase DORMANT, utility_role SIGNAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [05] (growth_phase DORMANT, utility_role SIGNAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [07] (growth_phase SPROUT, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [07] (growth_phase SPROUT, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SPROUT governs yield and harvest window. Role: Calories/hydration supplement; check spoilage band before packing.]",
       "contradiction": "Flora friction [07] (growth_phase SPROUT, utility_role EDIBLE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [07] (growth_phase SPROUT, utility_role EDIBLE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [08] (growth_phase SPROUT, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [08] (growth_phase SPROUT, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SPROUT governs yield and harvest window. Role: Salve/infusion reagent; requires clean water and bounded dose timing.]",
       "contradiction": "Flora friction [08] (growth_phase SPROUT, utility_role MEDICINAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [08] (growth_phase SPROUT, utility_role MEDICINAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -105,7 +105,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [09] (growth_phase SPROUT, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [09] (growth_phase SPROUT, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SPROUT governs yield and harvest window. Role: Fiber, resin, or bark feedstock supporting field lashings and seals.]",
       "contradiction": "Flora friction [09] (growth_phase SPROUT, utility_role MATERIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [09] (growth_phase SPROUT, utility_role MATERIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -117,7 +117,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [10] (growth_phase SPROUT, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [10] (growth_phase SPROUT, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SPROUT governs yield and harvest window. Role: Irritant sap, spore cloud, or thorn barrier requiring gloves or bypass.]",
       "contradiction": "Flora friction [10] (growth_phase SPROUT, utility_role HAZARD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [10] (growth_phase SPROUT, utility_role HAZARD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -129,7 +129,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [11] (growth_phase SPROUT, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [11] (growth_phase SPROUT, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SPROUT governs yield and harvest window. Role: Environmental indicator tracking soil thaw, sulfur drift, or seepage.]",
       "contradiction": "Flora friction [11] (growth_phase SPROUT, utility_role SIGNAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [11] (growth_phase SPROUT, utility_role SIGNAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -153,7 +153,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [13] (growth_phase MATURE, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [13] (growth_phase MATURE, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase MATURE governs yield and harvest window. Role: Calories/hydration supplement; check spoilage band before packing.]",
       "contradiction": "Flora friction [13] (growth_phase MATURE, utility_role EDIBLE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [13] (growth_phase MATURE, utility_role EDIBLE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -165,7 +165,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [14] (growth_phase MATURE, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [14] (growth_phase MATURE, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase MATURE governs yield and harvest window. Role: Salve/infusion reagent; requires clean water and bounded dose timing.]",
       "contradiction": "Flora friction [14] (growth_phase MATURE, utility_role MEDICINAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [14] (growth_phase MATURE, utility_role MEDICINAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -177,7 +177,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [15] (growth_phase MATURE, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [15] (growth_phase MATURE, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase MATURE governs yield and harvest window. Role: Fiber, resin, or bark feedstock supporting field lashings and seals.]",
       "contradiction": "Flora friction [15] (growth_phase MATURE, utility_role MATERIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [15] (growth_phase MATURE, utility_role MATERIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -189,7 +189,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [16] (growth_phase MATURE, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [16] (growth_phase MATURE, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase MATURE governs yield and harvest window. Role: Irritant sap, spore cloud, or thorn barrier requiring gloves or bypass.]",
       "contradiction": "Flora friction [16] (growth_phase MATURE, utility_role HAZARD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [16] (growth_phase MATURE, utility_role HAZARD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -201,7 +201,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [17] (growth_phase MATURE, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [17] (growth_phase MATURE, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase MATURE governs yield and harvest window. Role: Environmental indicator tracking soil thaw, sulfur drift, or seepage.]",
       "contradiction": "Flora friction [17] (growth_phase MATURE, utility_role SIGNAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [17] (growth_phase MATURE, utility_role SIGNAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -225,7 +225,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [19] (growth_phase SEEDING, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [19] (growth_phase SEEDING, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SEEDING governs yield and harvest window. Role: Calories/hydration supplement; check spoilage band before packing.]",
       "contradiction": "Flora friction [19] (growth_phase SEEDING, utility_role EDIBLE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [19] (growth_phase SEEDING, utility_role EDIBLE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -237,7 +237,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [20] (growth_phase SEEDING, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [20] (growth_phase SEEDING, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SEEDING governs yield and harvest window. Role: Salve/infusion reagent; requires clean water and bounded dose timing.]",
       "contradiction": "Flora friction [20] (growth_phase SEEDING, utility_role MEDICINAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [20] (growth_phase SEEDING, utility_role MEDICINAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [21] (growth_phase SEEDING, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [21] (growth_phase SEEDING, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SEEDING governs yield and harvest window. Role: Fiber, resin, or bark feedstock supporting field lashings and seals.]",
       "contradiction": "Flora friction [21] (growth_phase SEEDING, utility_role MATERIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [21] (growth_phase SEEDING, utility_role MATERIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [22] (growth_phase SEEDING, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [22] (growth_phase SEEDING, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SEEDING governs yield and harvest window. Role: Irritant sap, spore cloud, or thorn barrier requiring gloves or bypass.]",
       "contradiction": "Flora friction [22] (growth_phase SEEDING, utility_role HAZARD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [22] (growth_phase SEEDING, utility_role HAZARD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [23] (growth_phase SEEDING, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [23] (growth_phase SEEDING, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase SEEDING governs yield and harvest window. Role: Environmental indicator tracking soil thaw, sulfur drift, or seepage.]",
       "contradiction": "Flora friction [23] (growth_phase SEEDING, utility_role SIGNAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [23] (growth_phase SEEDING, utility_role SIGNAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -297,7 +297,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [25] (growth_phase DECAYING, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [25] (growth_phase DECAYING, utility_role EDIBLE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase DECAYING governs yield and harvest window. Role: Calories/hydration supplement; check spoilage band before packing.]",
       "contradiction": "Flora friction [25] (growth_phase DECAYING, utility_role EDIBLE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [25] (growth_phase DECAYING, utility_role EDIBLE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -309,7 +309,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [26] (growth_phase DECAYING, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [26] (growth_phase DECAYING, utility_role MEDICINAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase DECAYING governs yield and harvest window. Role: Salve/infusion reagent; requires clean water and bounded dose timing.]",
       "contradiction": "Flora friction [26] (growth_phase DECAYING, utility_role MEDICINAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [26] (growth_phase DECAYING, utility_role MEDICINAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -321,7 +321,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [27] (growth_phase DECAYING, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [27] (growth_phase DECAYING, utility_role MATERIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase DECAYING governs yield and harvest window. Role: Fiber, resin, or bark feedstock supporting field lashings and seals.]",
       "contradiction": "Flora friction [27] (growth_phase DECAYING, utility_role MATERIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [27] (growth_phase DECAYING, utility_role MATERIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -333,7 +333,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [28] (growth_phase DECAYING, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [28] (growth_phase DECAYING, utility_role HAZARD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase DECAYING governs yield and harvest window. Role: Irritant sap, spore cloud, or thorn barrier requiring gloves or bypass.]",
       "contradiction": "Flora friction [28] (growth_phase DECAYING, utility_role HAZARD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [28] (growth_phase DECAYING, utility_role HAZARD): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -345,7 +345,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Flora entry [29] (growth_phase DECAYING, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Flora entry [29] (growth_phase DECAYING, utility_role SIGNAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 flora: Growth phase DECAYING governs yield and harvest window. Role: Environmental indicator tracking soil thaw, sulfur drift, or seepage.]",
       "contradiction": "Flora friction [29] (growth_phase DECAYING, utility_role SIGNAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Flora pruning note [29] (growth_phase DECAYING, utility_role SIGNAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },

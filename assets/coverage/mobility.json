@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D ON_FOOT over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D ON_FOOT over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Zero fuel draw; stamina and boot tread govern leg pace and rest interval. Terrain: 1.0x baseline cost; clear sightlines and predictable turn-back points.]",
       "contradiction": "LANE-D ON_FOOT over IMPROVED_ROAD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D ON_FOOT over IMPROVED_ROAD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D ON_FOOT over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D ON_FOOT over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Zero fuel draw; stamina and boot tread govern leg pace and rest interval. Terrain: Minor rolling resistance; wind exposure increases fatigue/drift over long legs.]",
       "contradiction": "LANE-D ON_FOOT over OPEN_FIELD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D ON_FOOT over OPEN_FIELD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D ON_FOOT over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D ON_FOOT over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Zero fuel draw; stamina and boot tread govern leg pace and rest interval. Terrain: Elevated shock and tire/boot wear; forces slower cadence and spare-pin check.]",
       "contradiction": "LANE-D ON_FOOT over ROUGH: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D ON_FOOT over ROUGH: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D ON_FOOT over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D ON_FOOT over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Zero fuel draw; stamina and boot tread govern leg pace and rest interval. Terrain: Grade multiplier spikes draw; slip risk triggers mandatory anchor or brake stop.]",
       "contradiction": "LANE-D ON_FOOT over STEEP: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D ON_FOOT over STEEP: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -57,7 +57,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D ON_FOOT over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D ON_FOOT over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Zero fuel draw; stamina and boot tread govern leg pace and rest interval. Terrain: Wetness/drag penalty compounds thermal loss until dry-out checkpoint reached.]",
       "contradiction": "LANE-D ON_FOOT over AQUATIC: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D ON_FOOT over AQUATIC: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -78,7 +78,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D MOUNT_FAUNA over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D MOUNT_FAUNA over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode MOUNT_FAUNA bounds energy, cargo, and recovery profile. Terrain: 1.0x baseline cost; clear sightlines and predictable turn-back points.]",
       "contradiction": "LANE-D MOUNT_FAUNA over IMPROVED_ROAD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D MOUNT_FAUNA over IMPROVED_ROAD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -90,7 +90,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D MOUNT_FAUNA over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D MOUNT_FAUNA over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode MOUNT_FAUNA bounds energy, cargo, and recovery profile. Terrain: Minor rolling resistance; wind exposure increases fatigue/drift over long legs.]",
       "contradiction": "LANE-D MOUNT_FAUNA over OPEN_FIELD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D MOUNT_FAUNA over OPEN_FIELD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -102,7 +102,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D MOUNT_FAUNA over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D MOUNT_FAUNA over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode MOUNT_FAUNA bounds energy, cargo, and recovery profile. Terrain: Elevated shock and tire/boot wear; forces slower cadence and spare-pin check.]",
       "contradiction": "LANE-D MOUNT_FAUNA over ROUGH: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D MOUNT_FAUNA over ROUGH: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -114,7 +114,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D MOUNT_FAUNA over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D MOUNT_FAUNA over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode MOUNT_FAUNA bounds energy, cargo, and recovery profile. Terrain: Grade multiplier spikes draw; slip risk triggers mandatory anchor or brake stop.]",
       "contradiction": "LANE-D MOUNT_FAUNA over STEEP: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D MOUNT_FAUNA over STEEP: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -126,7 +126,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D MOUNT_FAUNA over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D MOUNT_FAUNA over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode MOUNT_FAUNA bounds energy, cargo, and recovery profile. Terrain: Wetness/drag penalty compounds thermal loss until dry-out checkpoint reached.]",
       "contradiction": "LANE-D MOUNT_FAUNA over AQUATIC: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D MOUNT_FAUNA over AQUATIC: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -147,7 +147,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D WHEELED over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D WHEELED over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Strong payload efficiency on firm grade; axle clearance limits boulder crossings. Terrain: 1.0x baseline cost; clear sightlines and predictable turn-back points.]",
       "contradiction": "LANE-D WHEELED over IMPROVED_ROAD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D WHEELED over IMPROVED_ROAD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -159,7 +159,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D WHEELED over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D WHEELED over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Strong payload efficiency on firm grade; axle clearance limits boulder crossings. Terrain: Minor rolling resistance; wind exposure increases fatigue/drift over long legs.]",
       "contradiction": "LANE-D WHEELED over OPEN_FIELD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D WHEELED over OPEN_FIELD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -171,7 +171,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D WHEELED over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D WHEELED over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Strong payload efficiency on firm grade; axle clearance limits boulder crossings. Terrain: Elevated shock and tire/boot wear; forces slower cadence and spare-pin check.]",
       "contradiction": "LANE-D WHEELED over ROUGH: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D WHEELED over ROUGH: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -183,7 +183,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D WHEELED over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D WHEELED over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Strong payload efficiency on firm grade; axle clearance limits boulder crossings. Terrain: Grade multiplier spikes draw; slip risk triggers mandatory anchor or brake stop.]",
       "contradiction": "LANE-D WHEELED over STEEP: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D WHEELED over STEEP: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -195,7 +195,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D WHEELED over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D WHEELED over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Strong payload efficiency on firm grade; axle clearance limits boulder crossings. Terrain: Wetness/drag penalty compounds thermal loss until dry-out checkpoint reached.]",
       "contradiction": "LANE-D WHEELED over AQUATIC: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D WHEELED over AQUATIC: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -216,7 +216,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D TRACKED over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D TRACKED over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode TRACKED bounds energy, cargo, and recovery profile. Terrain: 1.0x baseline cost; clear sightlines and predictable turn-back points.]",
       "contradiction": "LANE-D TRACKED over IMPROVED_ROAD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D TRACKED over IMPROVED_ROAD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -228,7 +228,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D TRACKED over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D TRACKED over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode TRACKED bounds energy, cargo, and recovery profile. Terrain: Minor rolling resistance; wind exposure increases fatigue/drift over long legs.]",
       "contradiction": "LANE-D TRACKED over OPEN_FIELD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D TRACKED over OPEN_FIELD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -240,7 +240,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D TRACKED over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D TRACKED over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode TRACKED bounds energy, cargo, and recovery profile. Terrain: Elevated shock and tire/boot wear; forces slower cadence and spare-pin check.]",
       "contradiction": "LANE-D TRACKED over ROUGH: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D TRACKED over ROUGH: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -252,7 +252,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D TRACKED over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D TRACKED over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode TRACKED bounds energy, cargo, and recovery profile. Terrain: Grade multiplier spikes draw; slip risk triggers mandatory anchor or brake stop.]",
       "contradiction": "LANE-D TRACKED over STEEP: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D TRACKED over STEEP: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -264,7 +264,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D TRACKED over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D TRACKED over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode TRACKED bounds energy, cargo, and recovery profile. Terrain: Wetness/drag penalty compounds thermal loss until dry-out checkpoint reached.]",
       "contradiction": "LANE-D TRACKED over AQUATIC: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D TRACKED over AQUATIC: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -285,7 +285,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D GLIDE over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D GLIDE over IMPROVED_ROAD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode GLIDE bounds energy, cargo, and recovery profile. Terrain: 1.0x baseline cost; clear sightlines and predictable turn-back points.]",
       "contradiction": "LANE-D GLIDE over IMPROVED_ROAD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D GLIDE over IMPROVED_ROAD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -297,7 +297,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D GLIDE over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D GLIDE over OPEN_FIELD: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode GLIDE bounds energy, cargo, and recovery profile. Terrain: Minor rolling resistance; wind exposure increases fatigue/drift over long legs.]",
       "contradiction": "LANE-D GLIDE over OPEN_FIELD: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D GLIDE over OPEN_FIELD: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -309,7 +309,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D GLIDE over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D GLIDE over ROUGH: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode GLIDE bounds energy, cargo, and recovery profile. Terrain: Elevated shock and tire/boot wear; forces slower cadence and spare-pin check.]",
       "contradiction": "LANE-D GLIDE over ROUGH: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D GLIDE over ROUGH: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -321,7 +321,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D GLIDE over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D GLIDE over STEEP: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode GLIDE bounds energy, cargo, and recovery profile. Terrain: Grade multiplier spikes draw; slip risk triggers mandatory anchor or brake stop.]",
       "contradiction": "LANE-D GLIDE over STEEP: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D GLIDE over STEEP: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },
@@ -333,7 +333,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-D GLIDE over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance.",
+      "offscreen_goal": "LANE-D GLIDE over AQUATIC: complete autonomous transit leg while conserving stamina, charge, or mount endurance. [GAP-SUBN-12 transit: Mode GLIDE bounds energy, cargo, and recovery profile. Terrain: Wetness/drag penalty compounds thermal loss until dry-out checkpoint reached.]",
       "contradiction": "LANE-D GLIDE over AQUATIC: speed gain on preferred vector conflicts with traction loss, thermal load, or surface noise penalty.",
       "memory_pruning": "LANE-D GLIDE over AQUATIC: retain slip-threshold, ford-depth, and route-wear markers; prune routine clear-surface telemetry ticks."
     },

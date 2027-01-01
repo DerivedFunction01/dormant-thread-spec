@@ -1430,6 +1430,59 @@ Defines non-downgradable rejection criteria for independent verifier review of s
 | `CRT-VR-01` | Site identity & silhouette | Generic interchangeable ruin/camp prose without biome tie | Distinct sensory landmark plus ecological/historical anchor |
 | `CRT-VR-02` | Systemic affordance | Decorative lore with zero playable interaction or risk/reward | At least one concrete mechanic, hazard, or resource hook |
 | `CRT-VR-03` | Internal continuity | Contradicts `LANE-I` site taxonomy or ecosystem dependencies | Verified cross-reference to parent region and resource cycle |
+## Headless Sightline and Landmark Affordance Contract (GAP-BOTW-05)
+
+Status: implemented_unverified (extra_builder_1 producer landing; awaiting independent verifier closure).
+Scope: Establishes a headless, text-only sightline and landmark affordance contract across zones and vertical slices inside `LANE-I` (zero runtime LLM dependency, zero visual/3D/audio asset contracts, complements `CRT-VR-01..03`).
+
+### 1. Three-Tier Landmark Hierarchy (Headless Text Representation)
+
+Every navigable zone exposes landmarks across three deterministic range bands so players orient without maps, coordinates, or active RF beacons:
+
+| Range Band | Cardinality per Zone | Role in Pure-Text Navigation | Required Text Anchor |
+| --- | --- | --- | --- |
+| `HORIZON_SPINE` | 1 primary + max 1 secondary | Macro destination pull across zones (equivalent to visible towers/peaks) | Bearing word + vertical silhouette + persistent atmospheric/light cue |
+| `MIDFIELD_WAYMARK` | 2 to 4 per traversal edge | Confirms progress and offers optional detour forks | Elevation/surface cue + condition delta (intact, collapsed, flooded, marked) |
+| `LOCAL_AFFORDANCE` | 1 to 3 per active node | Signals concrete interactive hook (shelter, climb, cache, hazard bypass) | Physical material + tool/verb readiness + one risk/reward hint |
+
+### 2. Visibility Degradation and Occlusion Matrix
+
+Headless sightlines compute deterministically from zone geometry flags and weather/time states rather than freeform prose:
+
+| Condition State | `HORIZON_SPINE` | `MIDFIELD_WAYMARK` | `LOCAL_AFFORDANCE` | Fallback Non-Visual Cue |
+| --- | --- | --- | --- | --- |
+| `CLEAR_DAY` | Full bearing + silhouette | Full cue + condition | Full detail | Optional acoustic/wind bearing |
+| `DUSK_OR_MIST` | Silhouette only; bearing softens | Visible when adjacent | Full detail | Stacked slate cairns, wind-funnel roar, sulfur/smoke plume |
+| `NIGHT_NO_LIGHT` | Suppressed unless emitting light/smoke | Adjacent-node only | Tactile / short-reach only | Cold-chisel notch marks, slope gradient, underfoot substrate |
+| `STORM_OCCLUDED` | Suppressed | Suppressed | Immediate node only | Shelter draft, magnetic/compass deflection, hard-cover sound shadow |
+
+### 3. Affordance Pairing Rule (Zero Decorative Landmarks)
+
+No landmark may appear in a zone header or traversal prose purely as scenery. Every declared landmark binds at least one deterministic affordance token:
+
+- `ROUTE_PULL`: Advances main or regional loop bearing (`next_node_id`).
+- `SHELTER_ANCHOR`: Exposes thermal/storm protection or safe rest window.
+- `HAZARD_TELL`: Pre-announces ambush, sinkhole, seep, or structural collapse (`LANE-J` / `LANE-G` tie-in).
+- `CACHE_HOOK`: Marks inspectable salvage, cairn notch, or buried stratigraphy layer (`RUIN-01..09`, `CAMP-01..07`).
+- `SOCIAL_MARKER`: Act 2+ only; signals patrol sightline, checkpoint bar, or guild boundary stone.
+
+### 4. Vertical Slice Sightline Binding (`slice_01` to `slice_06`)
+
+| Slice | Horizon Spine Anchor | Primary Occlusion Test | Affordance Check |
+| --- | --- | --- | --- |
+| `slice_01` | Severed perimeter relay / basin rim | `CLEAR_DAY` -> `DUSK_OR_MIST` | At least 1 `ROUTE_PULL` + 1 `CACHE_HOOK` readable without compass UI |
+| `slice_02` | Basalt cliff notch / gorge exit | `NIGHT_NO_LIGHT` | Tactile slate-cairn fallback prevents dead-end disorientation |
+| `slice_03` | Greenhouse glass ridge (`RUIN-09` approach) | `DUSK_OR_MIST` | Smoke/vent plume bridges missing optical line |
+| `slice_04` | Settlement boundary tower (`Act 2+`) | `CLEAR_DAY` | `SOCIAL_MARKER` warns before restricted-zone trespass |
+| `slice_05` | Emergency shelter chimney / windbreak | `STORM_OCCLUDED` | Sound-shadow + draft cue keeps zero-battery recovery navigable |
+| `slice_06` | Guild city spire & aqueduct arch | `CLEAR_DAY` / `DUSK_OR_MIST` | Distinguishes public road (`ROUTE_PULL`) from restricted gate (`SOCIAL_MARKER`) |
+
+### 5. Deterministic Validation Invariants (SLA-01..04)
+
+- `SLA-01` (Triangle of Reference): Every navigable zone outside enclosed interiors must declare at least 1 `HORIZON_SPINE` and 2 `MIDFIELD_WAYMARK` entries reachable under `CLEAR_DAY`.
+- `SLA-02` (Degradation Continuity): Whenever `STORM_OCCLUDED` or `NIGHT_NO_LIGHT` suppresses optical sightlines, the node must emit at least 1 non-visual fallback cue (tactile notch, wind/draft, acoustic roar, or slope).
+- `SLA-03` (No Empty Scenery): Every named landmark must carry at least 1 affordance token from Section 3 (`ROUTE_PULL`, `SHELTER_ANCHOR`, `HAZARD_TELL`, `CACHE_HOOK`, or `SOCIAL_MARKER`).
+- `SLA-04` (Pure-Text Headless Parity): Sightline resolution executes strictly from zone flags, occlusion enums, and node adjacency with zero runtime LLM calls and zero mandatory graphical/audio assets.
 
 ## Section 40: Canonical Elapsed-History Timeline and Era Table (GAP-FRIR-01)
 Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).

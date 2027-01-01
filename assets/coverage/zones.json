@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "BENIGN/BARREN zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Unobstructed horizon bearings; ridge silhouettes and relay masts anchor navigation without sensor drift. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.]",
+      "offscreen_goal": "BENIGN/BARREN zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Unobstructed horizon bearings; ridge silhouettes and relay masts anchor navigation without sensor drift. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.] [GAP-SUBN-12 zone: Baseline transit corridor; low sensor clutter and predictable egress. Yield: Pass-through only; zero local resupply, carry full return reserve.]",
       "contradiction": "BENIGN/BARREN friction: calm conditions mask gradual battery or calibration drift until tally; empty cache markers contradict outdated expedition manifests.",
       "memory_pruning": "BENIGN/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "BENIGN/SPARSE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Unobstructed horizon bearings; ridge silhouettes and relay masts anchor navigation without sensor drift. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.]",
+      "offscreen_goal": "BENIGN/SPARSE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Unobstructed horizon bearings; ridge silhouettes and relay masts anchor navigation without sensor drift. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.] [GAP-SUBN-12 zone: Baseline transit corridor; low sensor clutter and predictable egress. Yield: Opportunistic top-up only; insufficient yield to anchor sustained camp.]",
       "contradiction": "BENIGN/SPARSE friction: calm conditions mask gradual battery or calibration drift until tally; intermittent respawn lags behind consecutive extraction passes.",
       "memory_pruning": "BENIGN/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "BENIGN/MODERATE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Unobstructed horizon bearings; ridge silhouettes and relay masts anchor navigation without sensor drift. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.]",
+      "offscreen_goal": "BENIGN/MODERATE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Unobstructed horizon bearings; ridge silhouettes and relay masts anchor navigation without sensor drift. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.] [GAP-SUBN-12 zone: Baseline transit corridor; low sensor clutter and predictable egress. Yield: Supports planned harvest sortie with standard pack/cart capacity.]",
       "contradiction": "BENIGN/MODERATE friction: calm conditions mask gradual battery or calibration drift until tally; shared harvest logs disagree on remaining sustainable extraction margin.",
       "memory_pruning": "BENIGN/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "BENIGN/DENSE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Unobstructed horizon bearings; ridge silhouettes and relay masts anchor navigation without sensor drift. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.]",
+      "offscreen_goal": "BENIGN/DENSE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Unobstructed horizon bearings; ridge silhouettes and relay masts anchor navigation without sensor drift. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.] [GAP-SUBN-12 zone: Baseline transit corridor; low sensor clutter and predictable egress. Yield: High-value cache target; justifies staged relay, guard check, and return haul.]",
       "contradiction": "BENIGN/DENSE friction: calm conditions mask gradual battery or calibration drift until tally; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
       "memory_pruning": "BENIGN/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
@@ -66,7 +66,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "WEATHER/BARREN zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Intermittent dust/steam occlusion; low-contrast cairns and acoustic windward chimes mark safe lane edges. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.]",
+      "offscreen_goal": "WEATHER/BARREN zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Intermittent dust/steam occlusion; low-contrast cairns and acoustic windward chimes mark safe lane edges. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.] [GAP-SUBN-12 zone: Hazard profile WEATHER sets exposure budget and abort check. Yield: Pass-through only; zero local resupply, carry full return reserve.]",
       "contradiction": "WEATHER/BARREN friction: storm-band transition timing diverges from shelter-seal schedule; empty cache markers contradict outdated expedition manifests.",
       "memory_pruning": "WEATHER/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
@@ -78,7 +78,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "WEATHER/SPARSE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Intermittent dust/steam occlusion; low-contrast cairns and acoustic windward chimes mark safe lane edges. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.]",
+      "offscreen_goal": "WEATHER/SPARSE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Intermittent dust/steam occlusion; low-contrast cairns and acoustic windward chimes mark safe lane edges. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.] [GAP-SUBN-12 zone: Hazard profile WEATHER sets exposure budget and abort check. Yield: Opportunistic top-up only; insufficient yield to anchor sustained camp.]",
       "contradiction": "WEATHER/SPARSE friction: storm-band transition timing diverges from shelter-seal schedule; intermittent respawn lags behind consecutive extraction passes.",
       "memory_pruning": "WEATHER/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
@@ -90,7 +90,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "WEATHER/MODERATE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Intermittent dust/steam occlusion; low-contrast cairns and acoustic windward chimes mark safe lane edges. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.]",
+      "offscreen_goal": "WEATHER/MODERATE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Intermittent dust/steam occlusion; low-contrast cairns and acoustic windward chimes mark safe lane edges. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.] [GAP-SUBN-12 zone: Hazard profile WEATHER sets exposure budget and abort check. Yield: Supports planned harvest sortie with standard pack/cart capacity.]",
       "contradiction": "WEATHER/MODERATE friction: storm-band transition timing diverges from shelter-seal schedule; shared harvest logs disagree on remaining sustainable extraction margin.",
       "memory_pruning": "WEATHER/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
@@ -102,7 +102,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "WEATHER/DENSE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Intermittent dust/steam occlusion; low-contrast cairns and acoustic windward chimes mark safe lane edges. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.]",
+      "offscreen_goal": "WEATHER/DENSE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Intermittent dust/steam occlusion; low-contrast cairns and acoustic windward chimes mark safe lane edges. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.] [GAP-SUBN-12 zone: Hazard profile WEATHER sets exposure budget and abort check. Yield: High-value cache target; justifies staged relay, guard check, and return haul.]",
       "contradiction": "WEATHER/DENSE friction: storm-band transition timing diverges from shelter-seal schedule; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
       "memory_pruning": "WEATHER/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
@@ -123,7 +123,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "FAUNA/BARREN zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under FAUNA conditions. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.]",
+      "offscreen_goal": "FAUNA/BARREN zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under FAUNA conditions. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.] [GAP-SUBN-12 zone: Hazard profile FAUNA sets exposure budget and abort check. Yield: Pass-through only; zero local resupply, carry full return reserve.]",
       "contradiction": "FAUNA/BARREN friction: seismic or optical triggers conflict with quiet-passage field logs; empty cache markers contradict outdated expedition manifests.",
       "memory_pruning": "FAUNA/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
@@ -135,7 +135,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "FAUNA/SPARSE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under FAUNA conditions. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.]",
+      "offscreen_goal": "FAUNA/SPARSE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under FAUNA conditions. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.] [GAP-SUBN-12 zone: Hazard profile FAUNA sets exposure budget and abort check. Yield: Opportunistic top-up only; insufficient yield to anchor sustained camp.]",
       "contradiction": "FAUNA/SPARSE friction: seismic or optical triggers conflict with quiet-passage field logs; intermittent respawn lags behind consecutive extraction passes.",
       "memory_pruning": "FAUNA/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
@@ -147,7 +147,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "FAUNA/MODERATE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under FAUNA conditions. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.]",
+      "offscreen_goal": "FAUNA/MODERATE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under FAUNA conditions. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.] [GAP-SUBN-12 zone: Hazard profile FAUNA sets exposure budget and abort check. Yield: Supports planned harvest sortie with standard pack/cart capacity.]",
       "contradiction": "FAUNA/MODERATE friction: seismic or optical triggers conflict with quiet-passage field logs; shared harvest logs disagree on remaining sustainable extraction margin.",
       "memory_pruning": "FAUNA/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
@@ -159,7 +159,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "FAUNA/DENSE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under FAUNA conditions. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.]",
+      "offscreen_goal": "FAUNA/DENSE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under FAUNA conditions. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.] [GAP-SUBN-12 zone: Hazard profile FAUNA sets exposure budget and abort check. Yield: High-value cache target; justifies staged relay, guard check, and return haul.]",
       "contradiction": "FAUNA/DENSE friction: seismic or optical triggers conflict with quiet-passage field logs; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
       "memory_pruning": "FAUNA/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
@@ -180,7 +180,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ENVIRONMENTAL/BARREN zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under ENVIRONMENTAL conditions. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.]",
+      "offscreen_goal": "ENVIRONMENTAL/BARREN zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under ENVIRONMENTAL conditions. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.] [GAP-SUBN-12 zone: Hazard profile ENVIRONMENTAL sets exposure budget and abort check. Yield: Pass-through only; zero local resupply, carry full return reserve.]",
       "contradiction": "ENVIRONMENTAL/BARREN friction: ambient drift multipliers exceed open-loop dead-reckoning priors; empty cache markers contradict outdated expedition manifests.",
       "memory_pruning": "ENVIRONMENTAL/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
@@ -192,7 +192,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ENVIRONMENTAL/SPARSE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under ENVIRONMENTAL conditions. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.]",
+      "offscreen_goal": "ENVIRONMENTAL/SPARSE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under ENVIRONMENTAL conditions. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.] [GAP-SUBN-12 zone: Hazard profile ENVIRONMENTAL sets exposure budget and abort check. Yield: Opportunistic top-up only; insufficient yield to anchor sustained camp.]",
       "contradiction": "ENVIRONMENTAL/SPARSE friction: ambient drift multipliers exceed open-loop dead-reckoning priors; intermittent respawn lags behind consecutive extraction passes.",
       "memory_pruning": "ENVIRONMENTAL/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
@@ -204,7 +204,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ENVIRONMENTAL/MODERATE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under ENVIRONMENTAL conditions. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.]",
+      "offscreen_goal": "ENVIRONMENTAL/MODERATE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under ENVIRONMENTAL conditions. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.] [GAP-SUBN-12 zone: Hazard profile ENVIRONMENTAL sets exposure budget and abort check. Yield: Supports planned harvest sortie with standard pack/cart capacity.]",
       "contradiction": "ENVIRONMENTAL/MODERATE friction: ambient drift multipliers exceed open-loop dead-reckoning priors; shared harvest logs disagree on remaining sustainable extraction margin.",
       "memory_pruning": "ENVIRONMENTAL/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
@@ -216,7 +216,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "ENVIRONMENTAL/DENSE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under ENVIRONMENTAL conditions. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.]",
+      "offscreen_goal": "ENVIRONMENTAL/DENSE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under ENVIRONMENTAL conditions. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.] [GAP-SUBN-12 zone: Hazard profile ENVIRONMENTAL sets exposure budget and abort check. Yield: High-value cache target; justifies staged relay, guard check, and return haul.]",
       "contradiction": "ENVIRONMENTAL/DENSE friction: ambient drift multipliers exceed open-loop dead-reckoning priors; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
       "memory_pruning": "ENVIRONMENTAL/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
@@ -237,7 +237,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPOUND/BARREN zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under COMPOUND conditions. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.]",
+      "offscreen_goal": "COMPOUND/BARREN zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; minimum salvage yield; rely on carried spares and strict Wh rationing. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under COMPOUND conditions. Affordance: Landmark affords shelter/orientation only; zero surface cache cue.] [GAP-SUBN-12 zone: Hazard profile COMPOUND sets exposure budget and abort check. Yield: Pass-through only; zero local resupply, carry full return reserve.]",
       "contradiction": "COMPOUND/BARREN friction: compound fault logs disagree on which hazard crossed threshold first; empty cache markers contradict outdated expedition manifests.",
       "memory_pruning": "COMPOUND/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPOUND/SPARSE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under COMPOUND conditions. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.]",
+      "offscreen_goal": "COMPOUND/SPARSE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; low-rate recovery supporting brief transit halts without surplus stockpiles. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under COMPOUND conditions. Affordance: Occasional cairn or half-buried marker signals single-halt salvage.] [GAP-SUBN-12 zone: Hazard profile COMPOUND sets exposure budget and abort check. Yield: Opportunistic top-up only; insufficient yield to anchor sustained camp.]",
       "contradiction": "COMPOUND/SPARSE friction: compound fault logs disagree on which hazard crossed threshold first; intermittent respawn lags behind consecutive extraction passes.",
       "memory_pruning": "COMPOUND/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPOUND/MODERATE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under COMPOUND conditions. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.]",
+      "offscreen_goal": "COMPOUND/MODERATE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; balanced salvage and raw reagents funding routine repairs and FOB upkeep. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under COMPOUND conditions. Affordance: Clustered tally pegs and worn drag-trails signal repeatable depot access.] [GAP-SUBN-12 zone: Hazard profile COMPOUND sets exposure budget and abort check. Yield: Supports planned harvest sortie with standard pack/cart capacity.]",
       "contradiction": "COMPOUND/MODERATE friction: compound fault logs disagree on which hazard crossed threshold first; shared harvest logs disagree on remaining sustainable extraction margin.",
       "memory_pruning": "COMPOUND/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "COMPOUND/DENSE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under COMPOUND conditions. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.]",
+      "offscreen_goal": "COMPOUND/DENSE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; high-yield basin or vein anchoring regional trade and capital build budgets. [GAP-BOTW-05 headless sightline: Text-only sightline anchors rely on fixed structural bearings under COMPOUND conditions. Affordance: Converging cart ruts, beacon stacks, and painted lintels signal hub-grade supply.] [GAP-SUBN-12 zone: Hazard profile COMPOUND sets exposure budget and abort check. Yield: High-value cache target; justifies staged relay, guard check, and return haul.]",
       "contradiction": "COMPOUND/DENSE friction: compound fault logs disagree on which hazard crossed threshold first; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
       "memory_pruning": "COMPOUND/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },

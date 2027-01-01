@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C SURVEY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C SURVEY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Verify route markers, record soil/hazard readings, and return intact map notes. Priority: Hard deadline; preempts optional errands and escalates stall on first miss.]",
       "contradiction": "LANE-C SURVEY [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C SURVEY [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C SURVEY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C SURVEY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Verify route markers, record soil/hazard readings, and return intact map notes. Priority: Preempts backlog chores; reassign idle crew if window drops under 50%.]",
       "contradiction": "LANE-C SURVEY [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C SURVEY [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C SURVEY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C SURVEY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Verify route markers, record soil/hazard readings, and return intact map notes. Priority: Yields immediately to weather, wear, or urgent call; log deferred state cleanly.]",
       "contradiction": "LANE-C SURVEY [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C SURVEY [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C SURVEY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C SURVEY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Verify route markers, record soil/hazard readings, and return intact map notes. Priority: Dormant branch armed on trigger; activates pre-staged kit without re-planning.]",
       "contradiction": "LANE-C SURVEY [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C SURVEY [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -66,7 +66,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C RECOVERY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C RECOVERY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Extract target cache or stalled rig without exceeding team load or exposure cap. Priority: Hard deadline; preempts optional errands and escalates stall on first miss.]",
       "contradiction": "LANE-C RECOVERY [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C RECOVERY [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -78,7 +78,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C RECOVERY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C RECOVERY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Extract target cache or stalled rig without exceeding team load or exposure cap. Priority: Preempts backlog chores; reassign idle crew if window drops under 50%.]",
       "contradiction": "LANE-C RECOVERY [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C RECOVERY [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -90,7 +90,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C RECOVERY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C RECOVERY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Extract target cache or stalled rig without exceeding team load or exposure cap. Priority: Yields immediately to weather, wear, or urgent call; log deferred state cleanly.]",
       "contradiction": "LANE-C RECOVERY [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C RECOVERY [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -102,7 +102,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C RECOVERY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C RECOVERY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Extract target cache or stalled rig without exceeding team load or exposure cap. Priority: Dormant branch armed on trigger; activates pre-staged kit without re-planning.]",
       "contradiction": "LANE-C RECOVERY [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C RECOVERY [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -123,7 +123,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C ISRU_BUILD [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C ISRU_BUILD [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective ISRU_BUILD defines completion proof and handoff log. Priority: Hard deadline; preempts optional errands and escalates stall on first miss.]",
       "contradiction": "LANE-C ISRU_BUILD [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C ISRU_BUILD [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -135,7 +135,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C ISRU_BUILD [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C ISRU_BUILD [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective ISRU_BUILD defines completion proof and handoff log. Priority: Preempts backlog chores; reassign idle crew if window drops under 50%.]",
       "contradiction": "LANE-C ISRU_BUILD [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C ISRU_BUILD [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -147,7 +147,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C ISRU_BUILD [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C ISRU_BUILD [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective ISRU_BUILD defines completion proof and handoff log. Priority: Yields immediately to weather, wear, or urgent call; log deferred state cleanly.]",
       "contradiction": "LANE-C ISRU_BUILD [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C ISRU_BUILD [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -159,7 +159,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C ISRU_BUILD [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C ISRU_BUILD [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective ISRU_BUILD defines completion proof and handoff log. Priority: Dormant branch armed on trigger; activates pre-staged kit without re-planning.]",
       "contradiction": "LANE-C ISRU_BUILD [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C ISRU_BUILD [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -180,7 +180,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C RESCUE [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C RESCUE [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective RESCUE defines completion proof and handoff log. Priority: Hard deadline; preempts optional errands and escalates stall on first miss.]",
       "contradiction": "LANE-C RESCUE [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C RESCUE [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -192,7 +192,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C RESCUE [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C RESCUE [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective RESCUE defines completion proof and handoff log. Priority: Preempts backlog chores; reassign idle crew if window drops under 50%.]",
       "contradiction": "LANE-C RESCUE [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C RESCUE [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -204,7 +204,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C RESCUE [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C RESCUE [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective RESCUE defines completion proof and handoff log. Priority: Yields immediately to weather, wear, or urgent call; log deferred state cleanly.]",
       "contradiction": "LANE-C RESCUE [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C RESCUE [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -216,7 +216,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C RESCUE [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C RESCUE [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective RESCUE defines completion proof and handoff log. Priority: Dormant branch armed on trigger; activates pre-staged kit without re-planning.]",
       "contradiction": "LANE-C RESCUE [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C RESCUE [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -237,7 +237,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C DIPLOMACY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C DIPLOMACY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective DIPLOMACY defines completion proof and handoff log. Priority: Hard deadline; preempts optional errands and escalates stall on first miss.]",
       "contradiction": "LANE-C DIPLOMACY [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C DIPLOMACY [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C DIPLOMACY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C DIPLOMACY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective DIPLOMACY defines completion proof and handoff log. Priority: Preempts backlog chores; reassign idle crew if window drops under 50%.]",
       "contradiction": "LANE-C DIPLOMACY [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C DIPLOMACY [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C DIPLOMACY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C DIPLOMACY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective DIPLOMACY defines completion proof and handoff log. Priority: Yields immediately to weather, wear, or urgent call; log deferred state cleanly.]",
       "contradiction": "LANE-C DIPLOMACY [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C DIPLOMACY [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 1,
-      "offscreen_goal": "LANE-C DIPLOMACY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "offscreen_goal": "LANE-C DIPLOMACY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget. [GAP-SUBN-11 mission: Objective DIPLOMACY defines completion proof and handoff log. Priority: Dormant branch armed on trigger; activates pre-staged kit without re-planning.]",
       "contradiction": "LANE-C DIPLOMACY [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
       "memory_pruning": "LANE-C DIPLOMACY [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },

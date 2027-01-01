@@ -13,19 +13,26 @@ fields.
 Governed operative surfaces: the enum-typed fields of ledger/defects.jsonl
 rows (state, status, integration_state, finding_class, track_type, type,
 cadence, and the other enum keys named in ENUM_KEY_RE), loop/config.json,
-assets/**/*.json, and an optional payload JSON (e.g.
-dormant-thread-core-payload.json), whose rule text is operative.
+assets/**/*.json, bindings/**/*.json (the harness binding surfaces, whose
+bootstrap prompts and rule text are operative dispatch text), and an
+optional payload JSON (e.g. dormant-thread-core-payload.json), whose rule
+text is operative.
 
 Scope distinctions, stated on this checker's face:
 
 - The sole legitimate owner-wait in this programme is a schedule pause, and
-  schedule pauses stand under the owner's approval class. The founding-gate
-  pause direction, PAUSED_AWAITING_FOUNDING_GATE, names the schedules' pause
-  awaiting the founding gate: it is a schedule pause, not a manufactured
-  wait, and it is never a conviction, on any surface. Schedule status
-  itself is not repo content (its single home is the harness's own task
-  surface), so no schedule-status value stands in the binding config or
-  on any other repo surface.
+  schedule pauses stand under the owner's approval class. Schedule status
+  itself is not repo content (ADR-015: its single home is the harness's own
+  task surface); a schedule standing paused on that surface is the owner's
+  to lift, and no repo surface carries its status. The founding-gate token,
+  PAUSED_AWAITING_FOUNDING_GATE, is not a schedule status in this sense.
+  The founding gate is struck (ADR-019) and the token's referent is
+  retired, so the token keeps a vocabulary place only: standing alone as a
+  whole string value it is a state value, not an instruction, and is not a
+  conviction in that form. Embedded in operative instruction text (a
+  bootstrap prompt, a rule string, a payload direction) it is a living
+  pause order keyed to a gate that no longer binds, and it is convicted
+  like any other manufactured wait.
 - Evidence prose is not an operative state. A directive quoted inside a
   ledger row's prose fields (title, summary, evidence, source) stands as
   evidence about a state, not as the state itself, so prose fields are
@@ -70,10 +77,11 @@ ENUM_KEY_RE = re.compile(
 
 BARE_ENUM_PAUSE_RE = re.compile(r"\b(PAUSED|HOLD|FROZEN|WAITING)\b")
 
-# The founding-gate pause direction names the schedules' pause awaiting the
-# founding gate. A schedule pause stands under the owner's approval class,
-# the sole legitimate owner-wait in this programme, so this token is never a
-# conviction. See the scope statement in the module docstring.
+# The founding-gate token (ADR-019: the gate is struck, the referent
+# retired). The token is exempt only when it stands alone as a whole string
+# value, a state value rather than an instruction; embedded in operative
+# instruction text it is a pause order on a struck gate and is convicted.
+# See the scope statement in the module docstring.
 SCHEDULE_PAUSE_TOKENS = {"PAUSED_AWAITING_FOUNDING_GATE"}
 
 
@@ -116,11 +124,12 @@ def _scan_value(
             _scan_value(item, rel_path, findings, child_path, last_key, parent_axis_id)
     elif isinstance(obj, str):
         # 1. Manufactured pause / awaiting-owner tokens anywhere in the
-        # string values of an operative surface, except the schedule-pause
-        # token, which names the owner's own pause class.
+        # string values of an operative surface, except the founding-gate
+        # token standing alone as a whole string value (a state value,
+        # not an instruction).
         for m in MANUFACTURED_PAUSE_TOKEN_RE.finditer(obj):
             token = m.group(1)
-            if token in SCHEDULE_PAUSE_TOKENS:
+            if token in SCHEDULE_PAUSE_TOKENS and obj.strip() == token:
                 continue
             _append_finding(
                 findings, rel_path, key_path, token,
@@ -192,7 +201,16 @@ def scan_registers(root: Path, payload_paths: list[Path] | None = None) -> list[
             data = json.loads(json_path.read_text(encoding="utf-8"))
             _scan_value(data, rel, findings)
 
-    # 4. Optional payload JSON(s): operative rule text.
+    # 4. bindings/**/*.json: the harness binding surfaces, whose bootstrap
+    # prompts and rule text are operative dispatch text.
+    bindings_dir = root / "bindings"
+    if bindings_dir.exists():
+        for json_path in sorted(bindings_dir.rglob("*.json")):
+            rel = json_path.relative_to(root).as_posix()
+            data = json.loads(json_path.read_text(encoding="utf-8"))
+            _scan_value(data, rel, findings)
+
+    # 5. Optional payload JSON(s): operative rule text.
     for p in payload_paths or []:
         if p.exists():
             data = json.loads(p.read_text(encoding="utf-8"))

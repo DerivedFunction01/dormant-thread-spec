@@ -18,4 +18,4 @@ This repo is the local home of the dormant loop: its contracts, canonical data, 
 - `tools/`: the gate runner at `tools/gate/check.py`, the repo graph generator, and the tools manifest declaring every tool and generator and its status.
 - `graph/`: the repo graph (generated) and the storyline graph validator. The storyline graph itself is seeded at conversion from the predecessor corpus.
 - `tests/`: the gate tests and the planted fixtures the founding gate's rehearsal names.
-- `docs/lanes/`, `exports/`, and `archive/` stand as declared empty homes; each directory's `OWNERSHIP.md` states what lands there, from what source, and under which contract.
+- `docs/lanes/`, `exports/`, and `archive/` stand as declared homes; each directory's `OWNERSHIP.md` states what lands there, from what source, and under which contract.

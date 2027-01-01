@@ -61,10 +61,11 @@ class TestNoPauseEnums(unittest.TestCase):
             self.assertIn("AWAITING_OWNER", tokens)
 
     def test_founding_gate_schedule_pause_is_not_a_conviction(self) -> None:
-        # The founding-gate pause direction is a schedule pause, standing
-        # under the owner's approval class: quoted in a ticket's prose it is
-        # evidence, and as the schedules' pause state it is the owner's own
-        # class. Neither form is a manufactured wait.
+        # The founding-gate token standing alone as a state value is
+        # vocabulary, not an instruction (ADR-019: the gate is struck and
+        # the referent retired): quoted in a ticket's prose it is evidence,
+        # and as a whole string value in a config it is a state value.
+        # Neither form is an operative pause order.
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "ledger").mkdir()
@@ -85,6 +86,31 @@ class TestNoPauseEnums(unittest.TestCase):
             self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
             out = json.loads(proc.stdout)
             self.assertEqual(out["findings_count"], 0)
+
+    def test_founding_gate_pause_order_in_bindings_prompt_fails(self) -> None:
+        # A bootstrap prompt that orders a pause on the founding gate is a
+        # living pause order on a struck gate (ADR-019), not a state value:
+        # the bindings surfaces are governed operative surfaces, and the
+        # token's exemption covers only the token standing alone as a
+        # whole string value.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cfg = root / "bindings" / "gemini"
+            cfg.mkdir(parents=True)
+            (cfg / "schedule-config.json").write_text(
+                json.dumps({"schedules": [{"bootstrap_prompt": "read the task, stay PAUSED_AWAITING_FOUNDING_GATE while any founding gate item remains open, then work"}]}),
+                encoding="utf-8",
+            )
+            proc = self._run(root)
+            self.assertEqual(proc.returncode, 1, proc.stdout + proc.stderr)
+            out = json.loads(proc.stdout)
+            self.assertIn("PAUSED_AWAITING_FOUNDING_GATE", {f["token"] for f in out["findings"]})
+            (cfg / "schedule-config.json").write_text(
+                json.dumps({"schedules": [{"state": "PAUSED_AWAITING_FOUNDING_GATE"}]}),
+                encoding="utf-8",
+            )
+            proc = self._run(root)
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
 
     def test_injected_hold_and_waiting_gate_in_loop_config_fails(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

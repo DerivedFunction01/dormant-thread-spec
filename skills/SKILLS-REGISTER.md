@@ -17,8 +17,10 @@ Starter-owned skills, present as copies that arrived by the starter's sync into 
 - `pillar_breadth_audit`: `skills/review/pillar_breadth_audit/`
 - `progression_design`: `skills/design/progression_design/`
 - `structural_reference_extraction`: `skills/design/structural_reference_extraction/`
+- `deterministic_scenario_walkthrough`: `skills/design/deterministic_scenario_walkthrough/`
+- `systemic_balance_and_limits`: `skills/design/systemic_balance_and_limits/`
 
-The imported entries above are not re-specified in this register; their own `SKILL.md` files are their specs. `component_gap_detection` and `pillar_breadth_audit` are present because the imported skills route loop work to them: the improvement loop's gap specification routes uncovered classes and whole-domain pillar coverage to them, and meta-analysis invokes the gap detection pass where a standing self-claim asserts completeness. `progression_design` and `structural_reference_extraction` are present on the same ground: the carried design skills route progression gating, verb-teaching arcs, and transferable-mechanism extraction to them, and the review skills route depth studies and single-source extraction to `structural_reference_extraction`.
+The imported entries above are not re-specified in this register; their own `SKILL.md` files are their specs. `component_gap_detection` and `pillar_breadth_audit` are present because the imported skills route loop work to them: the improvement loop's gap specification routes uncovered classes and whole-domain pillar coverage to them, and meta-analysis invokes the gap detection pass where a standing self-claim asserts completeness. `progression_design` and `structural_reference_extraction` are present on the same ground: the carried design skills route progression gating, verb-teaching arcs, and transferable-mechanism extraction to them, and the review skills route depth studies and single-source extraction to `structural_reference_extraction`. `deterministic_scenario_walkthrough` and `systemic_balance_and_limits` are present on the same ground: the playthrough body routes scenario traversal to the walkthrough and balance work to the limits skill, and the schedule inventory records both.
 
 ## Authored local skills
 

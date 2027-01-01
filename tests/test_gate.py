@@ -44,7 +44,7 @@ def test_gate_repo_wide_excludes_negative_fixtures():
     assert fixture_hits == [], fixture_hits
     non_content_gate_hits = [
         f for f in result["findings"]
-        if f["blocking"] and f["lint_id"] not in {"CE-04", "L-33", "GATE-HEADLESS"}
+        if f["blocking"] and f["lint_id"] not in {"CE-04", "L-33"}
     ]
     assert non_content_gate_hits == [], non_content_gate_hits
 

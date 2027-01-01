@@ -651,9 +651,11 @@ def check_l32(root: Path, findings: list) -> None:
     # to builder work or to a ticket, with no owner instruction behind it.
     # The checker's face (tools/gate/check_no_pause_enums.py) states its
     # governed operative surfaces and its scope distinctions: the
-    # founding-gate pause direction is a schedule pause under the owner's
-    # class and is never a conviction, and directives quoted in evidence
-    # prose are not operative states. An unloadable checker fails closed.
+    # founding-gate token standing alone as a state value is vocabulary,
+    # not an order, while the same token embedded in operative instruction
+    # text is a pause order on a struck gate and is convicted (ADR-019);
+    # directives quoted in evidence prose are not operative states. An
+    # unloadable checker fails closed.
     from importlib.util import module_from_spec, spec_from_file_location
     mod_path = Path(__file__).resolve().parent / "check_no_pause_enums.py"
     spec = spec_from_file_location("check_no_pause_enums", mod_path)
@@ -791,10 +793,11 @@ def check_l36(root: Path, findings: list) -> None:
     # declared in tools/gate/data/ledger-enums.json, which govern
     # ledger/ledger.py's rows (the tool declares no set of its own; its
     # read is state-first, `row.get("state") or row.get("status")`).
-    # A row carrying both keys with differing values is convicted except
-    # the founding rows the data file exempts by id, whose status field
-    # is a legacy predecessor mirror. With no data file the leg stands
-    # idle; an unparseable data file or register fails closed.
+    # A row carrying the legacy status key at all is convicted: the
+    # mirror was dropped from the rows and state governs exclusively
+    # (ADR-014). The data file's disagreement exemption list stands
+    # empty. With no data file the leg stands idle; an unparseable data
+    # file or register fails closed.
     data_path = root / "tools" / "gate" / "data" / "ledger-enums.json"
     if not data_path.exists():
         return

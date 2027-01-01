@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [01] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [01] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Carry contested salvage mark; expect wary checks on gear origin and injuries. Return: Shock and identity test dominate; heirlooms or scarred token prove continuity.]",
       "contradiction": "First Contact friction [01] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [01] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [02] (catalyst BOTCHED_RAID_HEIST, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [02] (catalyst BOTCHED_RAID_HEIST, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Carry contested salvage mark; expect wary checks on gear origin and injuries. Return: Missed window leaves empty post; gather cold clues before assuming betrayal.]",
       "contradiction": "First Contact friction [02] (catalyst BOTCHED_RAID_HEIST, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [02] (catalyst BOTCHED_RAID_HEIST, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [03] (catalyst BOTCHED_RAID_HEIST, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [03] (catalyst BOTCHED_RAID_HEIST, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Carry contested salvage mark; expect wary checks on gear origin and injuries. Return: Zero active search; freedom to observe quietly without immediate rumor spike.]",
       "contradiction": "First Contact friction [03] (catalyst BOTCHED_RAID_HEIST, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [03] (catalyst BOTCHED_RAID_HEIST, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [04] (catalyst BOTCHED_RAID_HEIST, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [04] (catalyst BOTCHED_RAID_HEIST, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Carry contested salvage mark; expect wary checks on gear origin and injuries. Return: Outstanding warrant raises patrol risk; negotiate safe channel before surfacing.]",
       "contradiction": "First Contact friction [04] (catalyst BOTCHED_RAID_HEIST, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [04] (catalyst BOTCHED_RAID_HEIST, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -57,7 +57,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [05] (catalyst BOTCHED_RAID_HEIST, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [05] (catalyst BOTCHED_RAID_HEIST, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Carry contested salvage mark; expect wary checks on gear origin and injuries. Return: Successor resists rollback; leverage niche recall or third-party audit.]",
       "contradiction": "First Contact friction [05] (catalyst BOTCHED_RAID_HEIST, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [05] (catalyst BOTCHED_RAID_HEIST, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -69,7 +69,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [06] (catalyst BOTCHED_RAID_HEIST, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [06] (catalyst BOTCHED_RAID_HEIST, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Carry contested salvage mark; expect wary checks on gear origin and injuries. Return: Deliberate estrangement; respect boundary distance and offer neutral drop point.]",
       "contradiction": "First Contact friction [06] (catalyst BOTCHED_RAID_HEIST, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [06] (catalyst BOTCHED_RAID_HEIST, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [07] (catalyst BOTCHED_RAID_HEIST, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [07] (catalyst BOTCHED_RAID_HEIST, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Carry contested salvage mark; expect wary checks on gear origin and injuries. Return: Incomplete final account sparks rumor split; verify corroborating physical trace.]",
       "contradiction": "First Contact friction [07] (catalyst BOTCHED_RAID_HEIST, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [07] (catalyst BOTCHED_RAID_HEIST, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [08] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [08] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Carry contested salvage mark; expect wary checks on gear origin and injuries. Return: Active trade leverage on table; avoid tipping real stock margin prematurely.]",
       "contradiction": "First Contact friction [08] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [08] (catalyst BOTCHED_RAID_HEIST, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -117,7 +117,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [10] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [10] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Storm damage frames distress claim; triage gear loss and dry shelter needs early. Return: Shock and identity test dominate; heirlooms or scarred token prove continuity.]",
       "contradiction": "First Contact friction [10] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [10] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -129,7 +129,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [11] (catalyst WEATHER_WRECK_STRANDED, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [11] (catalyst WEATHER_WRECK_STRANDED, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Storm damage frames distress claim; triage gear loss and dry shelter needs early. Return: Missed window leaves empty post; gather cold clues before assuming betrayal.]",
       "contradiction": "First Contact friction [11] (catalyst WEATHER_WRECK_STRANDED, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [11] (catalyst WEATHER_WRECK_STRANDED, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -141,7 +141,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [12] (catalyst WEATHER_WRECK_STRANDED, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [12] (catalyst WEATHER_WRECK_STRANDED, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Storm damage frames distress claim; triage gear loss and dry shelter needs early. Return: Zero active search; freedom to observe quietly without immediate rumor spike.]",
       "contradiction": "First Contact friction [12] (catalyst WEATHER_WRECK_STRANDED, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [12] (catalyst WEATHER_WRECK_STRANDED, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -153,7 +153,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [13] (catalyst WEATHER_WRECK_STRANDED, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [13] (catalyst WEATHER_WRECK_STRANDED, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Storm damage frames distress claim; triage gear loss and dry shelter needs early. Return: Outstanding warrant raises patrol risk; negotiate safe channel before surfacing.]",
       "contradiction": "First Contact friction [13] (catalyst WEATHER_WRECK_STRANDED, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [13] (catalyst WEATHER_WRECK_STRANDED, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -165,7 +165,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [14] (catalyst WEATHER_WRECK_STRANDED, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [14] (catalyst WEATHER_WRECK_STRANDED, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Storm damage frames distress claim; triage gear loss and dry shelter needs early. Return: Successor resists rollback; leverage niche recall or third-party audit.]",
       "contradiction": "First Contact friction [14] (catalyst WEATHER_WRECK_STRANDED, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [14] (catalyst WEATHER_WRECK_STRANDED, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -177,7 +177,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [15] (catalyst WEATHER_WRECK_STRANDED, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [15] (catalyst WEATHER_WRECK_STRANDED, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Storm damage frames distress claim; triage gear loss and dry shelter needs early. Return: Deliberate estrangement; respect boundary distance and offer neutral drop point.]",
       "contradiction": "First Contact friction [15] (catalyst WEATHER_WRECK_STRANDED, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [15] (catalyst WEATHER_WRECK_STRANDED, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -189,7 +189,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [16] (catalyst WEATHER_WRECK_STRANDED, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [16] (catalyst WEATHER_WRECK_STRANDED, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Storm damage frames distress claim; triage gear loss and dry shelter needs early. Return: Incomplete final account sparks rumor split; verify corroborating physical trace.]",
       "contradiction": "First Contact friction [16] (catalyst WEATHER_WRECK_STRANDED, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [16] (catalyst WEATHER_WRECK_STRANDED, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -201,7 +201,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [17] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [17] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Storm damage frames distress claim; triage gear loss and dry shelter needs early. Return: Active trade leverage on table; avoid tipping real stock margin prematurely.]",
       "contradiction": "First Contact friction [17] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [17] (catalyst WEATHER_WRECK_STRANDED, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -225,7 +225,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [19] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [19] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Split team logs diverge; reconcile timeline and missing member count first. Return: Shock and identity test dominate; heirlooms or scarred token prove continuity.]",
       "contradiction": "First Contact friction [19] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [19] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -237,7 +237,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [20] (catalyst FRACTURED_EXPEDITION, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [20] (catalyst FRACTURED_EXPEDITION, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Split team logs diverge; reconcile timeline and missing member count first. Return: Missed window leaves empty post; gather cold clues before assuming betrayal.]",
       "contradiction": "First Contact friction [20] (catalyst FRACTURED_EXPEDITION, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [20] (catalyst FRACTURED_EXPEDITION, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [21] (catalyst FRACTURED_EXPEDITION, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [21] (catalyst FRACTURED_EXPEDITION, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Split team logs diverge; reconcile timeline and missing member count first. Return: Zero active search; freedom to observe quietly without immediate rumor spike.]",
       "contradiction": "First Contact friction [21] (catalyst FRACTURED_EXPEDITION, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [21] (catalyst FRACTURED_EXPEDITION, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [22] (catalyst FRACTURED_EXPEDITION, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [22] (catalyst FRACTURED_EXPEDITION, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Split team logs diverge; reconcile timeline and missing member count first. Return: Outstanding warrant raises patrol risk; negotiate safe channel before surfacing.]",
       "contradiction": "First Contact friction [22] (catalyst FRACTURED_EXPEDITION, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [22] (catalyst FRACTURED_EXPEDITION, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [23] (catalyst FRACTURED_EXPEDITION, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [23] (catalyst FRACTURED_EXPEDITION, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Split team logs diverge; reconcile timeline and missing member count first. Return: Successor resists rollback; leverage niche recall or third-party audit.]",
       "contradiction": "First Contact friction [23] (catalyst FRACTURED_EXPEDITION, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [23] (catalyst FRACTURED_EXPEDITION, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -285,7 +285,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [24] (catalyst FRACTURED_EXPEDITION, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [24] (catalyst FRACTURED_EXPEDITION, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Split team logs diverge; reconcile timeline and missing member count first. Return: Deliberate estrangement; respect boundary distance and offer neutral drop point.]",
       "contradiction": "First Contact friction [24] (catalyst FRACTURED_EXPEDITION, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [24] (catalyst FRACTURED_EXPEDITION, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -297,7 +297,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [25] (catalyst FRACTURED_EXPEDITION, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [25] (catalyst FRACTURED_EXPEDITION, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Split team logs diverge; reconcile timeline and missing member count first. Return: Incomplete final account sparks rumor split; verify corroborating physical trace.]",
       "contradiction": "First Contact friction [25] (catalyst FRACTURED_EXPEDITION, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [25] (catalyst FRACTURED_EXPEDITION, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -309,7 +309,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [26] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [26] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Split team logs diverge; reconcile timeline and missing member count first. Return: Active trade leverage on table; avoid tipping real stock margin prematurely.]",
       "contradiction": "First Contact friction [26] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [26] (catalyst FRACTURED_EXPEDITION, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -333,7 +333,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [28] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [28] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Prior expulsion order leaves sealed record; seek neutral witness before entering. Return: Shock and identity test dominate; heirlooms or scarred token prove continuity.]",
       "contradiction": "First Contact friction [28] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [28] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -345,7 +345,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [29] (catalyst DELIBERATE_EXILE_DUMP, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [29] (catalyst DELIBERATE_EXILE_DUMP, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Prior expulsion order leaves sealed record; seek neutral witness before entering. Return: Missed window leaves empty post; gather cold clues before assuming betrayal.]",
       "contradiction": "First Contact friction [29] (catalyst DELIBERATE_EXILE_DUMP, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [29] (catalyst DELIBERATE_EXILE_DUMP, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -357,7 +357,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [30] (catalyst DELIBERATE_EXILE_DUMP, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [30] (catalyst DELIBERATE_EXILE_DUMP, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Prior expulsion order leaves sealed record; seek neutral witness before entering. Return: Zero active search; freedom to observe quietly without immediate rumor spike.]",
       "contradiction": "First Contact friction [30] (catalyst DELIBERATE_EXILE_DUMP, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [30] (catalyst DELIBERATE_EXILE_DUMP, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -369,7 +369,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [31] (catalyst DELIBERATE_EXILE_DUMP, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [31] (catalyst DELIBERATE_EXILE_DUMP, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Prior expulsion order leaves sealed record; seek neutral witness before entering. Return: Outstanding warrant raises patrol risk; negotiate safe channel before surfacing.]",
       "contradiction": "First Contact friction [31] (catalyst DELIBERATE_EXILE_DUMP, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [31] (catalyst DELIBERATE_EXILE_DUMP, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -381,7 +381,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [32] (catalyst DELIBERATE_EXILE_DUMP, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [32] (catalyst DELIBERATE_EXILE_DUMP, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Prior expulsion order leaves sealed record; seek neutral witness before entering. Return: Successor resists rollback; leverage niche recall or third-party audit.]",
       "contradiction": "First Contact friction [32] (catalyst DELIBERATE_EXILE_DUMP, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [32] (catalyst DELIBERATE_EXILE_DUMP, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -393,7 +393,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [33] (catalyst DELIBERATE_EXILE_DUMP, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [33] (catalyst DELIBERATE_EXILE_DUMP, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Prior expulsion order leaves sealed record; seek neutral witness before entering. Return: Deliberate estrangement; respect boundary distance and offer neutral drop point.]",
       "contradiction": "First Contact friction [33] (catalyst DELIBERATE_EXILE_DUMP, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [33] (catalyst DELIBERATE_EXILE_DUMP, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -405,7 +405,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [34] (catalyst DELIBERATE_EXILE_DUMP, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [34] (catalyst DELIBERATE_EXILE_DUMP, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Prior expulsion order leaves sealed record; seek neutral witness before entering. Return: Incomplete final account sparks rumor split; verify corroborating physical trace.]",
       "contradiction": "First Contact friction [34] (catalyst DELIBERATE_EXILE_DUMP, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [34] (catalyst DELIBERATE_EXILE_DUMP, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -417,7 +417,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [35] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [35] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Prior expulsion order leaves sealed record; seek neutral witness before entering. Return: Active trade leverage on table; avoid tipping real stock margin prematurely.]",
       "contradiction": "First Contact friction [35] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [35] (catalyst DELIBERATE_EXILE_DUMP, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -441,7 +441,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [37] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [37] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Both sides hold grievance; lead with verifiable boundary truce rather than blame. Return: Shock and identity test dominate; heirlooms or scarred token prove continuity.]",
       "contradiction": "First Contact friction [37] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [37] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -453,7 +453,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [38] (catalyst MUTUAL_TRESPASS, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [38] (catalyst MUTUAL_TRESPASS, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Both sides hold grievance; lead with verifiable boundary truce rather than blame. Return: Missed window leaves empty post; gather cold clues before assuming betrayal.]",
       "contradiction": "First Contact friction [38] (catalyst MUTUAL_TRESPASS, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [38] (catalyst MUTUAL_TRESPASS, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -465,7 +465,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [39] (catalyst MUTUAL_TRESPASS, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [39] (catalyst MUTUAL_TRESPASS, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Both sides hold grievance; lead with verifiable boundary truce rather than blame. Return: Zero active search; freedom to observe quietly without immediate rumor spike.]",
       "contradiction": "First Contact friction [39] (catalyst MUTUAL_TRESPASS, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [39] (catalyst MUTUAL_TRESPASS, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -477,7 +477,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [40] (catalyst MUTUAL_TRESPASS, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [40] (catalyst MUTUAL_TRESPASS, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Both sides hold grievance; lead with verifiable boundary truce rather than blame. Return: Outstanding warrant raises patrol risk; negotiate safe channel before surfacing.]",
       "contradiction": "First Contact friction [40] (catalyst MUTUAL_TRESPASS, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [40] (catalyst MUTUAL_TRESPASS, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -489,7 +489,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [41] (catalyst MUTUAL_TRESPASS, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [41] (catalyst MUTUAL_TRESPASS, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Both sides hold grievance; lead with verifiable boundary truce rather than blame. Return: Successor resists rollback; leverage niche recall or third-party audit.]",
       "contradiction": "First Contact friction [41] (catalyst MUTUAL_TRESPASS, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [41] (catalyst MUTUAL_TRESPASS, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -501,7 +501,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [42] (catalyst MUTUAL_TRESPASS, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [42] (catalyst MUTUAL_TRESPASS, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Both sides hold grievance; lead with verifiable boundary truce rather than blame. Return: Deliberate estrangement; respect boundary distance and offer neutral drop point.]",
       "contradiction": "First Contact friction [42] (catalyst MUTUAL_TRESPASS, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [42] (catalyst MUTUAL_TRESPASS, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -513,7 +513,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [43] (catalyst MUTUAL_TRESPASS, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [43] (catalyst MUTUAL_TRESPASS, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Both sides hold grievance; lead with verifiable boundary truce rather than blame. Return: Incomplete final account sparks rumor split; verify corroborating physical trace.]",
       "contradiction": "First Contact friction [43] (catalyst MUTUAL_TRESPASS, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [43] (catalyst MUTUAL_TRESPASS, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -525,7 +525,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [44] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [44] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Both sides hold grievance; lead with verifiable boundary truce rather than blame. Return: Active trade leverage on table; avoid tipping real stock margin prematurely.]",
       "contradiction": "First Contact friction [44] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [44] (catalyst MUTUAL_TRESPASS, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -549,7 +549,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [46] (catalyst ROUTINE_CROSSING, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [46] (catalyst ROUTINE_CROSSING, return_state PRESUMED_DEAD_RETURN): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Low initial alarm; mundane manifest or toll token clears first gate smoothly. Return: Shock and identity test dominate; heirlooms or scarred token prove continuity.]",
       "contradiction": "First Contact friction [46] (catalyst ROUTINE_CROSSING, return_state PRESUMED_DEAD_RETURN): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [46] (catalyst ROUTINE_CROSSING, return_state PRESUMED_DEAD_RETURN): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -561,7 +561,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [47] (catalyst ROUTINE_CROSSING, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [47] (catalyst ROUTINE_CROSSING, return_state TOO_LATE_SOLO): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Low initial alarm; mundane manifest or toll token clears first gate smoothly. Return: Missed window leaves empty post; gather cold clues before assuming betrayal.]",
       "contradiction": "First Contact friction [47] (catalyst ROUTINE_CROSSING, return_state TOO_LATE_SOLO): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [47] (catalyst ROUTINE_CROSSING, return_state TOO_LATE_SOLO): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -573,7 +573,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [48] (catalyst ROUTINE_CROSSING, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [48] (catalyst ROUTINE_CROSSING, return_state UNNOTICED_NEVER_MISSED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Low initial alarm; mundane manifest or toll token clears first gate smoothly. Return: Zero active search; freedom to observe quietly without immediate rumor spike.]",
       "contradiction": "First Contact friction [48] (catalyst ROUTINE_CROSSING, return_state UNNOTICED_NEVER_MISSED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [48] (catalyst ROUTINE_CROSSING, return_state UNNOTICED_NEVER_MISSED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -585,7 +585,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [49] (catalyst ROUTINE_CROSSING, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [49] (catalyst ROUTINE_CROSSING, return_state FUGITIVE_OR_DESERTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Low initial alarm; mundane manifest or toll token clears first gate smoothly. Return: Outstanding warrant raises patrol risk; negotiate safe channel before surfacing.]",
       "contradiction": "First Contact friction [49] (catalyst ROUTINE_CROSSING, return_state FUGITIVE_OR_DESERTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [49] (catalyst ROUTINE_CROSSING, return_state FUGITIVE_OR_DESERTER): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -597,7 +597,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [50] (catalyst ROUTINE_CROSSING, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [50] (catalyst ROUTINE_CROSSING, return_state CONVENIENTLY_REPLACED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Low initial alarm; mundane manifest or toll token clears first gate smoothly. Return: Successor resists rollback; leverage niche recall or third-party audit.]",
       "contradiction": "First Contact friction [50] (catalyst ROUTINE_CROSSING, return_state CONVENIENTLY_REPLACED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [50] (catalyst ROUTINE_CROSSING, return_state CONVENIENTLY_REPLACED): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -609,7 +609,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [51] (catalyst ROUTINE_CROSSING, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [51] (catalyst ROUTINE_CROSSING, return_state REFUSES_TO_RETURN_EXILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Low initial alarm; mundane manifest or toll token clears first gate smoothly. Return: Deliberate estrangement; respect boundary distance and offer neutral drop point.]",
       "contradiction": "First Contact friction [51] (catalyst ROUTINE_CROSSING, return_state REFUSES_TO_RETURN_EXILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [51] (catalyst ROUTINE_CROSSING, return_state REFUSES_TO_RETURN_EXILE): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -621,7 +621,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [52] (catalyst ROUTINE_CROSSING, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [52] (catalyst ROUTINE_CROSSING, return_state PARTIAL_TESTIMONY_DYING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Low initial alarm; mundane manifest or toll token clears first gate smoothly. Return: Incomplete final account sparks rumor split; verify corroborating physical trace.]",
       "contradiction": "First Contact friction [52] (catalyst ROUTINE_CROSSING, return_state PARTIAL_TESTIMONY_DYING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [52] (catalyst ROUTINE_CROSSING, return_state PARTIAL_TESTIMONY_DYING): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -633,7 +633,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "First Contact entry [53] (catalyst ROUTINE_CROSSING, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "First Contact entry [53] (catalyst ROUTINE_CROSSING, return_state PRESUMED_CAPTURED_RANSOM): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 contact: Low initial alarm; mundane manifest or toll token clears first gate smoothly. Return: Active trade leverage on table; avoid tipping real stock margin prematurely.]",
       "contradiction": "First Contact friction [53] (catalyst ROUTINE_CROSSING, return_state PRESUMED_CAPTURED_RANSOM): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "First Contact pruning note [53] (catalyst ROUTINE_CROSSING, return_state PRESUMED_CAPTURED_RANSOM): removing this marker strips the causal link between field state and settlement rumor propagation."
     },

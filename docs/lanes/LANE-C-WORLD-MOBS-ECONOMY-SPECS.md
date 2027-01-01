@@ -1487,3 +1487,46 @@ Scope: Addresses open finding INTAKE-11-9 inside LANE-C with deterministic integ
 - All narrative cross-references, persona bindings, and trade-link flags associated with INTAKE-11-9 MUST resolve via integer IDs inside canonical registry tables.
 - Unresolved references or silent fallback placeholders fail independent verifier closure.
 End of Section 32.
+## 37. Canonical Coinage and Seasonal Civic Obligations Across Vertical Slices (GAP-MUSH-11)
+
+Status: implemented_unverified (extra_builder_3 producer landing; awaiting independent verifier closure).
+Scope: Executes the canonical coinage ledger (`12 CT = 1 BM`, `12 BM = 1 SC = 144 CT`, `1.2 kg clean copper = 1 SC`) and seasonal civic obligation calendar across vertical slices `slice_01` through `slice_06` inside LANE-C (zero runtime LLM dependency, zero duplicate coinage definitions, zero banned separators).
+
+### 37.1 Canonical Coinage Reference Integrity
+
+All economic entries across slices settle exclusively in integer base units (`CT`) derived from the existing canonical coinage anchor in Section 20:
+
+- `1 BM = 12 CT`
+- `1 SC = 12 BM = 144 CT`
+- Commodity parity anchor: `1.2 kg clean copper = 1 SC (144 CT)`
+- Civic stipend liquidity floor: `>= 2.0 SC/hr (288 CT/hr)` where active civic employment applies (Act 2+).
+- Zero floating-point currency rounding: fractional fees truncate deterministically toward the payer only when stated, and remainder `CT` carries in an explicit integer bucket.
+
+### 37.2 Seasonal Civic Obligation Calendar (4-Season Cycle)
+
+In observed Act 2+ settlements (`act_2_boundary_crossed == true`), civic obligations rotate across four deterministic seasons per macro year:
+
+| Season | Obligation Class | Canonical Base Due (`CT` / `SC`) | Applicable Settlement / Entity | Grace Window & Non-Lethal Default |
+| --- | --- | --- | --- | --- |
+| `SPRING` | Road & culvert maintenance levy | `72 CT` (`0.5 SC`) or 1 labor-day credit | Local residents & active bay lessees | 7-day grace; defaults to community repair shift |
+| `SUMMER` | Water-rights & cooling-channel fee | `144 CT` (`1.0 SC`) flat per workshop | Workshops & active relay leases | 7-day grace; throttles priority water draw |
+| `AUTUMN` | Guild tithe & unstamped-salvage bond | `25%` net trade tithe + `720 CT` (`5.0 SC`) bond | `TOWN-02` (`REGION_GUILD_CITY`, `WEIR_GUILD`) | 10-day grace; escalates to lien hold before arrest |
+| `WINTER` | Fuel-reserve escrow & shelter levy | `1,440 CT` (`10.0 SC`) refundable escrow | `TOWN-03` winterized bay/shelter entrants | Refunded on spring checkout; non-payment restricts entry (30-day ban cap) |
+
+### 37.3 Vertical Slice Coinage and Obligation Binding
+
+| Slice | Act / Sapient Gate | Coinage Surface Active | Civic Obligation Active | Verification Expectation |
+| --- | --- | --- | --- | --- |
+| `slice_01` | Act 1 (`act_2_boundary_crossed == false`) | Inert / zero market circulation | None (Act 1 zero-sapient invariant) | Salvage mass logged in kg only; zero taxes or tithes queued |
+| `slice_02` | Act 1 (`act_2_boundary_crossed == false`) | Inert / zero market circulation | None | Hardcore recovery tracks physical parts/Wh only |
+| `slice_03` | Act 1 boundary approach | Pre-contact copper assay parity only | None | `1.2 kg clean copper` referenced as mass, not legal tender |
+| `slice_04` | Act 2+ crossing / first settlement | Full `CT / BM / SC` integer accounting | `SPRING` / `SUMMER` entry dues | First settlement invoice balances exactly in integer `CT` |
+| `slice_05` | Act 2+ zero-battery failure recovery | Stipend floor (`>= 288 CT/hr`) active | Grace window + labor-day fallback | Zero-coin player cannot hard-lock out of shelter or recovery |
+| `slice_06` | Act 2+ mature guild / cross-zone trade | Full `CT / BM / SC` + bond/escrow ledger | `AUTUMN` (`TOWN-02`) & `WINTER` (`TOWN-03`) | Bond, tithe, escrow refund, and ban window clear deterministically |
+
+### 37.4 Deterministic Validation Invariants (CCO-01..04)
+
+- `CCO-01` (Integer Settlement): Every vertical-slice fee, tithe, bond, stipend, and escrow entry must resolve to an exact integer `CT` value with zero floating-point drift.
+- `CCO-02` (Act 1 Zero-Tax Isolation): Slices with `act_2_boundary_crossed == false` (`slice_01` to `slice_03`) must emit zero civic tax, bond, or tithe obligations.
+- `CCO-03` (Non-Lethal Liquidity Recovery): Every mandatory Act 2+ seasonal obligation must expose a valid zero-coin fallback (`labor-day credit`, `grace window`, or `civic stipend >= 288 CT/hr`) preventing economic soft-lock in `slice_05`.
+- `CCO-04` (Single Coinage Anchor): No slice or table may redefine the `12 CT = 1 BM`, `12 BM = 1 SC = 144 CT` ratio; downstream faces reference Section 20 and Section 37 by sentinel only.

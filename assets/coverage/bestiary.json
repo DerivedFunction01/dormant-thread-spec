@@ -9,7 +9,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.]",
       "contradiction": "Bestiary friction [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -21,7 +21,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [02] (biome_affinity ALPINE, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [02] (biome_affinity ALPINE, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.]",
       "contradiction": "Bestiary friction [02] (biome_affinity ALPINE, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [02] (biome_affinity ALPINE, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -33,7 +33,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [03] (biome_affinity ARID, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [03] (biome_affinity ARID, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.]",
       "contradiction": "Bestiary friction [03] (biome_affinity ARID, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [03] (biome_affinity ARID, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -45,7 +45,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.]",
       "contradiction": "Bestiary friction [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -57,7 +57,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [05] (biome_affinity WETLAND, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [05] (biome_affinity WETLAND, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.]",
       "contradiction": "Bestiary friction [05] (biome_affinity WETLAND, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [05] (biome_affinity WETLAND, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -81,7 +81,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.]",
       "contradiction": "Bestiary friction [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -93,7 +93,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.]",
       "contradiction": "Bestiary friction [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -105,7 +105,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.]",
       "contradiction": "Bestiary friction [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -117,7 +117,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.]",
       "contradiction": "Bestiary friction [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -129,7 +129,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.]",
       "contradiction": "Bestiary friction [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -153,7 +153,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.]",
       "contradiction": "Bestiary friction [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -165,7 +165,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.]",
       "contradiction": "Bestiary friction [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -177,7 +177,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [15] (biome_affinity ARID, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [15] (biome_affinity ARID, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.]",
       "contradiction": "Bestiary friction [15] (biome_affinity ARID, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [15] (biome_affinity ARID, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -189,7 +189,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.]",
       "contradiction": "Bestiary friction [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -201,7 +201,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.]",
       "contradiction": "Bestiary friction [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -225,7 +225,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [19] (biome_affinity TEMPERATE, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [19] (biome_affinity TEMPERATE, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.]",
       "contradiction": "Bestiary friction [19] (biome_affinity TEMPERATE, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [19] (biome_affinity TEMPERATE, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -237,7 +237,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [20] (biome_affinity ALPINE, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [20] (biome_affinity ALPINE, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.]",
       "contradiction": "Bestiary friction [20] (biome_affinity ALPINE, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [20] (biome_affinity ALPINE, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -249,7 +249,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [21] (biome_affinity ARID, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [21] (biome_affinity ARID, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.]",
       "contradiction": "Bestiary friction [21] (biome_affinity ARID, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [21] (biome_affinity ARID, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -261,7 +261,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.]",
       "contradiction": "Bestiary friction [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },
@@ -273,7 +273,7 @@
       "state": "thin",
       "quality_sum": 0.0,
       "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [23] (biome_affinity WETLAND, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
+      "offscreen_goal": "Bestiary entry [23] (biome_affinity WETLAND, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.]",
       "contradiction": "Bestiary friction [23] (biome_affinity WETLAND, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
       "memory_pruning": "Bestiary pruning note [23] (biome_affinity WETLAND, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
     },

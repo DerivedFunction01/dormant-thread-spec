@@ -43,7 +43,7 @@
       "record_form": "ledger rows carrying a directive object (target, act, basis), routed to owner manager",
       "effect": "within-tier priority: a directed ticket is dispatched before undirected tickets of the same tier; a directive moves no ticket across tiers and makes no ineligible ticket eligible",
       "deviation": "recorded in the ledger in the act, naming the directive, the directed ticket, and the reason",
-      "actuation": "no directive actuates while a founding-gate item stands open"
+      "actuation": "a directive actuates when dispatch runs"
     }
   },
   "operating_cost_measure": "wakes_per_hour_and_tokens_per_round",

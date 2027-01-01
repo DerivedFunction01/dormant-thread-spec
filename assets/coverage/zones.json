@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "BENIGN/BARREN zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); minimum salvage yield; rely on carried spares and strict Wh rationing.",
+      "contradiction": "BENIGN/BARREN friction: calm conditions mask gradual battery or calibration drift until tally; empty cache markers contradict outdated expedition manifests.",
+      "memory_pruning": "BENIGN/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
     {
       "cell": {
@@ -17,25 +20,34 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "BENIGN/SPARSE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); low-rate recovery supporting brief transit halts without surplus stockpiles.",
+      "contradiction": "BENIGN/SPARSE friction: calm conditions mask gradual battery or calibration drift until tally; intermittent respawn lags behind consecutive extraction passes.",
+      "memory_pruning": "BENIGN/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
     {
       "cell": {
         "hazard_profile": "BENIGN",
         "resource_density": "MODERATE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": 1,
+      "offscreen_goal": "BENIGN/MODERATE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); balanced salvage and raw reagents funding routine repairs and FOB upkeep.",
+      "contradiction": "BENIGN/MODERATE friction: calm conditions mask gradual battery or calibration drift until tally; shared harvest logs disagree on remaining sustainable extraction margin.",
+      "memory_pruning": "BENIGN/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
     {
       "cell": {
         "hazard_profile": "BENIGN",
         "resource_density": "DENSE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": 1,
+      "offscreen_goal": "BENIGN/DENSE zone (LANE-C): clear basalt sightlines and nominal 1.00x movement cost (Zone 0/1 baseline); high-yield basin or vein anchoring regional trade and capital build budgets.",
+      "contradiction": "BENIGN/DENSE friction: calm conditions mask gradual battery or calibration drift until tally; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
+      "memory_pruning": "BENIGN/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
     {
       "cell": {
@@ -53,7 +65,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "WEATHER/BARREN zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; minimum salvage yield; rely on carried spares and strict Wh rationing.",
+      "contradiction": "WEATHER/BARREN friction: storm-band transition timing diverges from shelter-seal schedule; empty cache markers contradict outdated expedition manifests.",
+      "memory_pruning": "WEATHER/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
     {
       "cell": {
@@ -62,7 +77,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "WEATHER/SPARSE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; low-rate recovery supporting brief transit halts without surplus stockpiles.",
+      "contradiction": "WEATHER/SPARSE friction: storm-band transition timing diverges from shelter-seal schedule; intermittent respawn lags behind consecutive extraction passes.",
+      "memory_pruning": "WEATHER/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
     {
       "cell": {
@@ -71,16 +89,22 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "WEATHER/MODERATE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; balanced salvage and raw reagents funding routine repairs and FOB upkeep.",
+      "contradiction": "WEATHER/MODERATE friction: storm-band transition timing diverges from shelter-seal schedule; shared harvest logs disagree on remaining sustainable extraction margin.",
+      "memory_pruning": "WEATHER/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
     {
       "cell": {
         "hazard_profile": "WEATHER",
         "resource_density": "DENSE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": 1,
+      "offscreen_goal": "WEATHER/DENSE zone (LANE-C): dust squalls, steam purges, or SEVERE outer-perimeter storm bands; high-yield basin or vein anchoring regional trade and capital build budgets.",
+      "contradiction": "WEATHER/DENSE friction: storm-band transition timing diverges from shelter-seal schedule; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
+      "memory_pruning": "WEATHER/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
     {
       "cell": {
@@ -96,9 +120,12 @@
         "hazard_profile": "FAUNA",
         "resource_density": "BARREN"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": 1,
+      "offscreen_goal": "FAUNA/BARREN zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); minimum salvage yield; rely on carried spares and strict Wh rationing.",
+      "contradiction": "FAUNA/BARREN friction: seismic or optical triggers conflict with quiet-passage field logs; empty cache markers contradict outdated expedition manifests.",
+      "memory_pruning": "FAUNA/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
     {
       "cell": {
@@ -107,7 +134,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "FAUNA/SPARSE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); low-rate recovery supporting brief transit halts without surplus stockpiles.",
+      "contradiction": "FAUNA/SPARSE friction: seismic or optical triggers conflict with quiet-passage field logs; intermittent respawn lags behind consecutive extraction passes.",
+      "memory_pruning": "FAUNA/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
     {
       "cell": {
@@ -116,16 +146,22 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "FAUNA/MODERATE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); balanced salvage and raw reagents funding routine repairs and FOB upkeep.",
+      "contradiction": "FAUNA/MODERATE friction: seismic or optical triggers conflict with quiet-passage field logs; shared harvest logs disagree on remaining sustainable extraction margin.",
+      "memory_pruning": "FAUNA/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
     {
       "cell": {
         "hazard_profile": "FAUNA",
         "resource_density": "DENSE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": 1,
+      "offscreen_goal": "FAUNA/DENSE zone (LANE-C): active patrol or ambush radius from non-sapient threats (Act 1 zero sapients); high-yield basin or vein anchoring regional trade and capital build budgets.",
+      "contradiction": "FAUNA/DENSE friction: seismic or optical triggers conflict with quiet-passage field logs; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
+      "memory_pruning": "FAUNA/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
     {
       "cell": {
@@ -143,7 +179,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ENVIRONMENTAL/BARREN zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; minimum salvage yield; rely on carried spares and strict Wh rationing.",
+      "contradiction": "ENVIRONMENTAL/BARREN friction: ambient drift multipliers exceed open-loop dead-reckoning priors; empty cache markers contradict outdated expedition manifests.",
+      "memory_pruning": "ENVIRONMENTAL/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
     {
       "cell": {
@@ -152,7 +191,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ENVIRONMENTAL/SPARSE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; low-rate recovery supporting brief transit halts without surplus stockpiles.",
+      "contradiction": "ENVIRONMENTAL/SPARSE friction: ambient drift multipliers exceed open-loop dead-reckoning priors; intermittent respawn lags behind consecutive extraction passes.",
+      "memory_pruning": "ENVIRONMENTAL/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
     {
       "cell": {
@@ -161,7 +203,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ENVIRONMENTAL/MODERATE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; balanced salvage and raw reagents funding routine repairs and FOB upkeep.",
+      "contradiction": "ENVIRONMENTAL/MODERATE friction: ambient drift multipliers exceed open-loop dead-reckoning priors; shared harvest logs disagree on remaining sustainable extraction margin.",
+      "memory_pruning": "ENVIRONMENTAL/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
     {
       "cell": {
@@ -170,7 +215,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "ENVIRONMENTAL/DENSE zone (LANE-C): spore fog, acid rain pH 3.8 to 4.4, or EMF noise fouling optics and seals; high-yield basin or vein anchoring regional trade and capital build budgets.",
+      "contradiction": "ENVIRONMENTAL/DENSE friction: ambient drift multipliers exceed open-loop dead-reckoning priors; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
+      "memory_pruning": "ENVIRONMENTAL/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
     {
       "cell": {
@@ -186,9 +234,12 @@
         "hazard_profile": "COMPOUND",
         "resource_density": "BARREN"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": 1,
+      "offscreen_goal": "COMPOUND/BARREN zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; minimum salvage yield; rely on carried spares and strict Wh rationing.",
+      "contradiction": "COMPOUND/BARREN friction: compound fault logs disagree on which hazard crossed threshold first; empty cache markers contradict outdated expedition manifests.",
+      "memory_pruning": "COMPOUND/BARREN pruning: clearing the barren node removes only dead survey pins."
     },
     {
       "cell": {
@@ -197,7 +248,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "COMPOUND/SPARSE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; low-rate recovery supporting brief transit halts without surplus stockpiles.",
+      "contradiction": "COMPOUND/SPARSE friction: compound fault logs disagree on which hazard crossed threshold first; intermittent respawn lags behind consecutive extraction passes.",
+      "memory_pruning": "COMPOUND/SPARSE pruning: stripping the sparse deposit leaves terrain geometry unchanged."
     },
     {
       "cell": {
@@ -206,16 +260,22 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "COMPOUND/MODERATE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; balanced salvage and raw reagents funding routine repairs and FOB upkeep.",
+      "contradiction": "COMPOUND/MODERATE friction: compound fault logs disagree on which hazard crossed threshold first; shared harvest logs disagree on remaining sustainable extraction margin.",
+      "memory_pruning": "COMPOUND/MODERATE pruning: pruning the moderate marker drops only non-critical haulage notes."
     },
     {
       "cell": {
         "hazard_profile": "COMPOUND",
         "resource_density": "DENSE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": null
+      "last_candidate_round": 1,
+      "offscreen_goal": "COMPOUND/DENSE zone (LANE-C): overlapping thermal, chemical, storm, and structural shear hazards requiring layered mitigation; high-yield basin or vein anchoring regional trade and capital build budgets.",
+      "contradiction": "COMPOUND/DENSE friction: compound fault logs disagree on which hazard crossed threshold first; over-extraction trips the 0.15 * K ecological floor or dust/unrest friction.",
+      "memory_pruning": "COMPOUND/DENSE pruning: retiring the dense node record severs supply-line attribution."
     },
     {
       "cell": {

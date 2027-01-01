@@ -8,7 +8,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C SURVEY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C SURVEY [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C SURVEY [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -17,7 +20,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C SURVEY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C SURVEY [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C SURVEY [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -26,7 +32,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C SURVEY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C SURVEY [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C SURVEY [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -35,7 +44,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C SURVEY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C SURVEY [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C SURVEY [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -53,7 +65,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C RECOVERY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C RECOVERY [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C RECOVERY [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -62,7 +77,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C RECOVERY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C RECOVERY [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C RECOVERY [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -71,7 +89,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C RECOVERY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C RECOVERY [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C RECOVERY [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -80,7 +101,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C RECOVERY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C RECOVERY [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C RECOVERY [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -98,7 +122,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C ISRU_BUILD [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C ISRU_BUILD [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C ISRU_BUILD [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -107,7 +134,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C ISRU_BUILD [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C ISRU_BUILD [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C ISRU_BUILD [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -116,7 +146,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C ISRU_BUILD [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C ISRU_BUILD [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C ISRU_BUILD [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -125,7 +158,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C ISRU_BUILD [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C ISRU_BUILD [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C ISRU_BUILD [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -143,7 +179,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C RESCUE [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C RESCUE [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C RESCUE [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -152,7 +191,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C RESCUE [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C RESCUE [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C RESCUE [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -161,7 +203,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C RESCUE [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C RESCUE [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C RESCUE [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -170,7 +215,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C RESCUE [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C RESCUE [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C RESCUE [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -188,7 +236,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C DIPLOMACY [MANDATORY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C DIPLOMACY [MANDATORY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C DIPLOMACY [MANDATORY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -197,7 +248,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C DIPLOMACY [HIGH]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C DIPLOMACY [HIGH]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C DIPLOMACY [HIGH]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -206,7 +260,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C DIPLOMACY [OPTIONAL]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C DIPLOMACY [OPTIONAL]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C DIPLOMACY [OPTIONAL]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {
@@ -215,7 +272,10 @@
       },
       "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANE-C DIPLOMACY [CONTINGENCY]: advance autonomous objective stage before window expiry while keeping crew exposure within tier budget.",
+      "contradiction": "LANE-C DIPLOMACY [CONTINGENCY]: pushing completion speed conflicts with verification thoroughness, resource reserve, or abort threshold.",
+      "memory_pruning": "LANE-C DIPLOMACY [CONTINGENCY]: retain handover milestones, blocker triggers, and tier escalations; prune routine heartbeat polling ticks."
     },
     {
       "cell": {

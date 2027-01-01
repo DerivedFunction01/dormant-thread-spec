@@ -1522,46 +1522,46 @@ Three Abandonment Eras (0.5 to 35 yr total span):
 - Era C (Late, 15 to 35 yr ago): Pre-incident settlement routines, baseline agricultural ledgers, uncorrupted telemetry baselines prior to drift onset.
 
 
-RUIN-01..09 Breadcrumb Corpus (9 entries, mapped deterministically to Act 1 nodes):
-1. RUIN-01 (N-A1-02, Era A, 0.8 yr): Cracked crater sensor black-box dump logging 3 consecutive seismic harmonic spikes before power latch open.
-2. RUIN-02 (N-A1-02, Era A, 1.4 yr): Unattended airlock maintenance PDA noting unexpected capacitive charge on inert steel brackets.
-3. RUIN-03 (N-A1-04, Era C, 28 yr): Damp-sealed grain-store tally ledger showing normal valley harvest yields before boundary tremor history began.
-4. RUIN-04 (N-A1-04, Era B, 9.5 yr): Hamlet watchman ink-log recording livestock refusal to graze near the north dry gully.
-5. RUIN-05 (N-A1-05, Era A, 2.1 yr): Abandoned hearth chalk-board bearing a hasty evacuation headcount missing one lantern bearer.
-6. RUIN-06 (N-A1-06, Era C, 34 yr): Split-hull bulkhead engineering plaque listing nominal Pod heat-sink tolerances and cold-storage lockbox mass (20.0 kg nominal, 1.4 kg inner vial).
-7. RUIN-07 (N-A1-06, Era B, 11 yr): Salvage crew carbon-copy manifest detailing removed grounding straps and a signed STOP-WORK note on keel bay 3.
-8. RUIN-08 (N-A1-07, Era B, 6.2 yr): Field surveyor wax-coated notebook cross-referencing drifting compass needles against keel capacitor hum.
-9. RUIN-09 (N-A1-08, Era A, 0.6 yr): Pass gatekeeper dispatch slip left under a brass weight warning outbound couriers not to camp inside the lee basin.
+RUIN-01..09 Breadcrumb Corpus (9 entries, reconciled 1-to-1 with canonical LANE-I and LANE-L site identities under GAP-FRIR-02):
+1. RUIN-01 (Collapsed Relay Shrine, Zone 2, N-A1-02, Phase C, Era B, 12.0 yr): Fractured piezo-ceramic chime socket and pried Weir-Guild brass seal stub logging resonant relay overload.
+2. RUIN-02 (Sealed Aqueduct Vault, Zone 2, N-A1-02, Phase A, Era C, 28.0 to 35.0 yr): Silt-sealed concrete apron sluice tablet recording falling static water tables prior to deliberate closure.
+3. RUIN-03 (Kiln and Foundry Remnant, Zone 2, N-A1-04, Phase B, Era C, 14.0 to 24.0 yr): Refractory ceramic brick hearth tally ledger tracking iron-scarcity repairs before beehive dome collapse.
+4. RUIN-04 (Observatory and Star-Chart Chamber, Zone 3 / LM-Z4-CAUSEWAY, N-A1-04, Phase B, Era C, 14.0 to 24.0 yr): Engraved lead orbital-inclination chart and watchman ink-log noting livestock refusal near the dry gully.
+5. RUIN-05 (Quarantine and Boundary Watchpost, Zone 4, N-A1-05, Phase D, Era B, 3.0 to 9.0 yr): Dead copper trip-bell wire run and watch-shrine evacuation chalk-board missing one lantern bearer.
+6. RUIN-06 (Flooded Conduit Cistern, Zone 3, N-A1-06, Phase C, Era B, 9.0 to 14.0 yr): Severed heavy-gauge copper grounding trunk tag and lead foil baffle wedge warning of wet-conduit arc hazard.
+7. RUIN-07 (Multi-Room Buried Cistern-Keep, Zone 3 Late, N-A1-06, Phase C, Era B, 9.0 to 14.0 yr): Stainless filter screen manifest and salvage crew carbon-copy STOP-WORK note inside the subterranean intake vestibule.
+8. RUIN-08 (Predecessor / Mars Wreck-Merged Ruin, Zone 3 Split Hull, N-A1-07, Phase D, Era B, 3.0 to 9.0 yr): 42-degree titanium keel section engineering plaque (cold-storage lockbox 20.0 kg nominal, 1.4 kg inner vial) and wax-coated compass-drift notebook.
+9. RUIN-09 (Abandoned Fungal-Overrun Greenhouse and Terrace Hamlet, Zone 2 Mid, N-A1-08, Phase E, Era A, 0.5 to 3.0 yr): Jammed metallic moisture sump valve tag and final-departure dispatch slip warning couriers away from the lee basin.
 
 
-CAMP-01..07 Breadcrumb Corpus (7 entries, completing the 16-log set):
-10. CAMP-01 (N-A1-02, Era A, 0.5 yr): Most recent bivouac tin-plate scratch note marking wind-direction reversal and an unburned flare tube.
-11. CAMP-02 (N-A1-04, Era C, 19 yr): Early timber-cutter camp ledger documenting steady spring-water clarity and uncorroded iron nails.
-12. CAMP-03 (N-A1-05, Era B, 13 yr): Drover rest-ring tally stone notched with three abandoned wagon axles after a dry-lightning fire.
-13. CAMP-04 (N-A1-05, Era B, 7.8 yr) [RECON-2026-12-27 canonical metadata: Zone 1 Early, Capsule 01, Phase C, Y-14 to Y-9; see CAMP_REGISTRY['CAMP-04'] in dormant_thread_ssot.py]: Apothecary drying-rack tag strip noting bitter bark thickening along runoff channels.
-14. CAMP-05 (N-A1-06, Era A, active dynamic FOB / charging halt; 4 m x 4 m stone-bordered cleared dirt pad per LANE-I): Roll-out grounding-mat stencil sheet and chalked charge-log slate recording baseline 0.0 A stray leakage before first module placement.
-15. CAMP-06 (N-A1-07, Era B, 4.9 yr): Patrol signal-post parchment stub reporting green corona arcing on wet pack-mules near the hull seam.
-16. CAMP-07 (N-A1-08, Era A, 1.1 yr): Quarantine picket notice stamped with guild red ink ordering all caravans to clear Zone 4 before dusk.
+CAMP-01..07 Breadcrumb Corpus (7 entries, reconciled 1-to-1 with canonical LANE-I and LANE-L site identities under GAP-FRIR-02, completing the 16-log set):
+10. CAMP-01 (Abandoned Scout Bivouac, Act 1, N-A1-02, Phase A, Era C, 24.0 to 35.0 yr): Dry shale lean-to tin-plate scratch note marking wind-direction reversal beside a degraded chemical flare tube.
+11. CAMP-02 (Mob-Occupied Scavenger Den, Act 1, N-A1-04, Phase B, Era C, 14.0 to 24.0 yr): Expanded limestone cave tool-handle tally noting early spring-water clarity and uncorroded iron nails.
+12. CAMP-03 (Hunter Blind and Trapline, Act 1/2 OPT, N-A1-05, Phase B, Era C, 14.0 to 24.0 yr): Woven willow blind axe-notched stake and frayed chime-post tag recording sprung deadfall logs.
+13. CAMP-04 (Damaged Precursor Drop-Camp Capsule 01, Zone 1 Early, N-A1-05, Phase C, Era B, 9.0 to 14.0 yr; canonical CAMP_REGISTRY['CAMP-04']): Fractured entry heat-shield diagnostic strip beside a 0.0 V battery rack and sheared antenna stub.
+14. CAMP-05 (Player-Buildable FOB / Charging Halt, Act 1/2 CORE, N-A1-06, dynamic player state, Era A): 4 m x 4 m stone-bordered cleared dirt pad carrying a roll-out grounding-mat stencil sheet and chalked baseline 0.0 A charge-log slate.
+15. CAMP-06 (Roadside Winch and Repair Depot, Act 1/2 OPT, N-A1-07, Phase D, Era B, 3.0 to 9.0 yr): Congealed tallow winch-gear stub beside snapped braided rawhide rope and jammed iron axle wedges.
+16. CAMP-07 (Willow-Bend Caravan Stop, Zone 5, Act 2+ ONLY living state, N-A2-01, Era A; gated by act_2_boundary_crossed == true): Fortified ditch courier bench holding chalked SC/BM barter rates and empty wax-sealed satchel tubes (ART-LAG-01..03). Never instantiated in Act 1 (Zones 0 to 4).
 
-Diegetic Entry Registry (GAP-SUBN-03, unique 16-entry corpus index):
-| Index | Entry ID | Site ID | Node | Era | Artifact Medium |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | DB-01 | RUIN-01 | N-A1-02 | Era A | Sensor black-box dump |
-| 2 | DB-02 | RUIN-02 | N-A1-02 | Era A | Maintenance PDA log |
-| 3 | DB-03 | RUIN-03 | N-A1-04 | Era C | Damp-sealed tally ledger |
-| 4 | DB-04 | RUIN-04 | N-A1-04 | Era B | Watchman ink-log |
-| 5 | DB-05 | RUIN-05 | N-A1-05 | Era A | Hearth chalk-board |
-| 6 | DB-06 | RUIN-06 | N-A1-06 | Era C | Bulkhead engineering plaque |
-| 7 | DB-07 | RUIN-07 | N-A1-06 | Era B | Salvage carbon-copy manifest |
-| 8 | DB-08 | RUIN-08 | N-A1-07 | Era B | Wax-coated field notebook |
-| 9 | DB-09 | RUIN-09 | N-A1-08 | Era A | Gatekeeper dispatch slip |
-| 10 | DB-10 | CAMP-01 | N-A1-02 | Era A | Tin-plate scratch note |
-| 11 | DB-11 | CAMP-02 | N-A1-04 | Era C | Timber-cutter camp ledger |
-| 12 | DB-12 | CAMP-03 | N-A1-05 | Era B | Notched drover tally stone |
-| 13 | DB-13 | CAMP-04 | N-A1-05 | Era B (Zone 1 Early / Phase C canonical) | Apothecary drying-rack tag strip |
-| 14 | DB-14 | CAMP-05 | N-A1-06 | Era A (dynamic FOB) | Grounding-mat stencil and charge-log slate |
-| 15 | DB-15 | CAMP-06 | N-A1-07 | Era B | Patrol parchment stub |
-| 16 | DB-16 | CAMP-07 | N-A1-08 | Era A | Guild quarantine picket notice |
+Diegetic Entry Registry (GAP-SUBN-03 + GAP-FRIR-02, unique 16-entry canonical corpus index):
+| Index | Entry ID | Site ID | Canonical Archetype (LANE-I Parity) | Node | Phase / Era | Elapsed Span | Artifact Medium |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | DB-01 | RUIN-01 | Collapsed Relay Shrine (Zone 2) | N-A1-02 | Phase C / Era B | 12.0 yr | Piezo-ceramic socket and brass seal stub |
+| 2 | DB-02 | RUIN-02 | Sealed Aqueduct Vault (Zone 2) | N-A1-02 | Phase A / Era C | 28.0 to 35.0 yr | Silt-sealed sluice tablet |
+| 3 | DB-03 | RUIN-03 | Kiln and Foundry Remnant (Zone 2) | N-A1-04 | Phase B / Era C | 14.0 to 24.0 yr | Refractory hearth tally ledger |
+| 4 | DB-04 | RUIN-04 | Observatory and Star-Chart Chamber (Zone 3 / LM-Z4-CAUSEWAY) | N-A1-04 | Phase B / Era C | 14.0 to 24.0 yr | Lead orbital chart and watchman ink-log |
+| 5 | DB-05 | RUIN-05 | Quarantine and Boundary Watchpost (Zone 4) | N-A1-05 | Phase D / Era B | 3.0 to 9.0 yr | Trip-bell wire and evacuation chalk-board |
+| 6 | DB-06 | RUIN-06 | Flooded Conduit Cistern (Zone 3) | N-A1-06 | Phase C / Era B | 9.0 to 14.0 yr | Grounding trunk tag and lead baffle wedge |
+| 7 | DB-07 | RUIN-07 | Multi-Room Buried Cistern-Keep (Zone 3 Late) | N-A1-06 | Phase C / Era B | 9.0 to 14.0 yr | Filter screen manifest and STOP-WORK note |
+| 8 | DB-08 | RUIN-08 | Predecessor / Mars Wreck-Merged Ruin (Zone 3 Split Hull) | N-A1-07 | Phase D / Era B | 3.0 to 9.0 yr | Titanium keel plaque and compass-drift notebook |
+| 9 | DB-09 | RUIN-09 | Abandoned Fungal-Overrun Greenhouse and Terrace Hamlet (Zone 2 Mid) | N-A1-08 | Phase E / Era A | 0.5 to 3.0 yr | Sump valve tag and final-departure slip |
+| 10 | DB-10 | CAMP-01 | Abandoned Scout Bivouac (Act 1) | N-A1-02 | Phase A / Era C | 24.0 to 35.0 yr | Flare tube and tin-plate scratch note |
+| 11 | DB-11 | CAMP-02 | Mob-Occupied Scavenger Den (Act 1) | N-A1-04 | Phase B / Era C | 14.0 to 24.0 yr | Tool-handle tally note |
+| 12 | DB-12 | CAMP-03 | Hunter Blind and Trapline (Act 1/2 OPT) | N-A1-05 | Phase B / Era C | 14.0 to 24.0 yr | Axe-notched stake and chime-post tag |
+| 13 | DB-13 | CAMP-04 | Damaged Precursor Drop-Camp Capsule 01 (Zone 1 Early) | N-A1-05 | Phase C / Era B | 9.0 to 14.0 yr | Heat-shield diagnostic strip |
+| 14 | DB-14 | CAMP-05 | Player-Buildable FOB / Charging Halt (Act 1/2 CORE) | N-A1-06 | Dynamic / Era A | 0.0 yr (player state) | Grounding-mat stencil and charge-log slate |
+| 15 | DB-15 | CAMP-06 | Roadside Winch and Repair Depot (Act 1/2 OPT) | N-A1-07 | Phase D / Era B | 3.0 to 9.0 yr | Winch-gear stub and snapped rawhide tag |
+| 16 | DB-16 | CAMP-07 | Willow-Bend Caravan Stop (Zone 5, Act 2+ ONLY) | N-A2-01 | Living / Era A | Active (Act 2+) | Barter slate and courier satchel tubes |
 
 
 Reconstruction Trigger and Counterfactual Divergence:

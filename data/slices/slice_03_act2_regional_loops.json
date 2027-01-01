@@ -1572,5 +1572,19 @@
     "dialogue_budget": "short_role_tagged_exchanges_and_contract_clauses"
   },
   "env_routine": "Brass market tally tokens hung in matched pairs beneath dry limestone eaves along the canal bridge.",
-  "env_break": "One guild stall shutter is nailed shut over an unscraped chalk edict seal flaking in rain runoff."
+  "env_break": "One guild stall shutter is nailed shut over an unscraped chalk edict seal flaking in rain runoff.",
+  "voice": "Measured civic diplomacy layered over resource-accounting telemetry across competing Zone 5 and Zone 6 settlements.",
+  "motive": "Stabilize the regional power ladder, verify seed-bank custody, and advance comm-stage parity without triggering an irreversible edict ratchet.",
+  "subtext": "Polite trade audits and neutral relay handshakes mask sharpening leverage contests over scarce reserves and disputed settlement authority.",
+  "dialogue": "Prime Core: Comm stage aligned with regional relay. Seed-bank lot custody logged pending joint verification. Holding edict counter prior to hub transit.",
+  "player_verbs": [
+    "trade",
+    "verify_custody",
+    "negotiate",
+    "upgrade_power",
+    "transit"
+  ],
+  "emotional_register": "guarded reciprocity",
+  "interpersonal_tension": "Regional hub friction: Zone 5 and Zone 6 stewards trade concessions openly while contesting sole custody of the seed bank and relay authority.",
+  "loss_stake": "Allowing an unverified trade audit or tripping the edict ratchet fractures hub trust and locks out the cooperative T2-T4 power ladder."
 }

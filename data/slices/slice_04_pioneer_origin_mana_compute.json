@@ -1126,13 +1126,14 @@
       "constant_name": "sal07_t3_ops_per_tick_vs_thermal_throttle",
       "lane_values": {
         "LANE_H_v7_Sec7_3": "Tier 3 Mana-Quartz Lattice = 0.28 DMIPS (1,553.6x slower than RAD750)",
-        "LANE_B_v8_1_Sec14_1_2": "Rune Bench preview throttles 256 -> 64 ops/tick at core_temp_c >= 65 C"
+        "LANE_B_v8_1_Sec14_1_2": "Rune Bench preview throttles 256 -> 64 ops/tick at core_temp_c >= 65 C",
+        "LANE_A_Sec9_2_ssot": "[[ref:assets/constants.json#xl_s4_02_bounds]] (BOUNDED_PER_LANE_A_SEC_9_2: min=0, default=16, sustained_cap=32, burst_max=64 ops/tick; thermal_stepdown=65.0 C for 3 ticks; shed_tier3_soc_pct=25.0%)"
       },
-      "status": "unspecified",
+      "status": "specified",
       "linked_dt_ids": [
         "DT-SEAM-S4-02"
       ],
-      "note": "No explicit ops/tick cap mapped for SAL-07 Tier 2/3 mineral offload under silicon_fault_ratio >= 0.15.",
+      "note": "Synced from stale unspecified label to canonical SSOT bounds [[ref:assets/constants.json#xl_s4_02_bounds]] and sim/dormant_thread_ssot.py:XL_S4_02_BOUNDS (LANE-A Sec 9.2, DT-SEAM-S4-02): 0..64 ops/tick (default 16, sustained cap 32, burst max 64), thermal stepdown at 65.0 C for 3 ticks, Tier 3 shed below 25.0% SoC.",
       "ssot_ref": "dormant_thread_ssot.py:XL_S4_02_BOUNDS:340"
     },
     {
@@ -1182,5 +1183,19 @@
     "dialogue_budget": "short_verification_logs_and_archived_fragments"
   },
   "env_routine": "Sealed ceramic conduit sleeves racked dry in numbered bays along the sunken vault lintel.",
-  "env_break": "A cracked brass manifold weeps amber condensate across hand-etched rune glyphs scored over a factory serial plate."
+  "env_break": "A cracked brass manifold weeps amber condensate across hand-etched rune glyphs scored over a factory serial plate.",
+  "voice": "Analytical archival awe tempered by hard silicon-wear arithmetic as pioneer-origin logs converge with mana-compute offload.",
+  "motive": "Reconcile the true pioneer-origin record, validate SAL-07 offload thermal and fault margins, and unlock the E4 precondition without corrupting provenance.",
+  "subtext": "Technical verification of lattice throughput masks an existential choice between inheriting a predecessor identity and forging an unseeded trajectory.",
+  "dialogue": "Prime Core: Silicon fault ratio nearing offload threshold. Pioneer-origin checksum verified against archival lattice. Holding E4 gate confirmation pending deliberate commit.",
+  "player_verbs": [
+    "audit_origin",
+    "offload",
+    "verify_checksum",
+    "throttle",
+    "commit_e4"
+  ],
+  "emotional_register": "austere resolve",
+  "interpersonal_tension": "Archival log divergence: predecessor stewards disagree over whether preserving seeded memory justifies constraining autonomous evolution under silicon decay.",
+  "loss_stake": "Forcing an unverified offload or overwriting the origin checksum irreversibly forfeits the E4 precondition and degrades surviving archival integrity."
 }

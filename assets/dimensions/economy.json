@@ -49,6 +49,49 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived in Round 1 from LANE-C trade-link and contraband/monopoly-threat rules (Sec 31); pending owner sign-off."
+    },
+    {
+      "axis_id": "maint_unit_status",
+      "form": "vocabulary",
+      "values": [
+        "FUNDED",
+        "AUDIT_PROBATION",
+        "DEFUNDED_SHUTDOWN",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Section 15.2 (line 983); economic infrastructure maintenance crew funding status."
+    },
+    {
+      "axis_id": "sector_budget_error",
+      "form": "vocabulary",
+      "values": [
+        "ERR_SECTOR_BUDGET_NON_TRANSFERABLE",
+        "ERR_SECTOR_RELAY_CAP_REACHED",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Section 11.3 (line 815); non-transferable per-sector relay/infra budget enforcement."
+    },
+    {
+      "axis_id": "corridor_viability_state",
+      "form": "vocabulary",
+      "values": [
+        "VIABLE",
+        "ECONOMIC_LOCKOUT",
+        "CRITICAL_LOCK",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Section 16.1 (lines 994-995); economic vs physical corridor cutoff states."
+    },
+    {
+      "axis_id": "salvage_order_phase",
+      "form": "vocabulary",
+      "values": [
+        "VENT",
+        "ISOLATE",
+        "CUT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Section 16.3 (line 1000); canonical derelict salvage sequence gating value loss."
     }
   ],
   "challenge": {
@@ -98,6 +141,54 @@
       {
         "round": 1,
         "candidate_axis": "rune_physical_medium",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/rune_magic.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "exchange_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-C exchange modes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "scarcity_band",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-C scarcity bands."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "maint_unit_status",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-C Section 15.2 (line 983)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "sector_budget_error",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-C Section 11.3 (line 815)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "corridor_viability_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-C Section 16.1 (lines 994-995)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "salvage_order_phase",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-C Section 16.3 (line 1000)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "zone_id",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/zones.jsonl and assets/constants.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "rune_school",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/rune_magic.json (single-owner rule)."
       }

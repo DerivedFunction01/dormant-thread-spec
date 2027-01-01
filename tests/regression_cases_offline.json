@@ -19,7 +19,7 @@
         "max_p1": 0,
         "exit_reachable": true
       },
-      "slice_sha256": "21cc1e201fd78f89d69e83dd67b1daace8088cc213a8879935e3594c7f036d27"
+      "slice_sha256": "161c15e1a5146f1cddf29173fd3cc1bfb085a3a5cdbfc5e87d16e0ad67a617aa"
     },
     {
       "id": "RC-SLICE-05-ZERO-BATTERY",
@@ -72,7 +72,7 @@
         "max_p1": 4,
         "exit_reachable": true
       },
-      "slice_sha256": "51f84e5636828e43a5d89fddfbeac2ea75e1af3de9358e82a58d60b6cf4e2cc9"
+      "slice_sha256": "62f2f646af208d45584cda21624a0801586d3cbd6f8a5535fb271d1464e79ad5"
     },
     {
       "id": "RC-SLICE-04-PIONEER-SEAM",
@@ -89,7 +89,7 @@
         "max_p1": 1,
         "exit_reachable": true
       },
-      "slice_sha256": "c55f6f47271717818819672030d1a5bd56be8462761f58df6cbda05c5955e87f"
+      "slice_sha256": "2ed3cde56331fb45ce700a1556bcd6b730d24f3d941331cdec821e6858c7f6d3"
     },
     {
       "id": "RC-SCOPE-CAP-LIVE",

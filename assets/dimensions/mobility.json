@@ -50,6 +50,55 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived in Round 1 from LANE-D Act-gating invariant (hired carts/guild mounts strictly Act 2+); pending owner sign-off."
+    },
+    {
+      "axis_id": "companion_fsm_state",
+      "form": "vocabulary",
+      "values": [
+        "FOLLOW",
+        "SCOUT_RING",
+        "HAUL_SHUTTLE",
+        "RELAY_PARK",
+        "HOLD",
+        "RTB_ON_LOW_WH",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md Section 15.2 (lines 635-640); 6-state deterministic companion command FSM."
+    },
+    {
+      "axis_id": "mobility_chassis_tier",
+      "form": "vocabulary",
+      "values": [
+        "TIER_0_PRIME_HUMANOID",
+        "TIER_1_ANYMAL_X",
+        "TIER_2_WARTHOG_110",
+        "TIER_3_UAV_SWARM_PAIR",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md Section 18.1 (lines 698-703); tier-gated mobility traction and energy classes."
+    },
+    {
+      "axis_id": "corridor_lock_state",
+      "form": "vocabulary",
+      "values": [
+        "ECONOMIC_LOCKOUT",
+        "CRITICAL_LOCK",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md Section 17.1 (line 689); economic vs physical corridor cutoff states."
+    },
+    {
+      "axis_id": "shortcut_transit_class",
+      "form": "vocabulary",
+      "values": [
+        "Z3_RUIN07_CAGE",
+        "Z2_TERRACE_WINCH",
+        "Z4_GORGE_ZIPTETHER",
+        "Z5_CAUSEWAY_SLUICE",
+        "Z6_LIMESTONE_HOIST",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-D-MOBILITY-VEHICLES-FAUNA.md Section 18.2 (lines 705-709); canonical zone shortcut transit mechanisms."
     }
   ],
   "challenge": {
@@ -101,6 +150,54 @@
         "candidate_axis": "combat_detection_state",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/combat.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "locomotion_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-D locomotion modes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "terrain_rating",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-D terrain compatibility."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "companion_fsm_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-D Section 15.2 (lines 635-640)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "mobility_chassis_tier",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-D Section 18.1 (lines 698-703)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "corridor_lock_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-D Section 17.1 (line 689)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "shortcut_transit_class",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-D Section 18.2 (lines 705-709)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "subsystem_class",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "load_clearance_state",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/civil_engineering.json (single-owner rule)."
       }
     ]
   },

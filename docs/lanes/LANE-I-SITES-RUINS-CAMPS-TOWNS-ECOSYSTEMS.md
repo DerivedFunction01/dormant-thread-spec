@@ -391,9 +391,9 @@ Zone 1 contains three forensic types of rapidly abandoned agricultural settlemen
 Specific industrial catalysts in subterranean vaults undergo cyclical mechanical exposures:
 
 
-* Phase A (Pre-Vent Heating): 120 seconds; pressure gauges rise from 0.1 MPa to 1.8 MPa; warning steam whistling.
-* Phase B (Catalyst Core Exposure): 45 seconds; central housing tilts 45 degrees, unmasking the catalytic chamber; high-temperature extraction window.
-* Phase C (Quench Retract): 15 seconds; mechanical counterweight pulls core into cold oil bath; rapid nitrogen flush.
+* Vent Stage A (Pre-Vent Heating, non-chronological cycle step): 120 seconds; pressure gauges rise from 0.1 MPa to 1.8 MPa; warning steam whistling.
+* Vent Stage B (Catalyst Core Exposure, non-chronological cycle step): 45 seconds; central housing tilts 45 degrees, unmasking the catalytic chamber; high-temperature extraction window.
+* Vent Stage C (Quench Retract, non-chronological cycle step): 15 seconds; mechanical counterweight pulls core into cold oil bath; rapid nitrogen flush.
 7.14 Section 29: Outpost Staffing and Auto-Maintenance Site Rules (DT-OUTPOST-AUTO-01)
 * Automated Maintenance Limits: Unstaffed outposts maintain structural integrity for 180 macro_world_ticks using local solar power and grease reservoirs.
 * Failure Cascade: Once grease reservoirs deplete, mechanical winches incur 5 percent wear per operation; solar cell dust accumulation reduces daily power output by 0.5 percent per day, leading to total operational shutdown by tick 240 unless serviced.
@@ -1366,10 +1366,10 @@ Anchors all six authored Act 1 prior-wave survivor log IDs (`LOG-Z1-A` through `
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `LOG-Z1-A` | Terse Quartermaster | `RUIN-02` (Sealed Aqueduct Vault) | Zone 2 (Act 1) | Era A (`Y-35 to Y-24`) | Phase A (`Y-35 to Y-24`) | Oilcloth-wrapped tally slip wedged inside the limestone sluice gate recess; exact Phase A parity. |
 | `LOG-Z1-B` | Homesick Apprentice | `CAMP-01` (Abandoned Scout Bivouac) | Zone 1-2 corridor (Act 1) | Era B (`Y-24 to Y-14`) | Phase A (`Y-35 to Y-24`) | Charcoal sketch-note tucked under the shale lean-to eave; site built in Phase A, transient apprentice log deposited during Phase B reuse. |
-| `LOG-Z2-A` | Skeptical Hydrologist | `RUIN-05` (Quarantine and Boundary Watchpost) | Zone 4 (Act 1) | Era B (`Y-24 to Y-14`) | Phase B (`Y-24 to Y-14`) | Field-book leaf nailed beside the rusted windlass housing; tracks sluice-wheel resonance strictly as wet timber against iron. |
+| `LOG-Z2-A` | Skeptical Hydrologist | `RUIN-05` (Quarantine and Boundary Watchpost) | Zone 4 (Act 1) | Era B (`Y-24 to Y-14`) | Phase D (`Y-9 to Y-3`) | Field-book leaf nailed beside the rusted windlass housing; tracks sluice-wheel resonance strictly as wet timber against iron. Prior Era B leaf retained at site through Phase D lockdown. |
 | `LOG-Z2-B` | Weary Medic | `CAMP-04` (Damaged Precursor Drop-Camp, Capsule 01) | Zone 1 Early (Act 1 Early) | Era C (`Y-14 to Y-9`) | Phase C (`Y-14 to Y-9`) | Moisture-spotted linen inventory note inside the manual hatch bay; exact Phase C parity with `LANE-K` Sec 38.7 metadata. |
 | `LOG-Z3-A` | Methodical Machinist | `RUIN-07` (Multi-Room Buried Cistern-Keep) | Zone 3 Late (Act 1 Late) | Era A (`Y-35 to Y-24`) | Phase C (`Y-14 to Y-9`) | Brass-rimmed maintenance card wired to the filtration manifold; Phase A early-construction shim note retained inside the vault through Phase C lockdown. |
-| `LOG-Z3-B` | Quiet Archivist | `CAMP-06` (Roadside Winch and Repair Depot) | Zone 2-3 scree slope (Act 1 OPT) | Era C (`Y-14 to Y-9`) | Phase C (`Y-14 to Y-9`) | Wax-sealed timber box cached beneath the third stair tread clear of drip-line runoff. |
+| `LOG-Z3-B` | Quiet Archivist | `CAMP-06` (Roadside Winch and Repair Depot) | Zone 2-3 scree slope (Act 1 OPT) | Era C (`Y-14 to Y-9`) | Phase D (`Y-9 to Y-3`) | Wax-sealed timber box cached beneath the third stair tread clear of drip-line runoff. Prior Era C cache retained at depot into Phase D abandonment. |
 
 ### 37.1 Verification Criteria
 - All 6 log IDs (`LOG-Z1-A`, `LOG-Z1-B`, `LOG-Z2-A`, `LOG-Z2-B`, `LOG-Z3-A`, `LOG-Z3-B`) resolve 1-to-1 to unique canonical `LANE-I` site IDs (`RUIN-02`, `CAMP-01`, `RUIN-05`, `CAMP-04`, `RUIN-07`, `CAMP-06`).
@@ -1430,3 +1430,24 @@ Defines non-downgradable rejection criteria for independent verifier review of s
 | `CRT-VR-01` | Site identity & silhouette | Generic interchangeable ruin/camp prose without biome tie | Distinct sensory landmark plus ecological/historical anchor |
 | `CRT-VR-02` | Systemic affordance | Decorative lore with zero playable interaction or risk/reward | At least one concrete mechanic, hazard, or resource hook |
 | `CRT-VR-03` | Internal continuity | Contradicts `LANE-I` site taxonomy or ecosystem dependencies | Verified cross-reference to parent region and resource cycle |
+
+## Section 40: Canonical Elapsed-History Timeline and Era Table (GAP-FRIR-01)
+Status: `implemented_unverified` (producer session `extra_builder_2`, pending independent verifier review).
+
+Resolves the cross-lane Phase A-E and Era naming collisions by establishing one gapless chronological mapping for Act 1 elapsed history (`Y-140` to `Y-0.5`). Mechanical vent-cycle steps (previously labeled `Phase A/B/C` in seconds) are renamed `Vent Stage A/B/C` so `Phase A..E` refers exclusively to elapsed-history abandonment phases.
+
+| Canonical Phase | Span (Years Before Y0) | Stratigraphy Layer | Era Alias (`LANE-K` / `LANE-L`) | Hinge Events | Canonical Assigned Sites |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `Pre-Collapse L1` | `Y-140 to Y-124` | Layer 1 | Pre-Era 1 | Original masonry baseline | Sub-silt structural baselines only |
+| `Era 1 Late` | `Y-48` | Layer 2 | Era 1 Late (`LANE-L`) | Early pre-abandonment archive records | `BOOK-03` original composition baseline |
+| `Phase A` | `Y-35 to Y-24` | Layer 2 | `Era A` / `Era 2 Phase A` | `Y-26` Schouw Audit Dispute | `RUIN-02`, `CAMP-01` |
+| `Phase B` | `Y-24 to Y-14` | Layer 2 | `Era B` / `Era 2 Phase B` | Drainage failure and canopy closure | `RUIN-03`, `RUIN-04`, `CAMP-02`, `CAMP-03` |
+| `Phase C` | `Y-14 to Y-9` | Layer 2 | `Era C` / `Era 2 Phase C` | Freeze-thaw spalling peak; `Y-12` chime overload | `RUIN-01`, `RUIN-06`, `RUIN-07`, `CAMP-04` |
+| `Phase D` | `Y-9 to Y-3` | Layer 2 | `Era D` / `Era 2 Phase D` | Acid-rain exposure and relay bleed | `RUIN-05`, `RUIN-08`, `CAMP-06` |
+| `Phase E` | `Y-3 to Y-0.5` | Layer 2 | `Era E` / `Era 2 Phase E` | Fresh silt burial and final beacon dormancy | `RUIN-09` (excludes dynamic `CAMP-05` FOB and Act 2+ living `CAMP-07`) |
+
+Disambiguation rules:
+- `Vent Stage A/B/C` (120 s / 45 s / 15 s) govern mechanical thermal vent cycles only and never denote historical eras.
+- `Phase A..E` and `Era A..E` map 1-to-1 to the exact `Y-XX` spans above across `LANE-I`, `LANE-K`, and `LANE-L`.
+- Section 37 `LOG-Z2-A` (`RUIN-05`) and `LOG-Z3-B` (`CAMP-06`) Site Phase cells are aligned to `Phase D (Y-9 to Y-3)` matching lines 589-590 above.
+

@@ -6,60 +6,60 @@
         "disposition": "PRAGMATIC",
         "role_archetype": "SCOUT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:PRAGMATIC:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:PRAGMATIC:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:PRAGMATIC:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "PRAGMATIC/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "contradiction": "PRAGMATIC/SCOUT friction: field estimates drift from official guild map distances; shortcuts trim safety margin when repair BOM supplies run thin.",
+      "memory_pruning": "PRAGMATIC/SCOUT pruning: strips ideological backstory while keeping verified cost ratios."
     },
     {
       "cell": {
         "disposition": "PRAGMATIC",
         "role_archetype": "ARTISAN"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:PRAGMATIC:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:PRAGMATIC:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:PRAGMATIC:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "PRAGMATIC/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "contradiction": "PRAGMATIC/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; shortcuts trim safety margin when repair BOM supplies run thin.",
+      "memory_pruning": "PRAGMATIC/ARTISAN pruning: strips ideological backstory while keeping verified cost ratios."
     },
     {
       "cell": {
         "disposition": "PRAGMATIC",
         "role_archetype": "MEDIATOR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:PRAGMATIC:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:PRAGMATIC:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:PRAGMATIC:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "PRAGMATIC/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "contradiction": "PRAGMATIC/MEDIATOR friction: neutral wording masks conflicting private leverage notes; shortcuts trim safety margin when repair BOM supplies run thin.",
+      "memory_pruning": "PRAGMATIC/MEDIATOR pruning: strips ideological backstory while keeping verified cost ratios."
     },
     {
       "cell": {
         "disposition": "PRAGMATIC",
         "role_archetype": "STEWARD"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:PRAGMATIC:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:PRAGMATIC:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:PRAGMATIC:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "PRAGMATIC/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "contradiction": "PRAGMATIC/STEWARD friction: stockpile ledgers diverge from informal household barter; shortcuts trim safety margin when repair BOM supplies run thin.",
+      "memory_pruning": "PRAGMATIC/STEWARD pruning: strips ideological backstory while keeping verified cost ratios."
     },
     {
       "cell": {
         "disposition": "PRAGMATIC",
         "role_archetype": "SCHOLAR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:PRAGMATIC:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:PRAGMATIC:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:PRAGMATIC:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "PRAGMATIC/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; prioritizes workable repairs, clear coin settlement, and repeatable upkeep.",
+      "contradiction": "PRAGMATIC/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; shortcuts trim safety margin when repair BOM supplies run thin.",
+      "memory_pruning": "PRAGMATIC/SCHOLAR pruning: strips ideological backstory while keeping verified cost ratios."
     },
     {
       "cell": {
@@ -78,60 +78,60 @@
         "disposition": "CAUTIOUS",
         "role_archetype": "SCOUT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CAUTIOUS:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CAUTIOUS:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CAUTIOUS:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAUTIOUS/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; verifies written seals and dual witnesses before committing.",
+      "contradiction": "CAUTIOUS/SCOUT friction: field estimates drift from official guild map distances; hesitation slows handoff under storm or scarcity deadlines.",
+      "memory_pruning": "CAUTIOUS/SCOUT pruning: drops speculative rumors unless backed by two independent logs."
     },
     {
       "cell": {
         "disposition": "CAUTIOUS",
         "role_archetype": "ARTISAN"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CAUTIOUS:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CAUTIOUS:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CAUTIOUS:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAUTIOUS/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; verifies written seals and dual witnesses before committing.",
+      "contradiction": "CAUTIOUS/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; hesitation slows handoff under storm or scarcity deadlines.",
+      "memory_pruning": "CAUTIOUS/ARTISAN pruning: drops speculative rumors unless backed by two independent logs."
     },
     {
       "cell": {
         "disposition": "CAUTIOUS",
         "role_archetype": "MEDIATOR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CAUTIOUS:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CAUTIOUS:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CAUTIOUS:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAUTIOUS/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; verifies written seals and dual witnesses before committing.",
+      "contradiction": "CAUTIOUS/MEDIATOR friction: neutral wording masks conflicting private leverage notes; hesitation slows handoff under storm or scarcity deadlines.",
+      "memory_pruning": "CAUTIOUS/MEDIATOR pruning: drops speculative rumors unless backed by two independent logs."
     },
     {
       "cell": {
         "disposition": "CAUTIOUS",
         "role_archetype": "STEWARD"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CAUTIOUS:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CAUTIOUS:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CAUTIOUS:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAUTIOUS/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; verifies written seals and dual witnesses before committing.",
+      "contradiction": "CAUTIOUS/STEWARD friction: stockpile ledgers diverge from informal household barter; hesitation slows handoff under storm or scarcity deadlines.",
+      "memory_pruning": "CAUTIOUS/STEWARD pruning: drops speculative rumors unless backed by two independent logs."
     },
     {
       "cell": {
         "disposition": "CAUTIOUS",
         "role_archetype": "SCHOLAR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CAUTIOUS:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md; TRIBUNAL_ADJUNCT binding NPC_VERENA_COIL (Senior Keeper Verena Coil, QST-FCT-ARCHIVE, Docket CA-Y26-FOL4, LANE-E line 1551, LANE-K Sec 38.2, LANE-L line 933)",
-      "contradiction": "mirrored:CAUTIOUS:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md; NPC_VERENA_COIL upholds seven-generation reading-cloister custody oath while declining to conceal bindery soot-ring evidence on Docket CA-Y26-FOL4",
-      "memory_pruning": "mirrored:CAUTIOUS:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md; outside the Y-26 tribunal NPC_LYREN_ORLOV serves as NPC_VERENA_COIL field proxy so daily simulation cast stays at 15 core personas"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAUTIOUS/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; verifies written seals and dual witnesses before committing.",
+      "contradiction": "CAUTIOUS/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; hesitation slows handoff under storm or scarcity deadlines.",
+      "memory_pruning": "CAUTIOUS/SCHOLAR pruning: drops speculative rumors unless backed by two independent logs."
     },
     {
       "cell": {
@@ -150,60 +150,60 @@
         "disposition": "CURIOUS",
         "role_archetype": "SCOUT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CURIOUS:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CURIOUS:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CURIOUS:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CURIOUS/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; probes anomalous traces and asks follow-on diagnostic questions.",
+      "contradiction": "CURIOUS/SCOUT friction: field estimates drift from official guild map distances; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
+      "memory_pruning": "CURIOUS/SCOUT pruning: retains anomaly markers even after routine task closure."
     },
     {
       "cell": {
         "disposition": "CURIOUS",
         "role_archetype": "ARTISAN"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CURIOUS:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CURIOUS:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CURIOUS:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CURIOUS/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; probes anomalous traces and asks follow-on diagnostic questions.",
+      "contradiction": "CURIOUS/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
+      "memory_pruning": "CURIOUS/ARTISAN pruning: retains anomaly markers even after routine task closure."
     },
     {
       "cell": {
         "disposition": "CURIOUS",
         "role_archetype": "MEDIATOR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CURIOUS:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CURIOUS:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CURIOUS:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CURIOUS/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; probes anomalous traces and asks follow-on diagnostic questions.",
+      "contradiction": "CURIOUS/MEDIATOR friction: neutral wording masks conflicting private leverage notes; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
+      "memory_pruning": "CURIOUS/MEDIATOR pruning: retains anomaly markers even after routine task closure."
     },
     {
       "cell": {
         "disposition": "CURIOUS",
         "role_archetype": "STEWARD"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CURIOUS:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CURIOUS:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CURIOUS:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CURIOUS/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; probes anomalous traces and asks follow-on diagnostic questions.",
+      "contradiction": "CURIOUS/STEWARD friction: stockpile ledgers diverge from informal household barter; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
+      "memory_pruning": "CURIOUS/STEWARD pruning: retains anomaly markers even after routine task closure."
     },
     {
       "cell": {
         "disposition": "CURIOUS",
         "role_archetype": "SCHOLAR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:CURIOUS:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:CURIOUS:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:CURIOUS:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "CURIOUS/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; probes anomalous traces and asks follow-on diagnostic questions.",
+      "contradiction": "CURIOUS/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; unapproved curiosity risks breaching quarantine or archive perimeter rules.",
+      "memory_pruning": "CURIOUS/SCHOLAR pruning: retains anomaly markers even after routine task closure."
     },
     {
       "cell": {
@@ -222,60 +222,60 @@
         "disposition": "DEFENSIVE",
         "role_archetype": "SCOUT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:DEFENSIVE:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:DEFENSIVE:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:DEFENSIVE:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "DEFENSIVE/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; protects local kin, charter boundaries, and buffer reserves first.",
+      "contradiction": "DEFENSIVE/SCOUT friction: field estimates drift from official guild map distances; defensive posture rejects outside help during marginal shortages.",
+      "memory_pruning": "DEFENSIVE/SCOUT pruning: clears non-essential contact notes while preserving threat boundaries."
     },
     {
       "cell": {
         "disposition": "DEFENSIVE",
         "role_archetype": "ARTISAN"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:DEFENSIVE:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:DEFENSIVE:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:DEFENSIVE:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "DEFENSIVE/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; protects local kin, charter boundaries, and buffer reserves first.",
+      "contradiction": "DEFENSIVE/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; defensive posture rejects outside help during marginal shortages.",
+      "memory_pruning": "DEFENSIVE/ARTISAN pruning: clears non-essential contact notes while preserving threat boundaries."
     },
     {
       "cell": {
         "disposition": "DEFENSIVE",
         "role_archetype": "MEDIATOR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:DEFENSIVE:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:DEFENSIVE:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:DEFENSIVE:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "DEFENSIVE/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; protects local kin, charter boundaries, and buffer reserves first.",
+      "contradiction": "DEFENSIVE/MEDIATOR friction: neutral wording masks conflicting private leverage notes; defensive posture rejects outside help during marginal shortages.",
+      "memory_pruning": "DEFENSIVE/MEDIATOR pruning: clears non-essential contact notes while preserving threat boundaries."
     },
     {
       "cell": {
         "disposition": "DEFENSIVE",
         "role_archetype": "STEWARD"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:DEFENSIVE:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:DEFENSIVE:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:DEFENSIVE:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "DEFENSIVE/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; protects local kin, charter boundaries, and buffer reserves first.",
+      "contradiction": "DEFENSIVE/STEWARD friction: stockpile ledgers diverge from informal household barter; defensive posture rejects outside help during marginal shortages.",
+      "memory_pruning": "DEFENSIVE/STEWARD pruning: clears non-essential contact notes while preserving threat boundaries."
     },
     {
       "cell": {
         "disposition": "DEFENSIVE",
         "role_archetype": "SCHOLAR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:DEFENSIVE:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:DEFENSIVE:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:DEFENSIVE:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "DEFENSIVE/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; protects local kin, charter boundaries, and buffer reserves first.",
+      "contradiction": "DEFENSIVE/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; defensive posture rejects outside help during marginal shortages.",
+      "memory_pruning": "DEFENSIVE/SCHOLAR pruning: clears non-essential contact notes while preserving threat boundaries."
     },
     {
       "cell": {
@@ -294,60 +294,60 @@
         "disposition": "OPPORTUNISTIC",
         "role_archetype": "SCOUT"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:OPPORTUNISTIC:SCOUT via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:OPPORTUNISTIC:SCOUT tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:OPPORTUNISTIC:SCOUT log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "OPPORTUNISTIC/SCOUT (Act 2+ persona profile): walks boundary trails, checks cairn wedges, and reports pass closures; prices leverage from scarcity, timing, and asymmetric information.",
+      "contradiction": "OPPORTUNISTIC/SCOUT friction: field estimates drift from official guild map distances; self-interest clashes with collective maintenance or tithe obligations.",
+      "memory_pruning": "OPPORTUNISTIC/SCOUT pruning: prunes altruistic obligations once immediate barter settles."
     },
     {
       "cell": {
         "disposition": "OPPORTUNISTIC",
         "role_archetype": "ARTISAN"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:OPPORTUNISTIC:ARTISAN via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:OPPORTUNISTIC:ARTISAN tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:OPPORTUNISTIC:ARTISAN log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "OPPORTUNISTIC/ARTISAN (Act 2+ persona profile): keeps tools, masonry, copperware, or glassworking kilns within tolerance; prices leverage from scarcity, timing, and asymmetric information.",
+      "contradiction": "OPPORTUNISTIC/ARTISAN friction: craftsmanship standards diverge from rushed frontier patching; self-interest clashes with collective maintenance or tithe obligations.",
+      "memory_pruning": "OPPORTUNISTIC/ARTISAN pruning: prunes altruistic obligations once immediate barter settles."
     },
     {
       "cell": {
         "disposition": "OPPORTUNISTIC",
         "role_archetype": "MEDIATOR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:OPPORTUNISTIC:MEDIATOR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:OPPORTUNISTIC:MEDIATOR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:OPPORTUNISTIC:MEDIATOR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "OPPORTUNISTIC/MEDIATOR (Act 2+ persona profile): brokers toll, trade, and dispute settlements across faction lines; prices leverage from scarcity, timing, and asymmetric information.",
+      "contradiction": "OPPORTUNISTIC/MEDIATOR friction: neutral wording masks conflicting private leverage notes; self-interest clashes with collective maintenance or tithe obligations.",
+      "memory_pruning": "OPPORTUNISTIC/MEDIATOR pruning: prunes altruistic obligations once immediate barter settles."
     },
     {
       "cell": {
         "disposition": "OPPORTUNISTIC",
         "role_archetype": "STEWARD"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:OPPORTUNISTIC:STEWARD via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:OPPORTUNISTIC:STEWARD tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:OPPORTUNISTIC:STEWARD log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "OPPORTUNISTIC/STEWARD (Act 2+ persona profile): tracks granary RH, tithe reserves, and seasonal maintenance rosters; prices leverage from scarcity, timing, and asymmetric information.",
+      "contradiction": "OPPORTUNISTIC/STEWARD friction: stockpile ledgers diverge from informal household barter; self-interest clashes with collective maintenance or tithe obligations.",
+      "memory_pruning": "OPPORTUNISTIC/STEWARD pruning: prunes altruistic obligations once immediate barter settles."
     },
     {
       "cell": {
         "disposition": "OPPORTUNISTIC",
         "role_archetype": "SCHOLAR"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "mirrored:OPPORTUNISTIC:SCHOLAR via docs/narrative_bible/actor_depth_profiles.md",
-      "contradiction": "mirrored:OPPORTUNISTIC:SCHOLAR tension rule via docs/narrative_bible/actor_depth_profiles.md",
-      "memory_pruning": "mirrored:OPPORTUNISTIC:SCHOLAR log-vs-compute retention rule via docs/narrative_bible/actor_depth_profiles.md"
+      "last_candidate_round": 1,
+      "offscreen_goal": "OPPORTUNISTIC/SCHOLAR (Act 2+ persona profile): records archival folios, survey datums, and restricted-stack custody; prices leverage from scarcity, timing, and asymmetric information.",
+      "contradiction": "OPPORTUNISTIC/SCHOLAR friction: formal records lag behind lived field conditions outside the plateau; self-interest clashes with collective maintenance or tithe obligations.",
+      "memory_pruning": "OPPORTUNISTIC/SCHOLAR pruning: prunes altruistic obligations once immediate barter settles."
     },
     {
       "cell": {

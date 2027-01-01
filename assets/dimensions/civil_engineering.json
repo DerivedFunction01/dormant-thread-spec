@@ -50,6 +50,53 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived in Round 1 from LANE-I Sections 11..12 (DT-WLD-ARCH-01-P3/P4) shoring/full-repair BOMs and CAMP-05 module ladder against the 1,200 kg/pier ceiling; pending owner sign-off."
+    },
+    {
+      "axis_id": "load_clearance_state",
+      "form": "vocabulary",
+      "values": [
+        "PASS",
+        "PASS_CAUTION",
+        "OVERLOAD_WARN",
+        "OVERLOAD_FAIL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md Section 12.3 (lines 821, 826, 831, 837); structural pier load states against 1,200 kg/pier ceiling."
+    },
+    {
+      "axis_id": "commons_site_class",
+      "form": "vocabulary",
+      "values": [
+        "SITE_Z5_SLUICE_POST",
+        "SITE_Z6_BASIN_WEIR",
+        "SITE_Z6M_BERM_DITCH",
+        "SITE_Z5_ESTUARY_BUOY",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md Sections 6.1 and 34.1 (lines 254, 262, 269, 1155); physical commons infrastructure sites."
+    },
+    {
+      "axis_id": "breach_risk_tier",
+      "form": "vocabulary",
+      "values": [
+        "LOW",
+        "MODERATE",
+        "HIGH",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md Section 6.1 (line 261); systemic hydraulic maintenance degradation tier."
+    },
+    {
+      "axis_id": "repair_outcome_state",
+      "form": "vocabulary",
+      "values": [
+        "REPAIRED_RINGING",
+        "SALVAGED_SILENT",
+        "MENDED_WALL",
+        "OPEN_MEADOW",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-I-SITES-RUINS-CAMPS-TOWNS-ECOSYSTEMS.md PROP-QUEST-04 (lines 1132, 1141); civil repair vs salvage and bypass outcomes."
     }
   ],
   "challenge": {
@@ -101,6 +148,54 @@
         "candidate_axis": "crafting_recipe_cost",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/crafting.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "structure_class",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-I site infrastructure archetypes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "integrity_state",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-I structural condition bands."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "load_clearance_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-I Section 12.3 (lines 821, 826, 831, 837)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "commons_site_class",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-I Sections 6.1 and 34.1 (lines 254, 262, 269, 1155)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "breach_risk_tier",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-I Section 6.1 (line 261)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "repair_outcome_state",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-I PROP-QUEST-04 (lines 1132, 1141)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "subsystem_class",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "locomotion_mode",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/mobility.json (single-owner rule)."
       }
     ]
   },

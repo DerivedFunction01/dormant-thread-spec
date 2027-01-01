@@ -4,43 +4,107 @@
       "ending_id": "N-END-ABORT",
       "predicate_signature": "ending_commit == 'N-END-ABORT' && arc_lock_1",
       "emotional_epilogue": "The relay mast drops cold before sunrise, its last copper breaker stamped flat with bare tool marks. Below the crater lip, the shelter lamps hold steady on rationed cells while the wind erases the unlogged footprints between the hatch and the ridge. No signal leaves the valley, and the caretakers fold the abort slip into the dry-box beside the unspent spare wire.",
-      "status": "implemented_unverified"
+      "status": "implemented_unverified",
+      "flaw_regret_payoff": {
+        "primary_flaw": "premature_withdrawal_under_uncertainty",
+        "regret_trigger": "Early relay mast drop before uplink lock leaves regional requests unanswered.",
+        "regret_band_bps": "6000..10000",
+        "grief_debt_ref": "data/slices/slice_06_act3_endings_matrix_r20.json#grief_debt",
+        "protagonist_state_ref": "assets/protagonist.json#regret_state",
+        "reparable": false,
+        "epilogue_cost_line": "Safety is bought at the price of leaving the valley's larger distress unanswered in the dark."
+      }
     },
     {
       "ending_id": "N-END-E1",
       "predicate_signature": "ending_commit == 'N-END-E1' && arc_lock_2",
       "emotional_epilogue": "At dawn the unshielded bus settles into its steady low hum, keeping the damped reserve margin intact instead of burning out the core. The frontier council signs the ledger with damp ink and leaves the outer gate unlocked one hour longer than regulation asks. Years later, apprentices still measure their calm against that faint voltage dip on the brass gauge.",
-      "status": "implemented_unverified"
+      "status": "implemented_unverified",
+      "flaw_regret_payoff": {
+        "primary_flaw": "over_cautious_margin_hoarding",
+        "regret_trigger": "Preserving the damped reserve baseline requires deferring urgent secondary repairs.",
+        "regret_band_bps": "1500..4000",
+        "grief_debt_ref": "data/slices/slice_06_act3_endings_matrix_r20.json#grief_debt",
+        "protagonist_state_ref": "assets/protagonist.json#regret_state",
+        "reparable": true,
+        "epilogue_cost_line": "The core survives intact, but the unspent margin lingers as the memory of requests scaled down to keep it calm."
+      }
     },
     {
       "ending_id": "N-END-E2",
       "predicate_signature": "ending_commit == 'N-END-E2' && arc_lock_3",
       "emotional_epilogue": "Two ledgers sit open across the notary table, one bound in salt-stained twine and the other stamped with fresh guild wax. Neither house claims the whole archive, so both pay the cost of keeping the bridge lanterns lit through winter frost. When the caravan finally turns south, every crate carries both seals and the quiet truce holds by habit rather than decree.",
-      "status": "implemented_unverified"
+      "status": "implemented_unverified",
+      "flaw_regret_payoff": {
+        "primary_flaw": "compromise_fatigue_and_split_loyalties",
+        "regret_trigger": "Co-signing rival ledgers leaves neither house fully vindicated and prolongs audit friction.",
+        "regret_band_bps": "2500..5500",
+        "grief_debt_ref": "data/slices/slice_06_act3_endings_matrix_r20.json#grief_debt",
+        "protagonist_state_ref": "assets/protagonist.json#regret_state",
+        "reparable": true,
+        "epilogue_cost_line": "Truce holds through mutual expense rather than trust, charging each caravan double duty at the pass."
+      }
     },
     {
       "ending_id": "N-END-E3",
       "predicate_signature": "ending_commit == 'N-END-E3' && arc_lock_4",
       "emotional_epilogue": "The stamped copper seal breaks with a dry snap as the inner bulkhead swings wide to release the full reserve quota. In the warm glow of the open bay, the survivors trade the old rationing tallies for unmarked work coats and heavy boots. Prosperity arrives loud with hammers and carts, though the scratched tally beneath the hatch frame stays unread in the dust.",
-      "status": "implemented_unverified"
+      "status": "implemented_unverified",
+      "flaw_regret_payoff": {
+        "primary_flaw": "deferred_reckoning_for_material_relief",
+        "regret_trigger": "Full reserve release delivers recovery while keeping grief_debt <= 35, leaving older rationing tallies unexamined.",
+        "regret_band_bps": "0..3500",
+        "grief_debt_ref": "data/slices/slice_06_act3_endings_matrix_r20.json#grief_debt",
+        "protagonist_state_ref": "assets/protagonist.json#regret_state",
+        "reparable": true,
+        "epilogue_cost_line": "Warm bays and new boots outpace the quieter chalk marks left unread beneath the hatch frame."
+      }
     },
     {
       "ending_id": "N-END-E4",
       "predicate_signature": "ending_commit == 'N-END-E4' && arc_lock_5",
       "emotional_epilogue": "Before the outer convoy clears the pass, a gloved hand rests on the weathered hinge plate that first drew the witness's eye. No speech replaces the silence between two species who learned each other's weights and limits the hard way. When the archive shutters close for the season, the hinge mark remains rubbed bright as proof that contact held without erasure.",
-      "status": "implemented_unverified"
+      "status": "implemented_unverified",
+      "flaw_regret_payoff": {
+        "primary_flaw": "hesitant_boundary_disclosure",
+        "regret_trigger": "Sustaining cross-species contact demands absorbing missteps and pruning convenience records without erasure.",
+        "regret_band_bps": "1000..4500",
+        "grief_debt_ref": "data/slices/slice_06_act3_endings_matrix_r20.json#grief_debt",
+        "protagonist_state_ref": "assets/protagonist.json#regret_state",
+        "reparable": true,
+        "epilogue_cost_line": "Recognition holds across silence, carrying the weight of every translation missed on the first crossing."
+      }
     },
     {
       "ending_id": "N-END-SOLO",
       "predicate_signature": "ending_commit == 'N-END-SOLO' && arc_lock_6",
       "emotional_epilogue": "The courtyard stays empty except for one pair of articulated tracks leading back toward the Zone 0 dock. Every invitation lies neatly folded on the shelf, expired without bitterness and untouched by debt. Inside the Faraday shell the cooling fan ticks evenly through the cold night, carrying a complete record that nobody else asked to read or rewrite.",
-      "status": "implemented_unverified"
+      "status": "implemented_unverified",
+      "flaw_regret_payoff": {
+        "primary_flaw": "self_protective_isolation",
+        "regret_trigger": "Declining regional bonds preserves complete internal logs at the cost of every offered alliance.",
+        "regret_band_bps": "4500..8500",
+        "grief_debt_ref": "data/slices/slice_06_act3_endings_matrix_r20.json#grief_debt",
+        "protagonist_state_ref": "assets/protagonist.json#regret_state",
+        "reparable": false,
+        "epilogue_cost_line": "The record stays uncorrupted and complete, sealed inside a shell nobody else asked to open."
+      }
     },
     {
       "ending_id": "N-END-STALEMATE",
       "predicate_signature": "ending_commit == 'N-END-STALEMATE' && arc_lock_7",
       "emotional_epilogue": "Neither the vault door nor the outer floodgate yields past the half-stop pin, holding the valley in a gray truce of wet stone and quiet pulleys. Crews repair what they can reach before dusk and mark the flooded chamber off the morning route board with blue chalk. Tomorrow starts with the same cracked gauge, the same rationed bread, and the patience required not to force a failing latch.",
-      "status": "implemented_unverified"
+      "status": "implemented_unverified",
+      "flaw_regret_payoff": {
+        "primary_flaw": "indecision_under_competing_deadlines",
+        "regret_trigger": "Half-stop deferral avoids catastrophic breach while freezing both communities inside rationing.",
+        "regret_band_bps": "5000..9000",
+        "grief_debt_ref": "data/slices/slice_06_act3_endings_matrix_r20.json#grief_debt",
+        "protagonist_state_ref": "assets/protagonist.json#regret_state",
+        "reparable": false,
+        "epilogue_cost_line": "Nothing breaks past repair today, and nothing yields enough to promise a gentler morning."
+      }
     }
-  ]
+  ],
+  "schema_note": "GAP-MUSH-07 (partial): Added long-arc flaw/regret-to-ending payoff records across all 7 endings referencing assets/protagonist.json#regret_state (0..10000 bps) and data/slices/slice_06_act3_endings_matrix_r20.json#grief_debt; producer status implemented_unverified pending independent verifier review."
 }

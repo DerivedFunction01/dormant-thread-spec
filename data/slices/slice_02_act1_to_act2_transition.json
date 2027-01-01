@@ -1072,5 +1072,19 @@
     "dialogue_budget": "short_diegetic_log_lines_and_choice_prompts"
   },
   "env_routine": "Chalk wind-vane arrows painted dry on cairn stones along the Zone 4 sulfur switchbacks.",
-  "env_break": "Fresh claw-gouged steel flaking lies scattered beneath a downed relay tripod leaning toward the misted timberline."
+  "env_break": "Fresh claw-gouged steel flaking lies scattered beneath a downed relay tripod leaning toward the misted timberline.",
+  "voice": "Taut expeditionary telemetry under mounting cold-sag stress, narrowing from diagnostic confidence to wary restraint at the First Contact boundary.",
+  "motive": "Cross the Zone 4 mountain pass, preserve radio and battery margin through deep cold, and verify whether the signal beyond the ridge is safe to approach.",
+  "subtext": "Routine transmission-budget checks conceal rising dread of brownout isolation and uncertainty over how an unvetted observer will read the chassis.",
+  "dialogue": "Prime Core: Conduit hull thermal margin declining. Ridge stalker bearing logged behind talus line. Holding transmit power below brownout floor before crossing.",
+  "player_verbs": [
+    "check_tx_budget",
+    "ascend",
+    "evade",
+    "observe",
+    "cross"
+  ],
+  "emotional_register": "wary vigilance",
+  "interpersonal_tension": "First Contact boundary strain: holding silent observation under cold-sag stress tests whether restraint preserves trust before any live verbal channel opens.",
+  "loss_stake": "Mismanaging transmit power on the Zone 4 pass triggers a cold-sag brownout that compromises crossing safety and forfeits first-impression leverage."
 }

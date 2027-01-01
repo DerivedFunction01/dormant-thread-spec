@@ -6,48 +6,48 @@
         "site_archetype": "RUIN",
         "occupancy_state": "ABANDONED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [RUIN-01] (occupancy_state ABANDONED, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [RUIN-01] (occupancy_state ABANDONED, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [RUIN-01] (occupancy_state ABANDONED, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-01 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "RUIN/ABANDONED (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); passive weathering and salvage decay advance monotonically on macro_world_tick.",
+      "contradiction": "RUIN/ABANDONED friction: forensic abandonment span conflicts across overlapping stratigraphy layers; non-sapient traces mimic recent disturbance without living occupants.",
+      "memory_pruning": "RUIN/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
     {
       "cell": {
         "site_archetype": "RUIN",
         "occupancy_state": "SEASONAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [RUIN-02] (occupancy_state SEASONAL, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [RUIN-02] (occupancy_state SEASONAL, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [RUIN-02] (occupancy_state SEASONAL, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-02 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "RUIN/SEASONAL (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); cyclical 120-day occupancy flips access rules, shelter load, and trade fees.",
+      "contradiction": "RUIN/SEASONAL friction: forensic abandonment span conflicts across overlapping stratigraphy layers; off-season seal integrity contradicts opening-day inspection tally.",
+      "memory_pruning": "RUIN/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
     {
       "cell": {
         "site_archetype": "RUIN",
         "occupancy_state": "CONTESTED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [RUIN-03] (occupancy_state CONTESTED, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [RUIN-03] (occupancy_state CONTESTED, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [RUIN-03] (occupancy_state CONTESTED, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-03 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "RUIN/CONTESTED (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); dual-claim friction gates safe passage and triggers bounded detour costs.",
+      "contradiction": "RUIN/CONTESTED friction: forensic abandonment span conflicts across overlapping stratigraphy layers; rival patrol logs disagree on boundary marker placement.",
+      "memory_pruning": "RUIN/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
     {
       "cell": {
         "site_archetype": "RUIN",
         "occupancy_state": "ACTIVE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [RUIN-04] (occupancy_state ACTIVE, site_archetype RUIN): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [RUIN-04] (occupancy_state ACTIVE, site_archetype RUIN): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [RUIN-04] (occupancy_state ACTIVE, site_archetype RUIN): evicting this log drops the physical witness clue linking RUIN-04 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "RUIN/ACTIVE (LANE-I): collapsed relay, cistern, kiln, or hull site (RUIN-01..09, Act 1 zero sapients); Act 2+ operational maintenance and regular ledger audits refresh site integrity.",
+      "contradiction": "RUIN/ACTIVE friction: forensic abandonment span conflicts across overlapping stratigraphy layers; routine upkeep bills lag behind observed structural wear.",
+      "memory_pruning": "RUIN/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
     {
       "cell": {
@@ -66,48 +66,48 @@
         "site_archetype": "CAMP",
         "occupancy_state": "ABANDONED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [RUIN-06] (occupancy_state ABANDONED, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [RUIN-06] (occupancy_state ABANDONED, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [RUIN-06] (occupancy_state ABANDONED, site_archetype CAMP): evicting this log drops the physical witness clue linking RUIN-06 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAMP/ABANDONED (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); passive weathering and salvage decay advance monotonically on macro_world_tick.",
+      "contradiction": "CAMP/ABANDONED friction: drainage or roofing tier status disagrees with last rain-tick log; non-sapient traces mimic recent disturbance without living occupants.",
+      "memory_pruning": "CAMP/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
     {
       "cell": {
         "site_archetype": "CAMP",
         "occupancy_state": "SEASONAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [RUIN-07] (occupancy_state SEASONAL, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [RUIN-07] (occupancy_state SEASONAL, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [RUIN-07] (occupancy_state SEASONAL, site_archetype CAMP): evicting this log drops the physical witness clue linking RUIN-07 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAMP/SEASONAL (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); cyclical 120-day occupancy flips access rules, shelter load, and trade fees.",
+      "contradiction": "CAMP/SEASONAL friction: drainage or roofing tier status disagrees with last rain-tick log; off-season seal integrity contradicts opening-day inspection tally.",
+      "memory_pruning": "CAMP/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
     {
       "cell": {
         "site_archetype": "CAMP",
         "occupancy_state": "CONTESTED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [RUIN-08] (occupancy_state CONTESTED, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [RUIN-08] (occupancy_state CONTESTED, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [RUIN-08] (occupancy_state CONTESTED, site_archetype CAMP): evicting this log drops the physical witness clue linking RUIN-08 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAMP/CONTESTED (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); dual-claim friction gates safe passage and triggers bounded detour costs.",
+      "contradiction": "CAMP/CONTESTED friction: drainage or roofing tier status disagrees with last rain-tick log; rival patrol logs disagree on boundary marker placement.",
+      "memory_pruning": "CAMP/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
     {
       "cell": {
         "site_archetype": "CAMP",
         "occupancy_state": "ACTIVE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [RUIN-09] (occupancy_state ACTIVE, site_archetype CAMP): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [RUIN-09] (occupancy_state ACTIVE, site_archetype CAMP): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [RUIN-09] (occupancy_state ACTIVE, site_archetype CAMP): evicting this log drops the physical witness clue linking RUIN-09 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "CAMP/ACTIVE (LANE-I): field bivouac, winch depot, or FOB pad (CAMP-01..07, 4x4 m base node); Act 2+ operational maintenance and regular ledger audits refresh site integrity.",
+      "contradiction": "CAMP/ACTIVE friction: drainage or roofing tier status disagrees with last rain-tick log; routine upkeep bills lag behind observed structural wear.",
+      "memory_pruning": "CAMP/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
     {
       "cell": {
@@ -126,48 +126,48 @@
         "site_archetype": "OUTPOST",
         "occupancy_state": "ABANDONED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [CAMP-02] (occupancy_state ABANDONED, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [CAMP-02] (occupancy_state ABANDONED, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [CAMP-02] (occupancy_state ABANDONED, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-02 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "OUTPOST/ABANDONED (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); passive weathering and salvage decay advance monotonically on macro_world_tick.",
+      "contradiction": "OUTPOST/ABANDONED friction: access-gate chain or seal state mismatches scheduled watch roster; non-sapient traces mimic recent disturbance without living occupants.",
+      "memory_pruning": "OUTPOST/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
     {
       "cell": {
         "site_archetype": "OUTPOST",
         "occupancy_state": "SEASONAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [CAMP-03] (occupancy_state SEASONAL, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [CAMP-03] (occupancy_state SEASONAL, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [CAMP-03] (occupancy_state SEASONAL, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-03 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "OUTPOST/SEASONAL (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); cyclical 120-day occupancy flips access rules, shelter load, and trade fees.",
+      "contradiction": "OUTPOST/SEASONAL friction: access-gate chain or seal state mismatches scheduled watch roster; off-season seal integrity contradicts opening-day inspection tally.",
+      "memory_pruning": "OUTPOST/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
     {
       "cell": {
         "site_archetype": "OUTPOST",
         "occupancy_state": "CONTESTED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [CAMP-04] (occupancy_state CONTESTED, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [CAMP-04] (occupancy_state CONTESTED, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [CAMP-04] (occupancy_state CONTESTED, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-04 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "OUTPOST/CONTESTED (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); dual-claim friction gates safe passage and triggers bounded detour costs.",
+      "contradiction": "OUTPOST/CONTESTED friction: access-gate chain or seal state mismatches scheduled watch roster; rival patrol logs disagree on boundary marker placement.",
+      "memory_pruning": "OUTPOST/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
     {
       "cell": {
         "site_archetype": "OUTPOST",
         "occupancy_state": "ACTIVE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [CAMP-05] (occupancy_state ACTIVE, site_archetype OUTPOST): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [CAMP-05] (occupancy_state ACTIVE, site_archetype OUTPOST): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [CAMP-05] (occupancy_state ACTIVE, site_archetype OUTPOST): evicting this log drops the physical witness clue linking CAMP-05 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "OUTPOST/ACTIVE (LANE-I): watchpost, tollgate, or quarantine boundary node (RUIN-05, TOWN-05); Act 2+ operational maintenance and regular ledger audits refresh site integrity.",
+      "contradiction": "OUTPOST/ACTIVE friction: access-gate chain or seal state mismatches scheduled watch roster; routine upkeep bills lag behind observed structural wear.",
+      "memory_pruning": "OUTPOST/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
     {
       "cell": {
@@ -186,48 +186,48 @@
         "site_archetype": "CACHE",
         "occupancy_state": "ABANDONED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [CAMP-07] (occupancy_state ABANDONED, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [CAMP-07] (occupancy_state ABANDONED, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [CAMP-07] (occupancy_state ABANDONED, site_archetype CACHE): evicting this log drops the physical witness clue linking CAMP-07 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "CACHE/ABANDONED (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); passive weathering and salvage decay advance monotonically on macro_world_tick.",
+      "contradiction": "CACHE/ABANDONED friction: inventory manifest count diverges from physical container contents; non-sapient traces mimic recent disturbance without living occupants.",
+      "memory_pruning": "CACHE/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
     {
       "cell": {
         "site_archetype": "CACHE",
         "occupancy_state": "SEASONAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [SITE-17] (occupancy_state SEASONAL, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [SITE-17] (occupancy_state SEASONAL, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [SITE-17] (occupancy_state SEASONAL, site_archetype CACHE): evicting this log drops the physical witness clue linking SITE-17 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "CACHE/SEASONAL (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); cyclical 120-day occupancy flips access rules, shelter load, and trade fees.",
+      "contradiction": "CACHE/SEASONAL friction: inventory manifest count diverges from physical container contents; off-season seal integrity contradicts opening-day inspection tally.",
+      "memory_pruning": "CACHE/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
     {
       "cell": {
         "site_archetype": "CACHE",
         "occupancy_state": "CONTESTED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [SITE-18] (occupancy_state CONTESTED, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [SITE-18] (occupancy_state CONTESTED, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [SITE-18] (occupancy_state CONTESTED, site_archetype CACHE): evicting this log drops the physical witness clue linking SITE-18 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "CACHE/CONTESTED (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); dual-claim friction gates safe passage and triggers bounded detour costs.",
+      "contradiction": "CACHE/CONTESTED friction: inventory manifest count diverges from physical container contents; rival patrol logs disagree on boundary marker placement.",
+      "memory_pruning": "CACHE/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
     {
       "cell": {
         "site_archetype": "CACHE",
         "occupancy_state": "ACTIVE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [SITE-19] (occupancy_state ACTIVE, site_archetype CACHE): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [SITE-19] (occupancy_state ACTIVE, site_archetype CACHE): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [SITE-19] (occupancy_state ACTIVE, site_archetype CACHE): evicting this log drops the physical witness clue linking SITE-19 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "CACHE/ACTIVE (LANE-I): sealed supply cache or drop-camp stash (CAMP-04, outdoor decay ledger); Act 2+ operational maintenance and regular ledger audits refresh site integrity.",
+      "contradiction": "CACHE/ACTIVE friction: inventory manifest count diverges from physical container contents; routine upkeep bills lag behind observed structural wear.",
+      "memory_pruning": "CACHE/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
     {
       "cell": {
@@ -246,48 +246,48 @@
         "site_archetype": "LANDMARK",
         "occupancy_state": "ABANDONED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [SITE-21] (occupancy_state ABANDONED, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [SITE-21] (occupancy_state ABANDONED, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [SITE-21] (occupancy_state ABANDONED, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-21 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANDMARK/ABANDONED (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); passive weathering and salvage decay advance monotonically on macro_world_tick.",
+      "contradiction": "LANDMARK/ABANDONED friction: weathered inscription conflicts with archival coordinate tally; non-sapient traces mimic recent disturbance without living occupants.",
+      "memory_pruning": "LANDMARK/ABANDONED pruning: clearing the site vignette drops only derived clues while preserving structure geometry."
     },
     {
       "cell": {
         "site_archetype": "LANDMARK",
         "occupancy_state": "SEASONAL"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [SITE-22] (occupancy_state SEASONAL, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [SITE-22] (occupancy_state SEASONAL, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [SITE-22] (occupancy_state SEASONAL, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-22 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANDMARK/SEASONAL (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); cyclical 120-day occupancy flips access rules, shelter load, and trade fees.",
+      "contradiction": "LANDMARK/SEASONAL friction: weathered inscription conflicts with archival coordinate tally; off-season seal integrity contradicts opening-day inspection tally.",
+      "memory_pruning": "LANDMARK/SEASONAL pruning: dropping the seasonal calendar hook leaves static year-round baseline rules."
     },
     {
       "cell": {
         "site_archetype": "LANDMARK",
         "occupancy_state": "CONTESTED"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [SITE-23] (occupancy_state CONTESTED, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [SITE-23] (occupancy_state CONTESTED, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [SITE-23] (occupancy_state CONTESTED, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-23 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANDMARK/CONTESTED (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); dual-claim friction gates safe passage and triggers bounded detour costs.",
+      "contradiction": "LANDMARK/CONTESTED friction: weathered inscription conflicts with archival coordinate tally; rival patrol logs disagree on boundary marker placement.",
+      "memory_pruning": "LANDMARK/CONTESTED pruning: removing the contested flag reverts the site to neutral unguarded routing."
     },
     {
       "cell": {
         "site_archetype": "LANDMARK",
         "occupancy_state": "ACTIVE"
       },
-      "state": "empty",
+      "state": "thin",
       "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Verbatim Act 1 log [SITE-24] (occupancy_state ACTIVE, site_archetype LANDMARK): We chalked the door-peg at dusk and left two dry rations beside the winch pin; count matched the slate mark twice before lights-out.",
-      "contradiction": "Break entry [SITE-24] (occupancy_state ACTIVE, site_archetype LANDMARK): Morning check found the chalk smeared downward, one ration missing its twine, and condensation pooling inside the sealed relay box despite zero rain.",
-      "memory_pruning": "Pruning retention [SITE-24] (occupancy_state ACTIVE, site_archetype LANDMARK): evicting this log drops the physical witness clue linking SITE-24 to Act 1 salvage timing."
+      "last_candidate_round": 1,
+      "offscreen_goal": "LANDMARK/ACTIVE (LANE-I): named sightline monument, causeway, or basin marker (LM-Z4/Z5 anchors); Act 2+ operational maintenance and regular ledger audits refresh site integrity.",
+      "contradiction": "LANDMARK/ACTIVE friction: weathered inscription conflicts with archival coordinate tally; routine upkeep bills lag behind observed structural wear.",
+      "memory_pruning": "LANDMARK/ACTIVE pruning: retiring the active-site tag suspends scheduled maintenance without deleting prior logs."
     },
     {
       "cell": {

@@ -50,6 +50,57 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived in Round 1 from LANE-B Sec 4 Progressive Discovery Ladder (Stages 1..5); pending owner sign-off."
+    },
+    {
+      "axis_id": "rune_school",
+      "form": "vocabulary",
+      "values": [
+        "CIVIC_WARD",
+        "SCRIBAL_BIND",
+        "HEARTH_MEND",
+        "OUTLAW_SHUNT",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md Section 15.2 (lines 1831-1834); four Pareto-clean cultural rune schools."
+    },
+    {
+      "axis_id": "inscription_medium",
+      "form": "vocabulary",
+      "values": [
+        "LIMESTONE_CHALK",
+        "CHARCOAL_RESIN_INK",
+        "SILVER_SALT_COPPER_INK",
+        "ETCHED_BASALT_SLATE",
+        "MANA_QUARTZ_CRYSTAL",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md Section 1.2 (lines 46-50); physical circle mediums and conductivity tiers."
+    },
+    {
+      "axis_id": "discovery_stage",
+      "form": "vocabulary",
+      "values": [
+        "RITUAL_RECIPE",
+        "SWAPPABLE_GLYPH",
+        "CHAINED_PIPELINE",
+        "MEMORY_FEEDBACK_LATCH",
+        "COMPILER_LIVE_PATCH",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md Section 4 (lines 276-304); 5-stage progressive discovery ladder."
+    },
+    {
+      "axis_id": "emission_effect",
+      "form": "vocabulary",
+      "values": [
+        "HEAT_THERMAL",
+        "LIGHT_NARROW_BAND",
+        "FORCE_RECOIL",
+        "SHIELD_WARD",
+        "ACOUSTIC_SIGNATURE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-B-RUNE-MAGIC-SPEC.md Section 1.3 (lines 55-59); observable first-layer physical diagnostics."
     }
   ],
   "challenge": {
@@ -101,6 +152,54 @@
         "candidate_axis": "electric_hardware_wattage",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "casting_mode",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-B rune casting modes."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "cost_channel",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-B rune cost channels."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "rune_school",
+        "outcome": "axis_adopted",
+        "reason": "Grounded verbatim in LANE-B Section 15.2 (lines 1831-1834); owned here per single-owner rule."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "inscription_medium",
+        "outcome": "axis_adopted",
+        "reason": "Grounded in LANE-B Section 1.2 (lines 46-50)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "discovery_stage",
+        "outcome": "axis_adopted",
+        "reason": "Grounded in LANE-B Section 4 (lines 276-304)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "emission_effect",
+        "outcome": "axis_adopted",
+        "reason": "Grounded in LANE-B Section 1.3 (lines 55-59)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "subsystem_class",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/hardware.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "engagement_mode",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/combat.json (single-owner rule)."
       }
     ]
   },

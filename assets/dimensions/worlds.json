@@ -52,6 +52,54 @@
         "OPEN_FORM_EXT"
       ],
       "admission_basis": "Derived in Round 1 from LANE-C Section 15.1 (DT-WLD-SILENT-01) pre_wakeup_epoch_v1 5-stage deterministic offset-origin burn-in; pending owner sign-off."
+    },
+    {
+      "axis_id": "weather_phase",
+      "form": "vocabulary",
+      "values": [
+        "CLEAR",
+        "GUSTY_DUST_HAZE",
+        "CALM_OVERCAST",
+        "DUST_SQUALL",
+        "MANA_FLUX_WEATHER",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Zone 0 (line 69), Zone 1 (line 80), and LANE-D (line 630); deterministic world weather phases."
+    },
+    {
+      "axis_id": "ingress_rating_floor",
+      "form": "vocabulary",
+      "values": [
+        "IP54",
+        "IP65",
+        "IP67",
+        "IP68",
+        "SEALED_EX",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Section 1 (lines 56, 73, 90) and assets/zones.jsonl (lines 4, 6, 9); environmental sealing floors."
+    },
+    {
+      "axis_id": "mana_density_band",
+      "form": "vocabulary",
+      "values": [
+        "TRACE_BACKGROUND",
+        "LOW_DIFFUSE",
+        "MODERATE_SEEP",
+        "HIGH_RESONANCE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Section 0 (line 43), Zone 0 (line 67), Zone 1 (line 84), and assets/zones.jsonl (lines 4, 9)."
+    },
+    {
+      "axis_id": "resource_renewal_class",
+      "form": "vocabulary",
+      "values": [
+        "RENEWABLE",
+        "FINITE",
+        "OPEN_FORM_EXT"
+      ],
+      "admission_basis": "Round 1 adopted from docs/lanes/LANE-C-WORLD-MOBS-ECONOMY-SPECS.md Section 1 (lines 54, 71, 88); world resource loop renewal vs finite tagging."
     }
   ],
   "challenge": {
@@ -103,6 +151,54 @@
         "candidate_axis": "flora_growth_phase",
         "outcome": "axis_refused",
         "reason": "Owned by assets/dimensions/flora.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "climate_band",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-C world climate bands."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "habitable_index",
+        "outcome": "axes_confirmed_unchanged",
+        "reason": "Confirmed retained from Round 0 producer proposal against LANE-C habitability tiers."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "weather_phase",
+        "outcome": "axis_adopted",
+        "reason": "Grounded in LANE-C lines 69, 80 and LANE-D line 630."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "ingress_rating_floor",
+        "outcome": "axis_adopted",
+        "reason": "Grounded in LANE-C lines 56, 73, 90 and assets/zones.jsonl lines 4, 6, 9."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "mana_density_band",
+        "outcome": "axis_adopted",
+        "reason": "Grounded in LANE-C lines 43, 67, 84 and assets/zones.jsonl lines 4, 9."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "resource_renewal_class",
+        "outcome": "axis_adopted",
+        "reason": "Grounded in LANE-C lines 54, 71, 88."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "zone_id",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/zones.jsonl and assets/constants.json (single-owner rule)."
+      },
+      {
+        "round": 1,
+        "candidate_axis": "rune_school",
+        "outcome": "axis_refused",
+        "reason": "Owned by assets/dimensions/rune_magic.json (single-owner rule)."
       }
     ]
   },

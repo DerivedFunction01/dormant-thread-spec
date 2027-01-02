@@ -6,48 +6,48 @@
         "exchange_mode": "BARTER",
         "scarcity_band": "ABUNDANT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [01] (exchange_mode BARTER, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Direct mass-for-utility swap; no credit overhang or ledger debt allowed. Scarcity: Surplus margin funds preventive maintenance and spare-part caching.]",
-      "contradiction": "Economy friction [01] (exchange_mode BARTER, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [01] (exchange_mode BARTER, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Direct commodity swaps clear at village grain scales on each market cycle: milled rye sacks trade against salt cakes, lamp oil, and iron nails with zero debt overhang; surplus margin fills spare-part bins before winter.",
+      "contradiction": "Scale weights drift half a pound light on wet timber days, sparking a quiet dispute between kiln carters and mill stewards over whether damp sacks count at full dry mass.",
+      "memory_pruning": "Retain the surplus-margin barter rate and scale-weight dispute tag; drop secondary stall-banter lines under memory pressure."
     },
     {
       "cell": {
         "exchange_mode": "BARTER",
         "scarcity_band": "BALANCED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [02] (exchange_mode BARTER, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Direct mass-for-utility swap; no credit overhang or ledger debt allowed. Scarcity: Inflow matches baseline draw; small detours trigger minor restock lag.]",
-      "contradiction": "Economy friction [02] (exchange_mode BARTER, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [02] (exchange_mode BARTER, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Even-handed swap ratios hold between ore baskets, tanned hides, and mason chalk; caravans clear same-day at outer gates with hand-tallied notches keeping outflow matched to tool repair intake.",
+      "contradiction": "A passing salvage crew brings unfamiliar brass sleeves without a customary dry-goods comparator, forcing the weighmaster to freeze the trade until a smith prices scrap melt value.",
+      "memory_pruning": "Keep the comparator-freeze hook and gate-tally ratio; prune redundant caravan manifest names before causal trade triggers."
     },
     {
       "cell": {
         "exchange_mode": "BARTER",
         "scarcity_band": "TIGHT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [03] (exchange_mode BARTER, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Direct mass-for-utility swap; no credit overhang or ledger debt allowed. Scarcity: Reserve buffer thin; discretionary swaps require explicit trade-off sign-off.]",
-      "contradiction": "Economy friction [03] (exchange_mode BARTER, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [03] (exchange_mode BARTER, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Ration-adjacent swaps restrict non-essential trinkets: charcoal, clean salt, and wheel axles clear only against verifiable grain or repair labor, while perishable greens spoil unless moved before dusk.",
+      "contradiction": "Two outlying farms offer identical timber bundles for the last intact water pump seal, forcing the steward to choose between immediate mill uptime and spring irrigation repair.",
+      "memory_pruning": "Preserve the pump-seal allocation branch and spoilage deadline; trim generic market crowd ambiance."
     },
     {
       "cell": {
         "exchange_mode": "BARTER",
         "scarcity_band": "CRITICAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [04] (exchange_mode BARTER, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Direct mass-for-utility swap; no credit overhang or ledger debt allowed. Scarcity: Emergency floor active; non-essential outflow halted until inflow recovers.]",
-      "contradiction": "Economy friction [04] (exchange_mode BARTER, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [04] (exchange_mode BARTER, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Emergency survival barter overrides normal guild ratios: sterile dressings, dry fuel, and potable cistern tokens clear directly for emergency repair hours under armed watch at the storehouse door.",
+      "contradiction": "A desperate tenant attempts to pass corroded copper scraps inside a linen bundle claiming intact relay wire; the gate clerk catches the weight mismatch before the ration locker opens.",
+      "memory_pruning": "Retain the rationing lock and counterfeit-wire breach flag; prune background price history."
     },
     {
       "cell": {
@@ -66,48 +66,48 @@
         "exchange_mode": "SCRIP",
         "scarcity_band": "ABUNDANT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode SCRIP governs settlement and credit risk. Scarcity: Surplus margin funds preventive maintenance and spare-part caching.]",
-      "contradiction": "Economy friction [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [06] (exchange_mode SCRIP, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Stamped guild chits circulate freely across taverns, smithies, and ferries, backed by full silver-and-grain reserves in the town vault; quarterly audits retire worn paper chits cleanly.",
+      "contradiction": "A merchant accepts out-of-district stamped copper tokens at face value during festival week, leaving the town treasurer short on matching reserve pegs at Friday reconciliation.",
+      "memory_pruning": "Keep the reserve-backing rule and cross-district token mismatch tag; trim festival stall flavor."
     },
     {
       "cell": {
         "exchange_mode": "SCRIP",
         "scarcity_band": "BALANCED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [07] (exchange_mode SCRIP, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode SCRIP governs settlement and credit risk. Scarcity: Inflow matches baseline draw; small detours trigger minor restock lag.]",
-      "contradiction": "Economy friction [07] (exchange_mode SCRIP, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [07] (exchange_mode SCRIP, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Issued work chits clear wages and gate tolls on predictable weekly cycles, with town clerks balancing minted tokens against completed road-ditch, cistern, and masonry shifts.",
+      "contradiction": "A washed-out bridge delays the courier satchel carrying the weekly counter-stamp ledger, causing ferrymen to discount newer ink chits until the seal arrives.",
+      "memory_pruning": "Preserve the counter-stamp lag trigger and ferryman discount rule; prune routine tollbooth greetings."
     },
     {
       "cell": {
         "exchange_mode": "SCRIP",
         "scarcity_band": "TIGHT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [08] (exchange_mode SCRIP, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode SCRIP governs settlement and credit risk. Scarcity: Reserve buffer thin; discretionary swaps require explicit trade-off sign-off.]",
-      "contradiction": "Economy friction [08] (exchange_mode SCRIP, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [08] (exchange_mode SCRIP, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Scrip redemption windows narrow to two morning hours per week; merchants accept town chits for staples only up to household caps and demand hard coin or salt for bulk hardware.",
+      "contradiction": "Rumors spread that the mine foreman issued extra chalk-stamped labor chits beyond vault grain backing, prompting bakers to post dual pricing before noon.",
+      "memory_pruning": "Retain the dual-pricing shift and over-issuance rumor flag; drop incidental queue chatter."
     },
     {
       "cell": {
         "exchange_mode": "SCRIP",
         "scarcity_band": "CRITICAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [09] (exchange_mode SCRIP, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode SCRIP governs settlement and credit risk. Scarcity: Emergency floor active; non-essential outflow halted until inflow recovers.]",
-      "contradiction": "Economy friction [09] (exchange_mode SCRIP, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [09] (exchange_mode SCRIP, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Emergency scrip rationing suspends open vault redemption; chits redeem strictly for fixed daily soup/water measures while high-value salvage trades shift outside town gates.",
+      "contradiction": "A forged zinc die stamps crisp counterfeit watch-chits overnight; until the real press mark is rotated, every holder faces gate verification against the master punch.",
+      "memory_pruning": "Keep the press-mark rotation and gate-audit rule; trim superseded chit serial ranges."
     },
     {
       "cell": {
@@ -126,48 +126,48 @@
         "exchange_mode": "CREDIT_LEDGER",
         "scarcity_band": "ABUNDANT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode CREDIT_LEDGER governs settlement and credit risk. Scarcity: Surplus margin funds preventive maintenance and spare-part caching.]",
-      "contradiction": "Economy friction [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [11] (exchange_mode CREDIT_LEDGER, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Guild houses extend seasonal book credit to vetted farmers and haulers, settling balances automatically at harvest weigh-in with low interest recorded in duplicate stitched ledgers.",
+      "contradiction": "A clerk accidentally enters a limestone haul under the quarry owner's nephew's folio instead of the cooperative account, leaving two conflicting receipts ahead of month-end close.",
+      "memory_pruning": "Retain the duplicate-ledger reconciliation and mis-posted folio hook; trim routine harvest praise."
     },
     {
       "cell": {
         "exchange_mode": "CREDIT_LEDGER",
         "scarcity_band": "BALANCED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode CREDIT_LEDGER governs settlement and credit risk. Scarcity: Inflow matches baseline draw; small detours trigger minor restock lag.]",
-      "contradiction": "Economy friction [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [12] (exchange_mode CREDIT_LEDGER, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Running trade tabs let smiths draw charcoal and bar iron against delivered plowshares and nails, closing each moon cycle with ink signatures and two guild witnesses.",
+      "contradiction": "A caravan wagon loses an axle bolt mid-pass, delaying delivery past the moon-cycle closing bell and triggering an automatic penalty line both parties contest.",
+      "memory_pruning": "Preserve the closing-bell penalty dispute and witness-requirement flag; drop minor forge anecdotes."
     },
     {
       "cell": {
         "exchange_mode": "CREDIT_LEDGER",
         "scarcity_band": "TIGHT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode CREDIT_LEDGER governs settlement and credit risk. Scarcity: Reserve buffer thin; discretionary swaps require explicit trade-off sign-off.]",
-      "contradiction": "Economy friction [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [13] (exchange_mode CREDIT_LEDGER, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Credit lines freeze for uncollateralized outsiders; only landed households or sworn guild members draw delayed payment terms, requiring chalked lien marks on warehouse doors.",
+      "contradiction": "An aging mason pledges the same cellar timber lot as collateral to both the grain factor and the charcoal burner, exposing a double-lien conflict during roof inspection.",
+      "memory_pruning": "Keep the double-lien conflict and collateral-freeze predicate; trim peripheral creditor biographies."
     },
     {
       "cell": {
         "exchange_mode": "CREDIT_LEDGER",
         "scarcity_band": "CRITICAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode CREDIT_LEDGER governs settlement and credit risk. Scarcity: Emergency floor active; non-essential outflow halted until inflow recovers.]",
-      "contradiction": "Economy friction [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [14] (exchange_mode CREDIT_LEDGER, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "New credit halts entirely while creditors call in existing book debts in hard mass (grain, metal, or forced labor shifts), freezing non-essential workshop commissions.",
+      "contradiction": "A debtor slips past the night watch leaving an empty storeroom behind a freshly chalked lien seal, forcing the town bailiff to audit every guarantor on the page.",
+      "memory_pruning": "Retain the guarantor audit trigger and bailiff escalation state; prune historical interest schedules."
     },
     {
       "cell": {
@@ -186,48 +186,48 @@
         "exchange_mode": "FAVOR_DEBT",
         "scarcity_band": "ABUNDANT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode FAVOR_DEBT governs settlement and credit risk. Scarcity: Surplus margin funds preventive maintenance and spare-part caching.]",
-      "contradiction": "Economy friction [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [16] (exchange_mode FAVOR_DEBT, scarcity_band ABUNDANT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Reciprocal household favors (barn raising, sick-watch, borrowed oxen) circulate without formal ledgers, remembered through public meals and seasonal tool-lending turns.",
+      "contradiction": "A newcomer repays a winter firewood gift with rare salvaged brass fittings instead of labor, unsettling elders who view overly large counter-gifts as an attempt to buy silence.",
+      "memory_pruning": "Keep the asymmetric-gift friction tag and reciprocal expectation rule; drop generic meal descriptions."
     },
     {
       "cell": {
         "exchange_mode": "FAVOR_DEBT",
         "scarcity_band": "BALANCED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode FAVOR_DEBT governs settlement and credit risk. Scarcity: Inflow matches baseline draw; small detours trigger minor restock lag.]",
-      "contradiction": "Economy friction [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [17] (exchange_mode FAVOR_DEBT, scarcity_band BALANCED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Neighborhood obligations balance across seasons through tracked informal vouchers: hauling a neighbor's slate load earns first call on threshing help or storm-shutter repair.",
+      "contradiction": "A mill hand claims an old flood-night rescue entitles his cousin to jump the cistern queue, colliding with a healer's standing priority token for fever cases.",
+      "memory_pruning": "Preserve the queue-priority clash and standing-token hierarchy; trim background cousin lineage."
     },
     {
       "cell": {
         "exchange_mode": "FAVOR_DEBT",
         "scarcity_band": "TIGHT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode FAVOR_DEBT governs settlement and credit risk. Scarcity: Reserve buffer thin; discretionary swaps require explicit trade-off sign-off.]",
-      "contradiction": "Economy friction [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [18] (exchange_mode FAVOR_DEBT, scarcity_band TIGHT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Under scarcity, unrecorded favors harden into tense whispered IOUs; families withhold extra water or salt until prior debts of firewood, shelter, or watch duty are openly repaid.",
+      "contradiction": "A respected watchman calls in an unpaid favor to overlook an unlicensed salvage cart crossing the south ford, putting the gate corporal between personal debt and written order.",
+      "memory_pruning": "Keep the ford-crossing loyalty dilemma and watchman leverage flag; prune routine patrol banter."
     },
     {
       "cell": {
         "exchange_mode": "FAVOR_DEBT",
         "scarcity_band": "CRITICAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Economy entry [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 economy: Exchange mode FAVOR_DEBT governs settlement and credit risk. Scarcity: Emergency floor active; non-essential outflow halted until inflow recovers.]",
-      "contradiction": "Economy friction [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Economy pruning note [19] (exchange_mode FAVOR_DEBT, scarcity_band CRITICAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Survival-tier favors dictate who receives shelter space, clean bandages, or escort past night hazards; refusing to honor a life-debt permanently severs household standing.",
+      "contradiction": "An evicted apprentice exposes that a council elder secretly broke an oath-debt to a dead healer's family, threatening to split the militia during active perimeter lockdown.",
+      "memory_pruning": "Retain the oath-debt breach and militia-split hook; trim non-causal backstory tangents."
     },
     {
       "cell": {

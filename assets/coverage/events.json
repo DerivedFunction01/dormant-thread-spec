@@ -6,36 +6,36 @@
         "trigger_kind": "TIME_BASED",
         "reversibility": "REVERSIBLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [01] (reversibility REVERSIBLE, trigger_kind TIME_BASED): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Dusk/dawn courier swaps, bell-shift crossings, and lantern-oil peddlers pass without quest gating. Outcome: Encounter yields non-binding local chatter; ignoring leaves schedule unchanged.]",
-      "contradiction": "Weather/curfew break [01] (reversibility REVERSIBLE, trigger_kind TIME_BASED): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [01] (reversibility REVERSIBLE, trigger_kind TIME_BASED): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Routine daily gate shifts open at dawn bell, swap crews at midday horn, and bar inner shutters at dusk curfew; missed windows simply defer trade or chores to the next cycle.",
+      "contradiction": "A sudden wind squall drops lantern visibility before the curfew bell rings, pulling gate clerks indoors early and leaving chalk verification unfinished until morning.",
+      "memory_pruning": "Keep the curfew-shift cycle and wind-deferral hook; drop repetitive bell-ring flavor."
     },
     {
       "cell": {
         "trigger_kind": "TIME_BASED",
         "reversibility": "PARTIAL_LOCK"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [02] (reversibility PARTIAL_LOCK, trigger_kind TIME_BASED): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Dusk/dawn courier swaps, bell-shift crossings, and lantern-oil peddlers pass without quest gating. Outcome: Timed detour or traded spare alters follow-on road rumor variant for the current cycle.]",
-      "contradiction": "Weather/curfew break [02] (reversibility PARTIAL_LOCK, trigger_kind TIME_BASED): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [02] (reversibility PARTIAL_LOCK, trigger_kind TIME_BASED): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Seasonal supply convoys depart strictly on the weekly market tide; missing the morning departure locks discounted bulk grain until next week while leaving single-bag retail open.",
+      "contradiction": "An overloaded cart snaps a wheel pin at the causeway ford, delaying departure two hours past the posted bell while clerks debate whether late arrivals still keep cargo priority.",
+      "memory_pruning": "Retain the weekly-departure lock and broken-pin grace window; trim incidental quay chatter."
     },
     {
       "cell": {
         "trigger_kind": "TIME_BASED",
         "reversibility": "IRREVERSIBLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [03] (reversibility IRREVERSIBLE, trigger_kind TIME_BASED): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Dusk/dawn courier swaps, bell-shift crossings, and lantern-oil peddlers pass without quest gating. Outcome: One-shot convoy passage or bridge closure commits a permanent route-board tally update.]",
-      "contradiction": "Weather/curfew break [03] (reversibility IRREVERSIBLE, trigger_kind TIME_BASED): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [03] (reversibility IRREVERSIBLE, trigger_kind TIME_BASED): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Hard elapsed-time expirations close rescue, harvest, or seal-repair windows permanently once the deadline tick passes; the world advances into its post-expiry state without rollback.",
+      "contradiction": "A late traveler arrives expecting an open autumn levy roster only to find the gate post nailed with winter muster orders and two scouts already reassigned north.",
+      "memory_pruning": "Preserve the irreversible expiry predicate and post-expiry muster mutation; prune superseded roster text."
     },
     {
       "cell": {
@@ -54,36 +54,36 @@
         "trigger_kind": "LOCATION_ENTRY",
         "reversibility": "REVERSIBLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [05] (reversibility REVERSIBLE, trigger_kind LOCATION_ENTRY): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Waystation travelers shelter briefly at lintels, sharing weather or trail-wear remarks on approach. Outcome: Encounter yields non-binding local chatter; ignoring leaves schedule unchanged.]",
-      "contradiction": "Weather/curfew break [05] (reversibility REVERSIBLE, trigger_kind LOCATION_ENTRY): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [05] (reversibility REVERSIBLE, trigger_kind LOCATION_ENTRY): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Stepping into a public yard, tavern threshold, or outer cistern porch triggers ambient crowd orientation and non-binding notice cues; backing out resets posture without penalty.",
+      "contradiction": "A noisy rain gutter drowns out a watchman's greeting at the courtyard arch, leaving a cautious newcomer momentarily uncertain whether public entry is currently restricted.",
+      "memory_pruning": "Keep the ambient threshold posture and rain-masking friction; drop routine porch descriptions."
     },
     {
       "cell": {
         "trigger_kind": "LOCATION_ENTRY",
         "reversibility": "PARTIAL_LOCK"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [06] (reversibility PARTIAL_LOCK, trigger_kind LOCATION_ENTRY): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Waystation travelers shelter briefly at lintels, sharing weather or trail-wear remarks on approach. Outcome: Timed detour or traded spare alters follow-on road rumor variant for the current cycle.]",
-      "contradiction": "Weather/curfew break [06] (reversibility PARTIAL_LOCK, trigger_kind LOCATION_ENTRY): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [06] (reversibility PARTIAL_LOCK, trigger_kind LOCATION_ENTRY): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Crossing past an inner workshop rope or quarry ledge flips local alertness to cautious and suspends casual discounts until the visitor explains their errand or retreats outside.",
+      "contradiction": "A misplaced chalk barrier lies knocked over by goats near the cellar stair, causing an honest traveler to cross the boundary line without seeing the posted warning.",
+      "memory_pruning": "Retain the cautious-lock trigger and knocked-barrier ambiguity; trim minor goat-herd banter."
     },
     {
       "cell": {
         "trigger_kind": "LOCATION_ENTRY",
         "reversibility": "IRREVERSIBLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [07] (reversibility IRREVERSIBLE, trigger_kind LOCATION_ENTRY): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Waystation travelers shelter briefly at lintels, sharing weather or trail-wear remarks on approach. Outcome: One-shot convoy passage or bridge closure commits a permanent route-board tally update.]",
-      "contradiction": "Weather/curfew break [07] (reversibility IRREVERSIBLE, trigger_kind LOCATION_ENTRY): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [07] (reversibility IRREVERSIBLE, trigger_kind LOCATION_ENTRY): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Breaching a sealed vault hatch, forbidden shrine threshold, or First Contact crossing line writes permanent witness/seal flags that alter regional disposition for the rest of the run.",
+      "contradiction": "A rusted lintel pin shears inward on first push, snapping the wax seal permanently and alerting distant relay ticks even if the visitor retreats immediately without taking loot.",
+      "memory_pruning": "Preserve the sheared-pin irreversible breach flag and immediate relay ping; drop generic doorway prose."
     },
     {
       "cell": {
@@ -102,36 +102,36 @@
         "trigger_kind": "FLAG_THRESHOLD",
         "reversibility": "REVERSIBLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [09] (reversibility REVERSIBLE, trigger_kind FLAG_THRESHOLD): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Autonomous ambient road encounter under FLAG_THRESHOLD trigger without quest hook. Outcome: Encounter yields non-binding local chatter; ignoring leaves schedule unchanged.]",
-      "contradiction": "Weather/curfew break [09] (reversibility REVERSIBLE, trigger_kind FLAG_THRESHOLD): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [09] (reversibility REVERSIBLE, trigger_kind FLAG_THRESHOLD): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Crossing temporary tension or supply thresholds (for example, low lamp oil or crowded market queue) enables precautionary signage and higher price spreads that clear once stocks recover.",
+      "contradiction": "Two successive calm caravan deliveries clear the low-oil panic sign mid-afternoon, yet an anxious baker leaves his doubled bread tally chalked up until dusk.",
+      "memory_pruning": "Keep the reversible threshold spread and stale-sign lag; trim incidental crowd complaints."
     },
     {
       "cell": {
         "trigger_kind": "FLAG_THRESHOLD",
         "reversibility": "PARTIAL_LOCK"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [10] (reversibility PARTIAL_LOCK, trigger_kind FLAG_THRESHOLD): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Autonomous ambient road encounter under FLAG_THRESHOLD trigger without quest hook. Outcome: Timed detour or traded spare alters follow-on road rumor variant for the current cycle.]",
-      "contradiction": "Weather/curfew break [10] (reversibility PARTIAL_LOCK, trigger_kind FLAG_THRESHOLD): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [10] (reversibility PARTIAL_LOCK, trigger_kind FLAG_THRESHOLD): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Accumulating multiple minor breach or rumor flags locks unsupervised inner-district errands while keeping public gate barter and formal petition routes open for repair.",
+      "contradiction": "An outdated rumor tag lingers at the west ferry even after the town council clears the accusation, forcing travelers to carry a stamped slip until the next courier swap.",
+      "memory_pruning": "Retain the partial-lock petition path and stale-rumor lag flag; drop redundant ferryman chatter."
     },
     {
       "cell": {
         "trigger_kind": "FLAG_THRESHOLD",
         "reversibility": "IRREVERSIBLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [11] (reversibility IRREVERSIBLE, trigger_kind FLAG_THRESHOLD): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Autonomous ambient road encounter under FLAG_THRESHOLD trigger without quest hook. Outcome: One-shot convoy passage or bridge closure commits a permanent route-board tally update.]",
-      "contradiction": "Weather/curfew break [11] (reversibility IRREVERSIBLE, trigger_kind FLAG_THRESHOLD): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [11] (reversibility IRREVERSIBLE, trigger_kind FLAG_THRESHOLD): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Reaching hard structural thresholds (exhausted reserve core, confirmed robot reveal to regional inquisitors, or fatal companion loss) permanently prunes affected quest and faction branches.",
+      "contradiction": "Conflicting witness accounts initially stall escalation by half a shift, until a recovered shard matches the physical breach trace and locks the regional decree permanently.",
+      "memory_pruning": "Preserve the permanent branch-pruning threshold and decree lock; trim superseded pre-threshold options."
     },
     {
       "cell": {
@@ -150,36 +150,36 @@
         "trigger_kind": "NPC_INTERACTION",
         "reversibility": "REVERSIBLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [13] (reversibility REVERSIBLE, trigger_kind NPC_INTERACTION): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Autonomous ambient road encounter under NPC_INTERACTION trigger without quest hook. Outcome: Encounter yields non-binding local chatter; ignoring leaves schedule unchanged.]",
-      "contradiction": "Weather/curfew break [13] (reversibility REVERSIBLE, trigger_kind NPC_INTERACTION): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [13] (reversibility REVERSIBLE, trigger_kind NPC_INTERACTION): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Everyday questions about weather, road ruts, or local smith hours update situational rumors softly without locking quests or mutating standing if the player steps away mid-chat.",
+      "contradiction": "An apprentice gives a slightly optimistic road-drying estimate while distracted by a hot crucible, leaving the traveler to verify mud depth independently at the fork.",
+      "memory_pruning": "Keep the soft-rumor update and distracted-apprentice inaccuracy; prune generic greeting lines."
     },
     {
       "cell": {
         "trigger_kind": "NPC_INTERACTION",
         "reversibility": "PARTIAL_LOCK"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [14] (reversibility PARTIAL_LOCK, trigger_kind NPC_INTERACTION): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Autonomous ambient road encounter under NPC_INTERACTION trigger without quest hook. Outcome: Timed detour or traded spare alters follow-on road rumor variant for the current cycle.]",
-      "contradiction": "Weather/curfew break [14] (reversibility PARTIAL_LOCK, trigger_kind NPC_INTERACTION): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [14] (reversibility PARTIAL_LOCK, trigger_kind NPC_INTERACTION): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Pressing sensitive origin inquiries, bargaining hard on scarce parts, or declining a sworn errand shifts that NPC into guarded mode, gating private favors until trust recovers.",
+      "contradiction": "A stern steward mishears an abrupt silence as disrespect during inventory count, freezing her tool-loan rack even though no actual theft occurred.",
+      "memory_pruning": "Retain the guarded-mode shift and silent-misread friction hook; drop peripheral inventory remarks."
     },
     {
       "cell": {
         "trigger_kind": "NPC_INTERACTION",
         "reversibility": "IRREVERSIBLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Daily schedule [15] (reversibility IRREVERSIBLE, trigger_kind NPC_INTERACTION): dawn tally open, midday work-shift rotation, and dusk shutter-lock ahead of curfew bell. [GAP-BOTW-10 ambience: Autonomous ambient road encounter under NPC_INTERACTION trigger without quest hook. Outcome: One-shot convoy passage or bridge closure commits a permanent route-board tally update.]",
-      "contradiction": "Weather/curfew break [15] (reversibility IRREVERSIBLE, trigger_kind NPC_INTERACTION): high wind or unscheduled alarm pulls duty hands indoors early, leaving gate chalk unverified.",
-      "memory_pruning": "Schedule pruning note [15] (reversibility IRREVERSIBLE, trigger_kind NPC_INTERACTION): dropping this routine tag hides whether an empty post reflects normal curfew or sudden flight."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Delivering binding confessions, exposing a forged oath-debt, or severing a sworn companion alliance permanently commits world flags and closes prior collaborative branches.",
+      "contradiction": "An eyewitness attempts to retract a harsh accusation ten minutes later, but the clerk has already copied the signed line into the sealed courier pouch leaving for the seat.",
+      "memory_pruning": "Preserve the signed-pouch irreversible commit and non-retractable testimony rule; trim minor clerk small talk."
     },
     {
       "cell": {

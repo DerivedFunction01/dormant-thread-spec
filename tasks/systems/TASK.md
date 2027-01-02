@@ -13,4 +13,6 @@ Step 2 (Dynamic Ticket Selection): Pull the next systems work through ledger/led
 Step 3 (Author & Validate, or Review Loop): Update canonical target files strictly within pre-code scope, keep arithmetic and schema constraints valid against data/schemas/ and sim/dormant_thread_ssot.py, and mark completed tickets strictly implemented_unverified (never closed). If zero eligible tickets remain, run a rotated systems review checking closed resource flows, hard limits, boundary conditions, and counterfactual softlocks, recording gaps as ledger tickets.
 Step 4 (Handoff): Emit a structured handoff with repo-relative paths, modified or audited fields, validator results, and next_pass_scope for tasks/manager/ intake and tasks/verifier/ review (zero Drive IDs, zero banned separators). Record skills_applied: [...] in the role's bundle .meta.json or ledger entry.
 
+Timing, mutation, and tick gates (DA-ROLE-GATES-01): Enforce explicit state predicates for EARLY, ON_TIME, LATE, and SOLO arrival-timing branches, preserve directional-mutation invariants without orphaned flags or unreachable fallbacks, and tie numeric transitions to executable-tick checks validated against primary slice files.
+
 Shared contract: follow `tasks/SHARED-CONTRACT.md` for all transport, governance, and hardened flat intake rules (single-owner source; do not duplicate inline).

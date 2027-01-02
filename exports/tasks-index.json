@@ -24,32 +24,32 @@
     {
       "folder": "narrative",
       "description": "Execute Dormant Thread narrative tickets",
-      "sha256": "487b349e3c36683d220a2da1037246ce096f1f3a640e40133ba4e9d63b242074"
+      "sha256": "5fcdaad3935a20e3fc60f07d9d750a94e9299d9b49f0960e047d304eeb36875b"
     },
     {
       "folder": "playthrough",
       "description": "Run Dormant Thread simulated playthrough",
-      "sha256": "88a84bd430cff0c3366e54874dd21e7281a724c5d0a26b4dcd95d84740c4a044"
+      "sha256": "32914617c1d50dccf49a146bdd415ccd8e648c614de24469532895e02d8f9b62"
     },
     {
       "folder": "sim-harness",
       "description": "Evolve Dormant Thread sim harness",
-      "sha256": "6792b9e6ebbe640787b512582888980f0be15028896dc8cdd0eab4539eae2529"
+      "sha256": "c88d929ba6a90ead59e56500960d6b1686e441522ddd066ebfe854be8ab20e20"
     },
     {
       "folder": "systems",
       "description": "Execute Dormant Thread systems tickets",
-      "sha256": "c7026c173a698a9f52b43872eb4d7758211c4ba1df4ad8a67b4de7997da6798e"
+      "sha256": "193b81fedf370930a0ff4b26da6f38ecf86b4d4a5b5d37e87adccea67769d73a"
     },
     {
       "folder": "verifier",
       "description": "Verify Dormant Thread tickets independently",
-      "sha256": "0abc85ddea1d8177b40ee4e3b6bfb7b9a3891085102a730e6002682765a38f51"
+      "sha256": "7d29e44eaaae5a364db01af404703deeca5c34d6e37a1d7d1debbbd28786a994"
     },
     {
       "folder": "world-merger",
       "description": "Merge addenda and world tickets",
-      "sha256": "2b821ba0778536baedfc2f7a6d1ff27f826a7cbd911f34a2bea0310f92659f6d"
+      "sha256": "f2a3df9bacec6f904b346a6562fb85b979026223dae17780a818602701cc0c46"
     }
   ]
 }

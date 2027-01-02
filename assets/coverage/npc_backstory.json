@@ -6,48 +6,48 @@
         "origin_tier": "NATIVE_SETTLER",
         "secret_sensitivity": "PUBLIC"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-PUBLIC; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (PUBLIC disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to seasonal land rights, cistern lineages, and local landmark oral history. Gate: Share openly on first polite query; logs baseline provenance without trust gate.]",
-      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with PUBLIC trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Open village lineage tied to seasonal cistern cleaning, granary watch, and boundary stone walks; shares field dates and landmark names freely on polite inquiry.",
+      "contradiction": "Elder memories disagree by one dry winter over which family first dug the lower ditch, surfacing mild pride friction without hiding real provenance.",
+      "memory_pruning": "Retain the landmark-lineage hook and cistern duty tag; prune secondary cousin roll calls."
     },
     {
       "cell": {
         "origin_tier": "NATIVE_SETTLER",
         "secret_sensitivity": "GUARDED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-GUARDED; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (GUARDED disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to seasonal land rights, cistern lineages, and local landmark oral history. Gate: Hold behind neutral trust check or reciprocal favor; deflect direct pressing cleanly.]",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with GUARDED trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Quiet family history regarding old storm losses and unpaid ditch levies; disclosed only after the visitor completes a practical repair shift or brings a trusted voucher.",
+      "contradiction": "A younger sibling accidentally mentions the sealed cellar hatch in passing, prompting an older household head to steer the topic back to harvest grain.",
+      "memory_pruning": "Keep the vouch-gated disclosure rule and hatch slip cue; drop generic hearth flavor."
     },
     {
       "cell": {
         "origin_tier": "NATIVE_SETTLER",
         "secret_sensitivity": "SENSITIVE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-SENSITIVE; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (SENSITIVE disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to seasonal land rights, cistern lineages, and local landmark oral history. Gate: Withhold until verified vouch or shared crisis; false rumor triggers lasting cool-off.]",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with SENSITIVE trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Withheld parish testimony concerning who opened the gate during a past raid or sheltered an unlicensed traveler; requires high trust and private indoor setting.",
+      "contradiction": "A faded chalk mark behind a shutter contradicts the official town register, forcing the witness to admit the written tally omitted a child's escape.",
+      "memory_pruning": "Preserve the shutter-mark discrepancy and private-trust gate; trim redundant raid rumor lines."
     },
     {
       "cell": {
         "origin_tier": "NATIVE_SETTLER",
         "secret_sensitivity": "EXISTENTIAL"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-NATIVE_SETTLER-EXISTENTIAL; role_tier=TIER_SETTLER; deterministic_motivation=local kiln, granary, or cistern ledger duty (EXISTENTIAL disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on NATIVE_SETTLER home anchor with EXISTENTIAL trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-NATIVE_SETTLER-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Deeply buried ancestral record tying the settlement's founding well to an earlier failed sealing event; revealing it publicly risks splitting council authority.",
+      "contradiction": "A routine cistern repair exposes cut masonry plates matching forbidden pre-collapse seals, shattering the village myth of purely natural spring rock.",
+      "memory_pruning": "Retain the founding-seal revelation and council-split stake; prune non-causal folklore verses."
     },
     {
       "cell": {
@@ -66,48 +66,48 @@
         "origin_tier": "EXPEDITION_REMNANT",
         "secret_sensitivity": "PUBLIC"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-PUBLIC; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (PUBLIC disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to salvage manifests, worn insignia, and fading survey-log bearings. Gate: Share openly on first polite query; logs baseline provenance without trust gate.]",
-      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with PUBLIC trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Surface-level identity as retired survey hand or salvaged gear tinker; openly recounts road distances, dead relay pylons, and weather-ruined bridge markers.",
+      "contradiction": "Old route pacing estimates no longer match modern washouts, leaving younger locals skeptical of the remnant's battered paper map.",
+      "memory_pruning": "Keep the route-memory baseline and washout delta; drop routine packing anecdotes."
     },
     {
       "cell": {
         "origin_tier": "EXPEDITION_REMNANT",
         "secret_sensitivity": "GUARDED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-GUARDED; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (GUARDED disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to salvage manifests, worn insignia, and fading survey-log bearings. Gate: Hold behind neutral trust check or reciprocal favor; deflect direct pressing cleanly.]",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with GUARDED trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Partial mission log memory covering the final week before crew dispersal; shared selectively with actors who show mechanical competence rather than rumor-hunters.",
+      "contradiction": "Two surviving hands recall the same hatch-alarm timestamp differently, exposing fatigue gaps rather than deliberate deceit.",
+      "memory_pruning": "Preserve the fatigue-gap uncertainty and competence gate; trim peripheral equipment serials."
     },
     {
       "cell": {
         "origin_tier": "EXPEDITION_REMNANT",
         "secret_sensitivity": "SENSITIVE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-SENSITIVE; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (SENSITIVE disclosure tier). [GAP-SUBN-11 backstory: Anchor memory to salvage manifests, worn insignia, and fading survey-log bearings. Gate: Withhold until verified vouch or shared crisis; false rumor triggers lasting cool-off.]",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with SENSITIVE trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Guilty recollection of an abandoned relay outpost left running on short battery margin to buy escape time for wounded crew during withdrawal.",
+      "contradiction": "An intact spare brass pin discovered by the player matches the exact tool tag the remnant swore was lost beneath rockfall.",
+      "memory_pruning": "Retain the abandoned-relay guilt flag and brass-pin mismatch; prune redundant march chatter."
     },
     {
       "cell": {
         "origin_tier": "EXPEDITION_REMNANT",
         "secret_sensitivity": "EXISTENTIAL"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXPEDITION_REMNANT-EXISTENTIAL; role_tier=TIER_REMNANT; deterministic_motivation=recovery of salvage cache and relay continuity (EXISTENTIAL disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on EXPEDITION_REMNANT home anchor with EXISTENTIAL trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXPEDITION_REMNANT-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Last eyewitness fragment of the primary collapse cutoff command and why the surviving team locked down without broadcasting a rescue beacon.",
+      "contradiction": "The remnant's spoken memory insists the shutdown clock was forced locally, contradicting an external digest hinting at delayed remote acknowledgement.",
+      "memory_pruning": "Keep the cutoff-witness contradiction and provenance lock; drop superseded crew rosters."
     },
     {
       "cell": {
@@ -126,48 +126,48 @@
         "origin_tier": "EXILE",
         "secret_sensitivity": "PUBLIC"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-PUBLIC; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (PUBLIC disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on EXILE home anchor with PUBLIC trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Known outward sentence for unpaid debt, gate brawl, or ignored curfew order; speaks candidly about sleeping rough near ridge shelters and outer kilns.",
+      "contradiction": "Town clerks list the exile's departure date three weeks earlier than nearby ferrymen remember seeing him cross the creek.",
+      "memory_pruning": "Retain the public-sentence baseline and ferry-date drift; trim minor tavern gossip."
     },
     {
       "cell": {
         "origin_tier": "EXILE",
         "secret_sensitivity": "GUARDED"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-GUARDED; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (GUARDED disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on EXILE home anchor with GUARDED trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Unspoken reason behind the banishment involving a botched whistle-blow against a well-connected factor or watch sergeant; disclosed only outside town walls.",
+      "contradiction": "The exile refuses a paid return escort even after a pardon rumor circulates, hinting the real threat sits inside the council chamber.",
+      "memory_pruning": "Keep the outside-walls disclosure gate and pardon refusal cue; drop generic road complaints."
     },
     {
       "cell": {
         "origin_tier": "EXILE",
         "secret_sensitivity": "SENSITIVE"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-SENSITIVE; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (SENSITIVE disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on EXILE home anchor with SENSITIVE trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Hidden record of contraband salvage or unauthorized map copying passed to a rival settlement prior to exile; creates instant faction leverage if leaked.",
+      "contradiction": "A stamped wax seal tucked inside the exile's boot matches a merchant house that publicly led the call for banishment.",
+      "memory_pruning": "Preserve the contraband-seal paradox and leak leverage flag; trim peripheral smuggling stops."
     },
     {
       "cell": {
         "origin_tier": "EXILE",
         "secret_sensitivity": "EXISTENTIAL"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-EXILE-EXISTENTIAL; role_tier=TIER_EXILE; deterministic_motivation=deterministic role duty for EXILE (EXISTENTIAL disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on EXILE home anchor with EXISTENTIAL trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-EXILE-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Banished specifically for uncovering an active fault or suppressed witness account threatening the town's founding compact; disclosure forces immediate institutional crisis.",
+      "contradiction": "The council's public charge sheet omits the third witness page entirely, leaving only the exile's torn rubbing as proof the inquiry was altered.",
+      "memory_pruning": "Retain the torn-rubbing proof and institutional-crisis trigger; prune minor clerk banter."
     },
     {
       "cell": {
@@ -186,48 +186,48 @@
         "origin_tier": "OUTSIDER",
         "secret_sensitivity": "PUBLIC"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-PUBLIC; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (PUBLIC disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=PUBLIC_READ: open exchange; no trust gate required; schedule_hook=diurnal shift check on OUTSIDER home anchor with PUBLIC trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-PUBLIC trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Vague traveling-courier or itinerant mason persona quoting distant valleys, dry weather trends, and market rumors without claiming local kin.",
+      "contradiction": "Local idioms slip slightly off-key during fast bargaining, drawing curious glances from sharp-eared apprentices.",
+      "memory_pruning": "Keep the traveler persona and idiom-drift cue; drop redundant highway anecdotes."
     },
     {
       "cell": {
         "origin_tier": "OUTSIDER",
         "secret_sensitivity": "GUARDED"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-GUARDED; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (GUARDED disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_1: discloses only after one verified trade or repair favor; schedule_hook=diurnal shift check on OUTSIDER home anchor with GUARDED trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-GUARDED trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "True district of origin and employer banner withheld behind cash-only trades and short overnight stays until the visitor proves discretion.",
+      "contradiction": "Callus patterns and stitch knots on the outsider's coat belong to a coastal rope-yard nowhere near the inland route claimed at the gate.",
+      "memory_pruning": "Preserve the coat-knot tell and discretion gate; trim generic inn chatter."
     },
     {
       "cell": {
         "origin_tier": "OUTSIDER",
         "secret_sensitivity": "SENSITIVE"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-SENSITIVE; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (SENSITIVE disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_2: requires corroborated physical evidence and closed room; schedule_hook=diurnal shift check on OUTSIDER home anchor with SENSITIVE trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-SENSITIVE trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Active scout or debt-collector mandate observing local salvage output and construct sightings on behalf of a distant rival charter.",
+      "contradiction": "A dropped charcoal sketch shows the inner cistern sluice drawn accurately from an angle barred to casual gate visitors.",
+      "memory_pruning": "Retain the sluice-sketch exposure and rival-mandate flag; prune incidental camp routines."
     },
     {
       "cell": {
         "origin_tier": "OUTSIDER",
         "secret_sensitivity": "EXISTENTIAL"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "GOV-B12 contract: branch_id=BR-NB-OUTSIDER-EXISTENTIAL; role_tier=TIER_OUTSIDER; deterministic_motivation=deterministic role duty for OUTSIDER (EXISTENTIAL disclosure tier).",
-      "contradiction": "GOV-B12 relationship_boundary=TRUST_BAND_3: withheld unless irreversible ending or survival stake fires; schedule_hook=diurnal shift check on OUTSIDER home anchor with EXISTENTIAL trigger predicate.",
-      "memory_pruning": "GOV-B12 retention: retain BR-NB-OUTSIDER-EXISTENTIAL trigger flag and boundary tag under 65536 KB ring buffer; prune non-essential flavor lines before causal hook."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Carries firsthand knowledge of an external regional shift, approaching levy, or forgotten twin facility that upends local isolation assumptions.",
+      "contradiction": "The outsider's stamped bronze token matches an expedition seal locals believed vanished generations earlier during the abandonment terminus.",
+      "memory_pruning": "Keep the twin-seal revelation and regional-shift hook; drop superseded travel logs."
     },
     {
       "cell": {

@@ -6,48 +6,48 @@
         "stance_toward_player": "HOSTILE",
         "resource_posture": "EXPANSIONIST"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [01] (resource_posture EXPANSIONIST, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Overt capability use triggers immediate seal-off, bounty tally, or convoy interdiction. Posture: Demands throughput and territorial proof; stalls penalize standing quickly.]",
-      "contradiction": "Factions friction [01] (resource_posture EXPANSIONIST, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [01] (resource_posture EXPANSIONIST, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Aggressive forward patrols push boundary cairns outward each season, interdicting salvage convoys and posting armed claim-stakes around fresh quarry and crystal veins.",
+      "contradiction": "A forward squad outruns its wagon supply line during a rain squall, leaving two marked crates behind in contested scree where a rival scout finds them first.",
+      "memory_pruning": "Keep the interdiction rule and supply-overreach contradiction; trim generic patrol dialogue."
     },
     {
       "cell": {
         "stance_toward_player": "HOSTILE",
         "resource_posture": "DEFENSIVE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [02] (resource_posture DEFENSIVE, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Overt capability use triggers immediate seal-off, bounty tally, or convoy interdiction. Posture: Prioritizes reserve margin and perimeter integrity over aggressive output.]",
-      "contradiction": "Factions friction [02] (resource_posture DEFENSIVE, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [02] (resource_posture DEFENSIVE, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Fortified checkpoints seal gate approaches at dusk, enforcing strict pass checks and treating unannounced movement inside sightlines as an immediate breach.",
+      "contradiction": "A lantern-bearer accidentally misreads a dusk curfew horn as an all-clear signal, sparking a brief standoff between outer picket and inner watch captain.",
+      "memory_pruning": "Retain the seal-off posture and false-horn standoff flag; drop background rampart descriptions."
     },
     {
       "cell": {
         "stance_toward_player": "HOSTILE",
         "resource_posture": "SCAVENGER"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [03] (resource_posture SCAVENGER, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Overt capability use triggers immediate seal-off, bounty tally, or convoy interdiction. Posture: Trades salvaged parts for leeway; hoarded energy triggers debt demands.]",
-      "contradiction": "Factions friction [03] (resource_posture SCAVENGER, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [03] (resource_posture SCAVENGER, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Raiding salvage crews strip unguarded relay bays and way-stations by night, sabotaging locks and carrying off copper, ceramic plates, and dry rope before dawn.",
+      "contradiction": "Two rival raiding bands arrive at the same flooded vault within the same hour, trading accusations over who broke the primary hatch pin.",
+      "memory_pruning": "Keep the night-strip routine and rival-band hatch dispute; trim redundant scrap inventories."
     },
     {
       "cell": {
         "stance_toward_player": "HOSTILE",
         "resource_posture": "ISOLATIONIST"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [04] (resource_posture ISOLATIONIST, stance_toward_player HOSTILE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Overt capability use triggers immediate seal-off, bounty tally, or convoy interdiction. Posture: Penalizes external contact and unapproved linkage regardless of outcome.]",
-      "contradiction": "Factions friction [04] (resource_posture ISOLATIONIST, stance_toward_player HOSTILE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [04] (resource_posture ISOLATIONIST, stance_toward_player HOSTILE): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Sealed enclaves cut road bridges and warn outsiders away with boundary bells, executing rapid warning volleys if travelers cross past outer marker stones.",
+      "contradiction": "A storm-damaged culvert forces a local courier off the marked ridge onto a forbidden approach, testing whether elders enforce strict exclusion on their own kin.",
+      "memory_pruning": "Preserve the marker-stone exclusion rule and courier exception conflict; drop routine bell descriptions."
     },
     {
       "cell": {
@@ -66,48 +66,48 @@
         "stance_toward_player": "WARY",
         "resource_posture": "EXPANSIONIST"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [06] (resource_posture EXPANSIONIST, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Each witnessed override adds permanent audit friction and raises toll/deposit demands. Posture: Demands throughput and territorial proof; stalls penalize standing quickly.]",
-      "contradiction": "Factions friction [06] (resource_posture EXPANSIONIST, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [06] (resource_posture EXPANSIONIST, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Survey parties stake new grazing and timber claims cautiously, shadowing unfamiliar actors from high ground while recording every tool and construct silhouette.",
+      "contradiction": "Surveyors bring back contradictory sketches of a quiet ceramic construct, splitting leadership between claiming the valley first or waiting for winter proof.",
+      "memory_pruning": "Keep the sketch-split deliberation and cautious claim rule; trim incidental campsite chatter."
     },
     {
       "cell": {
         "stance_toward_player": "WARY",
         "resource_posture": "DEFENSIVE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [07] (resource_posture DEFENSIVE, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Each witnessed override adds permanent audit friction and raises toll/deposit demands. Posture: Prioritizes reserve margin and perimeter integrity over aggressive output.]",
-      "contradiction": "Factions friction [07] (resource_posture DEFENSIVE, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [07] (resource_posture DEFENSIVE, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Watchmen permit daylight trade strictly at outer palisade windows while keeping inner cisterns, forges, and granaries closed until outsiders earn local vouchers.",
+      "contradiction": "A trusted smith vouches for a stranger carrying rare replacement bolts, overruling a cautious gate sergeant who logs a formal dissent in the shift book.",
+      "memory_pruning": "Retain the palisade-window gate and logged sergeant dissent; prune background gate gossip."
     },
     {
       "cell": {
         "stance_toward_player": "WARY",
         "resource_posture": "SCAVENGER"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [08] (resource_posture SCAVENGER, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Each witnessed override adds permanent audit friction and raises toll/deposit demands. Posture: Trades salvaged parts for leeway; hoarded energy triggers debt demands.]",
-      "contradiction": "Factions friction [08] (resource_posture SCAVENGER, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [08] (resource_posture SCAVENGER, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Small salvage teams shadow contested ruins without provoking firefights, trading quick warning whistles and marking fresh loot zones with temporary chalk ticks.",
+      "contradiction": "A scout finds intact waterproof wax packets stamped with an unknown district seal, debating whether to report the cache to elders or sell it quietly.",
+      "memory_pruning": "Keep the silent-shadow tactic and unreported-cache tension; drop generic ruin adjectives."
     },
     {
       "cell": {
         "stance_toward_player": "WARY",
         "resource_posture": "ISOLATIONIST"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [09] (resource_posture ISOLATIONIST, stance_toward_player WARY): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Each witnessed override adds permanent audit friction and raises toll/deposit demands. Posture: Penalizes external contact and unapproved linkage regardless of outcome.]",
-      "contradiction": "Factions friction [09] (resource_posture ISOLATIONIST, stance_toward_player WARY): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [09] (resource_posture ISOLATIONIST, stance_toward_player WARY): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Border wards keep quiet distance along river crossings, leaving impersonal swap baskets on stone piers rather than engaging travelers face to face.",
+      "contradiction": "Someone swaps a broken brass gear for clean salt inside the pier basket without leaving a tally mark, prompting the ward keeper to double the overnight watch.",
+      "memory_pruning": "Preserve the pier-basket swap rule and missing-tally alarm; trim routine river descriptions."
     },
     {
       "cell": {
@@ -126,48 +126,48 @@
         "stance_toward_player": "NEUTRAL",
         "resource_posture": "EXPANSIONIST"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [11] (resource_posture EXPANSIONIST, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Disclosed cost keeps trade open; unlogged draw shifts faction posture one step toward WARY. Posture: Demands throughput and territorial proof; stalls penalize standing quickly.]",
-      "contradiction": "Factions friction [11] (resource_posture EXPANSIONIST, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [11] (resource_posture EXPANSIONIST, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Guild charters expand road grading, toll booths, and way-house networks neutrally to whoever pays posted tariffs and obeys load-weight limits.",
+      "contradiction": "A charter crew cuts a drainage trench across a herder's seasonal sheep path without posting the required three-day notice, forcing a magistrate hearing.",
+      "memory_pruning": "Keep the tariff-neutral access rule and trench-notice dispute; prune minor crew names."
     },
     {
       "cell": {
         "stance_toward_player": "NEUTRAL",
         "resource_posture": "DEFENSIVE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [12] (resource_posture DEFENSIVE, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Disclosed cost keeps trade open; unlogged draw shifts faction posture one step toward WARY. Posture: Prioritizes reserve margin and perimeter integrity over aggressive output.]",
-      "contradiction": "Factions friction [12] (resource_posture DEFENSIVE, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [12] (resource_posture DEFENSIVE, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Town councils enforce even-handed gate peace and market weights while remaining non-aligned in regional feuds, turning away armed retainers of every banner.",
+      "contradiction": "Two rival messengers demand simultaneous safe passage through the same town gate ahead of a flood crest, stretching the bailiff's strict neutrality.",
+      "memory_pruning": "Retain the balanced-gate neutrality and flood-crest bottleneck; trim redundant town-hall trivia."
     },
     {
       "cell": {
         "stance_toward_player": "NEUTRAL",
         "resource_posture": "SCAVENGER"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [13] (resource_posture SCAVENGER, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Disclosed cost keeps trade open; unlogged draw shifts faction posture one step toward WARY. Posture: Trades salvaged parts for leeway; hoarded energy triggers debt demands.]",
-      "contradiction": "Factions friction [13] (resource_posture SCAVENGER, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [13] (resource_posture SCAVENGER, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Freelance salvagers auction recovered hardware in open yard lots without ideological bias, pricing items strictly by mass, intact seals, and immediate demand.",
+      "contradiction": "An auction bidder spots a hand-filed notch linking a recovered collar to a missing caravan, freezing the lot pending town archivist inspection.",
+      "memory_pruning": "Keep the open-yard auction rule and provenance-freeze trigger; drop minor bidding banter."
     },
     {
       "cell": {
         "stance_toward_player": "NEUTRAL",
         "resource_posture": "ISOLATIONIST"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [14] (resource_posture ISOLATIONIST, stance_toward_player NEUTRAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Disclosed cost keeps trade open; unlogged draw shifts faction posture one step toward WARY. Posture: Penalizes external contact and unapproved linkage regardless of outcome.]",
-      "contradiction": "Factions friction [14] (resource_posture ISOLATIONIST, stance_toward_player NEUTRAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [14] (resource_posture ISOLATIONIST, stance_toward_player NEUTRAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Self-contained valley communities decline foreign alliances and military levies alike, trading only rare salt or iron surpluses at designated border fairs.",
+      "contradiction": "A severe late frost spoils seed rye inside the valley, tempting elders to open an off-season grain inquiry without admitting vulnerability to neighbors.",
+      "memory_pruning": "Preserve the seasonal-fair boundary and frost-driven inquiry hook; trim background weather prose."
     },
     {
       "cell": {
@@ -186,48 +186,48 @@
         "stance_toward_player": "COOPERATIVE",
         "resource_posture": "EXPANSIONIST"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [16] (resource_posture EXPANSIONIST, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Stance COOPERATIVE translates capability cost into durable social stake. Posture: Demands throughput and territorial proof; stalls penalize standing quickly.]",
-      "contradiction": "Factions friction [16] (resource_posture EXPANSIONIST, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [16] (resource_posture EXPANSIONIST, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Joint charter crews share road maps, relay markers, and escort schedules with trusted partners to open safe winter corridors between outlying settlements.",
+      "contradiction": "A partner outpost misses its scheduled chalk flare on a clear ridge night, forcing a judgment call between holding the convoy or sending a lean runner.",
+      "memory_pruning": "Keep the shared-corridor protocol and missed-flare decision branch; drop routine escort chatter."
     },
     {
       "cell": {
         "stance_toward_player": "COOPERATIVE",
         "resource_posture": "DEFENSIVE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [17] (resource_posture DEFENSIVE, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Stance COOPERATIVE translates capability cost into durable social stake. Posture: Prioritizes reserve margin and perimeter integrity over aggressive output.]",
-      "contradiction": "Factions friction [17] (resource_posture DEFENSIVE, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [17] (resource_posture DEFENSIVE, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Mutual-defense pacts rotate watchmen and repair timber between allied gates, prioritizing shared cistern integrity and early storm warning relays.",
+      "contradiction": "One village prioritizes reinforcing its own granary roof over dispatching its promised carpenter pair to a sagging border bridge ahead of autumn rains.",
+      "memory_pruning": "Retain the mutual-aid rotation and bridge-vs-granary shortfall; prune incidental tool tallies."
     },
     {
       "cell": {
         "stance_toward_player": "COOPERATIVE",
         "resource_posture": "SCAVENGER"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [18] (resource_posture SCAVENGER, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Stance COOPERATIVE translates capability cost into durable social stake. Posture: Trades salvaged parts for leeway; hoarded energy triggers debt demands.]",
-      "contradiction": "Factions friction [18] (resource_posture SCAVENGER, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [18] (resource_posture SCAVENGER, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Partnered salvage crews pool rigging ropes, carts, and assay logs, splitting recovered metal and intact cores under pre-signed yard shares.",
+      "contradiction": "One crew secretly pockets a single undamaged ceramic insulator before weighing the day's haul, threatening trust across the entire cooperative yard.",
+      "memory_pruning": "Keep the pooled-rigging split rule and pocketed-insulator breach; trim generic salvage descriptions."
     },
     {
       "cell": {
         "stance_toward_player": "COOPERATIVE",
         "resource_posture": "ISOLATIONIST"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Factions entry [19] (resource_posture ISOLATIONIST, stance_toward_player COOPERATIVE): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-MUSH-10 social stake: Stance COOPERATIVE translates capability cost into durable social stake. Posture: Penalizes external contact and unapproved linkage regardless of outcome.]",
-      "contradiction": "Factions friction [19] (resource_posture ISOLATIONIST, stance_toward_player COOPERATIVE): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [19] (resource_posture ISOLATIONIST, stance_toward_player COOPERATIVE): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Quiet allied enclaves keep closed gates to strangers while granting trusted messengers sheltered bunk space, dry firewood, and discreet mail forwarding.",
+      "contradiction": "A trusted messenger arrives with an unsealed letter warning of an imminent watch sweep, forcing the enclave host to choose between hiding it or passing it forward.",
+      "memory_pruning": "Preserve the discreet-shelter rule and unsealed-warning dilemma; drop background hearth details."
     },
     {
       "cell": {
@@ -246,48 +246,48 @@
         "stance_toward_player": "ALLIED",
         "resource_posture": "EXPANSIONIST"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "Factions entry [21] (resource_posture EXPANSIONIST, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
-      "contradiction": "Factions friction [21] (resource_posture EXPANSIONIST, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [21] (resource_posture EXPANSIONIST, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Sworn allied expeditions coordinate shared supply caches, advance bridgework, and joint scouting lanes across newly reopened corridors without toll friction.",
+      "contradiction": "Allied commanders disagree over whether to push a forward depot into an unmapped ruin zone before winter or consolidate existing water relays first.",
+      "memory_pruning": "Keep the joint-cache coordination and depot-vs-relay strategic split; trim routine marching flavor."
     },
     {
       "cell": {
         "stance_toward_player": "ALLIED",
         "resource_posture": "DEFENSIVE"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "Factions entry [22] (resource_posture DEFENSIVE, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
-      "contradiction": "Factions friction [22] (resource_posture DEFENSIVE, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [22] (resource_posture DEFENSIVE, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Fully integrated watch rotations share signal horns, emergency ration stores, and key-duplicate safehouses across allied settlements during active threat alerts.",
+      "contradiction": "A misplaced duplicate gate key turns up inside an unlocked tack box after a drill, compelling a discreet joint audit without alarming civilians.",
+      "memory_pruning": "Retain the integrated-watch pact and misplaced-key audit trigger; drop redundant drill roll calls."
     },
     {
       "cell": {
         "stance_toward_player": "ALLIED",
         "resource_posture": "SCAVENGER"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "Factions entry [23] (resource_posture SCAVENGER, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
-      "contradiction": "Factions friction [23] (resource_posture SCAVENGER, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [23] (resource_posture SCAVENGER, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Allied recovery teams grant open workshop access, shared assay benches, and priority parts allocation for critical repairs across the combined network.",
+      "contradiction": "Two urgent repair requests (a town pump shaft and a relay hinge) compete for the same single intact ceramic sleeve, forcing a recorded priority call.",
+      "memory_pruning": "Keep the priority-parts pooling rule and single-sleeve contention; trim incidental shop chatter."
     },
     {
       "cell": {
         "stance_toward_player": "ALLIED",
         "resource_posture": "ISOLATIONIST"
       },
-      "state": "empty",
-      "quality_sum": 0.0,
-      "last_candidate_round": null,
-      "offscreen_goal": "Factions entry [24] (resource_posture ISOLATIONIST, stance_toward_player ALLIED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification.",
-      "contradiction": "Factions friction [24] (resource_posture ISOLATIONIST, stance_toward_player ALLIED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Factions pruning note [24] (resource_posture ISOLATIONIST, stance_toward_player ALLIED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 1.0,
+      "last_candidate_round": 1,
+      "offscreen_goal": "Trusted sworn sanctuaries remain hidden from outside factions while granting the player unconditional off-book shelter, repair calm, and unmonitored storage.",
+      "contradiction": "A sudden regional courier route shifts closer to the sanctuary ridge, forcing stewards to decide whether to obscure the trail markers further or warn allies.",
+      "memory_pruning": "Preserve the off-book sanctuary guarantee and trail-exposure conflict; drop background ridge imagery."
     },
     {
       "cell": {

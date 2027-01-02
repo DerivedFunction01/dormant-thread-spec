@@ -13,4 +13,6 @@ Step 2 (Adversarial Verification & Regression): Pull the next verification work 
 Step 3 (Legacy Re-Audit & Anti-No-Op): When zero implemented_unverified tickets remain, cold-audit a small oldest batch of closed records or lane sections against checklists/completeness-map.md and docs/instances/*.json, flagging any failing or contradicted item for reopening with repo-relative citations.
 Step 4 (Verdict Report): Emit a concise verdict referencing repo-relative paths, exact validator exit codes, reopened findings, and remainder status for tasks/manager/ intake (zero Drive IDs, zero banned separators). Record skills_applied: [...] in the role's bundle .meta.json or ledger entry.
 
+Timing, mutation, and tick gates (DA-ROLE-GATES-01): Fail verification if a touched surface collapses EARLY, ON_TIME, LATE, or SOLO arrival-timing branches, drops directional-mutation consequences, or skips executable-tick verification; pass an explicit slice argument when running `sim/dt_sim_validator.py --slice <path>`.
+
 Shared contract: follow `tasks/SHARED-CONTRACT.md` for all transport, governance, and hardened flat intake rules (single-owner source; do not duplicate inline).

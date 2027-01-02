@@ -1656,3 +1656,13 @@ Required fields on every heirloom item record (omitting combat DPS / armor / dur
 
 - Protection test: automated salvage/scrap sweep skips `MEMORY_PRUNE_PROTECTED` and `NEVER_AUTO_SCRAP` keepsakes cleanly.
 - Schema check: `ZERO_STAT_VALUE` heirloom records validate with zero required combat DPS fields.
+
+## GAP-FRIR-12: Ecological & Bestiary Memory of Quiet Passage and Seasonal Persistence (LANE-F Anchor)
+
+[cadence: iterative] Link and deepen foreshadowing-to-payoff ledger (PRM-01..06) and author DT-BMK-13 prior-run reveal
+
+### Living Ecology Continuity Rules (GAP-FRIR-12)
+- **Quiet Passage Memory**: Fauna and opportunistic scavengers record non-lethal player passage (`disturbance_tier=quiet_pass`) without triggering indefinite hostility; repeated calm crossings relax flight distance gradually across days.
+- **Residual Artifact Persistence**: Dropped rations, extinguished embers, and repaired shelter markers remain legible to local bestiary routines for multiple macro ticks rather than despawning on zone reload.
+- **Seasonal Catalog Honesty**: Field entries distinguish directly observed behaviors (`observed_field=true`) from inferred migration notes (`observed_field=false`) so ecological lore stays grounded in live world state rather than omniscient encyclopedias.
+- **Act 1 Sapience Boundary**: Zero sapient non-human speech or organized humanoid faction behavior leaks into Act 1 bestiary records; all Act 1 encounters remain strictly ecological and animal-scale.

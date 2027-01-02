@@ -3047,3 +3047,24 @@ This contract binds the autonomous non-quest traveler ambience rows indexed in `
 - Coverage parity check: all 12 `(trigger_kind, reversibility)` entries in this section align with the `GAP-BOTW-10` rows in `assets/coverage/events.json`.
 - Zero-sapient check: assert zero road-traveler dialogue hooks trigger when `act_2_boundary_crossed == false`.
 - Non-quest autonomy check: assert ignoring `REVERSIBLE` encounters leaves storyline reachability and ending gates unchanged.
+
+## SEAM-S01-XL-02: Cross-Lane Pod Night Power Balance Anchor (LANE-A to LANE-K)
+
+This section resolves the missing `LANE-K` side of cross-lane seam `SEAM-S01-XL-02` (`pod_night_power_balance_w`, linked to `DT-SIM-02`).
+
+### Canonical Reference Binding
+- Canonical numeric values and Mode A / Mode B operating budgets are owned exclusively by `LANE-A` and reconciled at `[[ref:data/slices/slice_01_act1_opening.json#cross_lane_checks]]` (`check_id=XL-02`, `status=aligned`). Prose in `LANE-K` references that single owner instead of restating watt figures inline.
+- Narrative ending and Act 1 opening branches that depend on overnight pod survivability must gate against the reconciled Mode A bare-sleep watchdog floor versus Mode B compute-plus-heater power requirements (including external geothermal tap dependency before Zone 7B unlock).
+- Any branch text that implies sustained overnight compute and heater operation solely on unassisted 35-year decayed MMRTG output is a cross-lane defect against `XL-02`.
+
+## GAP-FRIR-12: Foreshadowing-to-Payoff Ledger Links (PRM-01..06 to DT-BMK-13)
+
+Completes the `LANE-K` linking pass for `GAP-FRIR-12` by binding the existing promise ledger (`PRM-01` through `PRM-06`) directly to `DT-BMK-13` (Section 34.1, Act 1 to Act 3 retroactive reframing beat and prior-run trace) and epilogue slots `EP-SLOT-03` and `EP-SLOT-04`. Zero new canonical constants are restated inline.
+
+- **PRM-01 (Waxed Brass Thumbprint)**: Setup (`flag.prm01_setup`) in Zone 1 salvage crate cross-links to `DT-BMK-13` prior-run provenance proof; confirms material continuity without Act 1 sapient contact.
+- **PRM-02 (Split Copper Shunt)**: Setup (`flag.prm02_setup`) in Zone 2 spillway switch pairs with `QST-FCT-KILN` Beat 2 (`flag.prm02_progress`) and pays off as physical evidence that prior-run maintenance predates current arrival.
+- **PRM-03 (Dry Salt Margin)**: Setup (`flag.prm03_setup`) in Zone 3 sealed lockbox gasket links to `EP-SLOT-03` seed lockbox integrity check via `TOWN-05` cistern inspection.
+- **PRM-04 (Blue Carbon Copy)**: Setup (`flag.prm04_setup`) in Zone 4 relay postbox links to `STL-TOWN04-RELAY-CC` (`town04_cc_logged = true`, `ledger_relay_proofs` increment) and anchors Act 2+ paper-trail accountability.
+- **PRM-05 (Unlogged Footbridge Flare)**: Setup (`flag.prm05_setup`) on Zone 4 boundary ridge links to `QST-FCT-WARDEN` Beat 1 and supports the `DT-BMK-13` reveal that prior route markers were intentionally left off official logs.
+- **PRM-06 (Pruned Voice Checksum)**: Setup (`flag.prm06_setup`) from the Act 1 ring-buffer trim warning links directly to `EP-SLOT-04` predecessor threads and prune cost, keeping the prior-run reveal strictly grounded in logged memory loss rather than omniscient recall.
+- **Prior-Run Reveal Gate (`DT-BMK-13`)**: Retroactive reframing requires at least two setup flags resolved alongside one verified payoff/progress flag before `DT-BMK-13` triggers, preventing unforeshadowed exposition dumps.

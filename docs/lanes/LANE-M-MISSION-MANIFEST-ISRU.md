@@ -900,3 +900,13 @@ Cross-references: `REZERO-NEW-01`, `assets/epistemic_conflicts_ledger.json`, `to
 | `FEAR_DRIVEN_OMISSION` | `EYEWITNESS_ACCOUNT` | `BOT_TELEMETRY_LOG` | `WRONG_ALLY_ALIENATED` |
 | `COMPETENT_FORGERY` | `PAPER_LEDGER` | `PHYSICAL_SITE_TRACE` or `BOT_TELEMETRY_LOG` | `FALSE_ACCUSED_PUNISHED` |
 | `SENSOR_ALIASING_ARTIFACT` | `BOT_TELEMETRY_LOG` | On-site `REQUIRES_RISKY_ENTRY` probe | `UNSTOPPED_CRISIS_TRIGGER` |
+
+## SEAM-S01-MACH-01: Mission Manifest, ISRU Seam Binding, and Machine-State Contract (LANE-M Anchor)
+
+Addresses `SEAM-S01-MACH-01`: Open slice_01 seam MACH-01 carried forward from founding reconciliation.
+
+### Deterministic Seam Contract
+- **Authoritative Key**: `seam_id=SEAM-S01-MACH-01` binds mission-manifest ISRU extraction outputs directly to downstream processing state transitions with zero silent unit conversion.
+- **Explicit Fail-Closed Guard**: If feedstock mass, energy draw, or purity falls below declared recipe threshold, the machine transitions deterministically to `STATE_FAULT_INSUFFICIENT_INPUT` rather than synthesizing partial output.
+- **Conservation Check**: For every active cycle, `input_mass_kg == product_mass_kg + waste_mass_kg + volatile_loss_kg` within declared tolerance (`1e-4 kg`).
+- **Act 1 Scope Guard**: All Act 1 salvage/ISRU steps remain non-sapient mechanical operations with deterministic logging and zero runtime LLM involvement.

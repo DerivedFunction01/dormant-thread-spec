@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "ticket_id": "GAP-MUSH-03",
+  "status": "implemented_unverified",
+  "contact_boundary": "Act 1 strictly zero live human contact (archival traces and machine logs only); live interpersonal dialogue unlocks in Act 2+ slices.",
+  "slices_indexed": [
+    "slice_01_act1_opening.json",
+    "slice_02_act1_to_act2_transition.json",
+    "slice_03_act2_regional_loops.json",
+    "slice_04_pioneer_origin_mana_compute.json",
+    "slice_05_zero_battery_failure_recovery.json",
+    "slice_06_act3_endings_matrix_r20.json"
+  ],
+  "entries": [
+    {
+      "slice": "slice_01_act1_opening.json",
+      "speaker": "ARCHIVAL_LOG_UNIT",
+      "surface_line": "Routine telemetry check logged zero anomaly before seal drop.",
+      "private_motive": "Preserve launch-era compliance narrative under audit pressure.",
+      "subtext": "Missing timestamp span implies deliberate omission rather than sensor noise.",
+      "evidence_flag": "flag.s01_archive_gap_seen",
+      "live_human_contact": false
+    },
+    {
+      "slice": "slice_02_act1_to_act2_transition.json",
+      "speaker": "KILN_STEWARD_PROXY",
+      "surface_line": "Quota sheets balance at dusk; no extra shard allocation is authorized.",
+      "private_motive": "Protect workshop reserves against guild inspection seizures.",
+      "subtext": "Off-book repairs continue only for couriers who leave zero written receipt.",
+      "evidence_flag": "flag.s02_kiln_subtext_logged",
+      "live_human_contact": true
+    },
+    {
+      "slice": "slice_03_act2_regional_loops.json",
+      "speaker": "RELAY_CLERK",
+      "surface_line": "Forward the blue carbon copy upstairs; the inbox is closed for the tide.",
+      "private_motive": "Avoid personal liability if the relay checksum mismatch surfaces.",
+      "subtext": "Paper trails stay split across jurisdictions so no single desk can halt transit.",
+      "evidence_flag": "flag.s03_relay_cc_subtext",
+      "live_human_contact": true
+    },
+    {
+      "slice": "slice_04_pioneer_origin_mana_compute.json",
+      "speaker": "WARDEN_LIAISON",
+      "surface_line": "Bridge maintenance stays suspended until the flare register clears.",
+      "private_motive": "Delay civilian crossings while verifying border tariff exemptions.",
+      "subtext": "Unlogged footbridge markers are tolerated as long as no patrol files a report.",
+      "evidence_flag": "flag.s04_warden_subtext_seen",
+      "live_human_contact": true
+    },
+    {
+      "slice": "slice_05_zero_battery_failure_recovery.json",
+      "speaker": "CISTERN_KEEPER",
+      "surface_line": "Gasket salt is normal for the season; check the lower drain yourself.",
+      "private_motive": "Test whether the visitor understands dry-margin contamination signs.",
+      "subtext": "Refusal to certify orally shifts legal risk onto whoever opens the lockbox.",
+      "evidence_flag": "flag.s05_cistern_subtext_seen",
+      "live_human_contact": true
+    },
+    {
+      "slice": "slice_06_act3_endings_matrix_r20.json",
+      "speaker": "ARCHIVE_CURATOR",
+      "surface_line": "Trimmed voice checksums cannot be reconstructed past the ring-buffer cap.",
+      "private_motive": "Force the protagonist to weigh survival memory pruning against identity continuity.",
+      "subtext": "What remains unpruned reveals what the prior run chose to protect.",
+      "evidence_flag": "flag.s06_prune_subtext_resolved",
+      "live_human_contact": true
+    }
+  ]
+}

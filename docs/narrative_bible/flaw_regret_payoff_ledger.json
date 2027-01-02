@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "ticket_id": "GAP-MUSH-07",
+  "status": "implemented_unverified",
+  "cross_links": [
+    "docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md",
+    "docs/narrative_bible/dialogue_subtext_matrix.json"
+  ],
+  "arcs": [
+    {
+      "arc_id": "ARC-FLAW-01",
+      "flaw": "Over-reliance on silent omission to avoid conflict",
+      "act1_origin_trace": "PRM-01",
+      "act2_pressure_beat": "PRM-04",
+      "ending_payoff_slot": "EP-SLOT-03",
+      "resolution_condition": "player_confesses_omission_before_final_seal",
+      "failure_echo": "trust_ledger_remains_split"
+    },
+    {
+      "arc_id": "ARC-FLAW-02",
+      "flaw": "Hoarding margin resources under fear of scarcity",
+      "act1_origin_trace": "PRM-02",
+      "act2_pressure_beat": "PRM-03",
+      "ending_payoff_slot": "EP-SLOT-03",
+      "resolution_condition": "player_shares_reserve_without_guarantee",
+      "failure_echo": "cistern_handover_stalls"
+    },
+    {
+      "arc_id": "ARC-FLAW-03",
+      "flaw": "Leaving route markers off official logs to evade scrutiny",
+      "act1_origin_trace": "PRM-05",
+      "act2_pressure_beat": "DT-BMK-13",
+      "ending_payoff_slot": "EP-SLOT-04",
+      "resolution_condition": "player_signs_unlogged_footbridge_register",
+      "failure_echo": "successor_inherits_blind_gap"
+    },
+    {
+      "arc_id": "ARC-FLAW-04",
+      "flaw": "Pruning inconvenient memories to protect survival stability",
+      "act1_origin_trace": "PRM-06",
+      "act2_pressure_beat": "DT-BMK-13",
+      "ending_payoff_slot": "EP-SLOT-04",
+      "resolution_condition": "player_preserves_contested_voice_checksum",
+      "failure_echo": "identity_continuity_degrades"
+    }
+  ],
+  "anti_collapse_rule": "No ending payoff slot may resolve without at least one prior-act trace flag and one Act 2 pressure beat verified in state."
+}

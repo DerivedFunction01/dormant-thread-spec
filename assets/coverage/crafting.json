@@ -6,48 +6,48 @@
         "recipe_tier": "IMPROVISED",
         "failure_mode": "SAFE_WASTE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [01] (failure_mode SAFE_WASTE, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Field-expedient hand assembly using uncalibrated scrap; low entry bar, high variance. Failure: Consumes reagents without injury or hazard; leaves recoverable slag/wire.]",
-      "contradiction": "Crafting friction [01] (failure_mode SAFE_WASTE, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [01] (failure_mode SAFE_WASTE, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Field-expedient hand assembly from uncalibrated scrap fails cleanly by consuming reagents without injury or hazard, leaving recoverable slag or bent wire for bench re-smelt. [COV-DEEP-LIVING-01: mass-balance check logs exact input minus slag delta per macro_world_tick with zero phantom item spawn.]",
+      "contradiction": "Assumed scrap alloy composition diverges from actual impurity load, exhausting binder before the joint wets while keeping thermal excursion below burn threshold.",
+      "memory_pruning": "Sweeping recoverable slag into the bulk scrap bin folds failed attempt telemetry into the aggregate yield counter and clears per-piece waste notes."
     },
     {
       "cell": {
         "recipe_tier": "IMPROVISED",
         "failure_mode": "DEGRADED_OUTPUT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [02] (failure_mode DEGRADED_OUTPUT, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Field-expedient hand assembly using uncalibrated scrap; low entry bar, high variance. Failure: Yields functional lower-margin part carrying explicit wear/capacity penalty.]",
-      "contradiction": "Crafting friction [02] (failure_mode DEGRADED_OUTPUT, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [02] (failure_mode DEGRADED_OUTPUT, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Field-expedient assembly yields a functional lower-margin part carrying explicit wear, resistance, or capacity penalty tags usable until replaced at a proper bench. [COV-DEEP-LIVING-01: degraded durability ceiling caps remaining cycles strictly below nominal spec and flags field-patch provenance.]",
+      "contradiction": "Hand-crimped tolerances pass dry fit yet slip under rated load or thermal cycling, exposing the capacity derate during active deployment.",
+      "memory_pruning": "Replacing a degraded patch part with a bench-built equivalent retires the temporary derate entry and retains only total service hours."
     },
     {
       "cell": {
         "recipe_tier": "IMPROVISED",
         "failure_mode": "HAZARD_RELEASE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [03] (failure_mode HAZARD_RELEASE, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Field-expedient hand assembly using uncalibrated scrap; low entry bar, high variance. Failure: Vents heat, dust, or arc pulse; triggers local safety pause until cleared.]",
-      "contradiction": "Crafting friction [03] (failure_mode HAZARD_RELEASE, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [03] (failure_mode HAZARD_RELEASE, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Improvised assembly vents excess heat, reactive dust, or a brief arc pulse on fault, triggering a local safety pause and ventilation clear timer before retry. [COV-DEEP-LIVING-01: hazard severity scales deterministically with reagent volatility and enclosed-space volume.]",
+      "contradiction": "Unshielded spark or wet-reagent exothermic spike bypasses visual inspection and trips an immediate abort before final fastener closure.",
+      "memory_pruning": "Once ambient dust and heat dissipate to baseline, the transient hazard flag expires while leaving a permanent scorch or residue trace on the work surface."
     },
     {
       "cell": {
         "recipe_tier": "IMPROVISED",
         "failure_mode": "PARTIAL_DISCOVERY"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [04] (failure_mode PARTIAL_DISCOVERY, recipe_tier IMPROVISED): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Field-expedient hand assembly using uncalibrated scrap; low entry bar, high variance. Failure: Fails full build while revealing valid tolerance or reagent-swap clue.]",
-      "contradiction": "Crafting friction [04] (failure_mode PARTIAL_DISCOVERY, recipe_tier IMPROVISED): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [04] (failure_mode PARTIAL_DISCOVERY, recipe_tier IMPROVISED): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Improvised build fails full assembly while revealing a verified tolerance band, reagent-swap clue, or thermal limit recorded directly in the bench discovery log. [COV-DEEP-LIVING-01: partial discovery unlocks deterministic narrower bounds for subsequent FIELD or BENCH attempts.]",
+      "contradiction": "Partial melt or fracture point contradicts the naive rule-of-thumb ratio, pointing directly toward the missing flux or preheat step.",
+      "memory_pruning": "Consolidating raw trial scraps into the verified recipe clue removes redundant failed step logs while preserving the discovered parameter bound."
     },
     {
       "cell": {
@@ -66,48 +66,48 @@
         "recipe_tier": "FIELD",
         "failure_mode": "SAFE_WASTE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [06] (failure_mode SAFE_WASTE, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Portable kit bench with basic gauges; balances mass cost against repeatable margin. Failure: Consumes reagents without injury or hazard; leaves recoverable slag/wire.]",
-      "contradiction": "Crafting friction [06] (failure_mode SAFE_WASTE, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [06] (failure_mode SAFE_WASTE, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Portable field-kit assembly with basic gauges consumes measured reagents safely on miss, recovering clean feedstock fraction with zero injury or bench damage. [COV-DEEP-LIVING-01: gauge calibration drift bounds waste rate across repeated field setups without silent resource loss.]",
+      "contradiction": "Ambient wind or uneven tripod leveling nudges a gauge reading just outside tolerance, ruining the batch cleanly without triggering thermal overrun.",
+      "memory_pruning": "Zeroing the kit scale and logging recovered mass collapses individual batch misses into the expedition reagent tally."
     },
     {
       "cell": {
         "recipe_tier": "FIELD",
         "failure_mode": "DEGRADED_OUTPUT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [07] (failure_mode DEGRADED_OUTPUT, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Portable kit bench with basic gauges; balances mass cost against repeatable margin. Failure: Yields functional lower-margin part carrying explicit wear/capacity penalty.]",
-      "contradiction": "Crafting friction [07] (failure_mode DEGRADED_OUTPUT, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [07] (failure_mode DEGRADED_OUTPUT, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Portable kit produces a repeatable field-grade part carrying a bounded service-life or efficiency penalty relative to workshop bench output. [COV-DEEP-LIVING-01: field derate tags persist across zone unloads and trade-ledger transfers so buyers see exact grade.]",
+      "contradiction": "Basic hand gauges verify outer dimensions yet miss micro-porosity or flux inclusions that trim continuous load margin.",
+      "memory_pruning": "Refurbishing a field-grade unit at a full bench overwrites its temporary derate flag after passing load verification."
     },
     {
       "cell": {
         "recipe_tier": "FIELD",
         "failure_mode": "HAZARD_RELEASE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [08] (failure_mode HAZARD_RELEASE, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Portable kit bench with basic gauges; balances mass cost against repeatable margin. Failure: Vents heat, dust, or arc pulse; triggers local safety pause until cleared.]",
-      "contradiction": "Crafting friction [08] (failure_mode HAZARD_RELEASE, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [08] (failure_mode HAZARD_RELEASE, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Portable-kit fault vents controlled heat, fume, or spark discharge with explicit standoff and cooldown requirements before kit reuse. [COV-DEEP-LIVING-01: kit safety shielding attenuates blast radius relative to improvised open-air work.]",
+      "contradiction": "Clamped pressure seal leaks early under gust-cooled thermal shock, interrupting the run and forcing gasket replacement.",
+      "memory_pruning": "Clearing the cooldown timer restores kit readiness while retaining gasket wear count in the maintenance ledger."
     },
     {
       "cell": {
         "recipe_tier": "FIELD",
         "failure_mode": "PARTIAL_DISCOVERY"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [09] (failure_mode PARTIAL_DISCOVERY, recipe_tier FIELD): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Portable kit bench with basic gauges; balances mass cost against repeatable margin. Failure: Fails full build while revealing valid tolerance or reagent-swap clue.]",
-      "contradiction": "Crafting friction [09] (failure_mode PARTIAL_DISCOVERY, recipe_tier FIELD): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [09] (failure_mode PARTIAL_DISCOVERY, recipe_tier FIELD): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Controlled field trial fails target output yet captures gauge-backed temperature, viscosity, or fit telemetry that narrows the recipe search window. [COV-DEEP-LIVING-01: logged gauge readings transfer cleanly to workshop benches as reproducible seed bounds.]",
+      "contradiction": "Measured hold curve diverges from extrapolated notes, proving an intermediate anneal or curing plateau is required.",
+      "memory_pruning": "Promoting the verified curve segment into the recipe index prunes raw tick-by-tick field scratch notes."
     },
     {
       "cell": {
@@ -126,48 +126,48 @@
         "recipe_tier": "BENCH",
         "failure_mode": "SAFE_WASTE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [11] (failure_mode SAFE_WASTE, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Tier BENCH defines crafting bench and tolerance floor. Failure: Consumes reagents without injury or hazard; leaves recoverable slag/wire.]",
-      "contradiction": "Crafting friction [11] (failure_mode SAFE_WASTE, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [11] (failure_mode SAFE_WASTE, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Full workshop bench assembly with jigs and thermal control fails safely by isolating off-spec stock and recovering high scrap fraction before destructive lock-in. [COV-DEEP-LIVING-01: batch QA gates catch drift early so waste stays bounded to the single rejected sub-assembly.]",
+      "contradiction": "Fixture alignment pin wears past tolerance, producing clean-rejected coupons that halt batch progression until re-indexed.",
+      "memory_pruning": "Archiving rejected coupon count into bench scrap totals removes per-coupon scratch records without losing calibration trend."
     },
     {
       "cell": {
         "recipe_tier": "BENCH",
         "failure_mode": "DEGRADED_OUTPUT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [12] (failure_mode DEGRADED_OUTPUT, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Tier BENCH defines crafting bench and tolerance floor. Failure: Yields functional lower-margin part carrying explicit wear/capacity penalty.]",
-      "contradiction": "Crafting friction [12] (failure_mode DEGRADED_OUTPUT, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [12] (failure_mode DEGRADED_OUTPUT, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Workshop bench run completes below nominal grade with an explicit B-stock tag, reduced rating, or shortened warranty interval instead of total scrap. [COV-DEEP-LIVING-01: B-stock output enters inventory under distinct quality tier preventing silent substitution into critical loads.]",
+      "contradiction": "Feedstock lot moisture slightly exceeds spec, lowering final tensile or dielectric margin while preserving safe functional envelope.",
+      "memory_pruning": "Once B-stock items are issued or re-melted, their lot-level derate notes fold into historical bench yield metrics."
     },
     {
       "cell": {
         "recipe_tier": "BENCH",
         "failure_mode": "HAZARD_RELEASE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [13] (failure_mode HAZARD_RELEASE, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Tier BENCH defines crafting bench and tolerance floor. Failure: Vents heat, dust, or arc pulse; triggers local safety pause until cleared.]",
-      "contradiction": "Crafting friction [13] (failure_mode HAZARD_RELEASE, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [13] (failure_mode HAZARD_RELEASE, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Bench-level fault vents energy or fumes through engineered hoods and blast baffles, triggering bench lockout until interlock reset and inspection complete. [COV-DEEP-LIVING-01: lockout state persists across offscreen ticks until cleared by an authorized technician or player action.]",
+      "contradiction": "Clogged exhaust filter raises hood backpressure during high-flux cure, tripping the thermal interlock before runaway.",
+      "memory_pruning": "Replacing the filter and resetting the interlock clears active lockout state while retaining an audit line in bench fault history."
     },
     {
       "cell": {
         "recipe_tier": "BENCH",
         "failure_mode": "PARTIAL_DISCOVERY"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [14] (failure_mode PARTIAL_DISCOVERY, recipe_tier BENCH): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Tier BENCH defines crafting bench and tolerance floor. Failure: Fails full build while revealing valid tolerance or reagent-swap clue.]",
-      "contradiction": "Crafting friction [14] (failure_mode PARTIAL_DISCOVERY, recipe_tier BENCH): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [14] (failure_mode PARTIAL_DISCOVERY, recipe_tier BENCH): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Instrumented bench failure records exact phase boundary, impedance inflection, or tool-wear threshold that directly unlocks refined recipe variants. [COV-DEEP-LIVING-01: instrumented traces narrow tolerance variance monotonically toward MASTERWORK repeatability.]",
+      "contradiction": "Instrument trace conflicts with legacy guild manual assumptions, flagging a testable discrepancy for verification rerun.",
+      "memory_pruning": "Folding verified trace parameters into the master recipe sheet retires intermediate calibration drafts cleanly."
     },
     {
       "cell": {
@@ -186,48 +186,48 @@
         "recipe_tier": "MASTERWORK",
         "failure_mode": "SAFE_WASTE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [16] (failure_mode SAFE_WASTE, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Tier MASTERWORK defines crafting bench and tolerance floor. Failure: Consumes reagents without injury or hazard; leaves recoverable slag/wire.]",
-      "contradiction": "Crafting friction [16] (failure_mode SAFE_WASTE, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [16] (failure_mode SAFE_WASTE, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Precision masterwork run aborts conservatively on first sensor deviation, protecting rare catalysts and tooling while leaving trace-clean recoverable feedstock. [COV-DEEP-LIVING-01: zero unverified tolerances proceed past hold points under strict masterwork gating.]",
+      "contradiction": "Sub-micron thermal drift during soak window triggers conservative abort even though coarse field checks would report pass.",
+      "memory_pruning": "Resetting hold-point state logs a single aborted-run entry and preserves intact catalyst serialization without bloated trace dumps."
     },
     {
       "cell": {
         "recipe_tier": "MASTERWORK",
         "failure_mode": "DEGRADED_OUTPUT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [17] (failure_mode DEGRADED_OUTPUT, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Tier MASTERWORK defines crafting bench and tolerance floor. Failure: Yields functional lower-margin part carrying explicit wear/capacity penalty.]",
-      "contradiction": "Crafting friction [17] (failure_mode DEGRADED_OUTPUT, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [17] (failure_mode DEGRADED_OUTPUT, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Masterwork attempt falls slightly short of peak certification and downgrades cleanly to full-spec BENCH grade rather than failing as scrap. [COV-DEEP-LIVING-01: downgraded units pass standard acceptance tests with zero hidden defects.]",
+      "contradiction": "Minor surface finish ripple fails optical flatness certification while meeting every structural and electrical rating for standard deployment.",
+      "memory_pruning": "Reclassifying the unit to BENCH grade removes pending masterwork certification locks while logging exact finish variance."
     },
     {
       "cell": {
         "recipe_tier": "MASTERWORK",
         "failure_mode": "HAZARD_RELEASE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [18] (failure_mode HAZARD_RELEASE, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Tier MASTERWORK defines crafting bench and tolerance floor. Failure: Vents heat, dust, or arc pulse; triggers local safety pause until cleared.]",
-      "contradiction": "Crafting friction [18] (failure_mode HAZARD_RELEASE, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [18] (failure_mode HAZARD_RELEASE, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "High-energy or exotic-reagent masterwork fault engages sealed containment and active purge, halting adjacent benches until full decontamination clears. [COV-DEEP-LIVING-01: containment latch isolates hazardous residue strictly to the faulted bay across macro ticks.]",
+      "contradiction": "Trace contaminant in exotic precursor triggers exothermic side reaction that trips bay seal pressure relief before breach.",
+      "memory_pruning": "Completing purge and swab verification lifts bay isolation and compacts raw sensor telemetry into a single incident seal record."
     },
     {
       "cell": {
         "recipe_tier": "MASTERWORK",
         "failure_mode": "PARTIAL_DISCOVERY"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Crafting entry [19] (failure_mode PARTIAL_DISCOVERY, recipe_tier MASTERWORK): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-BOTW-08 contract: Tier MASTERWORK defines crafting bench and tolerance floor. Failure: Fails full build while revealing valid tolerance or reagent-swap clue.]",
-      "contradiction": "Crafting friction [19] (failure_mode PARTIAL_DISCOVERY, recipe_tier MASTERWORK): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Crafting pruning note [19] (failure_mode PARTIAL_DISCOVERY, recipe_tier MASTERWORK): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Near-miss masterwork run yields high-precision boundary data revealing new alloy, glyph-pitch, or operating-window extensions beyond standard spec sheets. [COV-DEEP-LIVING-01: discovery updates canonical parameter envelope only after independent verification replay.]",
+      "contradiction": "Unexpected stability plateau beyond rated temperature contradicts current handbook models, opening a bounded follow-up validation ticket.",
+      "memory_pruning": "Promoting confirmed boundary constants into the specification ledger retires raw run logs while preserving provenance pointers."
     },
     {
       "cell": {

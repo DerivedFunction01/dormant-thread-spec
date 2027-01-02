@@ -64,3 +64,19 @@ Axes: `discovery_channel` (`POD_FALSE_FAULT_SWEEP`, `PIEZO_QUARTZ_COUPLING`, `SH
 ### Cross-Lane Anchor Reconciliation (`DT-CULTURE-LOG-RECON-01`)
 
 All six `LOG-Z1-A..Z3-B` site and era bindings above are reconciled verbatim to canonical `docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md` Section 38.8 (`RUIN-02` / Era A, `CAMP-01` / Era B, `RUIN-05` / Era B, `CAMP-04` / Era C, `RUIN-07` / Era A, `CAMP-06` / Era C), preserving zero living Act 1 sapients and out-of-order intelligibility (`DPC-01..DPC-03`).
+
+## DA-TIMING-MATRIX-01: Unified Discovery and Reveal Timing Matrix
+
+Aligns narrative discovery beats, Act 1 zero-sapient boundaries, and post-Act 1 reveal escalations into a single deterministic timing matrix binding `LANE-K`, `LANE-E`, and `LANE-I`.
+
+### 1. Phase and Beat Timing Matrix
+- **Beat `T0_WAKE` (Act 1, `ZONE_0_POD`)**: Solo survival, pod telemetry, and inert salvage only. Zero live sapient NPCs, zero human voices, zero fresh contemporary handwriting.
+- **Beat `T1_APPROACH` (Act 1, `ZONE_1_APPROACH`: `RUIN-02`, `CAMP-01`)**: Era A and Era B cultural logs paired with indirect `ACT1_TRACE_*` Tier 1-3 autonomous cast residue (`DT-CULTURE-PASSIVE-TRACE-01`).
+- **Beat `T2_DEPTH` (Act 1, `ZONE_2`: `RUIN-05`, `CAMP-04`)**: Era B and Era C logs plus dormant mechanical relics (B-27 sentinel wedge opportunity gated until post-burn-in).
+- **Beat `T3_THRESHOLD` (Act 1 Climax, `ZONE_3`: `RUIN-07`, `CAMP-06`)**: Era A and Era C synthesis logs; completes pre-contact pacing curve and unlocks Act 2 perimeter crossing.
+- **Beat `T4_FIRST_CONTACT` (Act 2+, Inhabited Zones)**: Enables `observer_tech_familiarity` (`NONE`, `GUILD_CRAFT`, `MAGE_SCHOLAR`, `PRECURSOR_WITNESS`), `cover_armor_fit` / `behavior_cadence_score`, and four-channel leak checks (`acoustic_leak`, `rf_leak`, `thermal_leak`, `optical_leak`).
+
+### 2. Invariant Gates
+- **No Early Reveal (`no_early_sapient_gate`)**: Beats `T0_WAKE` through `T3_THRESHOLD` reject live human/sapient presence, voice dialogue, or fresh handwriting flags.
+- **Single-Source Era Binding**: Site-to-era assignments match `docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md` Section 38.8 without drift.
+- **Post-Contact Escalation Floor**: `robot_reveal` requires either unmistakable optical/mechanical exposure or `PRECURSOR_WITNESS` `rf_leak` confirmation; minor leaks degrade cover margin before breaking cover.

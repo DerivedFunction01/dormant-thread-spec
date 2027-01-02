@@ -6,48 +6,48 @@
         "climate_band": "FROZEN",
         "habitable_index": "HOSTILE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "FROZEN/HOSTILE world regime (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: Ice-jacking, battery voltage sag, and condensation freeze force thermal shelter cadence. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
-      "contradiction": "FROZEN/HOSTILE world friction: cold-snap MEMS drift; shelter-seal fault logs conflict with exterior sensor readings.",
-      "memory_pruning": "FROZEN/HOSTILE trace pruning: ice-sealed culvert; deactivating the hazard beacon removes the warning boundary cleanly."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: FROZEN/HOSTILE] (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: Ice-jacking, battery voltage sag, and condensation freeze force thermal shelter cadence. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
+      "contradiction": "[COV-DEEP-LIVING-01: FROZEN/HOSTILE] World friction: cold-snap MEMS drift; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: FROZEN/HOSTILE] Trace pruning: ice-sealed culvert; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "FROZEN",
         "habitable_index": "MARGINAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "FROZEN/MARGINAL world regime (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: Ice-jacking, battery voltage sag, and condensation freeze force thermal shelter cadence. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
-      "contradiction": "FROZEN/MARGINAL world friction: cold-snap MEMS drift; water-table and solar derate logs diverge across consecutive ticks.",
-      "memory_pruning": "FROZEN/MARGINAL trace pruning: ice-sealed culvert; stripping the survey cairn reverts the corridor to unverified status."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: FROZEN/MARGINAL] (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: Ice-jacking, battery voltage sag, and condensation freeze force thermal shelter cadence. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
+      "contradiction": "[COV-DEEP-LIVING-01: FROZEN/MARGINAL] World friction: cold-snap MEMS drift; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: FROZEN/MARGINAL] Trace pruning: ice-sealed culvert; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "FROZEN",
         "habitable_index": "WORKABLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "FROZEN/WORKABLE world regime (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: Ice-jacking, battery voltage sag, and condensation freeze force thermal shelter cadence. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
-      "contradiction": "FROZEN/WORKABLE world friction: cold-snap MEMS drift; stockpile tally disputes surface against macro_world_tick drift caps.",
-      "memory_pruning": "FROZEN/WORKABLE trace pruning: ice-sealed culvert; retiring the supply marker leaves persistent terrain wear intact."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: FROZEN/WORKABLE] (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: Ice-jacking, battery voltage sag, and condensation freeze force thermal shelter cadence. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
+      "contradiction": "[COV-DEEP-LIVING-01: FROZEN/WORKABLE] World friction: cold-snap MEMS drift; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: FROZEN/WORKABLE] Trace pruning: ice-sealed culvert; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "FROZEN",
         "habitable_index": "RICH"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "FROZEN/RICH world regime (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: Ice-jacking, battery voltage sag, and condensation freeze force thermal shelter cadence. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
-      "contradiction": "FROZEN/RICH world friction: cold-snap MEMS drift; competing extraction claims exceed the 3.00x weather stacking ceiling.",
-      "memory_pruning": "FROZEN/RICH trace pruning: ice-sealed culvert; removing the harvest ledger severs regional trade-link attribution."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: FROZEN/RICH] (LANE-C Sec 8.2, 15.2): permafrost freeze-thaw drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: Ice-jacking, battery voltage sag, and condensation freeze force thermal shelter cadence. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
+      "contradiction": "[COV-DEEP-LIVING-01: FROZEN/RICH] World friction: cold-snap MEMS drift; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: FROZEN/RICH] Trace pruning: ice-sealed culvert; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {
@@ -63,48 +63,48 @@
         "climate_band": "TEMPERATE",
         "habitable_index": "HOSTILE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "TEMPERATE/HOSTILE world regime (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: Rot, mildew, and seasonal runoff shift road passability and dry-storage upkeep. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
-      "contradiction": "TEMPERATE/HOSTILE world friction: spring-melt surge; shelter-seal fault logs conflict with exterior sensor readings.",
-      "memory_pruning": "TEMPERATE/HOSTILE trace pruning: silted weir mark; deactivating the hazard beacon removes the warning boundary cleanly."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TEMPERATE/HOSTILE] (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: Rot, mildew, and seasonal runoff shift road passability and dry-storage upkeep. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
+      "contradiction": "[COV-DEEP-LIVING-01: TEMPERATE/HOSTILE] World friction: spring-melt surge; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TEMPERATE/HOSTILE] Trace pruning: silted weir mark; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "TEMPERATE",
         "habitable_index": "MARGINAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "TEMPERATE/MARGINAL world regime (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: Rot, mildew, and seasonal runoff shift road passability and dry-storage upkeep. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
-      "contradiction": "TEMPERATE/MARGINAL world friction: spring-melt surge; water-table and solar derate logs diverge across consecutive ticks.",
-      "memory_pruning": "TEMPERATE/MARGINAL trace pruning: silted weir mark; stripping the survey cairn reverts the corridor to unverified status."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TEMPERATE/MARGINAL] (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: Rot, mildew, and seasonal runoff shift road passability and dry-storage upkeep. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
+      "contradiction": "[COV-DEEP-LIVING-01: TEMPERATE/MARGINAL] World friction: spring-melt surge; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TEMPERATE/MARGINAL] Trace pruning: silted weir mark; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "TEMPERATE",
         "habitable_index": "WORKABLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "TEMPERATE/WORKABLE world regime (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: Rot, mildew, and seasonal runoff shift road passability and dry-storage upkeep. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
-      "contradiction": "TEMPERATE/WORKABLE world friction: spring-melt surge; stockpile tally disputes surface against macro_world_tick drift caps.",
-      "memory_pruning": "TEMPERATE/WORKABLE trace pruning: silted weir mark; retiring the supply marker leaves persistent terrain wear intact."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TEMPERATE/WORKABLE] (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: Rot, mildew, and seasonal runoff shift road passability and dry-storage upkeep. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
+      "contradiction": "[COV-DEEP-LIVING-01: TEMPERATE/WORKABLE] World friction: spring-melt surge; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TEMPERATE/WORKABLE] Trace pruning: silted weir mark; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "TEMPERATE",
         "habitable_index": "RICH"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "TEMPERATE/RICH world regime (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: Rot, mildew, and seasonal runoff shift road passability and dry-storage upkeep. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
-      "contradiction": "TEMPERATE/RICH world friction: spring-melt surge; competing extraction claims exceed the 3.00x weather stacking ceiling.",
-      "memory_pruning": "TEMPERATE/RICH trace pruning: silted weir mark; removing the harvest ledger severs regional trade-link attribution."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TEMPERATE/RICH] (LANE-C Sec 8.2, 15.2): 120-day seasonal hydrology drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: Rot, mildew, and seasonal runoff shift road passability and dry-storage upkeep. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
+      "contradiction": "[COV-DEEP-LIVING-01: TEMPERATE/RICH] World friction: spring-melt surge; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TEMPERATE/RICH] Trace pruning: silted weir mark; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {
@@ -120,48 +120,48 @@
         "climate_band": "ARID",
         "habitable_index": "HOSTILE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "ARID/HOSTILE world regime (LANE-C Sec 8.2, 15.2): rain-shadow evaporation requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: Dust abrasion, diurnal swing, and zero surface recharge elevate filter/water priority. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
-      "contradiction": "ARID/HOSTILE world friction: dust fouling; shelter-seal fault logs conflict with exterior sensor readings.",
-      "memory_pruning": "ARID/HOSTILE trace pruning: alkali salt crust; deactivating the hazard beacon removes the warning boundary cleanly."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: ARID/HOSTILE] (LANE-C Sec 8.2, 15.2): rain-shadow evaporation requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: Dust abrasion, diurnal swing, and zero surface recharge elevate filter/water priority. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
+      "contradiction": "[COV-DEEP-LIVING-01: ARID/HOSTILE] World friction: dust fouling; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: ARID/HOSTILE] Trace pruning: alkali salt crust; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "ARID",
         "habitable_index": "MARGINAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "ARID/MARGINAL world regime (LANE-C Sec 8.2, 15.2): rain-shadow evaporation supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: Dust abrasion, diurnal swing, and zero surface recharge elevate filter/water priority. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
-      "contradiction": "ARID/MARGINAL world friction: dust fouling; water-table and solar derate logs diverge across consecutive ticks.",
-      "memory_pruning": "ARID/MARGINAL trace pruning: alkali salt crust; stripping the survey cairn reverts the corridor to unverified status."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: ARID/MARGINAL] (LANE-C Sec 8.2, 15.2): rain-shadow evaporation supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: Dust abrasion, diurnal swing, and zero surface recharge elevate filter/water priority. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
+      "contradiction": "[COV-DEEP-LIVING-01: ARID/MARGINAL] World friction: dust fouling; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: ARID/MARGINAL] Trace pruning: alkali salt crust; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "ARID",
         "habitable_index": "WORKABLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "ARID/WORKABLE world regime (LANE-C Sec 8.2, 15.2): rain-shadow evaporation sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: Dust abrasion, diurnal swing, and zero surface recharge elevate filter/water priority. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
-      "contradiction": "ARID/WORKABLE world friction: dust fouling; stockpile tally disputes surface against macro_world_tick drift caps.",
-      "memory_pruning": "ARID/WORKABLE trace pruning: alkali salt crust; retiring the supply marker leaves persistent terrain wear intact."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: ARID/WORKABLE] (LANE-C Sec 8.2, 15.2): rain-shadow evaporation sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: Dust abrasion, diurnal swing, and zero surface recharge elevate filter/water priority. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
+      "contradiction": "[COV-DEEP-LIVING-01: ARID/WORKABLE] World friction: dust fouling; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: ARID/WORKABLE] Trace pruning: alkali salt crust; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "ARID",
         "habitable_index": "RICH"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "ARID/RICH world regime (LANE-C Sec 8.2, 15.2): rain-shadow evaporation drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: Dust abrasion, diurnal swing, and zero surface recharge elevate filter/water priority. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
-      "contradiction": "ARID/RICH world friction: dust fouling; competing extraction claims exceed the 3.00x weather stacking ceiling.",
-      "memory_pruning": "ARID/RICH trace pruning: alkali salt crust; removing the harvest ledger severs regional trade-link attribution."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: ARID/RICH] (LANE-C Sec 8.2, 15.2): rain-shadow evaporation drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: Dust abrasion, diurnal swing, and zero surface recharge elevate filter/water priority. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
+      "contradiction": "[COV-DEEP-LIVING-01: ARID/RICH] World friction: dust fouling; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: ARID/RICH] Trace pruning: alkali salt crust; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {
@@ -177,48 +177,48 @@
         "climate_band": "TROPICAL",
         "habitable_index": "HOSTILE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "TROPICAL/HOSTILE world regime (LANE-C Sec 8.2, 15.2): monsoon canopy humidity requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: High humidity corrodes exposed contacts and accelerates organic fouling cycles. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
-      "contradiction": "TROPICAL/HOSTILE world friction: fungal rot acceleration; shelter-seal fault logs conflict with exterior sensor readings.",
-      "memory_pruning": "TROPICAL/HOSTILE trace pruning: spore-coated masonry; deactivating the hazard beacon removes the warning boundary cleanly."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TROPICAL/HOSTILE] (LANE-C Sec 8.2, 15.2): monsoon canopy humidity requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: High humidity corrodes exposed contacts and accelerates organic fouling cycles. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
+      "contradiction": "[COV-DEEP-LIVING-01: TROPICAL/HOSTILE] World friction: fungal rot acceleration; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TROPICAL/HOSTILE] Trace pruning: spore-coated masonry; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "TROPICAL",
         "habitable_index": "MARGINAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "TROPICAL/MARGINAL world regime (LANE-C Sec 8.2, 15.2): monsoon canopy humidity supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: High humidity corrodes exposed contacts and accelerates organic fouling cycles. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
-      "contradiction": "TROPICAL/MARGINAL world friction: fungal rot acceleration; water-table and solar derate logs diverge across consecutive ticks.",
-      "memory_pruning": "TROPICAL/MARGINAL trace pruning: spore-coated masonry; stripping the survey cairn reverts the corridor to unverified status."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TROPICAL/MARGINAL] (LANE-C Sec 8.2, 15.2): monsoon canopy humidity supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: High humidity corrodes exposed contacts and accelerates organic fouling cycles. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
+      "contradiction": "[COV-DEEP-LIVING-01: TROPICAL/MARGINAL] World friction: fungal rot acceleration; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TROPICAL/MARGINAL] Trace pruning: spore-coated masonry; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "TROPICAL",
         "habitable_index": "WORKABLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "TROPICAL/WORKABLE world regime (LANE-C Sec 8.2, 15.2): monsoon canopy humidity sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: High humidity corrodes exposed contacts and accelerates organic fouling cycles. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
-      "contradiction": "TROPICAL/WORKABLE world friction: fungal rot acceleration; stockpile tally disputes surface against macro_world_tick drift caps.",
-      "memory_pruning": "TROPICAL/WORKABLE trace pruning: spore-coated masonry; retiring the supply marker leaves persistent terrain wear intact."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TROPICAL/WORKABLE] (LANE-C Sec 8.2, 15.2): monsoon canopy humidity sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: High humidity corrodes exposed contacts and accelerates organic fouling cycles. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
+      "contradiction": "[COV-DEEP-LIVING-01: TROPICAL/WORKABLE] World friction: fungal rot acceleration; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TROPICAL/WORKABLE] Trace pruning: spore-coated masonry; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "TROPICAL",
         "habitable_index": "RICH"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "TROPICAL/RICH world regime (LANE-C Sec 8.2, 15.2): monsoon canopy humidity drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: High humidity corrodes exposed contacts and accelerates organic fouling cycles. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
-      "contradiction": "TROPICAL/RICH world friction: fungal rot acceleration; competing extraction claims exceed the 3.00x weather stacking ceiling.",
-      "memory_pruning": "TROPICAL/RICH trace pruning: spore-coated masonry; removing the harvest ledger severs regional trade-link attribution."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TROPICAL/RICH] (LANE-C Sec 8.2, 15.2): monsoon canopy humidity drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: High humidity corrodes exposed contacts and accelerates organic fouling cycles. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
+      "contradiction": "[COV-DEEP-LIVING-01: TROPICAL/RICH] World friction: fungal rot acceleration; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TROPICAL/RICH] Trace pruning: spore-coated masonry; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {
@@ -234,48 +234,48 @@
         "climate_band": "VOLCANIC",
         "habitable_index": "HOSTILE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "VOLCANIC/HOSTILE world regime (LANE-C Sec 8.2, 15.2): geothermal vent cycling requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: Sulfur vents, ash grit, and radiant spike narrow exposed transit windows sharply. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
-      "contradiction": "VOLCANIC/HOSTILE world friction: acid-rain pH 3.8 to 4.4 corrosion; shelter-seal fault logs conflict with exterior sensor readings.",
-      "memory_pruning": "VOLCANIC/HOSTILE trace pruning: slag-encrusted conduit; deactivating the hazard beacon removes the warning boundary cleanly."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: VOLCANIC/HOSTILE] (LANE-C Sec 8.2, 15.2): geothermal vent cycling requires IP67 crawl or thermal shielding during SEVERE storm ticks. [GAP-SUBN-12 habitat: Sulfur vents, ash grit, and radiant spike narrow exposed transit windows sharply. Staging: Timed sortie only; abort marker mandatory before entering exposure pocket.]",
+      "contradiction": "[COV-DEEP-LIVING-01: VOLCANIC/HOSTILE] World friction: acid-rain pH 3.8 to 4.4 corrosion; shelter-seal fault logs conflict with exterior sensor readings.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: VOLCANIC/HOSTILE] Trace pruning: slag-encrusted conduit; deactivating the hazard beacon removes the warning boundary cleanly."
     },
     {
       "cell": {
         "climate_band": "VOLCANIC",
         "habitable_index": "MARGINAL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "VOLCANIC/MARGINAL world regime (LANE-C Sec 8.2, 15.2): geothermal vent cycling supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: Sulfur vents, ash grit, and radiant spike narrow exposed transit windows sharply. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
-      "contradiction": "VOLCANIC/MARGINAL world friction: acid-rain pH 3.8 to 4.4 corrosion; water-table and solar derate logs diverge across consecutive ticks.",
-      "memory_pruning": "VOLCANIC/MARGINAL trace pruning: slag-encrusted conduit; stripping the survey cairn reverts the corridor to unverified status."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: VOLCANIC/MARGINAL] (LANE-C Sec 8.2, 15.2): geothermal vent cycling supports bounded sorties with explicit 8.0 kg continuous payload triage. [GAP-SUBN-12 habitat: Sulfur vents, ash grit, and radiant spike narrow exposed transit windows sharply. Staging: Staged waystation buffer enables bounded stay with spare seal/cell kit.]",
+      "contradiction": "[COV-DEEP-LIVING-01: VOLCANIC/MARGINAL] World friction: acid-rain pH 3.8 to 4.4 corrosion; water-table and solar derate logs diverge across consecutive ticks.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: VOLCANIC/MARGINAL] Trace pruning: slag-encrusted conduit; stripping the survey cairn reverts the corridor to unverified status."
     },
     {
       "cell": {
         "climate_band": "VOLCANIC",
         "habitable_index": "WORKABLE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "VOLCANIC/WORKABLE world regime (LANE-C Sec 8.2, 15.2): geothermal vent cycling sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: Sulfur vents, ash grit, and radiant spike narrow exposed transit windows sharply. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
-      "contradiction": "VOLCANIC/WORKABLE world friction: acid-rain pH 3.8 to 4.4 corrosion; stockpile tally disputes surface against macro_world_tick drift caps.",
-      "memory_pruning": "VOLCANIC/WORKABLE trace pruning: slag-encrusted conduit; retiring the supply marker leaves persistent terrain wear intact."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: VOLCANIC/WORKABLE] (LANE-C Sec 8.2, 15.2): geothermal vent cycling sustains permanent logistics depots and steady non-story haulage cycles. [GAP-SUBN-12 habitat: Sulfur vents, ash grit, and radiant spike narrow exposed transit windows sharply. Staging: Sustainable shift rotation with local maintenance bench and water capture.]",
+      "contradiction": "[COV-DEEP-LIVING-01: VOLCANIC/WORKABLE] World friction: acid-rain pH 3.8 to 4.4 corrosion; stockpile tally disputes surface against macro_world_tick drift caps.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: VOLCANIC/WORKABLE] Trace pruning: slag-encrusted conduit; retiring the supply marker leaves persistent terrain wear intact."
     },
     {
       "cell": {
         "climate_band": "VOLCANIC",
         "habitable_index": "RICH"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "VOLCANIC/RICH world regime (LANE-C Sec 8.2, 15.2): geothermal vent cycling drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: Sulfur vents, ash grit, and radiant spike narrow exposed transit windows sharply. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
-      "contradiction": "VOLCANIC/RICH world friction: acid-rain pH 3.8 to 4.4 corrosion; competing extraction claims exceed the 3.00x weather stacking ceiling.",
-      "memory_pruning": "VOLCANIC/RICH trace pruning: slag-encrusted conduit; removing the harvest ledger severs regional trade-link attribution."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: VOLCANIC/RICH] (LANE-C Sec 8.2, 15.2): geothermal vent cycling drives surplus biotic recovery up to 0.65 * K within 90-day windows. [GAP-SUBN-12 habitat: Sulfur vents, ash grit, and radiant spike narrow exposed transit windows sharply. Staging: Surplus organic/mineral yield supports multi-cycle staging and reserve rebuild.]",
+      "contradiction": "[COV-DEEP-LIVING-01: VOLCANIC/RICH] World friction: acid-rain pH 3.8 to 4.4 corrosion; competing extraction claims exceed the 3.00x weather stacking ceiling.",
+      "memory_pruning": "[COV-DEEP-LIVING-01: VOLCANIC/RICH] Trace pruning: slag-encrusted conduit; removing the harvest ledger severs regional trade-link attribution."
     },
     {
       "cell": {

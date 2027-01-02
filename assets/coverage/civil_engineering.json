@@ -6,48 +6,48 @@
         "structure_class": "SHELTER",
         "integrity_state": "INTACT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [01] (integrity_state INTACT, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Load-bearing roof/lintel envelope protecting thermal mass and dry bedding. Integrity: Routine visual tally only; full rated load margin available.]",
-      "contradiction": "Civil Engineering friction [01] (integrity_state INTACT, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [01] (integrity_state INTACT, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: SHELTER/INTACT] Maintenance cycle: load-bearing roof and lintel envelope protecting thermal mass, dry bedding, and hearth draft; state INTACT holds full rated load margin under routine macro_world_tick visual tally with clear drainage and sound joints.",
+      "contradiction": "[COV-DEEP-LIVING-01: SHELTER/INTACT] Competing record: a municipal inspection scroll certifies full load rating while mason notes flag hairline movement after the last freeze (interior beam smoke-staining hides fresh ridge-line sagging).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: SHELTER/INTACT] Retention rule: pruning this record removes the baseline structural rating used to detect later drift after storms or heavy traffic."
     },
     {
       "cell": {
         "structure_class": "SHELTER",
         "integrity_state": "WEATHERED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [02] (integrity_state WEATHERED, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Load-bearing roof/lintel envelope protecting thermal mass and dry bedding. Integrity: Integrity state WEATHERED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [02] (integrity_state WEATHERED, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [02] (integrity_state WEATHERED, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: SHELTER/WEATHERED] Maintenance cycle: load-bearing roof and lintel envelope protecting thermal mass, dry bedding, and hearth draft; state WEATHERED shows surface spalling, mortar loss, or timber checking that triggers scheduled upkeep before seasonal stress.",
+      "contradiction": "[COV-DEEP-LIVING-01: SHELTER/WEATHERED] Competing record: district budgets defer repairs as cosmetic weathering despite a foreman tally logging accelerated joint loss (interior beam smoke-staining hides fresh ridge-line sagging).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: SHELTER/WEATHERED] Retention rule: pruning this record drops the early-warning maintenance queue linking slow decay to rising repair cost."
     },
     {
       "cell": {
         "structure_class": "SHELTER",
         "integrity_state": "DAMAGED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [03] (integrity_state DAMAGED, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Load-bearing roof/lintel envelope protecting thermal mass and dry bedding. Integrity: Load derated to 50%; requires shore timber or bypass routing until patched.]",
-      "contradiction": "Civil Engineering friction [03] (integrity_state DAMAGED, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [03] (integrity_state DAMAGED, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: SHELTER/DAMAGED] Maintenance cycle: load-bearing roof and lintel envelope protecting thermal mass, dry bedding, and hearth draft; state DAMAGED operates derated to 50% capacity with shoring timber, restricted weight limits, or bypass routing until patched.",
+      "contradiction": "[COV-DEEP-LIVING-01: SHELTER/DAMAGED] Competing record: caravan dispatchers still schedule full-weight crossings past a posted 50% derating sign that locals say fell in wind (interior beam smoke-staining hides fresh ridge-line sagging).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: SHELTER/DAMAGED] Retention rule: pruning this record severs the 50% derating and detour constraint that governs cart throughput and shoring tasks."
     },
     {
       "cell": {
         "structure_class": "SHELTER",
         "integrity_state": "RUINED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [04] (integrity_state RUINED, structure_class SHELTER): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Load-bearing roof/lintel envelope protecting thermal mass and dry bedding. Integrity: Integrity state RUINED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [04] (integrity_state RUINED, structure_class SHELTER): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [04] (integrity_state RUINED, structure_class SHELTER): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: SHELTER/RUINED] Maintenance cycle: load-bearing roof and lintel envelope protecting thermal mass, dry bedding, and hearth draft; state RUINED stands structurally compromised or collapsed, blocking the rated load path and forcing salvage or detour planning.",
+      "contradiction": "[COV-DEEP-LIVING-01: SHELTER/RUINED] Competing record: regional maps list the route as passable while scout reports describe collapsed masonry obstructing the entire corridor (interior beam smoke-staining hides fresh ridge-line sagging).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: SHELTER/RUINED] Retention rule: pruning this record erases the collapsed-corridor blocker linking structural failure to isolation rumors and salvage jobs."
     },
     {
       "cell": {
@@ -66,48 +66,48 @@
         "structure_class": "SPAN_CROSSING",
         "integrity_state": "INTACT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [06] (integrity_state INTACT, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class SPAN_CROSSING defines rated load path and maintenance envelope. Integrity: Routine visual tally only; full rated load margin available.]",
-      "contradiction": "Civil Engineering friction [06] (integrity_state INTACT, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [06] (integrity_state INTACT, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: SPAN_CROSSING/INTACT] Maintenance cycle: deck, arch, or suspension span carrying foot and cart loads across water, ravine, or grade breaks; state INTACT holds full rated load margin under routine macro_world_tick visual tally with clear drainage and sound joints.",
+      "contradiction": "[COV-DEEP-LIVING-01: SPAN_CROSSING/INTACT] Competing record: a municipal inspection scroll certifies full load rating while mason notes flag hairline movement after the last freeze (scour beneath the far abutment shifts outside standard deck inspection).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: SPAN_CROSSING/INTACT] Retention rule: pruning this record removes the baseline structural rating used to detect later drift after storms or heavy traffic."
     },
     {
       "cell": {
         "structure_class": "SPAN_CROSSING",
         "integrity_state": "WEATHERED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [07] (integrity_state WEATHERED, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class SPAN_CROSSING defines rated load path and maintenance envelope. Integrity: Integrity state WEATHERED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [07] (integrity_state WEATHERED, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [07] (integrity_state WEATHERED, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: SPAN_CROSSING/WEATHERED] Maintenance cycle: deck, arch, or suspension span carrying foot and cart loads across water, ravine, or grade breaks; state WEATHERED shows surface spalling, mortar loss, or timber checking that triggers scheduled upkeep before seasonal stress.",
+      "contradiction": "[COV-DEEP-LIVING-01: SPAN_CROSSING/WEATHERED] Competing record: district budgets defer repairs as cosmetic weathering despite a foreman tally logging accelerated joint loss (scour beneath the far abutment shifts outside standard deck inspection).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: SPAN_CROSSING/WEATHERED] Retention rule: pruning this record drops the early-warning maintenance queue linking slow decay to rising repair cost."
     },
     {
       "cell": {
         "structure_class": "SPAN_CROSSING",
         "integrity_state": "DAMAGED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [08] (integrity_state DAMAGED, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class SPAN_CROSSING defines rated load path and maintenance envelope. Integrity: Load derated to 50%; requires shore timber or bypass routing until patched.]",
-      "contradiction": "Civil Engineering friction [08] (integrity_state DAMAGED, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [08] (integrity_state DAMAGED, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: SPAN_CROSSING/DAMAGED] Maintenance cycle: deck, arch, or suspension span carrying foot and cart loads across water, ravine, or grade breaks; state DAMAGED operates derated to 50% capacity with shoring timber, restricted weight limits, or bypass routing until patched.",
+      "contradiction": "[COV-DEEP-LIVING-01: SPAN_CROSSING/DAMAGED] Competing record: caravan dispatchers still schedule full-weight crossings past a posted 50% derating sign that locals say fell in wind (scour beneath the far abutment shifts outside standard deck inspection).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: SPAN_CROSSING/DAMAGED] Retention rule: pruning this record severs the 50% derating and detour constraint that governs cart throughput and shoring tasks."
     },
     {
       "cell": {
         "structure_class": "SPAN_CROSSING",
         "integrity_state": "RUINED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [09] (integrity_state RUINED, structure_class SPAN_CROSSING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class SPAN_CROSSING defines rated load path and maintenance envelope. Integrity: Integrity state RUINED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [09] (integrity_state RUINED, structure_class SPAN_CROSSING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [09] (integrity_state RUINED, structure_class SPAN_CROSSING): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: SPAN_CROSSING/RUINED] Maintenance cycle: deck, arch, or suspension span carrying foot and cart loads across water, ravine, or grade breaks; state RUINED stands structurally compromised or collapsed, blocking the rated load path and forcing salvage or detour planning.",
+      "contradiction": "[COV-DEEP-LIVING-01: SPAN_CROSSING/RUINED] Competing record: regional maps list the route as passable while scout reports describe collapsed masonry obstructing the entire corridor (scour beneath the far abutment shifts outside standard deck inspection).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: SPAN_CROSSING/RUINED] Retention rule: pruning this record erases the collapsed-corridor blocker linking structural failure to isolation rumors and salvage jobs."
     },
     {
       "cell": {
@@ -126,48 +126,48 @@
         "structure_class": "CONDUIT",
         "integrity_state": "INTACT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [11] (integrity_state INTACT, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class CONDUIT defines rated load path and maintenance envelope. Integrity: Routine visual tally only; full rated load margin available.]",
-      "contradiction": "Civil Engineering friction [11] (integrity_state INTACT, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [11] (integrity_state INTACT, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: CONDUIT/INTACT] Maintenance cycle: channel, culvert, siphon, or flume regulating potable flow, drainage runoff, and mill head pressure; state INTACT holds full rated load margin under routine macro_world_tick visual tally with clear drainage and sound joints.",
+      "contradiction": "[COV-DEEP-LIVING-01: CONDUIT/INTACT] Competing record: a municipal inspection scroll certifies full load rating while mason notes flag hairline movement after the last freeze (silt plugs inside the blind culvert skew surface outflow gauges).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: CONDUIT/INTACT] Retention rule: pruning this record removes the baseline structural rating used to detect later drift after storms or heavy traffic."
     },
     {
       "cell": {
         "structure_class": "CONDUIT",
         "integrity_state": "WEATHERED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [12] (integrity_state WEATHERED, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class CONDUIT defines rated load path and maintenance envelope. Integrity: Integrity state WEATHERED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [12] (integrity_state WEATHERED, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [12] (integrity_state WEATHERED, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: CONDUIT/WEATHERED] Maintenance cycle: channel, culvert, siphon, or flume regulating potable flow, drainage runoff, and mill head pressure; state WEATHERED shows surface spalling, mortar loss, or timber checking that triggers scheduled upkeep before seasonal stress.",
+      "contradiction": "[COV-DEEP-LIVING-01: CONDUIT/WEATHERED] Competing record: district budgets defer repairs as cosmetic weathering despite a foreman tally logging accelerated joint loss (silt plugs inside the blind culvert skew surface outflow gauges).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: CONDUIT/WEATHERED] Retention rule: pruning this record drops the early-warning maintenance queue linking slow decay to rising repair cost."
     },
     {
       "cell": {
         "structure_class": "CONDUIT",
         "integrity_state": "DAMAGED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [13] (integrity_state DAMAGED, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class CONDUIT defines rated load path and maintenance envelope. Integrity: Load derated to 50%; requires shore timber or bypass routing until patched.]",
-      "contradiction": "Civil Engineering friction [13] (integrity_state DAMAGED, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [13] (integrity_state DAMAGED, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: CONDUIT/DAMAGED] Maintenance cycle: channel, culvert, siphon, or flume regulating potable flow, drainage runoff, and mill head pressure; state DAMAGED operates derated to 50% capacity with shoring timber, restricted weight limits, or bypass routing until patched.",
+      "contradiction": "[COV-DEEP-LIVING-01: CONDUIT/DAMAGED] Competing record: caravan dispatchers still schedule full-weight crossings past a posted 50% derating sign that locals say fell in wind (silt plugs inside the blind culvert skew surface outflow gauges).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: CONDUIT/DAMAGED] Retention rule: pruning this record severs the 50% derating and detour constraint that governs cart throughput and shoring tasks."
     },
     {
       "cell": {
         "structure_class": "CONDUIT",
         "integrity_state": "RUINED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [14] (integrity_state RUINED, structure_class CONDUIT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class CONDUIT defines rated load path and maintenance envelope. Integrity: Integrity state RUINED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [14] (integrity_state RUINED, structure_class CONDUIT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [14] (integrity_state RUINED, structure_class CONDUIT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: CONDUIT/RUINED] Maintenance cycle: channel, culvert, siphon, or flume regulating potable flow, drainage runoff, and mill head pressure; state RUINED stands structurally compromised or collapsed, blocking the rated load path and forcing salvage or detour planning.",
+      "contradiction": "[COV-DEEP-LIVING-01: CONDUIT/RUINED] Competing record: regional maps list the route as passable while scout reports describe collapsed masonry obstructing the entire corridor (silt plugs inside the blind culvert skew surface outflow gauges).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: CONDUIT/RUINED] Retention rule: pruning this record erases the collapsed-corridor blocker linking structural failure to isolation rumors and salvage jobs."
     },
     {
       "cell": {
@@ -186,48 +186,48 @@
         "structure_class": "RETAINING",
         "integrity_state": "INTACT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [16] (integrity_state INTACT, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class RETAINING defines rated load path and maintenance envelope. Integrity: Routine visual tally only; full rated load margin available.]",
-      "contradiction": "Civil Engineering friction [16] (integrity_state INTACT, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [16] (integrity_state INTACT, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: RETAINING/INTACT] Maintenance cycle: battered masonry, cribwork, or earthwork wall anchoring terrace fill and roadbeds against slump; state INTACT holds full rated load margin under routine macro_world_tick visual tally with clear drainage and sound joints.",
+      "contradiction": "[COV-DEEP-LIVING-01: RETAINING/INTACT] Competing record: a municipal inspection scroll certifies full load rating while mason notes flag hairline movement after the last freeze (sub-surface weep-hole seepage loosens tie-backs behind clean face stone).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: RETAINING/INTACT] Retention rule: pruning this record removes the baseline structural rating used to detect later drift after storms or heavy traffic."
     },
     {
       "cell": {
         "structure_class": "RETAINING",
         "integrity_state": "WEATHERED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [17] (integrity_state WEATHERED, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class RETAINING defines rated load path and maintenance envelope. Integrity: Integrity state WEATHERED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [17] (integrity_state WEATHERED, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [17] (integrity_state WEATHERED, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: RETAINING/WEATHERED] Maintenance cycle: battered masonry, cribwork, or earthwork wall anchoring terrace fill and roadbeds against slump; state WEATHERED shows surface spalling, mortar loss, or timber checking that triggers scheduled upkeep before seasonal stress.",
+      "contradiction": "[COV-DEEP-LIVING-01: RETAINING/WEATHERED] Competing record: district budgets defer repairs as cosmetic weathering despite a foreman tally logging accelerated joint loss (sub-surface weep-hole seepage loosens tie-backs behind clean face stone).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: RETAINING/WEATHERED] Retention rule: pruning this record drops the early-warning maintenance queue linking slow decay to rising repair cost."
     },
     {
       "cell": {
         "structure_class": "RETAINING",
         "integrity_state": "DAMAGED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [18] (integrity_state DAMAGED, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class RETAINING defines rated load path and maintenance envelope. Integrity: Load derated to 50%; requires shore timber or bypass routing until patched.]",
-      "contradiction": "Civil Engineering friction [18] (integrity_state DAMAGED, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [18] (integrity_state DAMAGED, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: RETAINING/DAMAGED] Maintenance cycle: battered masonry, cribwork, or earthwork wall anchoring terrace fill and roadbeds against slump; state DAMAGED operates derated to 50% capacity with shoring timber, restricted weight limits, or bypass routing until patched.",
+      "contradiction": "[COV-DEEP-LIVING-01: RETAINING/DAMAGED] Competing record: caravan dispatchers still schedule full-weight crossings past a posted 50% derating sign that locals say fell in wind (sub-surface weep-hole seepage loosens tie-backs behind clean face stone).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: RETAINING/DAMAGED] Retention rule: pruning this record severs the 50% derating and detour constraint that governs cart throughput and shoring tasks."
     },
     {
       "cell": {
         "structure_class": "RETAINING",
         "integrity_state": "RUINED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [19] (integrity_state RUINED, structure_class RETAINING): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class RETAINING defines rated load path and maintenance envelope. Integrity: Integrity state RUINED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [19] (integrity_state RUINED, structure_class RETAINING): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [19] (integrity_state RUINED, structure_class RETAINING): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: RETAINING/RUINED] Maintenance cycle: battered masonry, cribwork, or earthwork wall anchoring terrace fill and roadbeds against slump; state RUINED stands structurally compromised or collapsed, blocking the rated load path and forcing salvage or detour planning.",
+      "contradiction": "[COV-DEEP-LIVING-01: RETAINING/RUINED] Competing record: regional maps list the route as passable while scout reports describe collapsed masonry obstructing the entire corridor (sub-surface weep-hole seepage loosens tie-backs behind clean face stone).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: RETAINING/RUINED] Retention rule: pruning this record erases the collapsed-corridor blocker linking structural failure to isolation rumors and salvage jobs."
     },
     {
       "cell": {
@@ -246,48 +246,48 @@
         "structure_class": "FORTIFICATION",
         "integrity_state": "INTACT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [21] (integrity_state INTACT, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class FORTIFICATION defines rated load path and maintenance envelope. Integrity: Routine visual tally only; full rated load margin available.]",
-      "contradiction": "Civil Engineering friction [21] (integrity_state INTACT, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [21] (integrity_state INTACT, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: FORTIFICATION/INTACT] Maintenance cycle: curtain wall, parapet, gatehouse, or bastion controlling sightlines and choke-point approach vectors; state INTACT holds full rated load margin under routine macro_world_tick visual tally with clear drainage and sound joints.",
+      "contradiction": "[COV-DEEP-LIVING-01: FORTIFICATION/INTACT] Competing record: a municipal inspection scroll certifies full load rating while mason notes flag hairline movement after the last freeze (patched crenellation mortar conceals deeper core-wall delamination).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: FORTIFICATION/INTACT] Retention rule: pruning this record removes the baseline structural rating used to detect later drift after storms or heavy traffic."
     },
     {
       "cell": {
         "structure_class": "FORTIFICATION",
         "integrity_state": "WEATHERED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [22] (integrity_state WEATHERED, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class FORTIFICATION defines rated load path and maintenance envelope. Integrity: Integrity state WEATHERED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [22] (integrity_state WEATHERED, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [22] (integrity_state WEATHERED, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: FORTIFICATION/WEATHERED] Maintenance cycle: curtain wall, parapet, gatehouse, or bastion controlling sightlines and choke-point approach vectors; state WEATHERED shows surface spalling, mortar loss, or timber checking that triggers scheduled upkeep before seasonal stress.",
+      "contradiction": "[COV-DEEP-LIVING-01: FORTIFICATION/WEATHERED] Competing record: district budgets defer repairs as cosmetic weathering despite a foreman tally logging accelerated joint loss (patched crenellation mortar conceals deeper core-wall delamination).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: FORTIFICATION/WEATHERED] Retention rule: pruning this record drops the early-warning maintenance queue linking slow decay to rising repair cost."
     },
     {
       "cell": {
         "structure_class": "FORTIFICATION",
         "integrity_state": "DAMAGED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [23] (integrity_state DAMAGED, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class FORTIFICATION defines rated load path and maintenance envelope. Integrity: Load derated to 50%; requires shore timber or bypass routing until patched.]",
-      "contradiction": "Civil Engineering friction [23] (integrity_state DAMAGED, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [23] (integrity_state DAMAGED, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: FORTIFICATION/DAMAGED] Maintenance cycle: curtain wall, parapet, gatehouse, or bastion controlling sightlines and choke-point approach vectors; state DAMAGED operates derated to 50% capacity with shoring timber, restricted weight limits, or bypass routing until patched.",
+      "contradiction": "[COV-DEEP-LIVING-01: FORTIFICATION/DAMAGED] Competing record: caravan dispatchers still schedule full-weight crossings past a posted 50% derating sign that locals say fell in wind (patched crenellation mortar conceals deeper core-wall delamination).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: FORTIFICATION/DAMAGED] Retention rule: pruning this record severs the 50% derating and detour constraint that governs cart throughput and shoring tasks."
     },
     {
       "cell": {
         "structure_class": "FORTIFICATION",
         "integrity_state": "RUINED"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Civil Engineering entry [24] (integrity_state RUINED, structure_class FORTIFICATION): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-09 structure: Structure class FORTIFICATION defines rated load path and maintenance envelope. Integrity: Integrity state RUINED sets derating and repair threshold.]",
-      "contradiction": "Civil Engineering friction [24] (integrity_state RUINED, structure_class FORTIFICATION): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Civil Engineering pruning note [24] (integrity_state RUINED, structure_class FORTIFICATION): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: FORTIFICATION/RUINED] Maintenance cycle: curtain wall, parapet, gatehouse, or bastion controlling sightlines and choke-point approach vectors; state RUINED stands structurally compromised or collapsed, blocking the rated load path and forcing salvage or detour planning.",
+      "contradiction": "[COV-DEEP-LIVING-01: FORTIFICATION/RUINED] Competing record: regional maps list the route as passable while scout reports describe collapsed masonry obstructing the entire corridor (patched crenellation mortar conceals deeper core-wall delamination).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: FORTIFICATION/RUINED] Retention rule: pruning this record erases the collapsed-corridor blocker linking structural failure to isolation rumors and salvage jobs."
     },
     {
       "cell": {

@@ -6,60 +6,60 @@
         "threat_tier": "AMBIENT",
         "biome_affinity": "TEMPERATE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.]",
-      "contradiction": "Bestiary friction [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [01] (biome_affinity TEMPERATE, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: AMBIENT/TEMPERATE] Off-screen fauna routine: non-hostile fauna rotate between foraging pockets and wind-sheltered cover on macro_world_tick, shifting early when barometric drops or human scent disturb the corridor. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.",
+      "contradiction": "[COV-DEEP-LIVING-01: AMBIENT/TEMPERATE] Competing field evidence: a scout log records quiet grazing while a nearby trapper tally flags fresh displacement tracks heading away from the clearing, signaling an unreported disturbance (creek-bank silt smears overwrite earlier boot prints).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: AMBIENT/TEMPERATE] Retention rule: pruning this record removes the baseline ecological cue connecting weather shifts and early threat agitation to player-readable field signs."
     },
     {
       "cell": {
         "threat_tier": "AMBIENT",
         "biome_affinity": "ALPINE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [02] (biome_affinity ALPINE, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.]",
-      "contradiction": "Bestiary friction [02] (biome_affinity ALPINE, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [02] (biome_affinity ALPINE, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: AMBIENT/ALPINE] Off-screen fauna routine: non-hostile fauna rotate between foraging pockets and wind-sheltered cover on macro_world_tick, shifting early when barometric drops or human scent disturb the corridor. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.",
+      "contradiction": "[COV-DEEP-LIVING-01: AMBIENT/ALPINE] Competing field evidence: a scout log records quiet grazing while a nearby trapper tally flags fresh displacement tracks heading away from the clearing, signaling an unreported disturbance (rockfall dust masks the true direction of ledge crossings).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: AMBIENT/ALPINE] Retention rule: pruning this record removes the baseline ecological cue connecting weather shifts and early threat agitation to player-readable field signs."
     },
     {
       "cell": {
         "threat_tier": "AMBIENT",
         "biome_affinity": "ARID"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [03] (biome_affinity ARID, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.]",
-      "contradiction": "Bestiary friction [03] (biome_affinity ARID, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [03] (biome_affinity ARID, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: AMBIENT/ARID] Off-screen fauna routine: non-hostile fauna rotate between foraging pockets and wind-sheltered cover on macro_world_tick, shifting early when barometric drops or human scent disturb the corridor. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.",
+      "contradiction": "[COV-DEEP-LIVING-01: AMBIENT/ARID] Competing field evidence: a scout log records quiet grazing while a nearby trapper tally flags fresh displacement tracks heading away from the clearing, signaling an unreported disturbance (wind-scoured cistern margins erase night-time spoor before noon).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: AMBIENT/ARID] Retention rule: pruning this record removes the baseline ecological cue connecting weather shifts and early threat agitation to player-readable field signs."
     },
     {
       "cell": {
         "threat_tier": "AMBIENT",
         "biome_affinity": "SUBTERRANEAN"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.]",
-      "contradiction": "Bestiary friction [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [04] (biome_affinity SUBTERRANEAN, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: AMBIENT/SUBTERRANEAN] Off-screen fauna routine: non-hostile fauna rotate between foraging pockets and wind-sheltered cover on macro_world_tick, shifting early when barometric drops or human scent disturb the corridor. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.",
+      "contradiction": "[COV-DEEP-LIVING-01: AMBIENT/SUBTERRANEAN] Competing field evidence: a scout log records quiet grazing while a nearby trapper tally flags fresh displacement tracks heading away from the clearing, signaling an unreported disturbance (damp gallery drips distort echo distance inside lantern range).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: AMBIENT/SUBTERRANEAN] Retention rule: pruning this record removes the baseline ecological cue connecting weather shifts and early threat agitation to player-readable field signs."
     },
     {
       "cell": {
         "threat_tier": "AMBIENT",
         "biome_affinity": "WETLAND"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [05] (biome_affinity WETLAND, threat_tier AMBIENT): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Non-hostile presence cues weather shifts, clear water pockets, or disturbed brush. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.]",
-      "contradiction": "Bestiary friction [05] (biome_affinity WETLAND, threat_tier AMBIENT): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [05] (biome_affinity WETLAND, threat_tier AMBIENT): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: AMBIENT/WETLAND] Off-screen fauna routine: non-hostile fauna rotate between foraging pockets and wind-sheltered cover on macro_world_tick, shifting early when barometric drops or human scent disturb the corridor. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.",
+      "contradiction": "[COV-DEEP-LIVING-01: AMBIENT/WETLAND] Competing field evidence: a scout log records quiet grazing while a nearby trapper tally flags fresh displacement tracks heading away from the clearing, signaling an unreported disturbance (rising peat water floods low tussocks between patrol checks).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: AMBIENT/WETLAND] Retention rule: pruning this record removes the baseline ecological cue connecting weather shifts and early threat agitation to player-readable field signs."
     },
     {
       "cell": {
@@ -78,60 +78,60 @@
         "threat_tier": "OPPORTUNISTIC",
         "biome_affinity": "TEMPERATE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.]",
-      "contradiction": "Bestiary friction [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [07] (biome_affinity TEMPERATE, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/TEMPERATE] Off-screen fauna routine: scavengers and ambush feeders sweep trail margins and carcass edges after dusk or supply drops, advancing only when line of sight is broken or the target lags wounded. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.",
+      "contradiction": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/TEMPERATE] Competing field evidence: caravan manifests blame missing rations on petty theft, whereas gnawed cordage and drag marks along the margin point to opportunistic feeding during the night watch (creek-bank silt smears overwrite earlier boot prints).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/TEMPERATE] Retention rule: pruning this record drops the salvage-and-scavenger feedback loop that ties unguarded loot, carcasses, or noisy camps to follow-on encounters."
     },
     {
       "cell": {
         "threat_tier": "OPPORTUNISTIC",
         "biome_affinity": "ALPINE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.]",
-      "contradiction": "Bestiary friction [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [08] (biome_affinity ALPINE, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/ALPINE] Off-screen fauna routine: scavengers and ambush feeders sweep trail margins and carcass edges after dusk or supply drops, advancing only when line of sight is broken or the target lags wounded. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.",
+      "contradiction": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/ALPINE] Competing field evidence: caravan manifests blame missing rations on petty theft, whereas gnawed cordage and drag marks along the margin point to opportunistic feeding during the night watch (rockfall dust masks the true direction of ledge crossings).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/ALPINE] Retention rule: pruning this record drops the salvage-and-scavenger feedback loop that ties unguarded loot, carcasses, or noisy camps to follow-on encounters."
     },
     {
       "cell": {
         "threat_tier": "OPPORTUNISTIC",
         "biome_affinity": "ARID"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.]",
-      "contradiction": "Bestiary friction [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [09] (biome_affinity ARID, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/ARID] Off-screen fauna routine: scavengers and ambush feeders sweep trail margins and carcass edges after dusk or supply drops, advancing only when line of sight is broken or the target lags wounded. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.",
+      "contradiction": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/ARID] Competing field evidence: caravan manifests blame missing rations on petty theft, whereas gnawed cordage and drag marks along the margin point to opportunistic feeding during the night watch (wind-scoured cistern margins erase night-time spoor before noon).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/ARID] Retention rule: pruning this record drops the salvage-and-scavenger feedback loop that ties unguarded loot, carcasses, or noisy camps to follow-on encounters."
     },
     {
       "cell": {
         "threat_tier": "OPPORTUNISTIC",
         "biome_affinity": "SUBTERRANEAN"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.]",
-      "contradiction": "Bestiary friction [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [10] (biome_affinity SUBTERRANEAN, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/SUBTERRANEAN] Off-screen fauna routine: scavengers and ambush feeders sweep trail margins and carcass edges after dusk or supply drops, advancing only when line of sight is broken or the target lags wounded. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.",
+      "contradiction": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/SUBTERRANEAN] Competing field evidence: caravan manifests blame missing rations on petty theft, whereas gnawed cordage and drag marks along the margin point to opportunistic feeding during the night watch (damp gallery drips distort echo distance inside lantern range).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/SUBTERRANEAN] Retention rule: pruning this record drops the salvage-and-scavenger feedback loop that ties unguarded loot, carcasses, or noisy camps to follow-on encounters."
     },
     {
       "cell": {
         "threat_tier": "OPPORTUNISTIC",
         "biome_affinity": "WETLAND"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier OPPORTUNISTIC bounds deterrence and disengage margin. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.]",
-      "contradiction": "Bestiary friction [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [11] (biome_affinity WETLAND, threat_tier OPPORTUNISTIC): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/WETLAND] Off-screen fauna routine: scavengers and ambush feeders sweep trail margins and carcass edges after dusk or supply drops, advancing only when line of sight is broken or the target lags wounded. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.",
+      "contradiction": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/WETLAND] Competing field evidence: caravan manifests blame missing rations on petty theft, whereas gnawed cordage and drag marks along the margin point to opportunistic feeding during the night watch (rising peat water floods low tussocks between patrol checks).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: OPPORTUNISTIC/WETLAND] Retention rule: pruning this record drops the salvage-and-scavenger feedback loop that ties unguarded loot, carcasses, or noisy camps to follow-on encounters."
     },
     {
       "cell": {
@@ -150,60 +150,60 @@
         "threat_tier": "TERRITORIAL",
         "biome_affinity": "TEMPERATE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.]",
-      "contradiction": "Bestiary friction [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [13] (biome_affinity TEMPERATE, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TERRITORIAL/TEMPERATE] Off-screen fauna routine: nesting and boundary-holding beasts patrol scent-marked loops around lair approaches, escalating from warning displays to interception when intruders linger inside their buffer. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.",
+      "contradiction": "[COV-DEEP-LIVING-01: TERRITORIAL/TEMPERATE] Competing field evidence: boundary cairns claimed clear by a road patrol show recent claw scoring and fresh spoor overlapping the warded path, proving the perimeter reopened after the last sweep (creek-bank silt smears overwrite earlier boot prints).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TERRITORIAL/TEMPERATE] Retention rule: pruning this record severs the patrol-buffer state that tells settlements why a cleared corridor turns hostile again after the player departs."
     },
     {
       "cell": {
         "threat_tier": "TERRITORIAL",
         "biome_affinity": "ALPINE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.]",
-      "contradiction": "Bestiary friction [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [14] (biome_affinity ALPINE, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TERRITORIAL/ALPINE] Off-screen fauna routine: nesting and boundary-holding beasts patrol scent-marked loops around lair approaches, escalating from warning displays to interception when intruders linger inside their buffer. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.",
+      "contradiction": "[COV-DEEP-LIVING-01: TERRITORIAL/ALPINE] Competing field evidence: boundary cairns claimed clear by a road patrol show recent claw scoring and fresh spoor overlapping the warded path, proving the perimeter reopened after the last sweep (rockfall dust masks the true direction of ledge crossings).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TERRITORIAL/ALPINE] Retention rule: pruning this record severs the patrol-buffer state that tells settlements why a cleared corridor turns hostile again after the player departs."
     },
     {
       "cell": {
         "threat_tier": "TERRITORIAL",
         "biome_affinity": "ARID"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [15] (biome_affinity ARID, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.]",
-      "contradiction": "Bestiary friction [15] (biome_affinity ARID, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [15] (biome_affinity ARID, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TERRITORIAL/ARID] Off-screen fauna routine: nesting and boundary-holding beasts patrol scent-marked loops around lair approaches, escalating from warning displays to interception when intruders linger inside their buffer. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.",
+      "contradiction": "[COV-DEEP-LIVING-01: TERRITORIAL/ARID] Competing field evidence: boundary cairns claimed clear by a road patrol show recent claw scoring and fresh spoor overlapping the warded path, proving the perimeter reopened after the last sweep (wind-scoured cistern margins erase night-time spoor before noon).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TERRITORIAL/ARID] Retention rule: pruning this record severs the patrol-buffer state that tells settlements why a cleared corridor turns hostile again after the player departs."
     },
     {
       "cell": {
         "threat_tier": "TERRITORIAL",
         "biome_affinity": "SUBTERRANEAN"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.]",
-      "contradiction": "Bestiary friction [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [16] (biome_affinity SUBTERRANEAN, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TERRITORIAL/SUBTERRANEAN] Off-screen fauna routine: nesting and boundary-holding beasts patrol scent-marked loops around lair approaches, escalating from warning displays to interception when intruders linger inside their buffer. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.",
+      "contradiction": "[COV-DEEP-LIVING-01: TERRITORIAL/SUBTERRANEAN] Competing field evidence: boundary cairns claimed clear by a road patrol show recent claw scoring and fresh spoor overlapping the warded path, proving the perimeter reopened after the last sweep (damp gallery drips distort echo distance inside lantern range).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TERRITORIAL/SUBTERRANEAN] Retention rule: pruning this record severs the patrol-buffer state that tells settlements why a cleared corridor turns hostile again after the player departs."
     },
     {
       "cell": {
         "threat_tier": "TERRITORIAL",
         "biome_affinity": "WETLAND"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Threat tier TERRITORIAL bounds deterrence and disengage margin. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.]",
-      "contradiction": "Bestiary friction [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [17] (biome_affinity WETLAND, threat_tier TERRITORIAL): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: TERRITORIAL/WETLAND] Off-screen fauna routine: nesting and boundary-holding beasts patrol scent-marked loops around lair approaches, escalating from warning displays to interception when intruders linger inside their buffer. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.",
+      "contradiction": "[COV-DEEP-LIVING-01: TERRITORIAL/WETLAND] Competing field evidence: boundary cairns claimed clear by a road patrol show recent claw scoring and fresh spoor overlapping the warded path, proving the perimeter reopened after the last sweep (rising peat water floods low tussocks between patrol checks).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: TERRITORIAL/WETLAND] Retention rule: pruning this record severs the patrol-buffer state that tells settlements why a cleared corridor turns hostile again after the player departs."
     },
     {
       "cell": {
@@ -222,60 +222,60 @@
         "threat_tier": "APEX",
         "biome_affinity": "TEMPERATE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [19] (biome_affinity TEMPERATE, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.]",
-      "contradiction": "Bestiary friction [19] (biome_affinity TEMPERATE, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [19] (biome_affinity TEMPERATE, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: APEX/TEMPERATE] Off-screen fauna routine: dominant solitary or pack-leading predators govern prey migration across multiple sectors, re-anchoring hunting circuits around seasonal scarcity and high-noise player disruptions. Cue: Tracks hold along muddy verges and creek bends; windward approach masks scent.",
+      "contradiction": "[COV-DEEP-LIVING-01: APEX/TEMPERATE] Competing field evidence: regional bounty notices report the dominant predator driven out of the sector, yet absent prey herds and clean bone caches indicate it merely shifted its patrol anchor (creek-bank silt smears overwrite earlier boot prints).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: APEX/TEMPERATE] Retention rule: pruning this record collapses the sector-wide prey migration signal linking apex movement to scarcity rumors and high-risk route advisories."
     },
     {
       "cell": {
         "threat_tier": "APEX",
         "biome_affinity": "ALPINE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [20] (biome_affinity ALPINE, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.]",
-      "contradiction": "Bestiary friction [20] (biome_affinity ALPINE, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [20] (biome_affinity ALPINE, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: APEX/ALPINE] Off-screen fauna routine: dominant solitary or pack-leading predators govern prey migration across multiple sectors, re-anchoring hunting circuits around seasonal scarcity and high-noise player disruptions. Cue: Echoes carry early warning across scree; narrow ledges restrict sudden retreat.",
+      "contradiction": "[COV-DEEP-LIVING-01: APEX/ALPINE] Competing field evidence: regional bounty notices report the dominant predator driven out of the sector, yet absent prey herds and clean bone caches indicate it merely shifted its patrol anchor (rockfall dust masks the true direction of ledge crossings).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: APEX/ALPINE] Retention rule: pruning this record collapses the sector-wide prey migration signal linking apex movement to scarcity rumors and high-risk route advisories."
     },
     {
       "cell": {
         "threat_tier": "APEX",
         "biome_affinity": "ARID"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [21] (biome_affinity ARID, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.]",
-      "contradiction": "Bestiary friction [21] (biome_affinity ARID, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [21] (biome_affinity ARID, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: APEX/ARID] Off-screen fauna routine: dominant solitary or pack-leading predators govern prey migration across multiple sectors, re-anchoring hunting circuits around seasonal scarcity and high-noise player disruptions. Cue: Heat shimmer forces dusk/dawn overlap at cisterns and dry arroyo bottlenecks.",
+      "contradiction": "[COV-DEEP-LIVING-01: APEX/ARID] Competing field evidence: regional bounty notices report the dominant predator driven out of the sector, yet absent prey herds and clean bone caches indicate it merely shifted its patrol anchor (wind-scoured cistern margins erase night-time spoor before noon).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: APEX/ARID] Retention rule: pruning this record collapses the sector-wide prey migration signal linking apex movement to scarcity rumors and high-risk route advisories."
     },
     {
       "cell": {
         "threat_tier": "APEX",
         "biome_affinity": "SUBTERRANEAN"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.]",
-      "contradiction": "Bestiary friction [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [22] (biome_affinity SUBTERRANEAN, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: APEX/SUBTERRANEAN] Off-screen fauna routine: dominant solitary or pack-leading predators govern prey migration across multiple sectors, re-anchoring hunting circuits around seasonal scarcity and high-noise player disruptions. Cue: Vibration and stone scatter telegraph movement before lantern cone reaches body.",
+      "contradiction": "[COV-DEEP-LIVING-01: APEX/SUBTERRANEAN] Competing field evidence: regional bounty notices report the dominant predator driven out of the sector, yet absent prey herds and clean bone caches indicate it merely shifted its patrol anchor (damp gallery drips distort echo distance inside lantern range).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: APEX/SUBTERRANEAN] Retention rule: pruning this record collapses the sector-wide prey migration signal linking apex movement to scarcity rumors and high-risk route advisories."
     },
     {
       "cell": {
         "threat_tier": "APEX",
         "biome_affinity": "WETLAND"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 0,
-      "offscreen_goal": "Bestiary entry [23] (biome_affinity WETLAND, threat_tier APEX): deterministic maintenance cycle tracked on macro_world_tick with local handoff verification. [GAP-SUBN-11 fauna: Avoidance-first hazard; bright flare, ridge break, or shelter door required to disengage safely. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.]",
-      "contradiction": "Bestiary friction [23] (biome_affinity WETLAND, threat_tier APEX): competing witness log or missing ledger tally flags an unresolved discrepancy for player inspection.",
-      "memory_pruning": "Bestiary pruning note [23] (biome_affinity WETLAND, threat_tier APEX): removing this marker strips the causal link between field state and settlement rumor propagation."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "[COV-DEEP-LIVING-01: APEX/WETLAND] Off-screen fauna routine: dominant solitary or pack-leading predators govern prey migration across multiple sectors, re-anchoring hunting circuits around seasonal scarcity and high-noise player disruptions. Cue: Ripple rings and silenced insect chorus mark submerged approach corridors.",
+      "contradiction": "[COV-DEEP-LIVING-01: APEX/WETLAND] Competing field evidence: regional bounty notices report the dominant predator driven out of the sector, yet absent prey herds and clean bone caches indicate it merely shifted its patrol anchor (rising peat water floods low tussocks between patrol checks).",
+      "memory_pruning": "[COV-DEEP-LIVING-01: APEX/WETLAND] Retention rule: pruning this record collapses the sector-wide prey migration signal linking apex movement to scarcity rumors and high-risk route advisories."
     },
     {
       "cell": {

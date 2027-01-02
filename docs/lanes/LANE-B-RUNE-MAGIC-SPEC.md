@@ -2344,3 +2344,55 @@ This section dramatizes three concrete post-prune zero-recognition and delayed-b
 ### Continuity & Restraint Checks (GAP-FRIR-07)
 - Zero beats restore pruned memory indices directly; realization flows exclusively through observable physical wear, repair habit, and witness action.
 - Zero Drive file IDs or narrator voiceover summaries may replace dramatized beat cues.
+## DT-SUMMON-VM-OPCODES-01: Rune VM Construct/Summon Opcodes, Budget Accounting, and Blackout Rules
+
+This section defines the deterministic Rune VM opcode interface for binding, tasking, synchronizing, recalling, and despawning constructs under Option 3 mana-inert enforcement and a shared compute/memory/disk resource budget.
+
+### 1. Canonical Construct / Summon Opcode Table
+
+| Opcode | Operands | Preconditions | Budget Delta | Post-State / Return |
+| --- | --- | --- | --- | --- |
+| `CONSTRUCT_BIND` | `unit_id`, `chassis_ref`, `power_src` | Physical chassis present; `power_src != INTERNAL_BIO_MANA`; active roaming count within squad cap | Reserves `compute_slot`, `mem_slice`, `disk_log_quota` | Returns `BIND_OK` with `handle_id`, or `ERR_BUDGET_EXCEEDED` / `ERR_CAP_EXCEEDED` / `ERR_OPTION3_MANA_FORBIDDEN` |
+| `CONSTRUCT_TASK` | `handle_id`, `loop_op`, `target_ref`, `leash_m` | Valid `handle_id`; `loop_op` in `{mine, haul, scout, fight, repair}` | Adds loop tick cost inside reserved `compute_slot` | Dispatches autonomous loop or returns `ERR_ILLEGAL_ORDER` |
+| `CONSTRUCT_SYNC_MEM` | `handle_id`, `anchor_id` | Physical proximity to registered sync anchor; `core_intact == true` | Spikes transient `disk_io` / `mem_buf` during copy | Advances `last_sync_checkpoint`; returns `SYNC_OK` or `ERR_ANCHOR_UNREACHABLE` |
+| `CONSTRUCT_RECALL` | `handle_id`, `rally_ref` | Valid `handle_id`; unit mobile (`is_stationary == false`) | Holds reserved budget until parked | Aborts active loop, moves unit toward `rally_ref`, enters `hold` |
+| `CONSTRUCT_DESPAWN` | `handle_id`, `park_mode` | Clean physical stow/park or vault shutdown (`park_mode` in `{stow_chassis, deactivate_site}`) | Releases `compute_slot` and `mem_slice`; persists synced `disk` records | Clears active handle; un-synced runtime buffers discarded |
+| `CONSTRUCT_HALT_SAFE` | `handle_id`, `reason_code` | Triggered automatically by low budget, fault, or `BLACKOUT_POWER_LOSS` | Drops active compute draw to zero-idle | Freezes actuators in safe posture; preserves physical chassis on map |
+
+### 2. Option 3 Mana-Inert Enforcement
+
+Under Option 3, the Rune VM strictly prohibits internal biological mana usage on construct opcodes:
+
+- `INTERNAL_BIO_MANA` and `HYBRID_BIO_PLUS_EXTERNAL` are hard-rejected at `CONSTRUCT_BIND` and `CONSTRUCT_TASK` with `ERR_OPTION3_MANA_FORBIDDEN`.
+- Constructs animate and execute strictly via stored electrical/thermal energy, local mechanical actuators, or explicitly supplied external substrates (`EXTERNAL_CRYSTAL_CHALK_ONLY`) when interfacing with carved rune relays.
+- Binding a construct never creates a biological mana aura or grants the Option 3 host actor an internal mana pool.
+
+### 3. Shared Compute / Memory / Disk Budget Accounting
+
+All active constructs share one finite onboard resource pool with the host controller (zero free parallel brains):
+
+```text
+compute_used + compute_reserve_host <= compute_total
+memory_used  + memory_reserve_host  <= memory_total
+disk_used    + disk_reserve_host    <= disk_total
+```
+
+- **Compute (`compute_units`):** Each active construct task (`mine`, `haul`, `scout`, `fight`, `repair`) reserves a deterministic slice from the host controller budget. Exceeding `compute_total` rejects new binds with `ERR_BUDGET_EXCEEDED` and never silently downgrades safety checks.
+- **Memory (`memory_mb`):** Working pathfinding, local hazard maps, and un-synced `diverged_delta` scratch buffers consume shared RAM. Tight memory pressure forces explicit `CONSTRUCT_SYNC_MEM`, `CONSTRUCT_RECALL`, or eviction of low-priority scratch state.
+- **Disk (`disk_mb`):** Persistent logs, synced checkpoints, and diagnostic traces share onboard non-volatile storage. When `disk_used` hits capacity, new logs fail closed with `ERR_DISK_FULL` rather than silently overwriting prior synced checkpoints.
+
+### 4. Recall, Despawn, and Blackout Rules
+
+- **No magical teleport despawn:** `CONSTRUCT_DESPAWN` never vaporizes a physical masonry/ceramic golem from arbitrary terrain. It either deactivates the unit in place as an inert physical object (`deactivate_site`) or runs after physical retrieval/stowing (`stow_chassis`).
+- **`CONSTRUCT_RECALL` physical transit:** Recall issues a normal pathing return toward `rally_ref`. Blocked routes or exhausted charge leave the unit parked at its last safe coordinate with an explicit abort event.
+- **`BLACKOUT_POWER_LOSS` rule:** On sudden host blackout or bus drop:
+  1. Every bound active construct executes `CONSTRUCT_HALT_SAFE` locally (no runaway hostile motion, no teleport to base).
+  2. Physical chassis remain at their exact world coordinates as salvageable/repairable objects.
+  3. Un-synced `diverged_delta` held only in volatile memory is lost on cold reboot unless a physical sync checkpoint (`CONSTRUCT_SYNC_MEM`) had already persisted it to disk.
+
+### 5. Verification Checks (DT-SUMMON-VM-OPCODES-01)
+
+- Confirm all 6 opcodes (`CONSTRUCT_BIND`, `CONSTRUCT_TASK`, `CONSTRUCT_SYNC_MEM`, `CONSTRUCT_RECALL`, `CONSTRUCT_DESPAWN`, `CONSTRUCT_HALT_SAFE`) declare preconditions, budget deltas, and deterministic error codes.
+- Verify `INTERNAL_BIO_MANA` fails closed with `ERR_OPTION3_MANA_FORBIDDEN`.
+- Verify shared `compute`, `memory`, and `disk` inequalities forbid spawning constructs with zero resource cost.
+- Verify `BLACKOUT_POWER_LOSS` triggers `CONSTRUCT_HALT_SAFE` without teleportation or silent un-synced memory preservation.

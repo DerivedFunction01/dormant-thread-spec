@@ -1553,3 +1553,37 @@ This contract replaces rule-echoed `RUIN` and `CAMP` log prose (text that merely
 
 - Anti-echo check: confirm zero internal snake_case rule flags leak inside player-facing `PROP_*` diegetic descriptions.
 - Material-anchor check: assert each `PROP_*` artifact names a physical substrate and visible wear cue.
+## Indirect Act 1 Physical Traces of the Tier 1-3 Autonomous Cast (DT-CULTURE-PASSIVE-TRACE-01)
+
+This section specifies indirect, observable Act 1 physical traces left by the living Tier 1-3 autonomous cast (non-sapient fauna, territorial scavengers, and proto-tool/mimic behaviors) while strictly preserving the Act 1 zero-sapient lock.
+
+### 1. Act 1 Zero-Sapient Lock Preservation
+
+- **Hard lock:** Zero live sapient NPCs, zero human voices, zero fresh contemporary handwriting, and zero active sapient-tended settlements or treaties appear in Act 1.
+- **Presence through residue only:** Living Tier 1-3 actors announce their ecological presence through indirect physical residue (wear, displacement, acoustic echo, shed matter, and habitual disturbance) rather than direct exposition or sapient signage.
+
+### 2. Tier 1-3 Passive Trace Matrix
+
+| Cast Tier | Ecological Profile | Observable Physical Trace (`ACT1_TRACE_*`) | Site Archetype | Zero-Sapient Boundary |
+| --- | --- | --- | --- | --- |
+| Tier 1 (Reflex / Ambient Swarm) | Instinctive phototaxis, vibration or hum clustering | `ACT1_TRACE_HUM_CLUSTER`: shed wing-scale dust, thin resin film, and scorched chitin specks pooled around leaking relay seams | Mine tunnels, flooded ports, junction bays | Purely chemical/thermal attraction; zero intentional mark-making |
+| Tier 2 (Pack / Territorial Scavenger) | Scent/territorial patrolling, salvage caching around mana seeps | `ACT1_TRACE_SEEP_CACHE`: swept pebble rings, gnawed copper sleeves, nested cloth/foil scraps, and overlapping claw tracks cutting through older silt | Crystal seeps, ruined outposts, camp margins | Opportunistic nesting and territorial marking; zero symbolic language |
+| Tier 3 (Mimic / Proto-Tool User) | Habitual object stacking, sound mimicry, basic weather-sheltering | `ACT1_TRACE_WIND_STACK`: dry-stone windbreaks wedged under sagging tin, polished sliding grooves at latch height, and delayed mimic chirp echoes from hollow shafts | Sheltered scree overhangs, ruin margins, high corridors | Conditioned habit and acoustic imitation only; zero grammatical speech or treaties |
+
+### 3. Trace Freshness and `elapsed_time_band` Coupling
+
+- Short-elapsed states preserve crisp overlaid tracks, un-dusted grease smears, and damp shed matter beside older static decay.
+- Longer-elapsed states layer silt drift, mineral crust, and repeated seasonal disturbance grooves over earlier Tier 1-3 patterns, letting players infer persistent ecological routines without introducing any sapient caretaker.
+- Every `ACT1_TRACE_*` entry distinguishes **pre-collapse human residue** (weathered, brittle, fixed-era) from **living Tier 1-3 trace** (recurring, repositioned, un-crusted) by material wear alone.
+
+### 4. Guardrails and Illegal Combinations
+
+1. **No sapient leak inside Tier 3:** `ACT1_TRACE_WIND_STACK` and mimic acoustics may never include written glyphs, knot-code grammar, freshly inked tallies, or recognizable multi-word human speech.
+2. **No fresh human campfire:** Act 1 sites may show wind-blown ash or cold soot from historical eras, never a warm cooking fire tended by an unseen contemporary person.
+3. **No direct-sighting contradiction:** Passive trace records cannot reference a named living faction scout or contemporary settlement trade caravan inside Act 1 bounds.
+
+### 5. Verification Checks (DT-CULTURE-PASSIVE-TRACE-01)
+
+- Confirm all three tiers (Tier 1, Tier 2, Tier 3) own distinct, non-overlapping `ACT1_TRACE_*` physical cues.
+- Verify every trace preserves the Act 1 zero-sapient lock (zero live humans, zero contemporary writing, zero sapient speech).
+- Confirm pre-collapse human residue is materially distinguishable from recurring living Tier 1-3 trace.

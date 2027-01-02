@@ -6,48 +6,48 @@
         "casting_mode": "INSCRIBED",
         "cost_channel": "MANA_POOL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Static glyph trace carved into stone or timber draws directly from the local mana reservoir at 1 MU = 1.0 J parity (LANE-B Sec 1-2). [GAP-SUBN-11 rune: Fixed geometry resists drift; chip or moisture break halts circuit cleanly. Cost: Draws bounded reservoir; recharge lag gates rapid back-to-back activations.]",
-      "contradiction": "Mismatch between inscribed stroke resistance and ambient flux causes partial discharge, fouling the substrate edge.",
-      "memory_pruning": "Shattering the inscribed slab severs the circuit cleanly and leaves an inert mineral trace rather than residual magic."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Static glyph trace carved into stone or timber draws directly from the local mana reservoir at 1 MU = 1.0 J parity (LANE-B Sec 1-2). Fixed geometry resists drift; chip or moisture break halts the circuit cleanly while recharge lag gates rapid back-to-back activations. [COV-DEEP-LIVING-01: offscreen static wards draw bounded tick energy only when triggered by verified physical contact or flux crossing, logging cumulative MU delta per zone.]",
+      "contradiction": "Mismatch between inscribed stroke resistance and ambient flux causes partial discharge, fouling the substrate edge and forcing physical inspection before re-arming.",
+      "memory_pruning": "Shattering the inscribed slab severs the circuit cleanly, zeros its active watch record, and leaves an inert mineral trace rather than residual magic."
     },
     {
       "cell": {
         "casting_mode": "INSCRIBED",
         "cost_channel": "COMPUTE_BUDGET"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Inscribed lookup ring offloads branching logic to Pod active working set within the 10 GB index ceiling (LANE-B Sec 2.1, LANE-A parity). [GAP-SUBN-11 rune: Fixed geometry resists drift; chip or moisture break halts circuit cleanly. Cost: Shares working-set ceiling; preempts non-critical index queries while active.]",
-      "contradiction": "Unbounded recursion inside a static chalk or ink glyph exceeds frame compute budget and drops to safe no-op fault.",
-      "memory_pruning": "Clearing the glyph index entry forces manual mechanical fallback without silent memory leak."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Inscribed lookup ring offloads branching logic to the Pod active working set within the canonical index ceiling (LANE-B Sec 2.1, LANE-A parity). Fixed geometry resists drift; active lookup shares the working-set ceiling and preempts non-critical index queries. [COV-DEEP-LIVING-01: deterministic jump-table validation caps step count per macro tick so dormant inscribed rings consume zero idle polling overhead.]",
+      "contradiction": "Unbounded recursion inside a static chalk or ink glyph exceeds frame compute budget and drops immediately to a safe no-op fault with explicit fault code.",
+      "memory_pruning": "Clearing the glyph index entry forces manual mechanical fallback without silent memory leak or dangling pointer state."
     },
     {
       "cell": {
         "casting_mode": "INSCRIBED",
         "cost_channel": "MATERIAL_REAGENT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Chalk, mineral ink, or copper-bearing paste is consumed proportional to stroke perimeter and medium durability (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Fixed geometry resists drift; chip or moisture break halts circuit cleanly. Cost: Hard stock gate; spent paste/ink logs exact gram delta to bench tally.]",
-      "contradiction": "Low-purity quarry chalk shifts line impedance, forcing either thicker pass redraw or reduced output yield.",
-      "memory_pruning": "Weathering washes soluble inks away within rain cycles, preserving only carved baseline grooves."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Chalk, mineral ink, or copper-bearing paste is consumed proportional to stroke perimeter and medium durability (LANE-B Sec 1.2). Hard stock gate requires exact gram deductions logged to the bench tally before a carved pattern transitions to armed state. [COV-DEEP-LIVING-01: weathered outdoor glyphs degrade strictly with rain exposure and abrasion counters rather than arbitrary timed despawn.]",
+      "contradiction": "Low-purity quarry chalk shifts line impedance, forcing either a thicker pass redraw or reduced output yield flagged on test discharge.",
+      "memory_pruning": "Weathering washes soluble inks away within rain cycles, preserving only carved baseline grooves and removing transient paste telemetry."
     },
     {
       "cell": {
         "casting_mode": "INSCRIBED",
         "cost_channel": "FATIGUE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Precision two-arm engraving or continuous chalk scribing consumes actor stamina proportional to surface hardness (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Fixed geometry resists drift; chip or moisture break halts circuit cleanly. Cost: Stamina strain accrues per stroke/hold; mandatory rest prevents slip error.]",
-      "contradiction": "Rushed inscription under fatigue introduces stroke-gap defects that trigger misfire or high-resistance heating.",
-      "memory_pruning": "Halting inscription mid-glyph pauses safely at an inert partial trace with zero phantom drain."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Precision two-arm engraving or continuous chalk scribing consumes actor stamina proportional to surface hardness (LANE-B Sec 1.2). Mandatory rest intervals prevent slip errors across multi-pass inscriptions. [COV-DEEP-LIVING-01: interrupted carving saves exact stroke-progress percentage so work resumes deterministically without resetting material cost.]",
+      "contradiction": "Rushed inscription under fatigue introduces stroke-gap defects that trigger misfire or localized high-resistance heating on first charge.",
+      "memory_pruning": "Halting inscription mid-glyph pauses safely at an inert partial trace with zero phantom drain and compact progress checkpointing."
     },
     {
       "cell": {
@@ -63,48 +63,48 @@
         "casting_mode": "CHANNELED",
         "cost_channel": "MANA_POOL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Continuous directed conduit stream routes stored mana in real time across linked nodes with ohmic line loss (LANE-B Sec 2.1, Sec 3). [GAP-SUBN-11 rune: Continuous lock required; distraction or tremor triggers immediate bleed-off. Cost: Draws bounded reservoir; recharge lag gates rapid back-to-back activations.]",
-      "contradiction": "Upstream supply sag collapses channeled pressure below latch threshold, dropping downstream nodes to passive state.",
-      "memory_pruning": "Opening the disconnect switch drains the active channel cleanly to ground."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Continuous directed conduit stream routes stored mana in real time across linked nodes with ohmic line loss (LANE-B Sec 2.1, Sec 3). Continuous lock is required; distraction or tremor triggers immediate bleed-off while recharge lag gates rapid restarts. [COV-DEEP-LIVING-01: sustained offscreen conduit feeds clamp strictly to the minimum of source head, wire gauge rating, and downstream demand.]",
+      "contradiction": "Upstream supply sag collapses channeled pressure below latch threshold, dropping downstream nodes cleanly to passive unpowered state.",
+      "memory_pruning": "Opening the disconnect switch drains the active channel cleanly to ground and collapses transient flow buffers."
     },
     {
       "cell": {
         "casting_mode": "CHANNELED",
         "cost_channel": "COMPUTE_BUDGET"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Live sensor-coupled channeling continuously polls environmental feedback within deterministic tick budget (LANE-B Sec 3-4). [GAP-SUBN-11 rune: Continuous lock required; distraction or tremor triggers immediate bleed-off. Cost: Shares working-set ceiling; preempts non-critical index queries while active.]",
-      "contradiction": "Sensor noise or dust fouling spikes polling retries and triggers deterministic fallback to open-loop fixed rate.",
-      "memory_pruning": "Terminating the polling loop reverts the relay to static hold."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Live sensor-coupled channeling continuously polls environmental feedback within deterministic tick budget (LANE-B Sec 3-4). Shares working-set ceiling and preempts non-critical index queries while active. [COV-DEEP-LIVING-01: closed-loop hold drops gracefully to fixed duty-cycle regulation when compute headroom dips below reserve threshold.]",
+      "contradiction": "Sensor noise or dust fouling spikes polling retries and triggers deterministic fallback to open-loop fixed rate with visible drift warning.",
+      "memory_pruning": "Terminating the polling loop reverts the relay to static hold and releases transient sample ring buffers immediately."
     },
     {
       "cell": {
         "casting_mode": "CHANNELED",
         "cost_channel": "MATERIAL_REAGENT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "High-flux channeling ablates sacrificial crystal or metallic filament tips according to cumulative joules transferred (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Continuous lock required; distraction or tremor triggers immediate bleed-off. Cost: Hard stock gate; spent paste/ink logs exact gram delta to bench tally.]",
-      "contradiction": "Depleted filament tip raises contact temperature, demanding reagent swap before thermal cutoff trips.",
-      "memory_pruning": "Removing the spent tip leaves measurable slag mass matching the energy ledger."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "High-flux channeling ablates sacrificial crystal or metallic filament tips according to cumulative joules transferred (LANE-B Sec 1.2). Hard stock gate logs exact gram delta to the bench tally as tips erode. [COV-DEEP-LIVING-01: remaining filament mass maps linearly to remaining safe flux hours before scheduled replacement.]",
+      "contradiction": "Depleted filament tip raises contact temperature, demanding reagent swap before thermal cutoff trips and interrupts the feed.",
+      "memory_pruning": "Removing the spent tip leaves measurable slag mass matching the energy ledger and clears tip wear counters."
     },
     {
       "cell": {
         "casting_mode": "CHANNELED",
         "cost_channel": "FATIGUE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Holding a manual focusing rod or mechanical deadman lever during active channeling taxes actor grip and thermal tolerance (LANE-B Sec 3). [GAP-SUBN-11 rune: Continuous lock required; distraction or tremor triggers immediate bleed-off. Cost: Stamina strain accrues per stroke/hold; mandatory rest prevents slip error.]",
-      "contradiction": "Release under grip fatigue drops the deadman latch immediately, interrupting the stream with zero runaway.",
-      "memory_pruning": "Disengaging releases tension on the lever and logs elapsed strain cleanly."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Holding a manual focusing rod or mechanical deadman lever during active channeling taxes actor grip and thermal tolerance (LANE-B Sec 3). Stamina strain accrues per hold interval with mandatory rest preventing slip errors. [COV-DEEP-LIVING-01: physical latch pins can substitute for manual grip only when interlock safety seals pass inspection.]",
+      "contradiction": "Release under grip fatigue drops the deadman latch immediately, interrupting the stream with zero runaway energy release.",
+      "memory_pruning": "Disengaging releases tension on the lever, logs elapsed strain cleanly, and drops active hold watchers."
     },
     {
       "cell": {
@@ -120,48 +120,48 @@
         "casting_mode": "AMBIENT_RESONANCE",
         "cost_channel": "MANA_POOL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Passive harvester array couples to regional ambient flux (0.4 MF/m^3 Zone 0 vs. higher Zone 3..4 density) with zero startup draw (LANE-B Sec 2). [GAP-SUBN-11 rune: Couples to local flux band; output fluctuates sharply with storm/barometric shift. Cost: Draws bounded reservoir; recharge lag gates rapid back-to-back activations.]",
-      "contradiction": "Low ambient flux in rain-shadow depressions starves resonance pickup below minimum keeper current.",
-      "memory_pruning": "Detuning the crystal resonator returns ambient field density to baseline."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Passive harvester array couples to regional ambient flux (0.4 MF/m^3 Zone 0 vs. higher Zone 3..4 density) with zero startup draw (LANE-B Sec 2). Output fluctuates sharply with storm and barometric shifts while bounded reservoir capacity caps total harvest. [COV-DEEP-LIVING-01: unattended arrays integrate regional flux curves across macro ticks without waking active frame physics.]",
+      "contradiction": "Low ambient flux in rain-shadow depressions starves resonance pickup below minimum keeper current, halting net charge accumulation.",
+      "memory_pruning": "Detuning the crystal resonator returns ambient field density to baseline and folds tick harvest summaries into cumulative counter."
     },
     {
       "cell": {
         "casting_mode": "AMBIENT_RESONANCE",
         "cost_channel": "COMPUTE_BUDGET"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Automated harmonic lock tracks slow ambient flux drift across macro_world_tick intervals without heavy active compute (LANE-B Sec 4). [GAP-SUBN-11 rune: Couples to local flux band; output fluctuates sharply with storm/barometric shift. Cost: Shares working-set ceiling; preempts non-critical index queries while active.]",
-      "contradiction": "Sudden storm-band flux shift breaks harmonic lock until a bounded rescan window completes.",
-      "memory_pruning": "Disabling auto-lock leaves the collector parked on its last valid frequency bin."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Automated harmonic lock tracks slow ambient flux drift across macro_world_tick intervals without heavy active compute (LANE-B Sec 4). Shares working-set ceiling when rescanning frequency bins. [COV-DEEP-LIVING-01: bounded rescan windows throttle retry frequency so storm-band turbulence never starves primary simulation budgets.]",
+      "contradiction": "Sudden storm-band flux shift breaks harmonic lock until a bounded rescan window completes and re-acquires stable phase.",
+      "memory_pruning": "Disabling auto-lock leaves the collector parked on its last valid frequency bin with zero background scan tasks."
     },
     {
       "cell": {
         "casting_mode": "AMBIENT_RESONANCE",
         "cost_channel": "MATERIAL_REAGENT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Resonant crystal or foil plates accumulate micro-fractures under sustained harmonic cycling, requiring periodic replacement (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Couples to local flux band; output fluctuates sharply with storm/barometric shift. Cost: Hard stock gate; spent paste/ink logs exact gram delta to bench tally.]",
-      "contradiction": "Thermal cycling in sulfur vents accelerates micro-fracture drift relative to temperate baseline.",
-      "memory_pruning": "Swapping fractured plates recovers rated pickup efficiency with spent shards retained as salvage."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Resonant crystal or foil plates accumulate micro-fractures under sustained harmonic cycling, requiring periodic replacement (LANE-B Sec 1.2). Hard stock gate logs exact replacement plate mass and salvage return. [COV-DEEP-LIVING-01: plate fatigue scales deterministically with cumulative flux variance and local sulfur exposure.]",
+      "contradiction": "Thermal cycling in sulfur vents accelerates micro-fracture drift relative to temperate baseline, shortening safe service intervals.",
+      "memory_pruning": "Swapping fractured plates recovers rated pickup efficiency with spent shards retained as salvage and old cycle logs summarized."
     },
     {
       "cell": {
         "casting_mode": "AMBIENT_RESONANCE",
         "cost_channel": "FATIGUE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Manual tripod siting and directional angle tuning for ambient pickup incurs bounded setup effort during field deployment (LANE-B Sec 2). [GAP-SUBN-11 rune: Couples to local flux band; output fluctuates sharply with storm/barometric shift. Cost: Stamina strain accrues per stroke/hold; mandatory rest prevents slip error.]",
-      "contradiction": "Poorly anchored tripod slips in wind gusts, detuning capture angle until re-staked.",
-      "memory_pruning": "Packing the tripod folds cleanly into carry load with no residual resonance effect."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Manual tripod siting and directional angle tuning for ambient pickup incurs bounded setup effort during field deployment (LANE-B Sec 2). Stamina strain scales with wind load and terrain slope during anchor staking. [COV-DEEP-LIVING-01: anchored tripods persist bearing angles across zone unloads until wind-gust or impact perturbation exceeds stake limit.]",
+      "contradiction": "Poorly anchored tripod slips in wind gusts, detuning capture angle until re-staked and re-leveled manually.",
+      "memory_pruning": "Packing the tripod folds cleanly into carry load with no residual resonance effect or lingering field anchor entry."
     },
     {
       "cell": {
@@ -177,48 +177,48 @@
         "casting_mode": "STORED_GLYPH",
         "cost_channel": "MANA_POOL"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Pre-charged sealed glyph plate buffers discrete mana packets for deferred single-shot release at 1 MU = 1.0 J parity (LANE-B Sec 1, Sec 4). [GAP-SUBN-11 rune: Single-discharge charge; shelf-life decays gently under thermal cycling. Cost: Draws bounded reservoir; recharge lag gates rapid back-to-back activations.]",
-      "contradiction": "Self-discharge leakage over unattended days reduces stored packet energy below activation threshold.",
-      "memory_pruning": "Discharging a stored glyph zeroes its packet counter and reverts it to blank reusable plate."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Pre-charged sealed glyph plate buffers discrete mana packets for deferred single-shot release at 1 MU = 1.0 J parity (LANE-B Sec 1, Sec 4). Shelf-life decays gently under thermal cycling while recharge lag gates rapid re-charging. [COV-DEEP-LIVING-01: offscreen cached plates evaluate self-discharge strictly via closed-form elapsed time on inspect.]",
+      "contradiction": "Self-discharge leakage over unattended days reduces stored packet energy below activation threshold, causing clean misfire flag.",
+      "memory_pruning": "Discharging a stored glyph zeroes its packet counter, logs single-use event delta, and reverts it to a blank reusable plate."
     },
     {
       "cell": {
         "casting_mode": "STORED_GLYPH",
         "cost_channel": "COMPUTE_BUDGET"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Compiled Stage 4/5 memory latch or patch glyph executes pre-validated bytecode within strict per-tick step ceiling (LANE-B Sec 4). [GAP-SUBN-11 rune: Single-discharge charge; shelf-life decays gently under thermal cycling. Cost: Shares working-set ceiling; preempts non-critical index queries while active.]",
-      "contradiction": "Malformed patch header fails pre-execution checksum verification and quarantines the plate without running.",
-      "memory_pruning": "Evicting the cached glyph frees its active working-set slot immediately."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Compiled Stage 4/5 memory latch or patch glyph executes pre-validated bytecode within strict per-tick step ceiling (LANE-B Sec 4). Shares working-set ceiling only while executing. [COV-DEEP-LIVING-01: pre-verified checksum headers skip redundant AST parsing on activation, keeping execution latency deterministic.]",
+      "contradiction": "Malformed patch header fails pre-execution checksum verification and quarantines the plate without running any instruction.",
+      "memory_pruning": "Evicting the cached glyph frees its active working-set slot immediately while leaving the physical plate checksum intact."
     },
     {
       "cell": {
         "casting_mode": "STORED_GLYPH",
         "cost_channel": "MATERIAL_REAGENT"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Sealed wax, lead, or crystal ampoule encases reactive ink or dust until physical break-seal actuation (LANE-B Sec 1.2). [GAP-SUBN-11 rune: Single-discharge charge; shelf-life decays gently under thermal cycling. Cost: Hard stock gate; spent paste/ink logs exact gram delta to bench tally.]",
-      "contradiction": "Moisture ingress past a degraded wax seal prematurely spoils the internal reagent before activation.",
-      "memory_pruning": "Breaking the seal leaves an empty casing and single-use consumption entry."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Sealed wax, lead, or crystal ampoule encases reactive ink or dust until physical break-seal actuation (LANE-B Sec 1.2). Hard stock gate logs exact gram delta to the bench tally on fill and on seal break. [COV-DEEP-LIVING-01: shelf storage tracks seal integrity band so ambient humidity degrades exposed wax monotonically.]",
+      "contradiction": "Moisture ingress past a degraded wax seal prematurely spoils the internal reagent before activation and marks the plate inert.",
+      "memory_pruning": "Breaking the seal leaves an empty casing, records a single-use consumption entry, and drops internal charge tracking."
     },
     {
       "cell": {
         "casting_mode": "STORED_GLYPH",
         "cost_channel": "FATIGUE"
       },
-      "state": "thin",
-      "quality_sum": 0.0,
-      "last_candidate_round": 1,
-      "offscreen_goal": "Carrying, positioning, and manually tripping weighted stored-glyph plates consumes actor carry capacity and setup time (LANE-B Sec 4). [GAP-SUBN-11 rune: Single-discharge charge; shelf-life decays gently under thermal cycling. Cost: Stamina strain accrues per stroke/hold; mandatory rest prevents slip error.]",
-      "contradiction": "Overloading above the 8.0 kg continuous safe payload increases thermal and fatigue strain on approach.",
-      "memory_pruning": "Stashing spent or uncharged plates in a field cache restores mobility margin immediately."
+      "state": "covered",
+      "quality_sum": 2.0,
+      "last_candidate_round": 2,
+      "offscreen_goal": "Carrying, positioning, and manually tripping weighted stored-glyph plates consumes actor carry capacity and setup time (LANE-B Sec 4). Stamina strain rises proportionally when transporting multiple plates across steep grades. [COV-DEEP-LIVING-01: plate mass counts toward continuous safe carry margin for both active traversal and expedition planning.]",
+      "contradiction": "Overloading above the 8.0 kg continuous safe payload increases thermal and fatigue strain on approach and slows arming cadence.",
+      "memory_pruning": "Stashing spent or uncharged plates in a field cache restores mobility margin immediately and clears carried-plate mass trackers."
     },
     {
       "cell": {

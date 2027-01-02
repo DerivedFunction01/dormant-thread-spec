@@ -32,12 +32,12 @@ Every log entry carries an explicit site anchor, era/phase anchor, physical disc
 
 | Log ID | Zone / Site Anchor | Era / Phase | Physical Medium & Clue Anchor | Tension Band | Standalone Out-of-Order Reading |
 | --- | --- | --- | --- | --- | --- |
-| `LOG-Z1-A` | `ZONE_1_APPROACH` (`CAMP-01`) | Era 1 (Pre-crossing drift) | Cold-stamped aluminum tally tag beside windbreak pin | Low / Curiosity | Establishes that an earlier survey team measured wind shear and left abruptly without dismantling the anchor |
-| `LOG-Z1-B` | `ZONE_1_APPROACH` (`RUIN-01`) | Era 1 (Survey cache) | Wax-sealed maintenance card inside cracked junction box | Low / Friction | Notes a missing spindle bolt and warns future runners not to trust the ridge barometer during mist |
-| `LOG-Z2-A` | `ZONE_2` (`RUIN-02`) | Era 1 (Basin extraction) | Stenciled crate manifest & charcoal tally on slate wall | Low-Mid / Anomaly | Reveals quarry output stopped mid-shift while dry storage stayed locked from the inside |
-| `LOG-Z2-B` | `ZONE_2` (`CAMP-02`) | Era 1 (Basin withdrawal) | Etched slate cairn wedge plus empty battery sleeve | Mid / Decompression | Gives a quiet human logistics note: two extra days of pack draw saved by retreating before floodwater |
-| `LOG-Z3-A` | `ZONE_3` (`RUIN-03`) | Era 2 (Weir construction) | Brass sluice plate stamped with water-level datum ticks | Mid / Conflict | Documents competing calibration marks where two repair shifts disagreed on safe gate clearance |
-| `LOG-Z3-B` | `ZONE_3` (`CAMP-03`) | Era 2 (Weir isolation) | Dry-stored graphite rubbing of valve torque log | Mid-High / Warning | Confirms the weir relay tripped intentionally to preserve lower-basin seals rather than failing from wear |
+| `LOG-Z1-A` | `ZONE_1_APPROACH` (`RUIN-02`) | Era A (Terse Quartermaster, reconciled to LANE-K Sec 38.8) | Cold-stamped aluminum tally tag beside windbreak pin | Low / Curiosity | Establishes that an earlier survey team measured wind shear and left abruptly without dismantling the anchor |
+| `LOG-Z1-B` | `ZONE_1_APPROACH` (`CAMP-01`) | Era B (Homesick Apprentice, reconciled to LANE-K Sec 38.8) | Wax-sealed maintenance card inside cracked junction box | Low / Friction | Notes a missing spindle bolt and warns future runners not to trust the ridge barometer during mist |
+| `LOG-Z2-A` | `ZONE_2` (`RUIN-05`) | Era B (Skeptical Hydrologist, reconciled to LANE-K Sec 38.8) | Stenciled crate manifest & charcoal tally on slate wall | Low-Mid / Anomaly | Reveals quarry output stopped mid-shift while dry storage stayed locked from the inside |
+| `LOG-Z2-B` | `ZONE_2` (`CAMP-04`) | Era C (Weary Medic, reconciled to LANE-K Sec 38.8) | Etched slate cairn wedge plus empty battery sleeve | Mid / Decompression | Gives a quiet human logistics note: two extra days of pack draw saved by retreating before floodwater |
+| `LOG-Z3-A` | `ZONE_3` (`RUIN-07`) | Era A (Methodical Machinist, reconciled to LANE-K Sec 38.8) | Brass sluice plate stamped with water-level datum ticks | Mid / Conflict | Documents competing calibration marks where two repair shifts disagreed on safe gate clearance |
+| `LOG-Z3-B` | `ZONE_3` (`CAMP-06`) | Era C (Quiet Archivist, reconciled to LANE-K Sec 38.8) | Dry-stored graphite rubbing of valve torque log | Mid-High / Warning | Confirms the weir relay tripped intentionally to preserve lower-basin seals rather than failing from wear |
 
 ### 2. Out-of-Order Discovery Matrix (Zero Soft-Lock Guarantees)
 
@@ -60,3 +60,7 @@ Players may enter Zones 1 to 3 via alternate ridges or bypass `CAMP-*` markers. 
 Owner ticket: `MANA-DISC-01` (5-axis matrix: 4 x 3 x 4 x 4 x 8 = 1536 theoretical states). Status: `implemented_unverified`.
 Unified origin default: `UNSET_ACT1` across `mana_discovery_origin` and `flag.mana_compute_origin` (eliminating `UNSET` vs `UNSET_ACT1` drift; zero live sapient contact in Act 1 discovery beats; zero runtime LLM APIs).
 Axes: `discovery_channel` (`POD_FALSE_FAULT_SWEEP`, `PIEZO_QUARTZ_COUPLING`, `SHARD_BUS_CONTACT`, `FAUNA_DISCHARGE_TRACE`), `signal_confidence` (`NOISE_FLOOR_AMBIGUOUS`, `REPEATABLE_LAB_DELTA`, `CROSS_SENSOR_CONFIRMED`), `attribution_frame` (`HARDWARE_DRIFT`, `ENVIRONMENTAL_ANOMALY`, `NON_HUMAN_FIELD`, `PREDECESSOR_ARTIFACT`), `origin_flag_target` (`UNSET_ACT1`, `PLAYER_FULL`, `PLAYER_PARTIAL`, `PREDECESSOR_SEEDED`), `route_slot_reveal` (`ROUTE_Z0_Z1_RIM`..`ROUTE_Z7A_Z7B_CALDERA`).
+
+### Cross-Lane Anchor Reconciliation (`DT-CULTURE-LOG-RECON-01`)
+
+All six `LOG-Z1-A..Z3-B` site and era bindings above are reconciled verbatim to canonical `docs/lanes/LANE-K-NARRATIVE-BRANCHES-ENDINGS.md` Section 38.8 (`RUIN-02` / Era A, `CAMP-01` / Era B, `RUIN-05` / Era B, `CAMP-04` / Era C, `RUIN-07` / Era A, `CAMP-06` / Era C), preserving zero living Act 1 sapients and out-of-order intelligibility (`DPC-01..DPC-03`).

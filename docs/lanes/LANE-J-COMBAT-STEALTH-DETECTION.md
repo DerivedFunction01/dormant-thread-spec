@@ -788,3 +788,57 @@ This section anchors quiet decompression beats `R1-R3`, the First Contact crossi
 ### Act 1 Quadruped Regression Cure
 - **Invariant**: Act 1 baseline bot locomotion locks to `gait_mode=bipedal_standard` for idle, walk, stealth crouch, and First Contact crossing states; accidental fallback to `quadruped_low_crawl` outside explicit low-clearance crawl vents or structural damage states is disallowed.
 - **Verification hook**: Any Act 1 encounter fixture starting outside a labeled crawl vent must assert `gait_mode != quadruped_low_crawl` across frames 0..N until a physical clearance constraint or actuator fault explicitly triggers it.
+## DT-FC-HUMANOID-COVER-01: Humanoid Disguise, Multi-Channel Leak Checks, and Reveal Reaction Matrix
+
+This section specifies disguise integrity checks, four-channel physical emission leak checks, and the `cover_blown` / `robot_reveal` reaction matrix governing a humanoid-silhouetted unit operating under human cover.
+
+### 1. Cover States and Disguise Integrity Checks
+
+Valid cover states form the ordered progression:
+
+- `DISGUISED_INTACT`: Armor silhouette, cloak coverage, posture, and silent duty cycle pass casual human inspection.
+- `SUSPICIOUS_TELL`: One non-conclusive anomaly observed (cadence hitch, muffled servo, brief glint, or silence anomaly); observers probe or stare without full reveal.
+- `COVER_BLOWN_OUTSIDER`: Cover fails as a local human identity (foreign accent/muteness, non-standard gear, forged papers, or unexplained endurance), flagging the unit as an unknown outsider without confirming machine origin.
+- `ROBOT_REVEAL_WITNESSED`: Direct physical or multi-channel evidence confirms non-biological construct origin to at least one living witness.
+
+Disguise check axes (evaluated per inspection window):
+
+| Axis | Check Criterion | Pass Posture | Failure Trigger (`SUSPICIOUS_TELL` / escalation) |
+| --- | --- | --- | --- |
+| Armor / Silhouette | Full helm/visor seal, layered cloak/tabard over joints, shoulder/hip width softened | Human-plausible traveler or armored courier | Exposed actuator seam, missing collar seal, or rigid non-breathing torso at close range |
+| Behavior / Gait | `gait_mode=bipedal_standard`, damped footstep tempo, idle micro-sway enabled | Unhurried human cadence matching crowd pace | Perfectly metronomic stride, zero fatigue after heavy haul, unblinking/zero-turn head snap |
+| Speech / Social | Minimal scripted cadence, hooded silence, or plausible vow-of-silence cover | Deflects close chatter to brief gestures | Uncanny flat inflection, delayed canned response, or failure to acknowledge local idioms |
+| Mana-Aura Check | Bare inert default (`ZERO_INERT_STEALTH`) carries no magical flare | Reads as mundane non-mage | Active unshielded mana mount breaks inert baseline (see mana exposure rules above) |
+
+### 2. Multi-Channel Leak Checks (Acoustic, RF, Thermal, Optical)
+
+Each active leak channel evaluates independently against observer range, ambient masking, and armor shielding:
+
+| Channel | Emission Source | Shielded / Masked Baseline | Leak Condition | Detection / Escalation Effect |
+| --- | --- | --- | --- | --- |
+| `acoustic` | Servo whine, cooling fans, hydraulic/joint clack | Damped padding, low-torque walk, high ambient wind/crowd noise | Unmasked high-torque sprint, fan spin-up in quiet interior, metal-on-stone joint strike | Close-range `SUSPICIOUS_TELL`; repeated ticks inside quiet room escalate to `COVER_BLOWN_OUTSIDER` |
+| `rf` | Active telemetry bursts, drone/relay handshakes, unshielded oscillator bleed | Silent-bus / Faraday-stowed mode (`rf_tx=off`) | Unshielded burst near salvaged receivers, ward-tuned sensors, or attuned relay crystals | Triggers electronic/anomaly alert; zero direct human sensory read unless witness holds compatible detector |
+| `thermal` | Exhaust vents, battery discharge radiators, sustained actuator heat | Insulated cloak, ambient-equilibrium duty cycle, slow cooling | Hot radiator plume in cold air, scorched breath-substitute vent, high-wattage discharge flush | Visible vapor/shimmer plume in cold rain/night triggers `SUSPICIOUS_TELL` or close-touch `ROBOT_REVEAL_WITNESSED` |
+| `optical` | Lens glint, status LEDs, active IR/laser ranging emitter | Shuttered visor, `optics_profile=low_glare`, status LEDs dark | Exposed status LED behind seam, specular optic glint in torchlight, visible ranging beam | Direct torchlight glint or exposed non-human lens glow triggers `SUSPICIOUS_TELL` -> `ROBOT_REVEAL_WITNESSED` at close range |
+
+### 3. `cover_blown` / `robot_reveal` Reaction Matrix
+
+Observer reactions depend strictly on whether the witness only breached human cover (`COVER_BLOWN_OUTSIDER`) or confirmed non-biological origin (`ROBOT_REVEAL_WITNESSED`).
+
+| Observer Class | On `SUSPICIOUS_TELL` | On `COVER_BLOWN_OUTSIDER` | On `ROBOT_REVEAL_WITNESSED` | Witness Propagation |
+| --- | --- | --- | --- | --- |
+| Medieval Civilian / Peasant | Lingering glance, gives wider berth | Guarded gossip, refuses lodging/credit until vouched | Shock, flight, or urgent alarm to local watch | Local rumor hop (1 settlement ring unless calmed) |
+| Guild / Artificer / Scholar | Inspects seams and gear craftsmanship | Curious bargaining, probes origin/forge mark | Intense study, containment offer, or cover-as-golem rationalization | Targeted log/ledger note; delayed faction ping |
+| Watch / Militia Guard | Verbal halt, checks papers/visor | Detain/escort outside gate, heightened patrol | Weapon draw, quarantine call, or commander escalation | Same-shift alert chain inside settlement |
+| Inquisitor / Clerical Monitor | Follows silently, cross-checks witness stories | Formal interrogation, heresy suspicion raised | Immediate heresy/anomaly classification, seizure or purge order | High-priority regional courier report |
+
+### 4. Anti-Collapse Rules and Illegal Combos
+
+- **No omniscient reveal:** Observers cannot jump directly from `DISGUISED_INTACT` to `ROBOT_REVEAL_WITNESSED` through solid occluders or without either a failed close-range inspection axis or a positive leak check.
+- **No silent active beacon:** Retaining `DISGUISED_INTACT` while emitting unmasked status LEDs (`optical` leak), sustained hot radiator plumes in quiet close quarters (`thermal` leak), or loud high-torque actuator chatter (`acoustic` leak) is invalid.
+- **Two-stage identity split:** `COVER_BLOWN_OUTSIDER` is distinct from `ROBOT_REVEAL_WITNESSED`. A blown human disguise (foreigner/mute courier) does not automatically grant witnesses knowledge of robotic internals.
+
+### 5. Timing Note for `LANE-E` Iron Outsider Prose
+
+- `LANE-E` Iron Outsider prose variants are **post-breach only**: human-facing narration and dialogue framing the unit as an "Iron Outsider" must not fire while cover state remains `DISGUISED_INTACT` or merely `SUSPICIOUS_TELL`.
+- Use outsider-ambiguous diction on `COVER_BLOWN_OUTSIDER` (stranger, silent iron-clad courier, off-realm armor) and reserve explicit mechanical/construct recognition prose strictly for `ROBOT_REVEAL_WITNESSED` witnesses after the underlying leak or inspection check resolves.

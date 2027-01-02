@@ -3068,3 +3068,11 @@ Completes the `LANE-K` linking pass for `GAP-FRIR-12` by binding the existing pr
 - **PRM-05 (Unlogged Footbridge Flare)**: Setup (`flag.prm05_setup`) on Zone 4 boundary ridge links to `QST-FCT-WARDEN` Beat 1 and supports the `DT-BMK-13` reveal that prior route markers were intentionally left off official logs.
 - **PRM-06 (Pruned Voice Checksum)**: Setup (`flag.prm06_setup`) from the Act 1 ring-buffer trim warning links directly to `EP-SLOT-04` predecessor threads and prune cost, keeping the prior-run reveal strictly grounded in logged memory loss rather than omniscient recall.
 - **Prior-Run Reveal Gate (`DT-BMK-13`)**: Retroactive reframing requires at least two setup flags resolved alongside one verified payoff/progress flag before `DT-BMK-13` triggers, preventing unforeshadowed exposition dumps.
+
+## DRIFT-ORPHAN-WREN-MIRA: Archival Pre-Launch References (Wren and Mira)
+
+Reconciles the two previously orphaned archival mentions of **Wren** and **Mira** into `LANE-K` as strictly historical, pre-launch text artifacts. Both entries preserve the Act 1 isolation boundary (zero living Act 1 sapients).
+
+- **Wren (Archival Pocket Slate)**: Referenced in `data/slices/slice_01_act1_opening.json` (line 1341, `interpersonal_tension`: pre-launch suspicion that Mira withheld relay failure logs before launch) and `assets/epistemic_conflicts_ledger.json` (line 8, `EC-01` `source_b`: pocket slate recording a manual breaker drop before the stormfront).
+- **Mira (Archival Relay Custody)**: Referenced in `data/slices/slice_01_act1_opening.json` (line 1341, pre-launch relay failure log dispute). No live Act 1 or Act 2 NPC role is asserted from these archival traces; expansion into living faction branches requires a separate reviewed ticket.
+- **Canon Status**: Retained as non-living provenance records supporting epistemic conflict `EC-01` rather than pruned, ensuring downstream ledger and slice checks remain consistent.

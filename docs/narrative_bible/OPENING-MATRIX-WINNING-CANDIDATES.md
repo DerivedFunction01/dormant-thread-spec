@@ -89,8 +89,8 @@ These dimensions MUST NOT carry canned prose shards. Each includes an explicit `
 - Why pure state: Master Pre-Act 1 elapsed-history clock controlling battery self-discharge, weathering, and off-screen decay ticks across Zones 0 through 7B.
 - State-to-Prop Binding:
   - `IMMEDIATE_T0` (`[0, 24] h`): Hot scorch marks, fresh steam on cracked seams, bare unrusted bolt heads, zero wind-crust over crash furrow, zero elapsed sleep-drain hours.
-  - `DAYS` (`[24, 168] h`): Cold scorch furrow, light rain crust in footprints, parasitic sleep draw applied linearly at `2.99 W` baseline rate (unless overridden by scenario draw).
-  - `MONTHS` (`[1, 11] months`): Surface flash rust on exposed fasteners, early pioneer moss on damp concrete lips, staged flash-rust decay, depleted mid-tier relay packs.
+  - `DAYS` (`[24, 720] h`, days 1 to 30): Cold scorch furrow, light rain crust in footprints, parasitic sleep draw applied linearly at `2.99 W` baseline rate (unless overridden by scenario draw).
+  - `MONTHS` (`[1, 12] months`, closing days 30 to 365): Surface flash rust on exposed fasteners, early pioneer moss on damp concrete lips, staged flash-rust decay, depleted mid-tier relay packs.
   - `YEARS` (`[1, 35] years`): Deep silt drift or willow-root encroachment over hatch edges, oxidized green copper braids, decayed battery cases across precursor masts, deep-hibernation cap-off limiting cumulative decay above `[[ref:sim/dormant_thread_ssot.py#PowerThermalSpec.zone_7b_entry_floor_wh]]`.
 
 #### 11. `pod_link_proximity` (`OPEN-WAKE-MATRIX-01`, 4 values)
@@ -319,6 +319,8 @@ A sharp three-dot chirp cuts sideways through the wind from a stub mast bolted i
 - entry_state: `preop_active == true AND elapsed_s <= 60`
 - exit_state: `preop_blackout_complete == true AND current_storylet == STL-A1-WAKE-GRAVEYARD-RELAY-01`
 - flag_delta: `set [PROPOSED_NEW_FLAG] flag.early_logs_trimmed = true; [PROPOSED_NEW_FLAG] flag.damaged_bot_loop_active = true; [PROPOSED_NEW_FLAG] flag.precursor_graveyard_visible = true; [PROPOSED_NEW_FLAG] flag.pod_submerged = true; [PROPOSED_NEW_FLAG] flag.preop_diag_flag_saved = true; flag.spare_bodies_alive = 1; [PROPOSED_NEW_FLAG] flag.peer_chassis_degraded = true`
+  - `flag.mana_compute_origin = PREDECESSOR_PARTIAL` (valid `ManaComputeOrigin` binding)
+  - `multi_year_duty_cycle_sleep_draw_w`: `0.0299 W` (1% duty-cycle of `[[ref:sim/dormant_thread_ssot.py#PowerThermalSpec.idle_sleep_draw_w]]` baseline across `YEARS` band)
 - voice_owner: `INTERNAL_RIG_VOICE`
 - prose_mode: `bible_and_sample_scenes`
 - runtime_cut_invariant: Preserve full 4-beat pre-opener (`NOMINAL` opening, `ACOUSTIC_HUM` at 47 Hz, `ovr.PARTIAL_FLAG_SAVED` choice with cost/risk readout, `POWER_SAVE` blackout at `T-00:00`), multi-year burial/seepage over the Pod hatch, missing early logs sacrificed under `TRIMMED_FOR_COMPUTE`, `DEGRADED_GRAVEYARD` weathered relay towers, and the broken non-sapient auxiliary crawler repeating a stale torque check every 11 seconds.
@@ -383,6 +385,7 @@ Ten paces up the muddy bank, a rusted utility crawler drags a bent front cleat i
 - entry_state: `preop_active == true AND elapsed_s <= 60`
 - exit_state: `preop_blackout_complete == true AND current_storylet == STL-A1-WAKE-PREDECESSOR-INHERITANCE-01`
 - flag_delta: `set [PROPOSED_NEW_FLAG] flag.emergency_dump_sent = true; [PROPOSED_NEW_FLAG] flag.vault_partition_locked = true; [PROPOSED_NEW_FLAG] flag.predecessor_monument_seen = true; flag.spare_bodies_alive = 0; [PROPOSED_NEW_FLAG] flag.mana_baseline_seeded = true; rune_vm_mastery_tier = 1`
+  - `flag.mana_compute_origin = PREDECESSOR_SEEDED` (valid `ManaComputeOrigin` binding)
 - voice_owner: `INTERNAL_RIG_VOICE`
 - prose_mode: `bible_and_sample_scenes`
 - runtime_cut_invariant: Preserve full 4-beat pre-opener (`NOMINAL` opening, `PHANTOM_MASS_ECHO` radar painting solid stone +60 m overhead, `EMERGENCY_DUMP_SENT` 40 kB squeal with cost/risk readout, `THERMAL_THROTTLE` blackout at `T-00:00`), pristine four-leg landing surrounded by multi-year lichen, `LOCKED_VAULT` unreadable memory partition, silent predecessor monument left by dead frames, active `PREDECESSOR_SEEDED` baseline with zero explanatory note, and `STORM_WINDOW` wind pressure.

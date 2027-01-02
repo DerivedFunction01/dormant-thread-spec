@@ -1655,3 +1655,38 @@ This contract replaces bare fault-code-only predecessor log stubs with distinct,
 - Register-tag parity check: verify every rewritten predecessor log carries one canonical `REG_*` tag alongside its machine fault code.
 - Anti-boilerplate check: confirm consecutive logs at the same site use distinct `REG_*` cadence markers and do not collapse back to bare fault codes.
 - Provenance check: assert no `REG_*` voice line claims knowledge newer than its log timestamp.
+
+## DT-FC-FAMILIARITY-01: Observer Tech Familiarity and Familiar-Golem Misclassification Rules
+
+Defines how local human observers classify non-biological constructs encountered outside Act 1 (zero live Act 1 human contact remains enforced).
+
+- **`observer_tech_familiarity` (4-tier enum)**:
+  - `NONE`: No prior exposure to industrial hardware; reads any articulated shell strictly through ritual or folkloric taxonomy.
+  - `GUILD_CRAFT`: Trained smiths, masons, or quarry overseers; notices joints, wear patterns, and fasteners, but assumes bellows, springs, or bound spirits drive motion.
+  - `MAGE_SCHOLAR`: Archive-literate mana-rune practitioners; recognizes circuit-like rune conduits and distinguishes standard guild constructs from anomalously silent chassis.
+  - `PRECURSOR_WITNESS`: Rare observers with prior exposure to salvaged precursor hardware; flags unbranded alloys and low-heat idle hum as foreign manufacture.
+- **`familiar_golem_misclassification` rules**:
+  - Medieval locals recognize articulated golems as mundane civic or guild labor tools rather than alien automata; baseline fear triggers only on broken social taboos (unmarked chassis, silent night movement, or missing guild seal).
+  - Misclassification persists until an observer witnesses a contradiction that exceeds their `observer_tech_familiarity` tier (for example, unsealed underwater operation, zero rune-ink recharge cycle, or non-vocal telemetry chirp).
+  - Higher-familiarity observers update faction suspicion state faster than `NONE` observers, creating distinct social-exposure gradients without collapsing into uniform instant hostility.
+  - Dialog and ledger entries referencing construct encounters must carry the observer's `observer_tech_familiarity` tier alongside any recorded misclassification label.
+
+## DT-FC-HUMANOID-COVER-01: Humanoid Cover Checks, Signature Leaks, and Reveal Matrix
+
+Defines armor and behavior disguise checks, four-channel signature leak checks, and the `cover_blown` / `robot_reveal` faction reaction matrix for post-Act 1 humanoid chassis operations (zero live Act 1 human contact remains enforced).
+
+### 1. Armor and Behavior Disguise Checks
+- **Armor Integrity (`cover_armor_fit`)**: Full cloak, helm seam, and joint wrapping reduce close-range visual tells (`UNWRAPPED`, `PATCHED`, `SEALED_GUILD_ISSUE`). Damaged plates or exposed servo knuckles raise immediate inspection probability.
+- **Behavior Cadence (`behavior_cadence_score`)**: Gait smoothness, pause timing, eating/drinking avoidance, and vocal pitch cadence are checked continuously during inhabited-zone proximity. Rigid straight-line turning or skipped breath pauses decrement cover margin.
+
+### 2. Four-Channel Signature Leak Checks
+- **Acoustic (`acoustic_leak`)**: Step impact regularity, actuator whine, and cooling-fan hum measured against ambient crowd/forge noise floor. High-noise environments mask low-tier whine; quiet interiors expose idle fans quickly.
+- **RF (`rf_leak`)**: Unshielded telemetry pings, local sync handshakes, or beacon polling detected by mana-sensitive instruments or rare precursor-salvage detectors (`PRECURSOR_WITNESS` observers).
+- **Thermal (`thermal_leak`)**: Uniform vent heat plumes or cold-metal handshakes compared against expected biological surface warmth (`NONE` observers notice cold skin on contact; `GUILD_CRAFT` notices dry heat exhaust).
+- **Optical (`optical_leak`)**: Lens glint, specular alloy reflection, and indicator LED bleed evaluated under low light, torch glare, and close inspection angles.
+
+### 3. `cover_blown` and `robot_reveal` Reaction Matrix
+- **Tier `NONE`**: Reads a minor leak as omen, illness, or foreign mask; escalates to `cover_blown` only on unmistakable optical/mechanical exposure (`robot_reveal`). Default response: retreat, gossip spread, or summon guild watch.
+- **Tier `GUILD_CRAFT`**: Identifies mismatched fasteners, unnatural weight, or cold iron seams early; escalates `cover_blown` to tool-assisted containment, toll demand, or workshop inspection rather than panic.
+- **Tier `MAGE_SCHOLAR`**: Flags absent breath/rune signature alongside active motion (`cover_blown`); initiates archival inquiry, containment ward request, or faction council escalation on `robot_reveal`.
+- **Tier `PRECURSOR_WITNESS`**: Detects `rf_leak` and unbranded alloy provenance directly; bypasses `familiar_golem_misclassification` (`DT-FC-FAMILIARITY-01`) and triggers immediate targeted pursuit, negotiation, or salvage claim on `robot_reveal`.

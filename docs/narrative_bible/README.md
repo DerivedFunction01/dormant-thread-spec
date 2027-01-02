@@ -20,4 +20,4 @@ Strict headless (light-novel / pure text-and-system) narrative bible anchoring w
 
 ## Status
 
-- Structure initialized strictly from verified repo artifacts. Items 1 and 2 remain present pending isolated `verifier` review; items 3 (`remembrance_and_offscreen_timeline.md`) and 4 (`protagonist_and_cast_voice.md`) are `implemented_unverified` (authored under `BIBLE-REGISTERS-01`) pending isolated `verifier` review; item 5 (`OPENING-MATRIX-WINNING-CANDIDATES.md`) is `implemented_unverified` (Round 2 draft) pending independent critic/verifier review.
+- Structure initialized strictly from verified repo artifacts. Items 1 and 2 remain present pending isolated `verifier` review; items 3 (`remembrance_and_offscreen_timeline.md`) and 4 (`protagonist_and_cast_voice.md`) are `implemented_unverified` (authored under `BIBLE-REGISTERS-01`) pending isolated `verifier` review; item 5 (`OPENING-MATRIX-WINNING-CANDIDATES.md`) is `implemented_unverified` (Round 3 draft) pending independent critic/verifier review.
